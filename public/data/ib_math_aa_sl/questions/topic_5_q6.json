@@ -5,6 +5,7 @@
   "question_number": 6,
   "question_text": "Using the rules of differentiation, find $\\frac{dy}{dx}$ if $y$ is:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

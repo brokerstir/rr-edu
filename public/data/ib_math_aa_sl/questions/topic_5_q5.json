@@ -5,6 +5,7 @@
   "question_number": 5,
   "question_text": "Find constants $a$ and $b$ such that:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

@@ -5,6 +5,7 @@
   "question_number": 17,
   "question_text": "Differentiate with respect to $x$:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
