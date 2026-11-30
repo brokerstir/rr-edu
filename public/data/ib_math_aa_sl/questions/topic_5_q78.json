@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Sketch the curve $y = 3x^2 + 1$ for $0 \\leqslant x \\leqslant 3$.",
-      "final_answer": "$Graph of $y = 3x^2 + 1$ plotted from $x = 0$ to $x = 3$$",
+      "final_answer": "Graph of $y = 3x^2 + 1$ plotted from $x = 0$ to $x = 3$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Sketch the graph of $f(x) = \\sin\\left(x + \\frac{\\pi}{6}\\right)$ for $-2\\pi \\leqslant x \\leqslant 2\\pi$.",
-      "final_answer": "$Graph of $y = \\sin(x + \\frac{\\pi}{6})$ and $y = \\frac{1}{2}$ on $-2\\pi \\le x \\le 2\\pi$$",
+      "final_answer": "Graph of $y = \\sin(x + \\frac{\\pi}{6})$ and $y = \\frac{1}{2}$ on $-2\\pi \\le x \\le 2\\pi$",
       "mark_breakdown": [
         {
           "code": "A1",

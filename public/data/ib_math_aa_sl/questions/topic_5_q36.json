@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Sketch $y = g'(x)$ for $-\\pi \\leqslant x \\leqslant \\pi$.",
-      "final_answer": "$Graph of $y = 4\\sin 2x$ sketched for $-\\pi \\leqslant x \\leqslant \\pi$$",
+      "final_answer": "Graph of $y = 4\\sin 2x$ sketched for $-\\pi \\leqslant x \\leqslant \\pi$",
       "mark_breakdown": [
         {
           "code": "A1",

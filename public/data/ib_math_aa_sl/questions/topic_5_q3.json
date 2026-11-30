@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Explain why the function is undefined at $x = 1$.",
-      "final_answer": "$Undefined at $x = 1$$",
+      "final_answer": "Undefined at $x = 1$",
       "mark_breakdown": [
         {
           "code": "R1",

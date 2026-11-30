@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Discuss the behaviour of $f(x)$ near $x = 0$ and as $x \\to \\infty$.",
-      "final_answer": "$As $x \\to 0^+$, $f(x) \\to -\\infty$; as $x \\to \\infty$, $f(x) \\to 0^+$$",
+      "final_answer": "As $x \\to 0^+$, $f(x) \\to -\\infty$; as $x \\to \\infty$, $f(x) \\to 0^+$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -97,7 +97,7 @@
     {
       "subpart": "d",
       "stem": "Sketch the graph of $y = f(x)$, showing all the above information.",
-      "final_answer": "$Graph of $f(x) = (2 - \\frac{1}{x})e^{-x}$ showing vertical asymptote $x = 0$, x-intercept $(1/2, 0)$, local maximum $(1, 1/e)$, and horizontal asymptote $y = 0$$",
+      "final_answer": "Graph of $f(x) = (2 - \\frac{1}{x})e^{-x}$ showing vertical asymptote $x = 0$, x-intercept $(1/2, 0)$, local maximum $(1, 1/e)$, and horizontal asymptote $y = 0$",
       "mark_breakdown": [
         {
           "code": "A1",

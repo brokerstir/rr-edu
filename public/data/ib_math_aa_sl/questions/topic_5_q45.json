@@ -89,7 +89,7 @@
     {
       "subpart": "d",
       "stem": "Find $W'(3)$, and interpret your answer.",
-      "final_answer": "$Decreasing at about $4.30\\text{ grams per day after 3 days}$$",
+      "final_answer": "Decreasing at about $4.30\\text{ grams per day after 3 days}$",
       "mark_breakdown": [
         {
           "code": "M1",

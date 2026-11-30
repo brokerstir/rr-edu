@@ -179,7 +179,7 @@
     {
       "subpart": "d",
       "stem": "Copy the graph and indicate clearly which points on the graph represent your answers to c.",
-      "final_answer": "$Graph of $N(t)$ plotted with key points $(6, 2)$, $(7, e)$, and $(8, 0)$$",
+      "final_answer": "Graph of $N(t)$ plotted with key points $(6, 2)$, $(7, e)$, and $(8, 0)$",
       "mark_breakdown": [
         {
           "code": "M1",

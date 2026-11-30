@@ -87,7 +87,7 @@
     {
       "subpart": "c i",
       "stem": "When is the particle's: velocity decreasing",
-      "final_answer": "$The velocity of the particle is always decreasing.$",
+      "final_answer": "The velocity of the particle is always decreasing.",
       "mark_breakdown": [
         {
           "code": "R1",
