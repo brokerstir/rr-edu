@@ -62,7 +62,7 @@
       {
         "subpart": "a",
         "stem": "Explain why the function is undefined at $x = 1$.",
-        "final_answer": "$Undefined at $x = 1$$",
+        "final_answer": "Undefined at $x = 1$",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -212,6 +212,7 @@
     "question_number": 5,
     "question_text": "Find constants $a$ and $b$ such that:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -291,6 +292,7 @@
     "question_number": 6,
     "question_text": "Using the rules of differentiation, find $\\frac{dy}{dx}$ if $y$ is:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -378,6 +380,7 @@
     "question_number": 7,
     "question_text": "Find the gradient of the tangent to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -621,6 +624,7 @@
     "question_number": 10,
     "question_text": "Suppose $y = (x - 2)^2(2x - 1)$. For what values of $x$ does $\\frac{dy}{dx} = 36$?",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -666,6 +670,7 @@
     "question_number": 11,
     "question_text": "Find the gradient of the tangent to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -953,6 +958,7 @@
     "question_number": 14,
     "question_text": "Given $f(x) = e^{ax + 2} + x^2$ and $f(2) = f'(2)$, find $a$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -1179,6 +1185,7 @@
     "question_number": 17,
     "question_text": "Differentiate with respect to $x$:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1625,6 +1632,7 @@
     "question_number": 22,
     "question_text": "Solve the following as stated below:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1754,6 +1762,7 @@
     "question_number": 24,
     "question_text": "Let $f(x) = -x^2 + 4x$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1886,6 +1895,7 @@
     "question_number": 26,
     "question_text": "Consider the curves $y = \\sqrt{3x+1}$ and $y = \\sqrt{5x-x^2}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2444,11 +2454,12 @@
     "question_number": 33,
     "question_text": "Find the greatest and least values of:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
         "stem": "$f(x) = x^3 - 2x^2$ for $-1 \\leqslant x \\leqslant 1$",
-        "final_answer": "$Greatest value is $0$ (at $x = 0$); least value is $-3$ (at $x = -1$)$",
+        "final_answer": "Greatest value is $0$ (at $x = 0$); least value is $-3$ (at $x = -1$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2482,7 +2493,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = x^2 - \\frac{27}{x}$ for $-6 \\leqslant x \\leqslant -1$",
-        "final_answer": "$Greatest value is $40.5$ (at $x = -6$); least value is $\\approx 17.0$ (at $x = -\\frac{3}{\\sqrt[3]{2}}$)$",
+        "final_answer": "Greatest value is $40.5$ (at $x = -6$); least value is $\\approx 17.0$ (at $x = -\\frac{3}{\\sqrt[3]{2}}$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2517,7 +2528,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = x^3 - 6x^2 + 12x - 10$ for $0 \\leqslant x \\leqslant 5$.",
-        "final_answer": "$Greatest value is $25$ (at $x = 5$); least value is $-10$ (at $x = 0$)$",
+        "final_answer": "Greatest value is $25$ (at $x = 5$); least value is $-10$ (at $x = 0$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2777,7 +2788,7 @@
       {
         "subpart": "b",
         "stem": "Sketch $y = g'(x)$ for $-\\pi \\leqslant x \\leqslant \\pi$.",
-        "final_answer": "$Graph of $y = 4\\sin 2x$ sketched for $-\\pi \\leqslant x \\leqslant \\pi$$",
+        "final_answer": "Graph of $y = 4\\sin 2x$ sketched for $-\\pi \\leqslant x \\leqslant \\pi$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2894,7 +2905,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = x\\ln(x^2)$",
-        "final_answer": "$Concave upwards for all $x \\in \\mathbb{R}$$",
+        "final_answer": "Concave upwards for all $x \\in \\mathbb{R}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3018,7 +3029,7 @@
       {
         "subpart": "d",
         "stem": "Use technology to help sketch the function, showing the information you have found.",
-        "final_answer": "$Graph of $f(x) = x e^{1-2x^2}$ showing local min at $\\left(-\\frac{1}{2}, -\\frac{\\sqrt{e}}{2}\\right)$, local max at $\\left(\\frac{1}{2}, \\frac{\\sqrt{e}}{2}\\right)$, and inflection points at $x = -\\frac{\\sqrt{3}}{2}, 0, \\frac{\\sqrt{3}}{2}$$",
+        "final_answer": "Graph of $f(x) = x e^{1-2x^2}$ showing local min at $\\left(-\\frac{1}{2}, -\\frac{\\sqrt{e}}{2}\\right)$, local max at $\\left(\\frac{1}{2}, \\frac{\\sqrt{e}}{2}\\right)$, and inflection points at $x = -\\frac{\\sqrt{3}}{2}, 0, \\frac{\\sqrt{3}}{2}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3098,7 +3109,7 @@
       {
         "subpart": "a",
         "stem": "$y = f'(x)$",
-        "final_answer": "$Graph of $y = f'(x)$ is a straight line with negative slope and $x$-intercept at $x = \\frac{3}{2}$$",
+        "final_answer": "Graph of $y = f'(x)$ is a straight line with negative slope and $x$-intercept at $x = \\frac{3}{2}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3124,7 +3135,7 @@
       {
         "subpart": "b",
         "stem": "$y = f''(x)$",
-        "final_answer": "$Graph of $y = f''(x)$ is a horizontal line below the $x$-axis ($y = c$ where $c < 0$)$",
+        "final_answer": "Graph of $y = f''(x)$ is a horizontal line below the $x$-axis ($y = c$ where $c < 0$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3209,7 +3220,7 @@
       {
         "subpart": "b",
         "stem": "Given that $y = f(x)$ passes through the origin, sketch the graph of $y = f(x)$.",
-        "final_answer": "$Graph of $y = f(x)$ with local maximum at $x_1$, point of inflection at $x_2$, and stationary inflection point at $x_3$$",
+        "final_answer": "Graph of $y = f(x)$ with local maximum at $x_1$, point of inflection at $x_2$, and stationary inflection point at $x_3$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3234,7 +3245,7 @@
       {
         "subpart": "c",
         "stem": "Sketch the graph of $y = f''(x)$.",
-        "final_answer": "$Graph of $y = f''(x)$ with $x$-intercepts at $x_2$ and $x_3$, positive on $(x_2, x_3)$ and negative elsewhere$",
+        "final_answer": "Graph of $y = f''(x)$ with $x$-intercepts at $x_2$ and $x_3$, positive on $(x_2, x_3)$ and negative elsewhere",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3629,7 +3640,7 @@
       {
         "subpart": "d",
         "stem": "Copy the graph and indicate clearly which points on the graph represent your answers to c.",
-        "final_answer": "$Graph of $N(t)$ plotted with key points $(6, 2)$, $(7, e)$, and $(8, 0)$$",
+        "final_answer": "Graph of $N(t)$ plotted with key points $(6, 2)$, $(7, e)$, and $(8, 0)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3746,7 +3757,7 @@
       {
         "subpart": "d",
         "stem": "Find $W'(3)$, and interpret your answer.",
-        "final_answer": "$Decreasing at about $4.30\\text{ grams per day after 3 days}$$",
+        "final_answer": "Decreasing at about $4.30\\text{ grams per day after 3 days}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3956,7 +3967,7 @@
       {
         "subpart": "b",
         "stem": "Find the shortest and the greatest distance between the comet and the observer for $-2 \\leqslant x \\leqslant 2$.",
-        "final_answer": "$Greatest distance $\\approx 2.83$ units when $x = \\pm 2$; shortest distance $\\approx 1.32$ units when $x = \\pm\\sqrt{\\frac{3}{2}}$$",
+        "final_answer": "Greatest distance $\\approx 2.83$ units when $x = \\pm 2$; shortest distance $\\approx 1.32$ units when $x = \\pm\\sqrt{\\frac{3}{2}}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -6167,7 +6178,7 @@
       {
         "subpart": "a",
         "stem": "Sketch the curve $y = 3x^2 + 1$ for $0 \\leqslant x \\leqslant 3$.",
-        "final_answer": "$Graph of $y = 3x^2 + 1$ plotted from $x = 0$ to $x = 3$$",
+        "final_answer": "Graph of $y = 3x^2 + 1$ plotted from $x = 0$ to $x = 3$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -6735,7 +6746,7 @@
       {
         "subpart": "a",
         "stem": "Sketch the graph of $f(x) = \\sin\\left(x + \\frac{\\pi}{6}\\right)$ for $-2\\pi \\leqslant x \\leqslant 2\\pi$.",
-        "final_answer": "$Graph of $y = \\sin(x + \\frac{\\pi}{6})$ and $y = \\frac{1}{2}$ on $-2\\pi \\le x \\le 2\\pi$$",
+        "final_answer": "Graph of $y = \\sin(x + \\frac{\\pi}{6})$ and $y = \\frac{1}{2}$ on $-2\\pi \\le x \\le 2\\pi$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -6834,7 +6845,7 @@
       {
         "subpart": "b",
         "stem": "Discuss the behaviour of $f(x)$ near $x = 0$ and as $x \\to \\infty$.",
-        "final_answer": "$As $x \\to 0^+$, $f(x) \\to -\\infty$; as $x \\to \\infty$, $f(x) \\to 0^+$$",
+        "final_answer": "As $x \\to 0^+$, $f(x) \\to -\\infty$; as $x \\to \\infty$, $f(x) \\to 0^+$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -6897,7 +6908,7 @@
       {
         "subpart": "d",
         "stem": "Sketch the graph of $y = f(x)$, showing all the above information.",
-        "final_answer": "$Graph of $f(x) = (2 - \\frac{1}{x})e^{-x}$ showing vertical asymptote $x = 0$, x-intercept $(1/2, 0)$, local maximum $(1, 1/e)$, and horizontal asymptote $y = 0$$",
+        "final_answer": "Graph of $f(x) = (2 - \\frac{1}{x})e^{-x}$ showing vertical asymptote $x = 0$, x-intercept $(1/2, 0)$, local maximum $(1, 1/e)$, and horizontal asymptote $y = 0$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7032,7 +7043,7 @@
       {
         "subpart": "c",
         "stem": "Sketch the graph of $y = f(x)$.",
-        "final_answer": "$Graph of $f(x) = \\ln x$ showing x-intercept at $(1, 0)$ and vertical asymptote $x = 0$$",
+        "final_answer": "Graph of $f(x) = \\ln x$ showing x-intercept at $(1, 0)$ and vertical asymptote $x = 0$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7259,7 +7270,7 @@
       {
         "subpart": "a",
         "stem": "Explain why the tree is always growing taller.",
-        "final_answer": "$The tree is always growing taller because $G(t) > 0$ for all $t \\ge 0$.$",
+        "final_answer": "The tree is always growing taller because $G(t) > 0$ for all $t \\ge 0$.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -7702,7 +7713,7 @@
       {
         "subpart": "c i",
         "stem": "When is the particle's: velocity decreasing",
-        "final_answer": "$The velocity of the particle is always decreasing.$",
+        "final_answer": "The velocity of the particle is always decreasing.",
         "mark_breakdown": [
           {
             "code": "R1",

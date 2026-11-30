@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Explain why the tree is always growing taller.",
-      "final_answer": "$The tree is always growing taller because $G(t) > 0$ for all $t \\ge 0$.$",
+      "final_answer": "The tree is always growing taller because $G(t) > 0$ for all $t \\ge 0$.",
       "mark_breakdown": [
         {
           "code": "R1",

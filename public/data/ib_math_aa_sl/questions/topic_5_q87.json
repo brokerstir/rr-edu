@@ -75,7 +75,7 @@
     {
       "subpart": "c",
       "stem": "Sketch the graph of $y = f(x)$.",
-      "final_answer": "$Graph of $f(x) = \\ln x$ showing x-intercept at $(1, 0)$ and vertical asymptote $x = 0$$",
+      "final_answer": "Graph of $f(x) = \\ln x$ showing x-intercept at $(1, 0)$ and vertical asymptote $x = 0$",
       "mark_breakdown": [
         {
           "code": "A1",

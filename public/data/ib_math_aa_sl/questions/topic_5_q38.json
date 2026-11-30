@@ -98,7 +98,7 @@
     {
       "subpart": "d",
       "stem": "Use technology to help sketch the function, showing the information you have found.",
-      "final_answer": "$Graph of $f(x) = x e^{1-2x^2}$ showing local min at $\\left(-\\frac{1}{2}, -\\frac{\\sqrt{e}}{2}\\right)$, local max at $\\left(\\frac{1}{2}, \\frac{\\sqrt{e}}{2}\\right)$, and inflection points at $x = -\\frac{\\sqrt{3}}{2}, 0, \\frac{\\sqrt{3}}{2}$$",
+      "final_answer": "Graph of $f(x) = x e^{1-2x^2}$ showing local min at $\\left(-\\frac{1}{2}, -\\frac{\\sqrt{e}}{2}\\right)$, local max at $\\left(\\frac{1}{2}, \\frac{\\sqrt{e}}{2}\\right)$, and inflection points at $x = -\\frac{\\sqrt{3}}{2}, 0, \\frac{\\sqrt{3}}{2}$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -35,7 +35,7 @@
     {
       "subpart": "b",
       "stem": "Find the shortest and the greatest distance between the comet and the observer for $-2 \\leqslant x \\leqslant 2$.",
-      "final_answer": "$Greatest distance $\\approx 2.83$ units when $x = \\pm 2$; shortest distance $\\approx 1.32$ units when $x = \\pm\\sqrt{\\frac{3}{2}}$$",
+      "final_answer": "Greatest distance $\\approx 2.83$ units when $x = \\pm 2$; shortest distance $\\approx 1.32$ units when $x = \\pm\\sqrt{\\frac{3}{2}}$",
       "mark_breakdown": [
         {
           "code": "M1",

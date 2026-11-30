@@ -5,6 +5,7 @@
   "question_number": 14,
   "question_text": "Given $f(x) = e^{ax + 2} + x^2$ and $f(2) = f'(2)$, find $a$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "",

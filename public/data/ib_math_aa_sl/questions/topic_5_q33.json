@@ -5,11 +5,12 @@
   "question_number": 33,
   "question_text": "Find the greatest and least values of:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "$f(x) = x^3 - 2x^2$ for $-1 \\leqslant x \\leqslant 1$",
-      "final_answer": "$Greatest value is $0$ (at $x = 0$); least value is $-3$ (at $x = -1$)$",
+      "final_answer": "Greatest value is $0$ (at $x = 0$); least value is $-3$ (at $x = -1$)",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -43,7 +44,7 @@
     {
       "subpart": "b",
       "stem": "$f(x) = x^2 - \\frac{27}{x}$ for $-6 \\leqslant x \\leqslant -1$",
-      "final_answer": "$Greatest value is $40.5$ (at $x = -6$); least value is $\\approx 17.0$ (at $x = -\\frac{3}{\\sqrt[3]{2}}$)$",
+      "final_answer": "Greatest value is $40.5$ (at $x = -6$); least value is $\\approx 17.0$ (at $x = -\\frac{3}{\\sqrt[3]{2}}$)",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -78,7 +79,7 @@
     {
       "subpart": "c",
       "stem": "$f(x) = x^3 - 6x^2 + 12x - 10$ for $0 \\leqslant x \\leqslant 5$.",
-      "final_answer": "$Greatest value is $25$ (at $x = 5$); least value is $-10$ (at $x = 0$)$",
+      "final_answer": "Greatest value is $25$ (at $x = 5$); least value is $-10$ (at $x = 0$)",
       "mark_breakdown": [
         {
           "code": "M1",

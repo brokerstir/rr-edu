@@ -59,7 +59,7 @@
     {
       "subpart": "b",
       "stem": "Given that $y = f(x)$ passes through the origin, sketch the graph of $y = f(x)$.",
-      "final_answer": "$Graph of $y = f(x)$ with local maximum at $x_1$, point of inflection at $x_2$, and stationary inflection point at $x_3$$",
+      "final_answer": "Graph of $y = f(x)$ with local maximum at $x_1$, point of inflection at $x_2$, and stationary inflection point at $x_3$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -84,7 +84,7 @@
     {
       "subpart": "c",
       "stem": "Sketch the graph of $y = f''(x)$.",
-      "final_answer": "$Graph of $y = f''(x)$ with $x$-intercepts at $x_2$ and $x_3$, positive on $(x_2, x_3)$ and negative elsewhere$",
+      "final_answer": "Graph of $y = f''(x)$ with $x$-intercepts at $x_2$ and $x_3$, positive on $(x_2, x_3)$ and negative elsewhere",
       "mark_breakdown": [
         {
           "code": "M1",

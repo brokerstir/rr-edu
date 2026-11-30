@@ -54,7 +54,7 @@
     {
       "subpart": "c",
       "stem": "$f(x) = x\\ln(x^2)$",
-      "final_answer": "$Concave upwards for all $x \\in \\mathbb{R}$$",
+      "final_answer": "Concave upwards for all $x \\in \\mathbb{R}$",
       "mark_breakdown": [
         {
           "code": "M1",
