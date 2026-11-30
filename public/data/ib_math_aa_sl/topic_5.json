@@ -2454,6 +2454,7 @@
     "question_number": 33,
     "question_text": "Find the greatest and least values of:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
