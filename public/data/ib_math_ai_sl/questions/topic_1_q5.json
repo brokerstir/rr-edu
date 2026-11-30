@@ -5,6 +5,7 @@
   "question_number": 5,
   "question_text": "Terry measures the dimensions of a box as $15\\text{ cm}$ by $12\\text{ cm}$ by $8\\text{ cm}$, rounded to the nearest centimetre.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

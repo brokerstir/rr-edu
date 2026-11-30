@@ -5,6 +5,7 @@
   "question_number": 2,
   "question_text": "Estimate using a one figure approximation:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

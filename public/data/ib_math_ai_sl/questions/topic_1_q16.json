@@ -5,6 +5,7 @@
   "question_number": 16,
   "question_text": "A triangle is defined by the lines with equations $y = x + 2$, $x + y = 9$, and $x = 4$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

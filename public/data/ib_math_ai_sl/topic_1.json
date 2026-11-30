@@ -6,6 +6,7 @@
     "question_number": 1,
     "question_text": "A circle has diameter $6.24\\text{ cm}$. Find the area of the circle, rounding your answer to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -62,6 +63,7 @@
     "question_number": 2,
     "question_text": "Estimate using a one figure approximation:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -224,6 +226,7 @@
     "question_number": 5,
     "question_text": "Terry measures the dimensions of a box as $15\\text{ cm}$ by $12\\text{ cm}$ by $8\\text{ cm}$, rounded to the nearest centimetre.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -395,6 +398,7 @@
     "question_number": 7,
     "question_text": "Express in exponent form with a prime number base:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -480,6 +484,7 @@
     "question_number": 8,
     "question_text": "Write without brackets:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1127,6 +1132,7 @@
     "question_number": 16,
     "question_text": "A triangle is defined by the lines with equations $y = x + 2$, $x + y = 9$, and $x = 4$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1187,6 +1193,7 @@
     "question_number": 17,
     "question_text": "Consider the sequence $8, 13, 18, 23, 28, \\dots$",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1324,6 +1331,7 @@
     "question_number": 18,
     "question_text": "Find $k$ given the consecutive arithmetic terms:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1420,6 +1428,7 @@
     "question_number": 19,
     "question_text": "An empty hamster cage has mass $800\\text{ g}$. When $5$ hamsters are placed in the cage, the total mass is $1400\\text{ g}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1662,6 +1671,7 @@
     "question_number": 22,
     "question_text": "An endangered species of bird has population $217$. However, with a successful breeding program it is expected to increase by $42\\%$ each year.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a i",
@@ -1919,6 +1929,7 @@
     "question_number": 26,
     "question_text": "A television was purchased for £$2000$, and depreciates at $30\\%$ p.a. for $3$ years.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
