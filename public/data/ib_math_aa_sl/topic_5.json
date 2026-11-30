@@ -1762,6 +1762,7 @@
     "question_number": 24,
     "question_text": "Let $f(x) = -x^2 + 4x$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1894,6 +1895,7 @@
     "question_number": 26,
     "question_text": "Consider the curves $y = \\sqrt{3x+1}$ and $y = \\sqrt{5x-x^2}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
