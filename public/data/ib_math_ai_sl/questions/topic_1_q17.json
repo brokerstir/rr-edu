@@ -5,6 +5,7 @@
   "question_number": 17,
   "question_text": "Consider the sequence $8, 13, 18, 23, 28, \\dots$",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

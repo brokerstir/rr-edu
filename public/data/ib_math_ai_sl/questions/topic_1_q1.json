@@ -5,6 +5,7 @@
   "question_number": 1,
   "question_text": "A circle has diameter $6.24\\text{ cm}$. Find the area of the circle, rounding your answer to:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

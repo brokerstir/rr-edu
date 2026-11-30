@@ -3,12 +3,12 @@
   "topic_number": 1,
   "topic_name": "Number and Algebra",
   "question_number": 25,
-  "question_text": "How much should I invest now to produce $\\$30\\,000$ in $5$ years' time, if the money can be invested at a fixed rate of $4.8\\%$ p.a. interest compounded monthly?",
+  "question_text": "How much should I invest now to produce $\\$30\\,000 in 5 years' time, if the money can be invested at a fixed rate of 4.8\\%$ p.a. interest compounded monthly?",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "",
-      "stem": "How much should I invest now to produce $\\$30\\,000$ in $5$ years' time, if the money can be invested at a fixed rate of $4.8\\%$ p.a. interest compounded monthly?",
+      "stem": "How much should I invest now to produce $\\$30\\,000 in 5 years' time, if the money can be invested at a fixed rate of 4.8\\%$ p.a. interest compounded monthly?",
       "final_answer": "$\\$$23\\,610.14$$",
       "mark_breakdown": [
         {

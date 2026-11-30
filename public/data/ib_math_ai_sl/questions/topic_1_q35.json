@@ -3,7 +3,7 @@
   "topic_number": 1,
   "topic_name": "Number and Algebra",
   "question_number": 35,
-  "question_text": "Emma takes out a home loan of $\\$120\\,000$ at $7.2\\%$ p.a. interest compounded monthly. The loan is to be repaid over 20 years.",
+  "question_text": "Emma takes out a home loan of $\\$120\\,000 at 7.2\\%$ p.a. interest compounded monthly. The loan is to be repaid over 20 years.",
   "has_diagram": false,
   "subparts": [
     {
@@ -108,7 +108,7 @@
     {
       "subpart": "c iii",
       "stem": "Explain why the loan does not reduce by the full amount of your first year's repayment.",
-      "final_answer": "$The loan does not decrease by the full amount of the monthly repayment as the payment is used to pay interest as well as to reduce the principal.$",
+      "final_answer": "The loan does not decrease by the full amount of the monthly repayment as the payment is used to pay interest as well as to reduce the principal.",
       "mark_breakdown": [
         {
           "code": "R1",

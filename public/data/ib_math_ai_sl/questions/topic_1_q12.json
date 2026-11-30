@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "$0.000\\,067\\,8$",
-      "final_answer": "$Graph of parabola with vertex at $(1, 6)$ and $y$-intercept at $(0, 5)$$",
+      "final_answer": "Graph of parabola with vertex at $(1, 6)$ and $y$-intercept at $(0, 5)$",
       "mark_breakdown": [
         {
           "code": "M1",

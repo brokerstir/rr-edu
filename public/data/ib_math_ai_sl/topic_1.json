@@ -6,6 +6,7 @@
     "question_number": 1,
     "question_text": "A circle has diameter $6.24\\text{ cm}$. Find the area of the circle, rounding your answer to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -62,6 +63,7 @@
     "question_number": 2,
     "question_text": "Estimate using a one figure approximation:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -224,6 +226,7 @@
     "question_number": 5,
     "question_text": "Terry measures the dimensions of a box as $15\\text{ cm}$ by $12\\text{ cm}$ by $8\\text{ cm}$, rounded to the nearest centimetre.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -395,6 +398,7 @@
     "question_number": 7,
     "question_text": "Express in exponent form with a prime number base:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -480,6 +484,7 @@
     "question_number": 8,
     "question_text": "Write without brackets:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -826,7 +831,7 @@
       {
         "subpart": "b",
         "stem": "$0.000\\,067\\,8$",
-        "final_answer": "$Graph of parabola with vertex at $(1, 6)$ and $y$-intercept at $(0, 5)$$",
+        "final_answer": "Graph of parabola with vertex at $(1, 6)$ and $y$-intercept at $(0, 5)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1127,6 +1132,7 @@
     "question_number": 16,
     "question_text": "A triangle is defined by the lines with equations $y = x + 2$, $x + y = 9$, and $x = 4$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1187,6 +1193,7 @@
     "question_number": 17,
     "question_text": "Consider the sequence $8, 13, 18, 23, 28, \\dots$",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1324,6 +1331,7 @@
     "question_number": 18,
     "question_text": "Find $k$ given the consecutive arithmetic terms:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1420,6 +1428,7 @@
     "question_number": 19,
     "question_text": "An empty hamster cage has mass $800\\text{ g}$. When $5$ hamsters are placed in the cage, the total mass is $1400\\text{ g}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1662,6 +1671,7 @@
     "question_number": 22,
     "question_text": "An endangered species of bird has population $217$. However, with a successful breeding program it is expected to increase by $42\\%$ each year.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a i",
@@ -1877,12 +1887,12 @@
     "topic_number": 1,
     "topic_name": "Number and Algebra",
     "question_number": 25,
-    "question_text": "How much should I invest now to produce $\\$30\\,000$ in $5$ years' time, if the money can be invested at a fixed rate of $4.8\\%$ p.a. interest compounded monthly?",
+    "question_text": "How much should I invest now to produce $\\$30\\,000 in 5 years' time, if the money can be invested at a fixed rate of 4.8\\%$ p.a. interest compounded monthly?",
     "has_diagram": false,
     "subparts": [
       {
         "subpart": "",
-        "stem": "How much should I invest now to produce $\\$30\\,000$ in $5$ years' time, if the money can be invested at a fixed rate of $4.8\\%$ p.a. interest compounded monthly?",
+        "stem": "How much should I invest now to produce $\\$30\\,000 in 5 years' time, if the money can be invested at a fixed rate of 4.8\\%$ p.a. interest compounded monthly?",
         "final_answer": "$\\$$23\\,610.14$$",
         "mark_breakdown": [
           {
@@ -1919,6 +1929,7 @@
     "question_number": 26,
     "question_text": "A television was purchased for £$2000$, and depreciates at $30\\%$ p.a. for $3$ years.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1977,7 +1988,7 @@
     "topic_number": 1,
     "topic_name": "Number and Algebra",
     "question_number": 27,
-    "question_text": "Lauren deposits $\\$10\\,000$ in an account that compounds interest monthly. $4.5$ years later, the account has balance $\\$12\\,000$.",
+    "question_text": "Lauren deposits $\\$10\\,000 in an account that compounds interest monthly. 4.5 years later, the account has balance \\$12\\,000$.",
     "has_diagram": false,
     "subparts": [
       {
@@ -2628,7 +2639,7 @@
     "topic_number": 1,
     "topic_name": "Number and Algebra",
     "question_number": 35,
-    "question_text": "Emma takes out a home loan of $\\$120\\,000$ at $7.2\\%$ p.a. interest compounded monthly. The loan is to be repaid over 20 years.",
+    "question_text": "Emma takes out a home loan of $\\$120\\,000 at 7.2\\%$ p.a. interest compounded monthly. The loan is to be repaid over 20 years.",
     "has_diagram": false,
     "subparts": [
       {
@@ -2733,7 +2744,7 @@
       {
         "subpart": "c iii",
         "stem": "Explain why the loan does not reduce by the full amount of your first year's repayment.",
-        "final_answer": "$The loan does not decrease by the full amount of the monthly repayment as the payment is used to pay interest as well as to reduce the principal.$",
+        "final_answer": "The loan does not decrease by the full amount of the monthly repayment as the payment is used to pay interest as well as to reduce the principal.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -2926,7 +2937,7 @@
     "topic_number": 1,
     "topic_name": "Number and Algebra",
     "question_number": 37,
-    "question_text": "Mary takes out a loan of $\\$10\\,000$ to purchase a car. The bank charges an interest rate of $8\\%$ p.a. compounded monthly. Mary will repay the loan with quarterly repayments over 5 years.",
+    "question_text": "Mary takes out a loan of $\\$10\\,000 to purchase a car. The bank charges an interest rate of 8\\%$ p.a. compounded monthly. Mary will repay the loan with quarterly repayments over 5 years.",
     "has_diagram": false,
     "subparts": [
       {
@@ -3081,7 +3092,7 @@
     "topic_number": 1,
     "topic_name": "Number and Algebra",
     "question_number": 39,
-    "question_text": "Bill collects $\\$81\\,000$ as his share of a lottery win. He decides to retire from work and buy an annuity to provide $\\$2000$ per month, until he gets a pension in four years' time.",
+    "question_text": "Bill collects $\\$81\\,000 as his share of a lottery win. He decides to retire from work and buy an annuity to provide \\$2000$ per month, until he gets a pension in four years' time.",
     "has_diagram": false,
     "subparts": [
       {
