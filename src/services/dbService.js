@@ -65,7 +65,7 @@ export const getUserProfile = fetchUserProfile;
 /**
  * Sync or create student profile & entitlements on login, retaining assigned role (e.g. admin)
  */
-export async function syncUserProfile(user) {
+export async function syncUserProfile(user, options = {}) {
   try {
     const db = await getDbClient();
     const userId = resolveUserId(user);
@@ -90,12 +90,19 @@ export async function syncUserProfile(user) {
     const tier = existingProfile?.tier || 'free';
     const email = user.attributes?.email || existingProfile?.email || '';
 
+    // Attribution tagging: preserve existing signupSource if present, or set from options / sessionStorage / default
+    const sessionSource = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem('rr_signup_source') : null;
+    const signupSource = existingProfile?.signupSource || options.signupSource || sessionSource || 'math_portal';
+    const createdAt = existingProfile?.createdAt || new Date().toISOString();
+
     const profile = {
       PK: `USER#${userId}`,
       SK: 'PROFILE',
       email,
       role,
       tier,
+      signupSource,
+      createdAt,
       updatedAt: new Date().toISOString()
     };
 

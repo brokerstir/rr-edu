@@ -10,6 +10,8 @@ import ReportIssueModal from './components/ReportIssueModal';
 import LandingPage from './components/LandingPage';
 import CourseCatalog from './components/CourseCatalog';
 import TopicAnalyticsView from './components/TopicAnalyticsView';
+import IqLandingPage from './components/IqLandingPage';
+import IqTestRunner from './components/IqTestRunner';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { generatePracticeSession } from './utils/quizUtils';
 import { computeTopicAnalytics } from './utils/analyticsUtils';
@@ -25,8 +27,13 @@ import {
 function MainApp() {
   const { user, isAdmin, signOut } = useAuth();
 
-  // Navigation State: 'landing' | 'catalog' | 'practice'
-  const [view, setView] = useState('landing');
+  // Navigation State: 'landing' | 'catalog' | 'practice' | 'iq-landing' | 'iq-test'
+  const [view, setView] = useState(() => {
+    if (typeof window !== 'undefined' && window.location.pathname.startsWith('/iq-test')) {
+      return 'iq-landing';
+    }
+    return 'landing';
+  });
   const [selectedCourse, setSelectedCourse] = useState(null);
 
   const [topics, setTopics] = useState([]);
@@ -36,6 +43,12 @@ function MainApp() {
   const [topicBundleCache, setTopicBundleCache] = useState({});
   const [modalOpen, setModalOpen] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [authSignupSource, setAuthSignupSource] = useState(() => {
+    if (typeof window !== 'undefined' && window.location.pathname.startsWith('/iq-test')) {
+      return 'iq_funnel';
+    }
+    return 'math_portal';
+  });
   const [reportModalOpen, setReportModalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState(null);
   const [isAuditMode, setIsAuditMode] = useState(false);
@@ -186,15 +199,61 @@ function MainApp() {
     };
   }, [isAdmin, selectedCourse?.id, activeTopic?.topic_number]);
 
-  // Auto-redirect authenticated users from landing page to catalog; redirect unauthenticated users to landing
+  // Programmatic navigation syncing view and URL path
+  const navigateTo = useCallback((targetView) => {
+    setView(targetView);
+    if (typeof window !== 'undefined' && window.history) {
+      if (targetView === 'iq-landing' || targetView === 'iq-test') {
+        if (window.location.pathname !== '/iq-test') {
+          window.history.pushState(null, '', '/iq-test');
+        }
+      } else {
+        if (window.location.pathname !== '/') {
+          window.history.pushState(null, '', '/');
+        }
+      }
+    }
+  }, []);
+
+  // Browser back/forward popstate handling
+  useEffect(() => {
+    const handlePopState = () => {
+      const isIqPath = window.location.pathname.startsWith('/iq-test');
+      if (isIqPath) {
+        setView(user ? 'iq-test' : 'iq-landing');
+      } else {
+        setView(user ? 'catalog' : 'landing');
+      }
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, [user]);
+
+  // Auth state synchronization for dual portals
   useEffect(() => {
     /* eslint-disable react-hooks/set-state-in-effect */
-    if (user && view === 'landing') {
-      setView('catalog');
-    } else if (!user && view !== 'landing') {
-      setView('landing');
+    if (user) {
+      if (view === 'landing') {
+        setView('catalog');
+      } else if (view === 'iq-landing') {
+        setView('iq-test');
+      }
+    } else {
+      if (view === 'iq-test') {
+        setView('iq-landing');
+      } else if (view !== 'landing' && view !== 'iq-landing') {
+        setView('landing');
+      }
     }
   }, [user, view]);
+
+  const openAuthWithSource = useCallback((source) => {
+    setAuthSignupSource(source);
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem('rr_signup_source', source);
+    }
+    setAuthModalOpen(true);
+  }, []);
 
   const handleTopicClick = (topic) => {
     setActiveTopic(topic);
@@ -383,29 +442,71 @@ function MainApp() {
     };
   };
 
-  // 1. Landing View
-  if (view === 'landing') {
+  // 0. Dedicated Adaptive IQ Test Runner View
+  if (view === 'iq-test') {
     return (
       <>
-        <LandingPage
-          onExploreCourses={() => setView('catalog')}
-          onOpenAuth={() => setAuthModalOpen(true)}
+        <IqTestRunner
+          onExit={() => navigateTo(user ? 'catalog' : 'iq-landing')}
+          onFinishTest={() => {}}
         />
         <AuthModal
           isOpen={authModalOpen}
           onClose={() => setAuthModalOpen(false)}
+          signupSource={authSignupSource}
         />
       </>
     );
   }
 
-  // 2. Course Catalog View
+  // 1. Dedicated /iq-test Marketing Landing View
+  if (view === 'iq-landing') {
+    return (
+      <>
+        <IqLandingPage
+          onStartTest={() => {
+            if (user) {
+              navigateTo('iq-test');
+            } else {
+              openAuthWithSource('iq_funnel');
+            }
+          }}
+          onGoToMathPortal={() => navigateTo(user ? 'catalog' : 'landing')}
+        />
+        <AuthModal
+          isOpen={authModalOpen}
+          onClose={() => setAuthModalOpen(false)}
+          signupSource={authSignupSource}
+        />
+      </>
+    );
+  }
+
+  // 2. Math Courses Landing View
+  if (view === 'landing') {
+    return (
+      <>
+        <LandingPage
+          onExploreCourses={() => navigateTo('catalog')}
+          onOpenAuth={() => openAuthWithSource('math_portal')}
+          onLaunchIqTest={() => navigateTo(user ? 'iq-test' : 'iq-landing')}
+        />
+        <AuthModal
+          isOpen={authModalOpen}
+          onClose={() => setAuthModalOpen(false)}
+          signupSource={authSignupSource}
+        />
+      </>
+    );
+  }
+
+  // 3. Course Catalog View
   if (view === 'catalog' && sessionQuestions.length === 0) {
     return (
       <div className="min-h-screen text-slate-100">
         {/* Navigation Bar */}
         <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center border-b border-slate-800">
-          <div className="flex items-center gap-2 cursor-pointer" onClick={() => setView('landing')}>
+          <div className="flex items-center gap-2 cursor-pointer" onClick={() => navigateTo('landing')}>
             <span className="text-xl">📐</span>
             <span className="text-base font-extrabold text-white tracking-tight">RR-EDU</span>
           </div>
@@ -427,7 +528,7 @@ function MainApp() {
               </div>
             ) : (
               <button
-                onClick={() => setAuthModalOpen(true)}
+                onClick={() => openAuthWithSource('math_portal')}
                 className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs rounded-xl shadow-md"
               >
                 Sign In / Register
@@ -444,7 +545,8 @@ function MainApp() {
               setAnalyticsTopic(null);
               setIsAnalyticsRetry(false);
             }}
-            onBackToLanding={() => setView('landing')}
+            onBackToLanding={() => navigateTo('landing')}
+            onLaunchIqTest={() => navigateTo('iq-test')}
           />
         ) : analyticsTopic ? (
           <TopicAnalyticsView
@@ -546,6 +648,7 @@ function MainApp() {
         <AuthModal
           isOpen={authModalOpen}
           onClose={() => setAuthModalOpen(false)}
+          signupSource={authSignupSource}
         />
       </div>
     );
@@ -600,7 +703,7 @@ function MainApp() {
               )}
             </div>
           ) : (
-            <button onClick={() => setAuthModalOpen(true)} className="text-xs text-indigo-400 hover:underline font-semibold">
+            <button onClick={() => openAuthWithSource('math_portal')} className="text-xs text-indigo-400 hover:underline font-semibold">
               Sign In
             </button>
           )}
@@ -796,7 +899,11 @@ function MainApp() {
         onSuccess={(msg) => showToast(msg)}
       />
 
-      <AuthModal isOpen={authModalOpen} onClose={() => setAuthModalOpen(false)} />
+      <AuthModal
+        isOpen={authModalOpen}
+        onClose={() => setAuthModalOpen(false)}
+        signupSource={authSignupSource}
+      />
     </div>
   );
 }

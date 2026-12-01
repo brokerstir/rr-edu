@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '../context/AuthContext';
 
-export default function AuthModal({ isOpen, onClose }) {
+export default function AuthModal({ isOpen, onClose, signupSource = 'math_portal' }) {
   const { sendOtp, verifyOtp, resendOtp, formatAuthError } = useAuth();
 
   // Two-step flow: 'EMAIL' (Step 1) | 'CODE' (Step 2)
@@ -62,6 +62,9 @@ export default function AuthModal({ isOpen, onClose }) {
 
     setLoading(true);
     try {
+      if (typeof sessionStorage !== 'undefined' && signupSource) {
+        sessionStorage.setItem('rr_signup_source', signupSource);
+      }
       const res = await sendOtp(email.trim());
       if (res?.isSignedIn) {
         // User was already authenticated
@@ -93,7 +96,10 @@ export default function AuthModal({ isOpen, onClose }) {
 
     setLoading(true);
     try {
-      await verifyOtp(cleanCode, email.trim());
+      if (typeof sessionStorage !== 'undefined' && signupSource) {
+        sessionStorage.setItem('rr_signup_source', signupSource);
+      }
+      await verifyOtp(cleanCode, email.trim(), { signupSource });
       resetAndClose();
     } catch (err) {
       const formatted = formatAuthError ? formatAuthError(err) : (err.message || 'Verification error.');

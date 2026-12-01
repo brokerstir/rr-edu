@@ -1,7 +1,7 @@
 
 import { useAuth } from '../context/AuthContext';
 
-export default function LandingPage({ onExploreCourses, onOpenAuth }) {
+export default function LandingPage({ onExploreCourses, onOpenAuth, onLaunchIqTest }) {
   const { user } = useAuth();
 
   const handlePrimaryAction = () => {
@@ -21,7 +21,16 @@ export default function LandingPage({ onExploreCourses, onOpenAuth }) {
           <span className="text-2xl">📐</span>
           <span className="text-lg font-extrabold tracking-tight text-white">Robert Risk Education</span>
         </div>
-        <div>
+        <div className="flex items-center gap-3">
+          {onLaunchIqTest && (
+            <button
+              onClick={onLaunchIqTest}
+              className="px-3.5 py-2 bg-indigo-500/10 border border-indigo-500/20 hover:bg-indigo-500/20 text-indigo-300 font-semibold text-xs rounded-xl transition-all flex items-center gap-1.5"
+            >
+              <span>⚡</span>
+              <span>Adaptive IQ</span>
+            </button>
+          )}
           {user ? (
             <button
               onClick={onExploreCourses}
@@ -74,6 +83,15 @@ export default function LandingPage({ onExploreCourses, onOpenAuth }) {
           >
             {user ? 'Explore Courses & Start Practice →' : 'Sign In or Create Account for Free Access →'}
           </button>
+          {onLaunchIqTest && (
+            <button
+              onClick={onLaunchIqTest}
+              className="w-full sm:w-auto px-6 py-3.5 bg-slate-900 border border-indigo-500/30 hover:border-indigo-500 text-slate-200 font-bold text-sm rounded-xl transition-all flex items-center justify-center gap-2"
+            >
+              <span>⚡ Adaptive IQ Benchmark</span>
+              <span>→</span>
+            </button>
+          )}
         </div>
 
       </main>

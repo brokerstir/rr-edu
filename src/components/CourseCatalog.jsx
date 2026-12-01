@@ -42,7 +42,7 @@ const COURSES = [
   }
 ];
 
-export default function CourseCatalog({ onSelectCourse, onBackToLanding, user: userProp }) {
+export default function CourseCatalog({ onSelectCourse, onBackToLanding, onLaunchIqTest, user: userProp }) {
   const { user: authUser } = useAuth();
   const user = userProp !== undefined ? userProp : authUser;
 
@@ -117,6 +117,38 @@ export default function CourseCatalog({ onSelectCourse, onBackToLanding, user: u
           Choose a subject below to launch practice sessions and track your progress.
         </p>
       </div>
+
+      {/* Adaptive IQ Benchmark Entry Card */}
+      {onLaunchIqTest && (
+        <div className="bg-gradient-to-r from-slate-900 via-indigo-950/40 to-slate-900 border border-indigo-500/30 rounded-2xl p-6 sm:p-7 shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="space-y-2.5 max-w-xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
+                NEW · Cognitive Assessment
+              </span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-2 py-0.5 rounded-full">
+                CAT-IRT Engine
+              </span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 bg-slate-800 px-2 py-0.5 rounded-full">
+                ~15 Mins
+              </span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+              Adaptive IQ Benchmark
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Measure your latent trait aptitude (&theta;) across Matrix & Spatial Reasoning, Quantitative Deduction, and Working Memory. Powered by real-time Item Response Theory with zero ceiling effect.
+            </p>
+          </div>
+          <button
+            onClick={onLaunchIqTest}
+            className="whitespace-nowrap px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm rounded-xl shadow-lg shadow-indigo-600/25 transition-all hover:scale-102 flex items-center gap-2"
+          >
+            <span>Launch IQ Benchmark</span>
+            <span>→</span>
+          </button>
+        </div>
+      )}
 
       {/* Course Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
