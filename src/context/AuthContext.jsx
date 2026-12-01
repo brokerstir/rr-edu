@@ -18,20 +18,21 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  const checkUser = useCallback(async () => {
+  const checkUser = useCallback(async (options = {}) => {
     try {
       const userData = await getCurrentAuthUser();
       if (userData) {
         let profile = null;
         try {
-          profile = await syncUserProfile(userData);
+          profile = await syncUserProfile(userData, options);
         } catch (syncErr) {
           console.warn('Could not sync user profile in checkUser:', syncErr);
         }
         const enrichedUser = {
           ...userData,
           role: profile?.role || 'student',
-          tier: profile?.tier || 'free'
+          tier: profile?.tier || 'free',
+          signupSource: profile?.signupSource || options.signupSource || 'math_portal'
         };
         setUser(enrichedUser);
         return enrichedUser;
@@ -79,19 +80,20 @@ export function AuthProvider({ children }) {
   };
 
   // Step 2: Verify 6-digit OTP code and launch authenticated session
-  const handleVerifyOtp = async (code, email) => {
+  const handleVerifyOtp = async (code, email, options = {}) => {
     const verifiedUser = await submitOtpCode(code, email);
     if (verifiedUser) {
       let profile = null;
       try {
-        profile = await syncUserProfile(verifiedUser);
+        profile = await syncUserProfile(verifiedUser, options);
       } catch (syncErr) {
         console.warn('Could not sync profile upon verifyOtp:', syncErr);
       }
       const enrichedUser = {
         ...verifiedUser,
         role: profile?.role || 'student',
-        tier: profile?.tier || 'free'
+        tier: profile?.tier || 'free',
+        signupSource: profile?.signupSource || options.signupSource || 'math_portal'
       };
       setUser(enrichedUser);
       return enrichedUser;
