@@ -2055,6 +2055,7 @@
     "question_number": 28,
     "question_text": "The first four terms of an arithmetic sequence are $51, 45, 39, 33$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2269,6 +2270,7 @@
     "question_number": 30,
     "question_text": "An arithmetic sequence has terms $u_7 = 1$ and $u_{15} = -23$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2478,6 +2480,7 @@
     "question_number": 33,
     "question_text": "Find the sum of:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -3274,6 +3277,7 @@
     "question_number": 42,
     "question_text": "Simplify:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -3443,6 +3447,7 @@
     "question_number": 44,
     "question_text": "Simplify:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",

@@ -5,6 +5,7 @@
   "question_number": 30,
   "question_text": "An arithmetic sequence has terms $u_7 = 1$ and $u_{15} = -23$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

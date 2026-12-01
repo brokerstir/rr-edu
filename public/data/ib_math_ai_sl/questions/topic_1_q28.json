@@ -5,6 +5,7 @@
   "question_number": 28,
   "question_text": "The first four terms of an arithmetic sequence are $51, 45, 39, 33$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
