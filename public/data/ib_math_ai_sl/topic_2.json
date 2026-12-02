@@ -62,6 +62,7 @@
     "question_number": 2,
     "question_text": "Find the equation of the line which is:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -166,6 +167,7 @@
     "question_number": 4,
     "question_text": "A line passes through the points $(-3, 4)$ and $(-1, 10)$. For this line, find:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -585,6 +587,7 @@
     "question_number": 9,
     "question_text": "Solve for $x$ using the null factor law:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -731,6 +734,7 @@
     "question_number": 11,
     "question_text": "Determine whether the given point satisfies the quadratic function:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1180,6 +1184,7 @@
     "question_number": 17,
     "question_text": "The quadratic function $f(x) = 2x^2 + bx - 3$ has axis of symmetry $x = 6$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1883,6 +1888,7 @@
     "question_number": 25,
     "question_text": "A function $f$ is defined as $f(x) = \\sqrt{x + 4}$ for $-4 \\leqslant x \\leqslant 12$, $x \\in \\mathbb{R}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a i",

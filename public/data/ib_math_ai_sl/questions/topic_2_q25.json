@@ -5,6 +5,7 @@
   "question_number": 25,
   "question_text": "A function $f$ is defined as $f(x) = \\sqrt{x + 4}$ for $-4 \\leqslant x \\leqslant 12$, $x \\in \\mathbb{R}$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a i",

@@ -5,6 +5,7 @@
   "question_number": 11,
   "question_text": "Determine whether the given point satisfies the quadratic function:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

@@ -5,6 +5,7 @@
   "question_number": 17,
   "question_text": "The quadratic function $f(x) = 2x^2 + bx - 3$ has axis of symmetry $x = 6$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

@@ -5,6 +5,7 @@
   "question_number": 4,
   "question_text": "A line passes through the points $(-3, 4)$ and $(-1, 10)$. For this line, find:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
