@@ -2,17 +2,14 @@
 """
 scripts/parse_h_revision.py
 
-Hardened 2-pass parser for Haese IB Math AA SL revision guide:
+Hardened 2-pass parser for Haese IB Math revision guides:
 1. Pass 1: Questions PDF page-by-page (extracts stems and subparts).
 2. Pass 2: Solutions PDF in 3-page chunks (extracts mark_breakdown, solution, final_answer, and ai_explanation).
-Normalizes subpart keys and LaTeX formatting, ensuring 100% solution coverage.
+Normalizes subpart keys and LaTeX formatting, purges stale per-topic question files, and syncs topic bundles.
 
 Usage ex:
-  .venv/bin/python3 scripts/parse_h_revision.py --topic 3
-  .venv/bin/python3 scripts/parse_h_revision.py --test-merge
-  .venv/bin/python3 scripts/parse_h_revision.py --test-merge --topic 3
-  .venv/bin/python3 scripts/parse_h_revision.py --course-id ib_math_ai_sl --topic 1
-  .venv/bin/python3 scripts/parse_h_revision.py --course-id ib_math_ai_sl --topic 1 --test-merge
+  .venv/bin/python3 scripts/parse_h_revision.py --course-id ib_math_ai_sl --topic 2
+  .venv/bin/python3 scripts/parse_h_revision.py --course-id ib_math_ai_sl --topic 2 --test-merge
 """
 
 import os
@@ -41,33 +38,67 @@ except ImportError:
     HAS_GENAI = False
 
 
-TOPIC_PAGES = {
-    1: {
-        "name": "Number and Algebra",
-        "q_pages": [3, 4, 5, 6],
-        "s_pages": list(range(1, 15))
+COURSE_TOPIC_PAGES: Dict[str, Dict[int, Dict[str, Any]]] = {
+    "ib_math_ai_sl": {
+        1: {
+            "name": "Number and Algebra",
+            "q_pages": list(range(3, 10)),
+            "s_pages": list(range(1, 11))
+        },
+        2: {
+            "name": "Functions",
+            "q_pages": list(range(10, 17)),       # PDF pages 10-16 of 51
+            "s_pages": list(range(11, 30)),       # PDF pages 11-29 of 91
+            "expected_questions": 64
+        },
+        3: {
+            "name": "Geometry and Trigonometry",
+            "q_pages": list(range(17, 24)),       # PDF pages 17-23 of 51 (41 questions)
+            "s_pages": list(range(30, 50))
+        },
+        4: {
+            "name": "Statistics and Probability",
+            "q_pages": [30, 31, 32, 33, 34, 35, 36, 37],
+            "s_pages": list(range(59, 81))
+        },
+        5: {
+            "name": "Calculus",
+            "q_pages": [43, 44, 45, 46, 47, 48, 49],
+            "s_pages": list(range(81, 118))
+        }
     },
-    2: {
-        "name": "Functions",
-        "q_pages": [11, 12, 13, 14, 15],
-        "s_pages": list(range(15, 35))
-    },
-    3: {
-        "name": "Geometry and Trigonometry",
-        "q_pages": [19, 20, 21, 22, 23, 24],
-        "s_pages": list(range(35, 59))
-    },
-    4: {
-        "name": "Statistics and Probability",
-        "q_pages": [30, 31, 32, 33, 34, 35, 36, 37],
-        "s_pages": list(range(59, 81))
-    },
-    5: {
-        "name": "Calculus",
-        "q_pages": [43, 44, 45, 46, 47, 48, 49],
-        "s_pages": list(range(81, 118))
+    "ib_math_aa_sl": {
+        1: {
+            "name": "Number and Algebra",
+            "q_pages": [3, 4, 5, 6],
+            "s_pages": list(range(1, 15))
+        },
+        2: {
+            "name": "Functions",
+            "q_pages": [11, 12, 13, 14, 15],
+            "s_pages": list(range(15, 35))
+        },
+        3: {
+            "name": "Geometry and Trigonometry",
+            "q_pages": [19, 20, 21, 22, 23, 24],
+            "s_pages": list(range(35, 59))
+        },
+        4: {
+            "name": "Statistics and Probability",
+            "q_pages": [30, 31, 32, 33, 34, 35, 36, 37],
+            "s_pages": list(range(59, 81))
+        },
+        5: {
+            "name": "Calculus",
+            "q_pages": [43, 44, 45, 46, 47, 48, 49],
+            "s_pages": list(range(81, 118))
+        }
     }
 }
+
+
+def get_topic_pages(course_id: str) -> Dict[int, Dict[str, Any]]:
+    return COURSE_TOPIC_PAGES.get(course_id, COURSE_TOPIC_PAGES["ib_math_ai_sl"])
 
 
 # ==============================================================================
@@ -164,6 +195,7 @@ def run_pass1_questions(
     topics_reader: PdfReader,
     q_pages: List[int],
     topic_num: int,
+    topic_name: str,
     model_name: str
 ) -> Dict[int, Dict[str, Any]]:
     questions_dict = {}
@@ -175,8 +207,9 @@ def run_pass1_questions(
         try:
             up_file = client.files.upload(file=tmp_path)
             prompt = f"""
-Extract all SKILL BUILDER QUESTIONS on this single Questions PDF page for TOPIC {topic_num}.
-Format inline math in standard LaTeX ($...$). Set `has_diagram = True` if a figure is referenced.
+Extract all SKILL BUILDER QUESTIONS on this single Questions PDF page for TOPIC {topic_num} ({topic_name}).
+Extract EVERY numbered question on the page without skipping any.
+Format inline math in standard LaTeX ($...$). Set `has_diagram = True` if a figure, graph, or diagram is shown or referenced.
 Subpart labeling rules:
 - If a question has explicit subparts like 'a', 'b', or nested 'a i', 'a ii', extract each separately.
 - If a question is a single standalone question with no subpart letters, set `subpart = ""` (empty string).
@@ -195,7 +228,7 @@ Subpart labeling rules:
                 questions_dict[q.question_number] = {
                     "id": f"topic_{topic_num}_q{q.question_number}",
                     "topic_number": topic_num,
-                    "topic_name": TOPIC_PAGES[topic_num]["name"],
+                    "topic_name": topic_name,
                     "question_number": q.question_number,
                     "question_text": q.question_text,
                     "has_diagram": q.has_diagram,
@@ -231,6 +264,7 @@ def run_pass2_solutions(
     solutions_reader: PdfReader,
     s_pages: List[int],
     topic_num: int,
+    topic_name: str,
     model_name: str
 ) -> List[Any]:
     all_sols = []
@@ -242,7 +276,7 @@ def run_pass2_solutions(
         try:
             up_file = client.files.upload(file=tmp_path)
             prompt = f"""
-Extract ALL WORKED SOLUTIONS on these PDF pages for TOPIC {topic_num}.
+Extract ALL WORKED SOLUTIONS on these PDF pages for TOPIC {topic_num} ({topic_name}).
 Ensure NO questions or subparts are omitted.
 
 Subpart Matching Rules:
@@ -250,7 +284,7 @@ Subpart Matching Rules:
 2. `subpart`: Match subpart labels accurately:
    - For subparts with letters/roman numerals, extract exact label (e.g., 'a', 'b', 'a i', 'a ii', 'c i').
    - For single-part questions that have NO subpart letters in the question stem, set `subpart = ""` (empty string).
-3. `final_answer`: Extract isolated short target answer enclosed in LaTeX $...$.
+3. `final_answer`: Extract isolated short target answer enclosed in LaTeX $...$ (or plain text if non-mathematical).
 4. `mark_breakdown`: Extract rubric array containing mark codes ("M1", "A1", "R1") and descriptions.
 5. `solution`: Extract full worked math derivation.
 6. `ai_explanation`: Generate object with `concept_rule`, `step_by_step` array, and `common_pitfalls`.
@@ -291,12 +325,18 @@ def parse_topic(
     model_name: str
 ) -> List[Dict[str, Any]]:
     print(f"\n🚀 Slicing & Parsing Topic {topic_num}: {topic_info['name']}...")
+    print(f"   Questions PDF pages: {topic_info['q_pages'][0]}..{topic_info['q_pages'][-1]} ({len(topic_info['q_pages'])} pages)")
+    print(f"   Solutions PDF pages: {topic_info['s_pages'][0]}..{topic_info['s_pages'][-1]} ({len(topic_info['s_pages'])} pages)")
 
     # Pass 1: Questions
-    questions_dict = run_pass1_questions(client, topics_reader, topic_info["q_pages"], topic_num, model_name)
+    questions_dict = run_pass1_questions(
+        client, topics_reader, topic_info["q_pages"], topic_num, topic_info["name"], model_name
+    )
 
     # Pass 2: Solutions
-    sols_list = run_pass2_solutions(client, solutions_reader, topic_info["s_pages"], topic_num, model_name)
+    sols_list = run_pass2_solutions(
+        client, solutions_reader, topic_info["s_pages"], topic_num, topic_info["name"], model_name
+    )
 
     # Group Pass 2 solutions by question_number
     sols_by_q = {}
@@ -363,12 +403,27 @@ def parse_topic(
             merged_count += 1
 
     final_questions = []
+    missing_solutions = []
     for q_num in sorted(questions_dict.keys()):
         q_data = questions_dict[q_num]
         q_data["subparts"] = list(q_data["subparts"].values())
+        for sp in q_data["subparts"]:
+            if not sp.get("solution"):
+                missing_solutions.append(f"Q{q_num}{sp['subpart']}")
         final_questions.append(q_data)
 
-    print(f"✅ Topic {topic_num}: {len(final_questions)} questions extracted, {merged_count} solutions merged.")
+    print(f"✅ Topic {topic_num}: {len(final_questions)} questions extracted, {merged_count} subparts merged.")
+    expected = topic_info.get("expected_questions")
+    if expected:
+        actual_nums = set(questions_dict.keys())
+        missing_nums = sorted(set(range(1, expected + 1)) - actual_nums)
+        if missing_nums:
+            print(f"⚠️ Expected {expected} questions, missing question numbers: {missing_nums}")
+        else:
+            print(f"🎯 Confirmed all {expected} questions (Q1..Q{expected}) extracted!")
+    if missing_solutions:
+        print(f"⚠️ Subparts still missing solutions ({len(missing_solutions)}): {missing_solutions[:20]}")
+
     return final_questions
 
 
@@ -380,13 +435,15 @@ def ensure_questions_dir(outdir: Path, course_id: str) -> Path:
     return questions_dir
 
 
-def save_static_bundles(data_dir: Path, all_topics_data: Dict[int, List[Dict[str, Any]]], course_id: str = "ib_math_aa_sl") -> None:
-    # Resolve target course directory under data_dir / course_id
+def save_static_bundles(
+    data_dir: Path,
+    all_topics_data: Dict[int, List[Dict[str, Any]]],
+    course_id: str = "ib_math_ai_sl"
+) -> None:
     course_dir = data_dir if data_dir.name == course_id else data_dir / course_id
     os.makedirs(course_dir, exist_ok=True)
-
-    # Programmatically ensure questions directory exists before saving parsed question diagrams
     questions_dir = ensure_questions_dir(data_dir, course_id)
+    topic_pages_map = get_topic_pages(course_id)
 
     manifest_file = course_dir / "topics.json"
     manifest_dict = {}
@@ -401,8 +458,15 @@ def save_static_bundles(data_dir: Path, all_topics_data: Dict[int, List[Dict[str
             manifest_dict = {}
 
     for t_num, q_list in all_topics_data.items():
-        t_name = TOPIC_PAGES.get(t_num, {}).get("name", f"Topic {t_num}")
+        t_name = topic_pages_map.get(t_num, {}).get("name", f"Topic {t_num}")
         t_filename = f"topic_{t_num}.json"
+
+        # Purge stale standalone question files for this topic before writing fresh ones
+        stale_files = list(questions_dir.glob(f"topic_{t_num}_q*.json"))
+        if stale_files:
+            print(f"🧹 Purging {len(stale_files)} stale standalone files for Topic {t_num} in {questions_dir}...")
+            for stale_file in stale_files:
+                stale_file.unlink()
 
         for q in q_list:
             q_file = questions_dir / f"{q['id']}.json"
@@ -425,7 +489,7 @@ def save_static_bundles(data_dir: Path, all_topics_data: Dict[int, List[Dict[str
             try:
                 with open(bundle_path, "r", encoding="utf-8") as f:
                     b_data = json.load(f)
-                t_name = TOPIC_PAGES.get(t_num, {}).get("name", f"Topic {t_num}")
+                t_name = topic_pages_map.get(t_num, {}).get("name", f"Topic {t_num}")
                 manifest_dict[t_num] = {
                     "topic_number": t_num,
                     "topic_name": t_name,
@@ -447,14 +511,14 @@ def save_static_bundles(data_dir: Path, all_topics_data: Dict[int, List[Dict[str
 
 def run_zero_token_test_merge(topic_num: Optional[int] = None, course_id: str = "ib_math_ai_sl"):
     """Performs a local dry-run test of normalization and merge logic without making API calls."""
-    t_target = topic_num if topic_num else 3
-    t_name = TOPIC_PAGES.get(t_target, {}).get("name", f"Topic {t_target}")
+    t_target = topic_num if topic_num else 2
+    topic_pages_map = get_topic_pages(course_id)
+    t_name = topic_pages_map.get(t_target, {}).get("name", f"Topic {t_target}")
 
     q_dir = ensure_questions_dir(Path("public/data"), course_id)
     print(f"📁 Ensured output directory: {q_dir}")
     print(f"🧪 Running Zero-Token Local Key Matching Test for Topic {t_target} ({t_name}) [Course: {course_id}]...")
 
-    # Mock Pass 1 Question dictionary (containing nested subparts AND single-part questions)
     mock_questions = {
         1: {
             "id": f"topic_{t_target}_q1",
@@ -489,7 +553,7 @@ def run_zero_token_test_merge(topic_num: Optional[int] = None, course_id: str = 
         MockSolution(1, "a i", "Solution 1a i"),
         MockSolution(1, "a ii", "Solution 1a ii"),
         MockSolution(1, "b", "Solution 1b"),
-        MockSolution(7, "single", "Solution 7 single part")  # Mock LLM returning 'single'
+        MockSolution(7, "single", "Solution 7 single part")
     ]
 
     sols_by_q = {}
@@ -538,10 +602,10 @@ def run_zero_token_test_merge(topic_num: Optional[int] = None, course_id: str = 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--course-id", "--course_id", dest="course_id", default="ib_math_ai_sl",
-                        help="Course identifier folder (e.g. ib_math_ai_sl, ib_math_aa_sl, ib_math_aa_hl, ib_math_ai_hl)")
-    parser.add_argument("--topics", default="ib/Mathematics-AI-SL-2-REVISION-GUIDE-Topics-Haese-2020.pdf")
-    parser.add_argument("--solutions", default="ib/Mathematics-AI-SL-2-REVISION-GUIDE-Skill-Solutions-Haese-2020.pdf")
-    parser.add_argument("--model", default=os.getenv("GEMINI_MODEL", "gemini-3.8-flash"))
+                        help="Course identifier folder (e.g. ib_math_ai_sl, ib_math_aa_sl)")
+    parser.add_argument("--topics", default="/Users/robertrisk/Documents/repos/rr-edu/ib/Mathematics-AI-SL-2-REVISION-GUIDE-Topics-Haese-2020.pdf")
+    parser.add_argument("--solutions", default="/Users/robertrisk/Documents/repos/rr-edu/ib/Mathematics-AI-SL-2-REVISION-GUIDE-Skill-Solutions-Haese-2020.pdf")
+    parser.add_argument("--model", default=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"))
     parser.add_argument("--topic", type=int, choices=[1, 2, 3, 4, 5])
     parser.add_argument("--outdir", default="public/data")
     parser.add_argument("--test-merge", action="store_true", help="Run local zero-token key matching test")
@@ -558,16 +622,16 @@ def main():
 
     topics_reader = PdfReader(args.topics)
     solutions_reader = PdfReader(args.solutions)
+    topic_pages_map = get_topic_pages(args.course_id)
 
-    # Programmatically ensure output directory public/data/<course_id>/questions/ exists before saving
     ensure_questions_dir(Path(args.outdir), args.course_id)
 
-    target_topics = [args.topic] if args.topic else [3]
+    target_topics = [args.topic] if args.topic else [2]
     all_data = {}
 
     for t_num in target_topics:
         all_data[t_num] = parse_topic(
-            client, topics_reader, solutions_reader, t_num, TOPIC_PAGES[t_num], args.model
+            client, topics_reader, solutions_reader, t_num, topic_pages_map[t_num], args.model
         )
 
     save_static_bundles(Path(args.outdir), all_data, course_id=args.course_id)

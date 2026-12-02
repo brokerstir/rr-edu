@@ -1,0 +1,104 @@
+{
+  "id": "topic_2_q14",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 14,
+  "question_text": "Find the axes intercepts of:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = (2x - 1)(x + 3)$",
+      "final_answer": "$\\text{y-intercept} = -3$, $\\text{x-intercepts} = \\frac{1}{2} \\text{ and } -3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 0$ to find y-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct y-intercept"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ and use null factor law"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercepts"
+        }
+      ],
+      "solution": "For $y = (2x - 1)(x + 3)$:\n$$\\text{When } x = 0,\\quad y = (-1)(3) = -3$$\n$$\\therefore \\text{the } y\\text{-intercept is } -3.$$\n$$\\text{When } y = 0,\\quad (2x - 1)(x + 3) = 0$$\n$$\\therefore 2x - 1 = 0 \\quad \\text{or} \\quad x + 3 = 0 \\quad \\{\\text{null factor law}\\}$$\n$$\\therefore x = \\frac{1}{2} \\quad \\text{or} \\quad -3$$\n$$\\therefore \\text{the } x\\text{-intercepts are } \\frac{1}{2} \\text{ and } -3.$$",
+      "ai_explanation": {
+        "concept_rule": "For factored form $y = (ax - b)(cx - d)$, set $x=0$ for the $y$-intercept and set each factor to 0 for the $x$-intercepts.",
+        "step_by_step": [
+          "Set $x = 0$: $y = (0 - 1)(0 + 3) = -1 \\times 3 = -3$.",
+          "Set $y = 0$: $(2x - 1)(x + 3) = 0$.",
+          "Solve: $2x - 1 = 0 \\implies x = \\frac{1}{2}$; $x + 3 = 0 \\implies x = -3$."
+        ],
+        "common_pitfalls": "Forgetting to divide by 2 when solving $2x - 1 = 0$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = (x + 1)^2$",
+      "final_answer": "$\\text{y-intercept} = 1$, $\\text{x-intercept} = -1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 0$ to find y-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct y-intercept"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $f(x) = 0$ to find x-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercept"
+        }
+      ],
+      "solution": "For $f(x) = (x + 1)^2$:\n$$f(0) = (1)^2 = 1$$\n$$\\therefore \\text{the } y\\text{-intercept is } 1.$$\n$$\\text{When } f(x) = 0,\\quad (x + 1)^2 = 0$$\n$$\\therefore x + 1 = 0$$\n$$\\therefore x = -1$$\n$$\\therefore \\text{the } x\\text{-intercept is } -1.$$",
+      "ai_explanation": {
+        "concept_rule": "A perfect square $(x - h)^2$ has a single repeated $x$-intercept at $x = h$.",
+        "step_by_step": [
+          "Find $y$-intercept: evaluate $f(0) = (0 + 1)^2 = 1$.",
+          "Find $x$-intercept: set $(x + 1)^2 = 0 \\implies x + 1 = 0 \\implies x = -1$."
+        ],
+        "common_pitfalls": "Looking for two distinct x-intercepts when the root is repeated."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$y = 3x^2 + 4x - 4$",
+      "final_answer": "$y\\text{-intercept is } -4;\\ x\\text{-intercepts are } \\frac{2}{3} \\text{ and } -2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute x = 0 to find y-intercept and set y = 0 to solve for x-intercepts"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct y-intercept of -4"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercepts of 2/3 and -2"
+        }
+      ],
+      "solution": "$y = 3x^2 + 4x - 4$\nWhen $x = 0$, $y = -4$\n$\\therefore$ the $y$-intercept is $-4$.\nWhen $y = 0$, $3x^2 + 4x - 4 = 0$\n$\\therefore x = \\frac{2}{3}$ or $-2$\n$\\therefore$ the $x$-intercepts are $\\frac{2}{3}$ and $-2$.",
+      "ai_explanation": {
+        "concept_rule": "To find the $y$-intercept of a quadratic function, evaluate at $x = 0$. To find the $x$-intercepts, solve the quadratic equation $f(x) = 0$ by factoring, the quadratic formula, or using technology.",
+        "step_by_step": [
+          "Substitute $x = 0$ into $y = 3x^2 + 4x - 4$ to obtain $y = -4$.",
+          "Set $y = 0$: $3x^2 + 4x - 4 = 0$.",
+          "Factor or use a graphics calculator: $(3x - 2)(x + 2) = 0$, giving $x = \\frac{2}{3}$ or $x = -2$."
+        ],
+        "common_pitfalls": "Confusing the values of the $x$-intercepts and $y$-intercepts, or making sign errors when factoring $3x^2 + 4x - 4$."
+      }
+    }
+  ]
+}

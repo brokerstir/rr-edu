@@ -13,21 +13,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute $x = 0$ into $f(x)$"
+          "desc": "Substitute $x = 0$ into $f(x) = 2 \\times 3^{-x}$"
         },
         {
           "code": "A1",
-          "desc": "Evaluate to obtain 2"
+          "desc": "Evaluate to get $2$"
         }
       ],
       "solution": "$f(0) = 2 \\times 3^0 = 2$",
       "ai_explanation": {
-        "concept_rule": "Any non-zero number to the power of 0 is 1: $b^0 = 1$.",
+        "concept_rule": "Any non-zero number to the power of zero is $1$: $a^0 = 1$.",
         "step_by_step": [
-          "Replace $x$ with $0$: $f(0) = 2 \\times 3^{-0} = 2 \\times 3^0$.",
-          "Evaluate $3^0 = 1$, giving $2 \\times 1 = 2$."
+          "Substitute $x = 0$: $f(0) = 2 \\times 3^{-0} = 2 \\times 3^0$.",
+          "Evaluate $3^0 = 1$.",
+          "Compute $2 \\times 1 = 2$."
         ],
-        "common_pitfalls": "Mistakenly evaluating $3^0$ as $0$."
+        "common_pitfalls": "Assuming $3^0 = 0$."
       }
     },
     {
@@ -41,18 +42,18 @@
         },
         {
           "code": "A1",
-          "desc": "Simplify negative exponent"
+          "desc": "Evaluate to get $\\frac{2}{3}$"
         }
       ],
       "solution": "$f(1) = 2 \\times 3^{-1} = \\frac{2}{3}$",
       "ai_explanation": {
-        "concept_rule": "Negative exponent rule: $b^{-n} = \\frac{1}{b^n}$.",
+        "concept_rule": "A negative exponent represents the reciprocal: $a^{-n} = \\frac{1}{a^n}$.",
         "step_by_step": [
           "Substitute $x = 1$: $f(1) = 2 \\times 3^{-1}$.",
-          "Write $3^{-1} = \\frac{1}{3}$.",
+          "Evaluate $3^{-1} = \\frac{1}{3}$.",
           "Multiply: $2 \\times \\frac{1}{3} = \\frac{2}{3}$."
         ],
-        "common_pitfalls": "Writing $2 \\times 3^{-1}$ as $(2 \\times 3)^{-1} = \\frac{1}{6}$."
+        "common_pitfalls": "Evaluating $3^{-1}$ as $-3$."
       }
     },
     {
@@ -66,18 +67,18 @@
         },
         {
           "code": "A1",
-          "desc": "Evaluate the power and product"
+          "desc": "Evaluate to get $18$"
         }
       ],
       "solution": "$f(-2) = 2 \\times 3^2 = 18$",
       "ai_explanation": {
-        "concept_rule": "Substituting a negative number into a negative power gives a positive exponent: $-(-2) = 2$.",
+        "concept_rule": "Negating a negative exponent results in a positive power: $-(-2) = 2$.",
         "step_by_step": [
           "Substitute $x = -2$: $f(-2) = 2 \\times 3^{-(-2)} = 2 \\times 3^2$.",
-          "Compute $3^2 = 9$.",
-          "Compute $2 \\times 9 = 18$."
+          "Calculate $3^2 = 9$.",
+          "Multiply: $2 \\times 9 = 18$."
         ],
-        "common_pitfalls": "Sign error resulting in $3^{-2} = \\frac{1}{9}$."
+        "common_pitfalls": "Incorrect sign handling, resulting in $3^{-2} = \\frac{1}{9}$."
       }
     }
   ]

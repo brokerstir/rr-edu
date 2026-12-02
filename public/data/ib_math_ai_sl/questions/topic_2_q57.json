@@ -13,48 +13,47 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Evaluating $W(0)$"
+          "desc": "Substitute $t = 0$ into $W(t) = 100 \\times a^t$"
         },
         {
           "code": "A1",
-          "desc": "Stating initial weight as $100\\text{ mg}$"
+          "desc": "State the initial weight"
         }
       ],
-      "solution": "$W(t) = 100 \\times a^t$\n$W(0) = 100 \\times a^0 = 100$ (since $a > 0$).\nThe initial weight of the sample is $100\\text{ mg}$.",
+      "solution": "$$W(t) = 100 \\times a^t$$\n$$W(0) = 100 \\times a^0 = 100 \\quad \\{a > 0\\}$$\nThe initial weight of the sample is $100\\text{ mg}$.",
       "ai_explanation": {
-        "concept_rule": "The initial value in an exponential function $f(t) = k \\cdot a^t$ is found at $t = 0$, where $a^0 = 1$.",
+        "concept_rule": "Initial weight corresponds to $t = 0$.",
         "step_by_step": [
-          "Substitute $t = 0$ into $W(t)$.",
-          "Use the property $a^0 = 1$ for any non-zero $a$.",
-          "Calculate $W(0) = 100\\text{ mg}$."
+          "Substitute $t = 0$ into $W(t) = 100 \\times a^t$.",
+          "Evaluate $a^0 = 1$ to obtain $W(0) = 100\\text{ mg}$."
         ],
-        "common_pitfalls": "Assuming $a^0 = 0$ instead of $1$."
+        "common_pitfalls": "Omitting the unit of measurement (mg)."
       }
     },
     {
       "subpart": "b",
       "stem": "Calculate the value of $a$, correct to 4 decimal places, and interpret this value.",
-      "final_answer": "$a = \\frac{1}{\\sqrt[4]{2}} \\approx 0.8409$",
+      "final_answer": "$\\approx 84.09\\%$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Formulating the equation for half-life at $t = 4$"
+          "desc": "Set $W(4) = 50$ and solve for $a$"
         },
         {
           "code": "A1",
-          "desc": "Correct calculation and interpretation of $a$"
+          "desc": "Find $a = \\frac{1}{\\sqrt[4]{2}} \\approx 0.8409$ and interpret as a percentage"
         }
       ],
-      "solution": "After 4 days, the sample is $\\frac{1}{2} \\times 100 = 50\\text{ mg}$.\n$\\therefore W(4) = 50$\n$50 = 100 \\times a^4$\n$a^4 = \\frac{1}{2}$\n$a = \\frac{1}{\\sqrt[4]{2}} \\approx 0.8409$ (as $a > 0$).\nThe weight of the sample on any given day is reduced to about $84.09\\%$ of this weight the following day.",
+      "solution": "After 4 days, the sample is $\\frac{1}{2} \\times 100 = 50\\text{ mg}$.\n$$W(4) = 50$$\n$$50 = 100 \\times a^4$$\n$$a^4 = \\frac{1}{2}$$\n$$a = \\frac{1}{\\sqrt[4]{2}} \\approx 0.8409 \\quad \\{a > 0\\}$$\nThe weight of the sample on any given day is reduced to about $84.09\\%$ of this weight the following day.",
       "ai_explanation": {
-        "concept_rule": "The growth/decay factor $a$ is obtained by solving $a^n = \\text{fraction remaining}$ over $n$ time intervals.",
+        "concept_rule": "The daily decay factor $a$ is the multiplier between consecutive days, representing the proportion remaining.",
         "step_by_step": [
-          "Recognize that half-life is 4 days, meaning $W(4) = 50$.",
-          "Set up $100 \\times a^4 = 50$.",
-          "Simplify to $a^4 = 0.5$.",
-          "Take the fourth root: $a = (0.5)^{1/4} \\approx 0.8409$."
+          "Set up equation for half-life: $100 a^4 = 50$.",
+          "Divide by 100: $a^4 = 0.5$.",
+          "Take the fourth root: $a = (0.5)^{1/4} \\approx 0.8409$.",
+          "Interpret $0.8409$ as $84.09\\%$."
         ],
-        "common_pitfalls": "Dividing 0.5 by 4 instead of taking the fourth root."
+        "common_pitfalls": "Confusing the daily reduction (decay factor) with the percentage decrease ($100 - 84.09 = 15.91\\%$)."
       }
     },
     {
@@ -64,22 +63,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substituting $t = 6$ into the model"
+          "desc": "Substitute $t = 6$ into the weight formula"
         },
         {
           "code": "A1",
-          "desc": "Evaluating weight to about $35.4\\text{ mg}$"
+          "desc": "Calculate final weight"
         }
       ],
-      "solution": "$W(t) = 100 \\times \\left(\\frac{1}{\\sqrt[4]{2}}\\right)^t$\n$W(6) = 100 \\times \\left(\\frac{1}{\\sqrt[4]{2}}\\right)^6 \\approx 35.4$\nThe weight of the sample after 6 days is about $35.4\\text{ mg}$.",
+      "solution": "$$W(t) = 100 \\times \\left(\\frac{1}{\\sqrt[4]{2}}\\right)^t$$\n$$W(6) = 100 \\times \\left(\\frac{1}{\\sqrt[4]{2}}\\right)^6 \\approx 35.4$$\nThe weight of the sample after 6 days is about $35.4\\text{ mg}$.",
       "ai_explanation": {
-        "concept_rule": "Substitute the given time value into the established exponential formula.",
+        "concept_rule": "Evaluate $W(t) = 100 \\cdot 2^{-t/4}$ at $t = 6$.",
         "step_by_step": [
-          "Identify $t = 6$.",
-          "Evaluate $W(6) = 100 \\times (2^{-1/4})^6 = 100 \\times 2^{-1.5}$.",
-          "Compute $100 \\times \\frac{1}{2\\sqrt{2}} \\approx 35.36\\text{ mg}$."
+          "Rewrite with base 2: $W(6) = 100 \\times 2^{-6/4} = 100 \\times 2^{-1.5}$.",
+          "Calculate $2^{-1.5} = \\frac{1}{2\\sqrt{2}} \\approx 0.35355$.",
+          "Multiply by 100 to get $\\approx 35.4\\text{ mg}$."
         ],
-        "common_pitfalls": "Rounding intermediate values of $a$ too early, leading to rounding errors in the final result."
+        "common_pitfalls": "Using an overly rounded value of $a$ leading to rounding inaccuracies."
       }
     },
     {
@@ -89,23 +88,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Setting $W(t) = 60$"
+          "desc": "Set up equation $60 = 100 \\times 2^{-\\frac{t}{4}}$"
         },
         {
           "code": "A1",
-          "desc": "Solving for $t \\approx 2.95$ days"
+          "desc": "Solve for $t$"
         }
       ],
-      "solution": "When $W(t) = 60$, $60 = 100 \\times 2^{-\\frac{t}{4}}$.\nUsing technology, $t \\approx 2.95$.\nIt will take about $2.95$ days for the weight to fall to $60\\text{ mg}$.",
+      "solution": "When $W(t) = 60$:\n$$60 = 100 \\times 2^{-\\frac{t}{4}}$$\n$$t \\approx 2.95 \\quad \\text{\\{using technology\\}}$$\nIt will take about $2.95$ days for the weight to fall to $60\\text{ mg}$.",
       "ai_explanation": {
-        "concept_rule": "Solve an exponential equation for the unknown time $t$ given a target output value.",
+        "concept_rule": "Solve an exponential decay equation using logarithms or a GDC.",
         "step_by_step": [
-          "Set $60 = 100 \\times 2^{-t/4}$.",
-          "Divide by 100 to get $0.6 = 2^{-t/4}$.",
-          "Take natural logs: $\\ln(0.6) = -\\frac{t}{4} \\ln 2$.",
-          "Compute $t = -\\frac{4 \\ln(0.6)}{\\ln 2} \\approx 2.95$ days."
+          "Set $100 \\times 2^{-t/4} = 60$, so $2^{-t/4} = 0.6$.",
+          "Take logarithms: $-\\frac{t}{4} = \\log_2(0.6) = \\frac{\\ln 0.6}{\\ln 2}$.",
+          "Solve for $t$: $t = -4 \\times \\frac{\\ln 0.6}{\\ln 2} \\approx 2.95$ days."
         ],
-        "common_pitfalls": "Sign error when working with negative exponents."
+        "common_pitfalls": "Sign error when dividing by the negative exponent."
       }
     },
     {
@@ -115,22 +113,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Setting $W(t) = 30$"
+          "desc": "Set up equation $30 = 100 \\times 2^{-\\frac{t}{4}}$"
         },
         {
           "code": "A1",
-          "desc": "Solving for $t \\approx 6.95$ days"
+          "desc": "Solve for $t$"
         }
       ],
-      "solution": "When $W(t) = 30$, $30 = 100 \\times 2^{-\\frac{t}{4}}$.\nUsing technology, $t \\approx 6.95$.\nIt will take about $6.95$ days for the weight to fall to $30\\text{ mg}$.",
+      "solution": "When $W(t) = 30$:\n$$30 = 100 \\times 2^{-\\frac{t}{4}}$$\n$$t \\approx 6.95 \\quad \\text{\\{using technology\\}}$$\nIt will take about $6.95$ days for the weight to fall to $30\\text{ mg}$.",
       "ai_explanation": {
-        "concept_rule": "Solve an exponential decay equation using logarithms or graphing calculator.",
+        "concept_rule": "Solve the exponential decay equation for a target value of 30.",
         "step_by_step": [
-          "Set $30 = 100 \\times 2^{-t/4}$.",
-          "Divide by 100: $0.3 = 2^{-t/4}$.",
-          "Solve for $t$: $t = -\\frac{4 \\ln(0.3)}{\\ln 2} \\approx 6.95$ days."
+          "Set $2^{-t/4} = 0.3$.",
+          "Solve: $t = -4 \\times \\frac{\\ln 0.3}{\\ln 2}$.",
+          "Evaluate to find $t \\approx 6.95$ days."
         ],
-        "common_pitfalls": "Incorrect calculation of logarithms with base 2 or natural logarithms."
+        "common_pitfalls": "Incorrect calculation of logarithms."
       }
     }
   ]

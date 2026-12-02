@@ -1,0 +1,69 @@
+{
+  "id": "topic_2_q2",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 2,
+  "question_text": "Find the equation of the line which is:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "parallel to $2x - y = -3$ and passes through $(5, 3)$",
+      "final_answer": "$y = 2x - 7$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify parallel gradient $m = 2$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute gradient and point $(5, 3)$ into point-slope formula"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct equation"
+        }
+      ],
+      "solution": "The line is parallel to $2x - y = -3$ or $y = 2x + 3$ which has gradient $2$.\n$$\\begin{aligned} &\\therefore \\text{ the line has gradient } 2 \\text{ and passes through } (5, 3). \\\\ &\\therefore \\text{ the equation of the line is } y - 3 = 2(x - 5) \\\\ &\\qquad\\qquad\\qquad\\qquad\\qquad\\quad y - 3 = 2x - 10 \\\\ &\\qquad\\qquad\\qquad\\qquad\\qquad\\quad \\therefore y = 2x - 7 \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Parallel lines have equal gradients ($m_1 = m_2$).",
+        "step_by_step": [
+          "Rearrange $2x - y = -3$ to $y = 2x + 3$ to find $m = 2$.",
+          "Use point $(5, 3)$ in point-slope form: $y - 3 = 2(x - 5)$.",
+          "Expand and rearrange: $y = 2x - 10 + 3 = 2x - 7$."
+        ],
+        "common_pitfalls": "Failing to rearrange the reference equation into $y = mx + c$ before finding the gradient."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "perpendicular to $y = -4x + 3$ and passes through $(-1, 5)$.",
+      "final_answer": "$y = \\frac{1}{4}x + \\frac{21}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Determine perpendicular gradient using $m_1 m_2 = -1$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute point $(-1, 5)$ and gradient $\\frac{1}{4}$ into point-gradient formula"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified equation"
+        }
+      ],
+      "solution": "The line is perpendicular to $y = -4x + 3$, which has gradient $-4$.\n$$\\begin{aligned} &\\therefore \\text{ the line has gradient } \\frac{1}{4} \\text{ and passes through } (-1, 5). \\\\ &\\therefore \\text{ the equation of the line is } y - 5 = \\frac{1}{4}(x - (-1)) \\\\ &\\qquad\\qquad\\qquad\\qquad\\qquad\\quad y - 5 = \\frac{1}{4}(x + 1) \\\\ &\\qquad\\qquad\\qquad\\qquad\\qquad\\quad y - 5 = \\frac{1}{4}x + \\frac{1}{4} \\\\ &\\qquad\\qquad\\qquad\\qquad\\qquad\\quad \\therefore y = \\frac{1}{4}x + \\frac{21}{4} \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Perpendicular gradients satisfy $m_1 \\times m_2 = -1$, meaning $m_2 = -\\frac{1}{m_1}$.",
+        "step_by_step": [
+          "Gradient of given line is $-4$, so perpendicular gradient is $-\\frac{1}{-4} = \\frac{1}{4}$.",
+          "Use point $(-1, 5)$ in $y - y_1 = m(x - x_1)$: $y - 5 = \\frac{1}{4}(x + 1)$.",
+          "Expand to $y - 5 = \\frac{1}{4}x + \\frac{1}{4}$.",
+          "Add $5 = \\frac{20}{4}$ to both sides: $y = \\frac{1}{4}x + \\frac{21}{4}$."
+        ],
+        "common_pitfalls": "Forgetting the negative sign in the negative reciprocal, using $-\\frac{1}{4}$ instead of $\\frac{1}{4}$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "topic_2_q13",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 13,
+  "question_text": "Find the zeros of the following functions:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = x^2 - x - 12$",
+      "final_answer": "$\\text{The zeros are } 4 \\text{ and } -3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ to form quadratic equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve quadratic equation to find zeros"
+        }
+      ],
+      "solution": "$y = x^2 - x - 12$\nWhen $y = 0$, $x^2 - x - 12 = 0$\n$$\\therefore x = 4 \\text{ or } -3 \\quad \\{\\text{technology}\\}$$\n$$\\therefore \\text{the zeros are } 4 \\text{ and } -3.$$",
+      "ai_explanation": {
+        "concept_rule": "The zeros of a function are the solutions to $f(x) = 0$.",
+        "step_by_step": [
+          "Set $x^2 - x - 12 = 0$.",
+          "Factorise: $(x - 4)(x + 3) = 0$.",
+          "Solve: $x = 4$ or $x = -3$."
+        ],
+        "common_pitfalls": "Switching the signs when factorising: factors are $(x - 4)(x + 3)$, not $(x + 4)(x - 3)$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = 5x - x^2$",
+      "final_answer": "$\\text{The zeros are } 5 \\text{ and } 0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $f(x) = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve to find zeros"
+        }
+      ],
+      "solution": "$f(x) = 5x - x^2$\nWhen $f(x) = 0$, $5x - x^2 = 0$\n$$\\therefore x = 5 \\text{ or } 0 \\quad \\{\\text{technology}\\}$$\n$$\\therefore \\text{the zeros are } 5 \\text{ and } 0.$$",
+      "ai_explanation": {
+        "concept_rule": "Zeros occur where the function value is zero.",
+        "step_by_step": [
+          "Set $5x - x^2 = 0$.",
+          "Factor out common factor $x$: $x(5 - x) = 0$.",
+          "Solve: $x = 0$ or $x = 5$."
+        ],
+        "common_pitfalls": "Dividing through by $x$ and missing the zero at $x = 0$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$y = 8x^2 - 2x - 3$",
+      "final_answer": "$\\text{The zeros are } \\frac{3}{4} \\text{ and } -\\frac{1}{2}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve to find both zeros"
+        }
+      ],
+      "solution": "$y = 8x^2 - 2x - 3$\nWhen $y = 0$, $8x^2 - 2x - 3 = 0$\n$$\\therefore x = \\frac{3}{4} \\text{ or } -\\frac{1}{2} \\quad \\{\\text{technology}\\}$$\n$$\\therefore \\text{the zeros are } \\frac{3}{4} \\text{ and } -\\frac{1}{2}.$$",
+      "ai_explanation": {
+        "concept_rule": "Find zeros by factorising or using the quadratic formula for $ax^2 + bx + c = 0$.",
+        "step_by_step": [
+          "Set $8x^2 - 2x - 3 = 0$.",
+          "Factorise: $(4x - 3)(2x + 1) = 0$ or use graphics calculator polynomial solver.",
+          "Solve: $4x - 3 = 0 \\implies x = \\frac{3}{4}$; $2x + 1 = 0 \\implies x = -\\frac{1}{2}$."
+        ],
+        "common_pitfalls": "Entering incorrect signs into technology or factor pairs."
+      }
+    }
+  ]
+}

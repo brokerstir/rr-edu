@@ -1,0 +1,61 @@
+{
+  "id": "topic_2_q10",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 10,
+  "question_text": "Use technology to solve:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$\\frac{2}{x} = 5x - 3$",
+      "final_answer": "$x = -0.4 \\text{ or } 1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Multiply by $x$ to form a quadratic equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve quadratic equation to find both solutions"
+        }
+      ],
+      "solution": "$$\\begin{aligned} \\frac{2}{x} &= 5x - 3 \\\\ 2 &= 5x^2 - 3x \\\\ 5x^2 - 3x - 2 &= 0 \\end{aligned}$$\nUsing technology, $x = -0.4$ or $1$.",
+      "ai_explanation": {
+        "concept_rule": "Convert rational equation into standard quadratic form $ax^2 + bx + c = 0$.",
+        "step_by_step": [
+          "Multiply both sides by $x$ (with $x \\neq 0$): $2 = x(5x - 3)$.",
+          "Expand: $2 = 5x^2 - 3x$.",
+          "Rearrange: $5x^2 - 3x - 2 = 0$.",
+          "Factorise or use technology: $(5x + 2)(x - 1) = 0 \\implies x = -0.4$ or $1$."
+        ],
+        "common_pitfalls": "Forgetting to multiply all terms on the right-hand side by $x$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$2^x - x^3 = 0$",
+      "final_answer": "$x \\approx 1.37 \\text{ or } 9.94$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Graph function $y = 2^x - x^3$"
+        },
+        {
+          "code": "A1",
+          "desc": "State approximate x-intercepts"
+        }
+      ],
+      "solution": "We graph $y = 2^x - x^3$.\nThe $x$-intercepts are $\\approx 1.37$ and $9.94$.\n$$\\therefore \\text{the solutions are } x \\approx 1.37 \\text{ or } 9.94.$$",
+      "ai_explanation": {
+        "concept_rule": "Solutions to $f(x) = 0$ correspond to the $x$-intercepts of $y = f(x)$.",
+        "step_by_step": [
+          "Define $y = 2^x - x^3$.",
+          "Use a graphing calculator to plot the function.",
+          "Use the ROOT / ZERO feature to locate $x$-intercepts at $x \\approx 1.37$ and $x \\approx 9.94$."
+        ],
+        "common_pitfalls": "Missing the second root by not zooming out enough along the positive $x$-axis."
+      }
+    }
+  ]
+}

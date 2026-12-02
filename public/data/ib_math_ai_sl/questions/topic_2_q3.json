@@ -1,0 +1,35 @@
+{
+  "id": "topic_2_q3",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 3,
+  "question_text": "Find $k$ given that $(-1, -6)$ lies on the line $7x - y = k$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Find $k$ given that $(-1, -6)$ lies on the line $7x - y = k$.",
+      "final_answer": "$k = -1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = -1$ and $y = -6$ into equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct value of $k$"
+        }
+      ],
+      "solution": "Substituting $x = -1$ and $y = -6$ into the equation gives:\n$$7(-1) - (-6) = k$$\n$$\\therefore k = -7 + 6 = -1$$",
+      "ai_explanation": {
+        "concept_rule": "A point lies on a line if its coordinates satisfy the equation of the line.",
+        "step_by_step": [
+          "Substitute $x = -1$ and $y = -6$ into $7x - y = k$.",
+          "Calculate: $7(-1) - (-6) = -7 + 6 = -1$.",
+          "State $k = -1$."
+        ],
+        "common_pitfalls": "Sign error subtracting negative six: $-(-6) = +6$."
+      }
+    }
+  ]
+}

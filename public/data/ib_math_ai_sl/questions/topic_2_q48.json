@@ -9,51 +9,51 @@
     {
       "subpart": "a",
       "stem": "$y = 4 \\times 2^x$",
-      "final_answer": "$Table of values: $\\{(-3, 0.5), (-2, 1), (-1, 2), (0, 4), (1, 8), (2, 16), (3, 32)\\}$ and graph$",
+      "final_answer": "$See table and graph in solution$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate table of values for $x \\in [-3, 3]$"
+          "desc": "Calculate function values for $x \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$"
         },
         {
           "code": "A1",
-          "desc": "Plot points and sketch smooth exponential curve"
+          "desc": "Plot points and sketch exponential growth curve"
         }
       ],
-      "solution": "Table of values for $y = 4 \\times 2^x$:\n$x = -3 \\implies y = 4 \\times 2^{-3} = \\frac{1}{2}$\n$x = -2 \\implies y = 4 \\times 2^{-2} = 1$\n$x = -1 \\implies y = 4 \\times 2^{-1} = 2$\n$x = 0 \\implies y = 4 \\times 2^0 = 4$\n$x = 1 \\implies y = 4 \\times 2^1 = 8$\n$x = 2 \\implies y = 4 \\times 2^2 = 16$\n$x = 3 \\implies y = 4 \\times 2^3 = 32$\nPlot these points and draw a smooth exponential growth curve passing through them.",
+      "solution": "\\begin{array}{|c|c|c|c|c|c|c|c|}\n\\hline\nx & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\\\\n\\hline\ny & \\frac{1}{2} & 1 & 2 & 4 & 8 & 16 & 32 \\\\\n\\hline\n\\end{array}\n\nPlot the points $(-3, 0.5), (-2, 1), (-1, 2), (0, 4), (1, 8), (2, 16), (3, 32)$ and draw a smooth exponential growth curve passing through them with a horizontal asymptote at $y = 0$.",
       "ai_explanation": {
-        "concept_rule": "Exponential function $y = a \\times b^x$ exhibits exponential growth when $b > 1$.",
+        "concept_rule": "An exponential function $y = a \\cdot b^x$ with $b > 1$ represents exponential growth with horizontal asymptote $y = 0$.",
         "step_by_step": [
-          "Compute values of $y$ for $x \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.",
-          "Identify the horizontal asymptote as $y = 0$.",
-          "Plot the points and connect them with a smooth curve."
+          "Evaluate $y = 4 \\times 2^x$ at each integer from $-3$ to $3$.",
+          "Construct the table of values.",
+          "Plot the coordinates on a Cartesian plane and connect them with an increasing smooth curve."
         ],
-        "common_pitfalls": "Drawing a straight line between points instead of a smooth exponential curve."
+        "common_pitfalls": "Plotting points as a straight line instead of a curve."
       }
     },
     {
       "subpart": "b",
       "stem": "$y = 7 + 3^{-x}$",
-      "final_answer": "$Table of values: $\\{(-3, 34), (-2, 16), (-1, 10), (0, 8), (1, \\frac{22}{3}), (2, \\frac{64}{9}), (3, \\frac{190}{27})\\}$ and graph$",
+      "final_answer": "$See table and graph in solution$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate table of values for $x \\in [-3, 3]$"
+          "desc": "Calculate table values for $x \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$"
         },
         {
           "code": "A1",
-          "desc": "Plot points and sketch exponential decay curve with asymptote $y = 7$"
+          "desc": "Sketch exponential decay curve showing asymptote $y = 7$"
         }
       ],
-      "solution": "Table of values for $y = 7 + 3^{-x}$:\n$x = -3 \\implies y = 7 + 3^3 = 34$\n$x = -2 \\implies y = 7 + 3^2 = 16$\n$x = -1 \\implies y = 7 + 3^1 = 10$\n$x = 0 \\implies y = 7 + 3^0 = 8$\n$x = 1 \\implies y = 7 + 3^{-1} = \\frac{22}{3}$\n$x = 2 \\implies y = 7 + 3^{-2} = \\frac{64}{9}$\n$x = 3 \\implies y = 7 + 3^{-3} = \\frac{190}{27}$\nPlot the points and draw a decreasing exponential curve with horizontal asymptote $y = 7$.",
+      "solution": "\\begin{array}{|c|c|c|c|c|c|c|c|}\n\\hline\nx & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\\\\n\\hline\ny & 34 & 16 & 10 & 8 & \\frac{22}{3} & \\frac{64}{9} & \\frac{190}{27} \\\\\n\\hline\n\\end{array}\n\nPlot points and sketch a decreasing exponential curve with horizontal asymptote $y = 7$.",
       "ai_explanation": {
-        "concept_rule": "Functions of the form $y = c + b^{-x}$ decay toward the horizontal asymptote $y = c$ as $x \\to \\infty$.",
+        "concept_rule": "The function $y = c + b^{-x}$ has a horizontal asymptote at $y = c$ and exhibits exponential decay as $x \\to \\infty$.",
         "step_by_step": [
-          "Evaluate $y$ for each integer $x$ from $-3$ to $3$.",
-          "Recognize that as $x \\to \\infty$, $3^{-x} \\to 0$, so $y \\to 7$.",
-          "Plot points and sketch curve approaching $y = 7$ from above."
+          "Evaluate $y = 7 + 3^{-x}$ at each integer $x$ from $-3$ to $3$.",
+          "Note that as $x \\to \\infty$, $3^{-x} \\to 0$, so $y \\to 7$.",
+          "Draw the decreasing curve approaching the asymptote $y = 7$ from above."
         ],
-        "common_pitfalls": "Forgetting to add 7 to each term."
+        "common_pitfalls": "Drawing the curve crossing the horizontal asymptote $y = 7$."
       }
     }
   ]

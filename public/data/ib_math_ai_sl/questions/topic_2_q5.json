@@ -1,0 +1,64 @@
+{
+  "id": "topic_2_q5",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 5,
+  "question_text": "Draw the graph of:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = -4x + 8$",
+      "final_answer": "$\\text{y-intercept} = 8$, $\\text{gradient} = -4$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify y-intercept and gradient"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct sketch of line passing through $(0, 8)$ and $(2, 0)$"
+        }
+      ],
+      "solution": "For $y = -4x + 8$:\n- the $y$-intercept is $8$\n- the gradient is $-4$\n\nGraph passes through $(0, 8)$ and $(2, 0)$ with a gradient of $-4$.",
+      "ai_explanation": {
+        "concept_rule": "For $y = mx + c$, gradient is $m$ and $y$-intercept is $c$.",
+        "step_by_step": [
+          "Read gradient $m = -4$ and $y$-intercept $c = 8$ directly from the equation.",
+          "Find $x$-intercept: set $y = 0 \\implies -4x + 8 = 0 \\implies x = 2$.",
+          "Plot points $(0, 8)$ and $(2, 0)$ and join with a straight line."
+        ],
+        "common_pitfalls": "Plotting a positive slope instead of a downward-sloping negative gradient."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$7x + 4y = 14$",
+      "final_answer": "$\\text{y-intercept} = \\frac{7}{2}$, $\\text{x-intercept} = 2$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct y-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct sketch showing intercepts"
+        }
+      ],
+      "solution": "For $7x + 4y = 14$:\n$$\\text{When } x = 0,\\quad 4y = 14 \\implies y = \\frac{7}{2}$$\nSo, the $y$-intercept is $\\frac{7}{2}$.\n$$\\text{When } y = 0,\\quad 7x = 14 \\implies x = 2$$\nSo, the $x$-intercept is $2$.\n\nGraph joins $(0, 3.5)$ and $(2, 0)$.",
+      "ai_explanation": {
+        "concept_rule": "Use the intercept method for equations in general form $Ax + By = C$.",
+        "step_by_step": [
+          "Set $x = 0$ to get $4y = 14 \\implies y = \\frac{14}{4} = \\frac{7}{2}$.",
+          "Set $y = 0$ to get $7x = 14 \\implies x = 2$.",
+          "Draw axes, mark intercepts at $(0, 3.5)$ and $(2, 0)$, and draw line."
+        ],
+        "common_pitfalls": "Dividing incorrectly: $14 / 4 = 3.5$ (or $\\frac{7}{2}$), not $3$."
+      }
+    }
+  ]
+}

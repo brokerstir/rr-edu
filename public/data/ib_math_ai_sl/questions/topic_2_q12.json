@@ -1,0 +1,64 @@
+{
+  "id": "topic_2_q12",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 12,
+  "question_text": "Consider the quadratic function $f(x) = -x^2 + 2x + 5$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Copy and complete the table of values.",
+      "final_answer": "$Values of $f(x)$ for $x = -3, -2, -1, 0, 1, 2, 3$ are $-10, -3, 2, 5, 6, 5, 2$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Evaluate $f(x)$ for given integer domain"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct table of values"
+        }
+      ],
+      "solution": "For $f(x) = -x^2 + 2x + 5$:\n$$\\begin{array}{|c|c|c|c|c|c|c|c|} \\hline x & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\\\ \\hline f(x) & -10 & -3 & 2 & 5 & 6 & 5 & 2 \\\\ \\hline \\end{array}$$",
+      "ai_explanation": {
+        "concept_rule": "Substitute each $x$-value into the quadratic function $f(x) = -x^2 + 2x + 5$.",
+        "step_by_step": [
+          "For $x = -3$: $-(-3)^2 + 2(-3) + 5 = -9 - 6 + 5 = -10$.",
+          "For $x = -2$: $-(-2)^2 + 2(-2) + 5 = -4 - 4 + 5 = -3$.",
+          "For $x = -1$: $-(-1)^2 + 2(-1) + 5 = -1 - 2 + 5 = 2$.",
+          "For $x = 0$: $-(0)^2 + 2(0) + 5 = 5$.",
+          "For $x = 1$: $-(1)^2 + 2(1) + 5 = -1 + 2 + 5 = 6$.",
+          "For $x = 2$: $-(2)^2 + 2(2) + 5 = -4 + 4 + 5 = 5$.",
+          "For $x = 3$: $-(3)^2 + 2(3) + 5 = -9 + 6 + 5 = 2$."
+        ],
+        "common_pitfalls": "Confusing $-x^2$ with $(-x)^2$; the negative sign is applied after squaring."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Hence sketch the graph of $y = f(x)$.",
+      "final_answer": "$Graph of parabola opening downwards with vertex at $(1, 6)$ and y-intercept at $(0, 5)$$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Plot points correctly from table"
+        },
+        {
+          "code": "A1",
+          "desc": "Smooth parabolic curve with maximum at $(1, 6)$"
+        }
+      ],
+      "solution": "Graph plotted for $f(x) = -x^2 + 2x + 5$ using the table of values, showing a concave down parabola with turning point (vertex) at $(1, 6)$ and $y$-intercept at $(0, 5)$.",
+      "ai_explanation": {
+        "concept_rule": "A quadratic with negative leading coefficient is a downward-opening parabola.",
+        "step_by_step": [
+          "Plot the coordinates from part a.",
+          "Identify the axis of symmetry at $x = 1$ and vertex at $(1, 6)$.",
+          "Connect the points with a smooth curve."
+        ],
+        "common_pitfalls": "Drawing straight line segments between points instead of a smooth curve."
+      }
+    }
+  ]
+}

@@ -9,26 +9,30 @@
     {
       "subpart": "a",
       "stem": "Calculate $x^2y$, $x^3y$, and $x^4y$ for the marked points.",
-      "final_answer": "$\\begin{array}{|c|c|c|c|}\\hline x & 1 & 2 & 4 \\\\\\hline y & 2 & \\frac{1}{4} & \\frac{1}{32} \\\\\\hline x^2y & 2 & 1 & \\frac{1}{2} \\\\\\hline x^3y & 2 & 2 & 2 \\\\\\hline x^4y & 2 & 4 & 8 \\\\\\hline\\end{array}$",
+      "final_answer": "$See table in solution$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Calculate products $x^2y$, $x^3y$, and $x^4y$ for each column"
+          "code": "A1",
+          "desc": "Correct values in row $x^2 y$"
         },
         {
           "code": "A1",
-          "desc": "Complete the table correctly"
+          "desc": "Correct values in row $x^3 y$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct values in row $x^4 y$"
         }
       ],
-      "solution": "For $x = 1, y = 2$:\n$x^2y = 1^2(2) = 2$, $x^3y = 1^3(2) = 2$, $x^4y = 1^4(2) = 2$.\n\nFor $x = 2, y = \\frac{1}{4}$:\n$x^2y = 2^2\\left(\\frac{1}{4}\\right) = 1$, $x^3y = 2^3\\left(\\frac{1}{4}\\right) = 2$, $x^4y = 2^4\\left(\\frac{1}{4}\\right) = 4$.\n\nFor $x = 4, y = \\frac{1}{32}$:\n$x^2y = 4^2\\left(\\frac{1}{32}\\right) = \\frac{1}{2}$, $x^3y = 4^3\\left(\\frac{1}{32}\\right) = 2$, $x^4y = 4^4\\left(\\frac{1}{32}\\right) = 8$.",
+      "solution": "\\begin{array}{|c|c|c|c|}\n\\hline\nx & 1 & 2 & 4 \\\\\n\\hline\ny & 2 & \\frac{1}{4} & \\frac{1}{32} \\\\\n\\hline\nx^2 y & 2 & 1 & \\frac{1}{2} \\\\\n\\hline\nx^3 y & 2 & 2 & 2 \\\\\n\\hline\nx^4 y & 2 & 4 & 8 \\\\\n\\hline\n\\end{array}",
       "ai_explanation": {
-        "concept_rule": "Compute candidate power products $x^n y$ to identify which yields a constant value.",
+        "concept_rule": "Test various power relationships $x^n y$ to identify a constant product.",
         "step_by_step": [
-          "For each column, compute $x^2 y$, $x^3 y$, and $x^4 y$.",
-          "Fill in each calculated value into the table.",
-          "Observe which row produces a constant value across all columns."
+          "For $x=1, y=2$: $x^2 y = 2$, $x^3 y = 2$, $x^4 y = 2$.",
+          "For $x=2, y=\\frac{1}{4}$: $x^2 y = 4 \\times \\frac{1}{4} = 1$, $x^3 y = 8 \\times \\frac{1}{4} = 2$, $x^4 y = 16 \\times \\frac{1}{4} = 4$.",
+          "For $x=4, y=\\frac{1}{32}$: $x^2 y = 16 \\times \\frac{1}{32} = \\frac{1}{2}$, $x^3 y = 64 \\times \\frac{1}{32} = 2$, $x^4 y = 256 \\times \\frac{1}{32} = 8$."
         ],
-        "common_pitfalls": "Errors in simplifying powers of 2 and 4."
+        "common_pitfalls": "Arithmetic errors when squaring or cubing powers of 2."
       }
     },
     {
@@ -38,47 +42,46 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Identify that $x^3y = 2$ is constant"
+          "desc": "Identify that $x^3 y$ is constant for all data points"
         },
         {
           "code": "A1",
-          "desc": "Express equation in the form $y = \\frac{2}{x^3}$"
+          "desc": "Write the correct equation/model"
         }
       ],
-      "solution": "$x^3y = 2$ for each point.\n$\\therefore x^3y = 2$ or $y = \\frac{2}{x^3}$ is the correct model.",
+      "solution": "$x^3 y = 2$ for each point.\n$\\therefore x^3 y = 2$ or $y = \\frac{2}{x^3}$ is the correct model.",
       "ai_explanation": {
-        "concept_rule": "A relationship of the form $x^n y = k$ corresponds to an inverse variation model $y = \\frac{k}{x^n}$.",
+        "concept_rule": "If the product $x^n y = k$ is constant for all given data points, then $y = \\frac{k}{x^n}$ is the appropriate model.",
         "step_by_step": [
-          "Observe that the row $x^3y$ has the constant value $2$ across all points.",
-          "Set up relation $x^3y = 2$.",
-          "Rearrange to solve for $y$: $y = \\frac{2}{x^3}$."
+          "Observe that the row $x^3 y$ has a constant value of $2$ for all columns.",
+          "State the model equation: $x^3 y = 2$, or equivalently $y = \\frac{2}{x^3}$."
         ],
-        "common_pitfalls": "Choosing a row where values vary instead of remaining constant."
+        "common_pitfalls": "Choosing a row that is not constant."
       }
     },
     {
       "subpart": "c",
       "stem": "Find the value of $y$ when $x = 5$.",
-      "final_answer": "$y = \\frac{2}{125}$",
+      "final_answer": "$\\frac{2}{125}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute $x = 5$ into $y = \\frac{2}{x^3}$"
+          "desc": "Substitute $x = 5$ into the derived model"
         },
         {
           "code": "A1",
-          "desc": "Evaluate $y$"
+          "desc": "Evaluate $y$ as a fraction"
         }
       ],
       "solution": "When $x = 5$, $y = \\frac{2}{5^3} = \\frac{2}{125}$.",
       "ai_explanation": {
-        "concept_rule": "Substitute the value of $x$ into the established model to find the corresponding value of $y$.",
+        "concept_rule": "Evaluate the function model $y = \\frac{2}{x^3}$ at a given input value.",
         "step_by_step": [
-          "Use the model $y = \\frac{2}{x^3}$.",
-          "Substitute $x = 5$: $y = \\frac{2}{5^3}$.",
-          "Evaluate denominator $5^3 = 125$ to get $y = \\frac{2}{125}$."
+          "Substitute $x = 5$ into $y = \\frac{2}{x^3}$.",
+          "Compute $5^3 = 125$.",
+          "Obtain $y = \\frac{2}{125}$."
         ],
-        "common_pitfalls": "Computing $5^3$ as $15$ or $25$."
+        "common_pitfalls": "Calculating $5^3$ incorrectly (e.g., as 15)."
       }
     }
   ]

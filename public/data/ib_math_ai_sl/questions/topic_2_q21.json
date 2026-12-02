@@ -9,51 +9,59 @@
     {
       "subpart": "a",
       "stem": "$y = x^2 - 2$ and $y = -x^2 + x + 6$",
-      "final_answer": "$(-1.77, 1.12)\\text{ and }(2.27, 3.13)$",
+      "final_answer": "$(-1.77, 1.12) \\text{ and } (2.27, 3.13)$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Graph both quadratics using technology"
+          "desc": "Graph both functions or equate them to solve for intersections using technology"
         },
         {
           "code": "A1",
-          "desc": "State intersection points rounded to 2 decimal places"
+          "desc": "First intersection point (-1.77, 1.12) to 3 s.f."
+        },
+        {
+          "code": "A1",
+          "desc": "Second intersection point (2.27, 3.13) to 3 s.f."
         }
       ],
-      "solution": "We graph $Y_1 = X^2 - 2$ and $Y_2 = -X^2 + X + 6$ on the same set of axes.\nUsing technology to find the intersection points:\nThe graphs intersect at $(-1.77, 1.12)$ and $(2.27, 3.13)$.",
+      "solution": "We graph $Y_1 = X^2 - 2$ and $Y_2 = -X^2 + X + 6$ on the same set of axes.\nThe graphs intersect at $(-1.77, 1.12)$ and $(2.27, 3.13)$.",
       "ai_explanation": {
-        "concept_rule": "Use graphic calculator technology to locate the intersection points of two non-factorable quadratic functions.",
+        "concept_rule": "Equate the two quadratic functions $x^2 - 2 = -x^2 + x + 6 \\implies 2x^2 - x - 8 = 0$, then find the roots and corresponding $y$-values using a graphing calculator.",
         "step_by_step": [
-          "Enter $Y_1 = X^2 - 2$ and $Y_2 = -X^2 + X + 6$ into the graphing tool.",
-          "Use the intersection command to find the left point: $X \\approx -1.7656, Y \\approx 1.1172 \\implies (-1.77, 1.12)$.",
-          "Find the right point: $X \\approx 2.2656, Y \\approx 3.1328 \\implies (2.27, 3.13)$."
+          "Graph $Y_1 = X^2 - 2$ and $Y_2 = -X^2 + X + 6$ on a GDC.",
+          "Use the intersection tool to locate the left intersection: $X \\approx -1.765664$, $Y \\approx 1.117218$, rounding to $(-1.77, 1.12)$.",
+          "Use the intersection tool to locate the right intersection: $X \\approx 2.265564$, $Y \\approx 3.132782$, rounding to $(2.27, 3.13)$."
         ],
-        "common_pitfalls": "Rounding prematurely or rounding to the wrong number of decimal places."
+        "common_pitfalls": "Incorrect rounding to 3 significant figures."
       }
     },
     {
       "subpart": "b",
       "stem": "$y = 5x^2 - x$ and $y = x^2 - 4x + 4$",
-      "final_answer": "$(-1.44, 11.9)\\text{ and }(0.693, 1.71)$",
+      "final_answer": "$(-1.44, 11.9) \\text{ and } (0.693, 1.71)$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Graph both quadratics using technology"
+          "desc": "Graph both functions or solve 5X^2 - X = X^2 - 4X + 4 using technology"
         },
         {
           "code": "A1",
-          "desc": "State intersection points rounded appropriately"
+          "desc": "First intersection point (-1.44, 11.9) to 3 s.f."
+        },
+        {
+          "code": "A1",
+          "desc": "Second intersection point (0.693, 1.71) to 3 s.f."
         }
       ],
-      "solution": "We graph $Y_1 = 5X^2 - X$ and $Y_2 = X^2 - 4X + 4$ on the same set of axes.\nUsing technology to find the intersection points:\nThe graphs intersect at $(-1.44, 11.9)$ and $(0.693, 1.71)$.",
+      "solution": "We graph $Y_1 = 5X^2 - X$ and $Y_2 = X^2 - 4X + 4$ on the same set of axes.\nThe graphs intersect at $(-1.44, 11.9)$ and $(0.693, 1.71)$.",
       "ai_explanation": {
-        "concept_rule": "Technology-assisted solution of quadratic systems $5x^2 - x = x^2 - 4x + 4 \\implies 4x^2 + 3x - 4 = 0$.",
+        "concept_rule": "Points of intersection of two quadratics can be found using the intersection tool on a graphing calculator, rounding values to 3 significant figures.",
         "step_by_step": [
-          "Plot $Y_1 = 5X^2 - X$ and $Y_2 = X^2 - 4X + 4$.",
-          "Use the intersection solver to locate the first intersection: $X \\approx -1.443, Y \\approx 11.864 \\implies (-1.44, 11.9)$.",
-          "Locate the second intersection: $X \\approx 0.6930, Y \\approx 1.708 \\implies (0.693, 1.71)$."
+          "Enter $Y_1 = 5X^2 - X$ and $Y_2 = X^2 - 4X + 4$ into the calculator.",
+          "Find the first intersection point: $X \\approx -1.4430$, $Y \\approx 11.8543$, which rounds to $(-1.44, 11.9)$.",
+          "Find the second intersection point: $X \\approx 0.6930$, $Y \\approx 1.7082$, which rounds to $(0.693, 1.71)$."
         ],
-        "common_pitfalls": "Reading off only the $X$-coordinate from the calculator screen."
+        "common_pitfalls": "Premature rounding before determining coordinates, or misreading calculator display values."
       }
     }
   ]

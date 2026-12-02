@@ -3,28 +3,27 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 44,
-  "question_text": "The diameters of circular rugs and their corresponding masses are recorded in the table below: $\\begin{array}{|c|c|c|c|c|} \\hline \\text{Diameter } (d\\text{ m}) & 0.77 & 1.22 & 1.69 & 2.25 \\\\ \\hline \\text{Mass } (m\\text{ kg}) & 0.97 & 2.44 & 4.68 & 8.30 \\\\ \\hline \\end{array}$",
+  "question_text": "The diameters of circular rugs and their corresponding masses are recorded in the table below:\n\n\\begin{tabular}{|l|c|c|c|c|}\n\\hline\nDiameter ($d$ m) & 0.77 & 1.22 & 1.69 & 2.25 \\\\\n\\hline\nMass ($m$ kg) & 0.97 & 2.44 & 4.68 & 8.30 \\\\\n\\hline\n\\end{tabular}",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Do you think there is direct variation or inverse variation between the variables? Explain your answer.",
-      "final_answer": "$\\text{We expect direct variation between the variables.}$",
+      "final_answer": "$direct variation between the variables$",
       "mark_breakdown": [
         {
           "code": "R1",
-          "desc": "State that as diameter increases, mass increases, implying direct variation"
+          "desc": "Identify that mass increases as diameter increases, implying direct variation"
         }
       ],
       "solution": "As the diameter of a rug increases, we expect the mass of the rug to increase.\n$\\therefore$ we expect direct variation between the variables.",
       "ai_explanation": {
-        "concept_rule": "When an increase in one variable leads to an increase in another variable, a direct variation relationship is expected.",
+        "concept_rule": "Direct variation occurs when an increase in the independent variable results in an increase in the dependent variable.",
         "step_by_step": [
-          "Analyze the physical scenario: a larger rug has more material.",
-          "More material means greater mass.",
-          "Conclude that mass increases as diameter increases, so direct variation is expected."
+          "Observe the trend: larger diameter rug requires more material, so mass increases.",
+          "Conclude that direct variation is expected."
         ],
-        "common_pitfalls": "Confusing direct variation with inverse variation."
+        "common_pitfalls": "Confusing direct with inverse variation."
       }
     },
     {
@@ -33,22 +32,24 @@
       "final_answer": "$m \\approx 1.64d^2$",
       "mark_breakdown": [
         {
-          "code": "R1",
-          "desc": "Identify correlation coefficient close to 1 indicating an excellent fit"
+          "code": "M1",
+          "desc": "Interpret power regression parameters ($a \\approx 1.64$, $b \\approx 2$, $r \\approx 1$)"
         },
         {
           "code": "A1",
-          "desc": "State conclusion that power is close to 2 and give model"
+          "desc": "State the model equation"
         }
       ],
-      "solution": "The correlation coefficient $r$ is very close to 1, so the fit is excellent. The power is very close to 2, so it is reasonable to conclude that $m$ is directly proportional to $d^2$. The model is $m \\approx 1.64d^2$.",
+      "solution": "The correlation coefficient $r$ is very close to $1$, so the fit is excellent.\nThe power is very close to $2$, so it is reasonable to conclude that $m$ is directly proportional to $d^2$.\nThe model is $m \\approx 1.64d^2$.",
       "ai_explanation": {
-        "concept_rule": "Power regression models fit data to the form $y = ax^b$. If $b \\approx 2$, the relationship is approximately quadratic.",
+        "concept_rule": "A power regression model has the form $y = a x^b$. When $b \\approx 2$, the model represents quadratic direct variation.",
         "step_by_step": [
-          "Observe the regression output parameters where $b \\approx 2.00$ and $r \\approx 1$.",
-          "Conclude direct proportionality to $d^2$ and state the model $m \\approx 1.64d^2$."
+          "From technology, $a \\approx 1.637$, $b \\approx 2.002$, $r \\approx 0.99999$.",
+          "Since $r \\approx 1$, the model fit is excellent.",
+          "Since $b \\approx 2$, conclude direct variation with $d^2$.",
+          "Write the model: $m \\approx 1.64d^2$."
         ],
-        "common_pitfalls": "Confusing direct proportionality with linear proportionality."
+        "common_pitfalls": "Keeping unnecessary decimals instead of rounding sensibly."
       }
     },
     {
@@ -62,17 +63,18 @@
         },
         {
           "code": "A1",
-          "desc": "Calculate mass correctly with units"
+          "desc": "Compute mass with units"
         }
       ],
-      "solution": "When $d = 1.5$, $m \\approx 1.64(1.5)^2 \\approx 3.69$. So, a rug with diameter $1.5\\text{ m}$ has mass $\\approx 3.69\\text{ kg}$.",
+      "solution": "When $d = 1.5$, $m \\approx 1.64(1.5)^2 \\approx 3.69$.\nSo, a rug with diameter $1.5\\text{ m}$ has mass $\\approx 3.69\\text{ kg}$.",
       "ai_explanation": {
-        "concept_rule": "Substitute the given independent variable into the model to predict the dependent variable.",
+        "concept_rule": "Use the model equation to make predictions (interpolation).",
         "step_by_step": [
           "Substitute $d = 1.5$ into $m = 1.64d^2$.",
-          "Evaluate $1.64 \\times 2.25 = 3.69\\text{ kg}$."
+          "Calculate $1.5^2 = 2.25$.",
+          "Multiply: $1.64 \\times 2.25 = 3.69\\text{ kg}$."
         ],
-        "common_pitfalls": "Forgetting to square the diameter value."
+        "common_pitfalls": "Forgetting units in the final answer."
       }
     }
   ]

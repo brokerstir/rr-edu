@@ -1,0 +1,70 @@
+{
+  "id": "topic_2_q63",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 63,
+  "question_text": "In a busy harbour, the time difference between successive high tides is about $12.3$ hours. The water level varies by $2.4$ metres between high and low tide. The first high tide is $4.7$ metres.\nLet $H\\text{ m}$ be the height of the tide $t$ hours after the first high tide.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find a cosine model for $H$ in the form $H = a\\cos(bt)^\\circ + d$.",
+      "final_answer": "$H = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Determine the minimum tide level: $4.7 - 2.4 = 2.3\\text{ m}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate amplitude $a = \\frac{4.7 - 2.3}{2} = 1.2$ and principal axis $d = \\frac{4.7 + 2.3}{2} = 3.5$."
+        },
+        {
+          "code": "M1",
+          "desc": "Determine frequency parameter $b$ from period $12.3$: $b = \\frac{360}{12.3} = \\frac{1200}{41}$."
+        },
+        {
+          "code": "A1",
+          "desc": "State the final cosine model correctly."
+        }
+      ],
+      "solution": "High tide is $4.7\\text{ metres}$, and low tide is $2.4\\text{ metres}$ below it.\n$$\\therefore \\text{low tide} = 4.7 - 2.4 = 2.3\\text{ metres}$$\n$$\\text{amplitude } a = \\frac{4.7 - 2.3}{2} = 1.2$$\n$$\\text{period} = 12.3\\text{ hours} \\implies \\frac{360}{b} = 12.3 \\implies b = \\frac{360}{12.3} = \\frac{1200}{41}$$\n$$\\text{principal axis } d = \\frac{4.7 + 2.3}{2} = 3.5$$\n$$\\therefore H = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$$",
+      "ai_explanation": {
+        "concept_rule": "For a sinusoidal model $H(t) = a\\cos(bt) + d$ starting at a maximum at $t = 0$: $\\text{amplitude } a = \\frac{\\text{max} - \\text{min}}{2}$, $\\text{vertical shift } d = \\frac{\\text{max} + \\text{min}}{2}$, and $b = \\frac{360^\\circ}{\\text{period}}$.",
+        "step_by_step": [
+          "Find the minimum value: $\\text{low tide} = 4.7 - 2.4 = 2.3\\text{ m}$.",
+          "Calculate amplitude $a = \\frac{4.7 - 2.3}{2} = 1.2$.",
+          "Calculate vertical shift $d = \\frac{4.7 + 2.3}{2} = 3.5$.",
+          "Calculate $b = \\frac{360}{12.3} = \\frac{1200}{41}$.",
+          "Assemble the cosine function: $H = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$."
+        ],
+        "common_pitfalls": "Confusing the range difference ($2.4$) with the low tide value ($2.3$), or forgetting to keep $b$ in exact fraction form $\\frac{1200}{41}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Sketch a graph of the water level in the harbour for $0 \\leqslant t \\leqslant 24$.",
+      "final_answer": "$Graph of $H(t) = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$ for $0 \\le t \\le 24$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Plot sinusoidal wave starting at a maximum of $4.7$ at $t = 0$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct amplitude ($1.2$), mean level ($3.5$), and showing approximately two full cycles for $0 \\le t \\le 24$ (period $\\approx 12.3\\text{ h}$)."
+        }
+      ],
+      "solution": "Sketch $H(t) = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$ for $0 \\le t \\le 24$:\n- The curve starts at $(0, 4.7)$ (maximum).\n- Mean line (principal axis) is at $H = 3.5$.\n- Minimum is at $H = 2.3$.\n- Period is $12.3\\text{ hours}$, so one full wave completes at $t \\approx 12.3$, and a second cycle completes near $t = 24.6$, meaning nearly two complete cycles are shown up to $t = 24$.",
+      "ai_explanation": {
+        "concept_rule": "Graphing a cosine function of the form $y = a\\cos(bt) + d$ requires labeling key features: maximum, minimum, principal axis, and period.",
+        "step_by_step": [
+          "Draw horizontal lines for maximum $H = 4.7$, mean $H = 3.5$, and minimum $H = 2.3$.",
+          "Mark the starting point at $(0, 4.7)$.",
+          "Sketch two full cycles, noting the period is $12.3\\text{ h}$, reaching $t = 24\\text{ h}$ just before completing the second full period."
+        ],
+        "common_pitfalls": "Drawing exactly two full cycles within $24$ hours instead of reflecting the actual period of $12.3$ hours ($2 \\times 12.3 = 24.6$)."
+      }
+    }
+  ]
+}

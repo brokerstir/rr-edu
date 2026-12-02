@@ -1,0 +1,90 @@
+{
+  "id": "topic_2_q4",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 4,
+  "question_text": "A line passes through the points $(-3, 4)$ and $(-1, 10)$. For this line, find:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "the gradient",
+      "final_answer": "$3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use gradient formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct gradient"
+        }
+      ],
+      "solution": "The gradient is:\n$$m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{10 - 4}{-1 - (-3)} = \\frac{6}{2} = 3$$",
+      "ai_explanation": {
+        "concept_rule": "Gradient $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+        "step_by_step": [
+          "Identify points $(-3, 4)$ and $(-1, 10)$.",
+          "Substitute into gradient formula: $\\frac{10 - 4}{-1 - (-3)}$.",
+          "Evaluate numerator and denominator: $\\frac{6}{2} = 3$."
+        ],
+        "common_pitfalls": "Swapping the order of points in the denominator versus numerator."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "the equation",
+      "final_answer": "$y = 3x + 13$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute gradient and one point to solve for $c$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct equation of the line"
+        }
+      ],
+      "solution": "The equation of the line is $y = 3x + c$.\nThe line passes through $(-3, 4)$, so:\n$$4 = 3(-3) + c$$\n$$\\therefore c = 13$$\n$$\\therefore \\text{the equation is } y = 3x + 13.$$",
+      "ai_explanation": {
+        "concept_rule": "Substitute point coordinates into $y = mx + c$ to find the y-intercept $c$.",
+        "step_by_step": [
+          "Use $m = 3$ to write $y = 3x + c$.",
+          "Substitute $(-3, 4)$: $4 = 3(-3) + c = -9 + c$.",
+          "Add 9: $c = 13$.",
+          "Write final equation: $y = 3x + 13$."
+        ],
+        "common_pitfalls": "Incorrect arithmetic: $4 - (-9) = 13$, not $-5$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "the axes intercepts.",
+      "final_answer": "$\\text{y-intercept} = 13$, $\\text{x-intercept} = -\\frac{13}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct y-intercept"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ to find x-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercept"
+        }
+      ],
+      "solution": "When $x = 0$, $y = 13 \\implies$ the $y$-intercept is $13$.\nWhen $y = 0$:\n$$3x + 13 = 0$$\n$$\\therefore x = -\\frac{13}{3}$$\n$$\\therefore \\text{the } x\\text{-intercept is } -\\frac{13}{3}.$$",
+      "ai_explanation": {
+        "concept_rule": "Find $y$-intercept by setting $x = 0$, and find $x$-intercept by setting $y = 0$.",
+        "step_by_step": [
+          "For $y$-intercept, set $x = 0 \\implies y = 13$.",
+          "For $x$-intercept, set $y = 0 \\implies 3x + 13 = 0$.",
+          "Solve for $x$: $x = -\\frac{13}{3}$."
+        ],
+        "common_pitfalls": "Confusing axes: setting $x = 0$ for the x-intercept instead of the y-intercept."
+      }
+    }
+  ]
+}

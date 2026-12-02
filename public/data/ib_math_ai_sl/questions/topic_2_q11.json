@@ -1,0 +1,60 @@
+{
+  "id": "topic_2_q11",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 11,
+  "question_text": "Determine whether the given point satisfies the quadratic function:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = 2x^2 + 5x - 1 \\quad (-1, -4)$",
+      "final_answer": "$(-1, -4) \\text{ satisfies the function } y = 2x^2 + 5x - 1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = -1$ into the function"
+        },
+        {
+          "code": "A1",
+          "desc": "Show $y = -4$ and conclude that it satisfies"
+        }
+      ],
+      "solution": "When $x = -1$:\n$$\\begin{aligned} y &= 2(-1)^2 + 5(-1) - 1 \\\\ &= 2 - 5 - 1 \\\\ &= -4 \\end{aligned}$$\n$$\\therefore (-1, -4) \\text{ satisfies the function } y = 2x^2 + 5x - 1.$$",
+      "ai_explanation": {
+        "concept_rule": "Evaluate function at $x = -1$ to test if the resulting value matches $y$.",
+        "step_by_step": [
+          "Substitute $x = -1$ into $y = 2x^2 + 5x - 1$.",
+          "Evaluate $(-1)^2 = 1$, giving $2(1) - 5 - 1 = -4$.",
+          "Since result matches $-4$, the point satisfies the function."
+        ],
+        "common_pitfalls": "Squaring $-1$ incorrectly as $-1$ instead of $+1$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$y = \\frac{1}{2}x^2 - 6x - 3 \\quad (10, -19)$",
+      "final_answer": "$(10, -19) \\text{ does not satisfy the function } y = \\frac{1}{2}x^2 - 6x - 3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 10$ into the function"
+        },
+        {
+          "code": "A1",
+          "desc": "Show $y = -13 \\neq -19$ and conclude that it does not satisfy"
+        }
+      ],
+      "solution": "When $x = 10$:\n$$\\begin{aligned} y &= \\frac{1}{2}(10)^2 - 6(10) - 3 \\\\ &= 50 - 60 - 3 \\\\ &= -13 \\end{aligned}$$\n$$\\therefore (10, -19) \\text{ does not satisfy the function } y = \\frac{1}{2}x^2 - 6x - 3.$$",
+      "ai_explanation": {
+        "concept_rule": "Substitute the point's $x$-value; if calculated $y$ does not match, the point is not on the curve.",
+        "step_by_step": [
+          "Substitute $x = 10$ into $\\frac{1}{2}x^2 - 6x - 3$.",
+          "Calculate: $\\frac{1}{2}(100) - 60 - 3 = 50 - 63 = -13$.",
+          "Compare: $-13 \\neq -19$, so the point does not satisfy the function."
+        ],
+        "common_pitfalls": "Order of operations: squaring before multiplying by $\\frac{1}{2}$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "topic_2_q6",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 6,
+  "question_text": "Consider the line with equation $y = 3x + 4$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the gradient and axes intercepts.",
+      "final_answer": "$\\text{gradient} = 3$, $\\text{y-intercept} = 4$, $\\text{x-intercept} = -\\frac{4}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify gradient and y-intercept"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ to find x-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct x-intercept"
+        }
+      ],
+      "solution": "For $y = 3x + 4$:\nThe gradient is $3$.\nThe $y$-intercept is $4$.\n$$\\text{When } y = 0,\\quad 3x + 4 = 0$$\n$$\\therefore x = -\\frac{4}{3}$$\n$$\\therefore \\text{the } x\\text{-intercept is } -\\frac{4}{3}.$$",
+      "ai_explanation": {
+        "concept_rule": "Read $m$ and $c$ from $y = mx + c$, then set $y=0$ for the $x$-intercept.",
+        "step_by_step": [
+          "Compare $y = 3x + 4$ with $y = mx + c$ to get $m = 3$ and $c = 4$.",
+          "Set $y = 0$: $3x + 4 = 0 \\implies 3x = -4 \\implies x = -\\frac{4}{3}$."
+        ],
+        "common_pitfalls": "Forgetting the negative sign when rearranging $3x = -4$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Determine whether the point $(1, 1)$ lies on the line.",
+      "final_answer": "$(1, 1) \\text{ does not lie on the line}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 1$ into equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Show calculated $y \\neq 1$ and conclude"
+        }
+      ],
+      "solution": "When $x = 1$, we have:\n$$y = 3(1) + 4 = 3 + 4 = 7 \\neq 1$$\nSo, $(1, 1)$ does not lie on the line.",
+      "ai_explanation": {
+        "concept_rule": "A point lies on a line if substituting its coordinates makes the equation true.",
+        "step_by_step": [
+          "Substitute $x = 1$ into $y = 3x + 4$.",
+          "Calculate $y = 7$.",
+          "Since $7 \\neq 1$, the point is not on the line."
+        ],
+        "common_pitfalls": "Assuming the point is on the line without checking the $y$-value."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Determine whether the point $(2, 10)$ lies on the line.",
+      "final_answer": "$(2, 10) \\text{ does lie on the line}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 2$ into equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Show calculated $y = 10$ and conclude"
+        }
+      ],
+      "solution": "When $x = 2$, we have:\n$$y = 3(2) + 4 = 6 + 4 = 10$$\nSo, $(2, 10)$ does lie on the line.",
+      "ai_explanation": {
+        "concept_rule": "A point $(x, y)$ satisfies the line equation if substituting $x$ yields $y$.",
+        "step_by_step": [
+          "Substitute $x = 2$ into $y = 3x + 4$.",
+          "Calculate $y = 6 + 4 = 10$.",
+          "Since this matches the given $y$-coordinate, the point lies on the line."
+        ],
+        "common_pitfalls": "Incorrect multiplication or addition."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Draw the graph of $y = 3x + 4$, showing your results from a and b.",
+      "final_answer": "$Graph of $y = 3x + 4$ showing intercepts $(-4/3, 0)$, $(0, 4)$ and points $(1, 1)$ [off line] and $(2, 10)$ [on line].$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct line plotted with intercepts"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct points $(1,1)$ and $(2,10)$ identified"
+        }
+      ],
+      "solution": "Graph plotted for $y = 3x + 4$ with $y$-intercept at $(0, 4)$, $x$-intercept at $(-\\frac{4}{3}, 0)$, passing through $(2, 10)$, and showing $(1, 1)$ plotted off the line.",
+      "ai_explanation": {
+        "concept_rule": "Plot the line using intercepts and verify test points visually.",
+        "step_by_step": [
+          "Plot the $y$-intercept $(0, 4)$ and $x$-intercept $(-\\frac{4}{3}, 0)$.",
+          "Draw a straight line through these intercepts.",
+          "Plot $(2, 10)$ on the line and $(1, 1)$ off the line."
+        ],
+        "common_pitfalls": "Misaligning axes scales when plotting points."
+      }
+    }
+  ]
+}

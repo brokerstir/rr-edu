@@ -12,23 +12,18 @@
       "final_answer": "$\\approx 60\\%$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Read graph at $t = 4$"
-        },
-        {
           "code": "A1",
-          "desc": "State approximate percentage"
+          "desc": "Read $P$ from the graph at $t = 4$"
         }
       ],
-      "solution": "When $t = 4$, $P \\approx 60$. Therefore, there is about $60\\%$ of Carbon-14 remaining after 4000 years.",
+      "solution": "When $t = 4$, $P \\approx 60$.\n$\\therefore$ there is about $60\\%$ of Carbon-14 remaining after 4000 years.",
       "ai_explanation": {
-        "concept_rule": "Extract information directly from the given graph of $P$ against $t$.",
+        "concept_rule": "To find the dependent value from a graph, locate the independent value on the horizontal axis and read the corresponding vertical coordinate.",
         "step_by_step": [
-          "Locate $t = 4$ on the horizontal axis (representing thousands of years).",
-          "Move vertically to meet the curve.",
-          "Read corresponding value on the vertical axis: $P \\approx 60\\%$."
+          "Locate $t = 4$ on the horizontal axis (representing 4000 years).",
+          "Move vertically to the curve and read the percentage on the vertical axis: $P \\approx 60\\%$."
         ],
-        "common_pitfalls": "Misreading the scale of the axes."
+        "common_pitfalls": "Misreading the axis units (e.g., confusing thousands of years with years)."
       }
     },
     {
@@ -37,54 +32,50 @@
       "final_answer": "$\\approx 5500\\text{ years}$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Read graph at $P = 50$ to find $t$"
-        },
-        {
           "code": "A1",
-          "desc": "Convert $t$ in thousands to years"
+          "desc": "Read $t$ from the graph at $P = 50$ and convert to years"
         }
       ],
-      "solution": "When $P = 50$, $t \\approx 5.5$. Therefore, it will take approximately 5500 years for the percentage of Carbon-14 to fall to $50\\%$.",
+      "solution": "When $P = 50$, $t \\approx 5.5$.\n$\\therefore$ it will take approximately 5500 years for the percentage of Carbon-14 to fall to $50\\%$.",
       "ai_explanation": {
-        "concept_rule": "Find the independent variable corresponding to a given percentage on the graph.",
+        "concept_rule": "Locate $P = 50$ on the vertical axis and read the corresponding horizontal value $t$.",
         "step_by_step": [
-          "Locate $P = 50$ on the vertical axis.",
-          "Move horizontally to meet the curve.",
-          "Read the $t$-value: $t \\approx 5.5$ thousand years, which is 5500 years."
+          "Find $50$ on the vertical percentage axis.",
+          "Move horizontally to intersect the graph, which gives $t \\approx 5.5$.",
+          "Multiply by 1000 to express the answer in years: $5500$ years."
         ],
-        "common_pitfalls": "Forgetting to multiply $t$ by 1000 to express in years."
+        "common_pitfalls": "Forgetting that $t$ is measured in thousands of years."
       }
     },
     {
       "subpart": "b i",
-      "stem": "The equation of the graph is $P = 100 \\times (1.1318)^{-t},\\; t \\ge 0$.\nCalculate the percentage of Carbon-14 remaining after 8000 years.",
+      "stem": "The equation of the graph is $P = 100 \\times (1.1318)^{-t}, t \\geqslant 0$. Calculate the percentage of Carbon-14 remaining after 8000 years.",
       "final_answer": "$\\approx 37.1\\%$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute $t = 8$ into the equation"
+          "desc": "Substitute $t = 8$ into the formula $P = 100 \\times (1.1318)^{-t}$"
         },
         {
           "code": "A1",
-          "desc": "Calculate percentage to 3 significant figures"
+          "desc": "Obtain $37.1\\%$"
         }
       ],
-      "solution": "When $t = 8$, $P = 100 \\times (1.1318)^{-8} \\approx 37.1$. Therefore, there is about $37.1\\%$ of Carbon-14 remaining after 8000 years.",
+      "solution": "When $t = 8$:\n$$P = 100 \\times (1.1318)^{-8} \\approx 37.1$$\n$\\therefore$ there is about $37.1\\%$ of Carbon-14 remaining after 8000 years.",
       "ai_explanation": {
-        "concept_rule": "Substitute the value of $t$ (in thousands of years) into the formula.",
+        "concept_rule": "Evaluate an exponential decay model given by a negative exponent formula.",
         "step_by_step": [
-          "Substitute $t = 8$ into $P = 100 \\times (1.1318)^{-t}$.",
-          "Compute $(1.1318)^{-8} \\approx 0.3707$.",
-          "Multiply by 100: $\\approx 37.1\\%$."
+          "Identify $t = 8$ for 8000 years.",
+          "Compute $(1.1318)^{-8} \\approx 0.3712$.",
+          "Multiply by 100 to obtain $P \\approx 37.1\\%$."
         ],
-        "common_pitfalls": "Substituting $t = 8000$ instead of $t = 8$."
+        "common_pitfalls": "Entering positive 8 instead of $-8$ in the exponent."
       }
     },
     {
       "subpart": "b ii",
-      "stem": "The equation of the graph is $P = 100 \\times (1.1318)^{-t},\\; t \\ge 0$.\nHow long will it take for the percentage to fall to 15%?",
-      "final_answer": "$\\approx 15300\\text{ years}$",
+      "stem": "The equation of the graph is $P = 100 \\times (1.1318)^{-t}, t \\geqslant 0$. How long will it take for the percentage to fall to 15%?",
+      "final_answer": "$\\approx 15\\,300\\text{ years}$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -92,22 +83,19 @@
         },
         {
           "code": "A1",
-          "desc": "Solve for $t \\approx 15.3$ using technology"
-        },
-        {
-          "code": "A1",
-          "desc": "State answer in years"
+          "desc": "Solve for $t$ using logarithms or technology and convert to years"
         }
       ],
-      "solution": "When $P = 15$, $15 = 100 \\times (1.1318)^{-t} \\implies t \\approx 15.3$ \\{using technology\\}. Therefore, it will take approximately 15300 years for the percentage of Carbon-14 to fall to $15\\%$.",
+      "solution": "When $P = 15$:\n$$15 = 100 \\times (1.1318)^{-t}$$\n$$t \\approx 15.3 \\quad \\text{\\{using technology\\}}$$\n$\\therefore$ it will take approximately $15\\,300$ years for the percentage of Carbon-14 to fall to $15\\%$.",
       "ai_explanation": {
-        "concept_rule": "Solve an exponential equation using graphing technology or logarithms.",
+        "concept_rule": "Solve an exponential equation $A = B \\cdot c^{-t}$ by taking logarithms or using GDC intersection.",
         "step_by_step": [
-          "Set up $15 = 100(1.1318)^{-t}$.",
-          "Solve with GDC: $t \\approx 15.3226$.",
-          "Convert $t$ to years: $15.3226 \\times 1000 \\approx 15300$ years."
+          "Set up: $0.15 = (1.1318)^{-t}$.",
+          "Take natural logs: $\\ln(0.15) = -t \\ln(1.1318)$.",
+          "Solve for $t$: $t = -\\frac{\\ln(0.15)}{\\ln(1.1318)} \\approx 15.32$.",
+          "Convert to years by multiplying by 1000: $\\approx 15\\,300$ years."
         ],
-        "common_pitfalls": "Leaving the final answer as 15.3 without converting from thousands of years to years."
+        "common_pitfalls": "Leaving the final answer as 15.3 years instead of 15 300 years."
       }
     }
   ]

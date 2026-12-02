@@ -8,78 +8,79 @@
   "subparts": [
     {
       "subpart": "a",
-      "stem": "",
-      "final_answer": "$Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$, Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$$",
+      "stem": "A line passing through $(0, -3)$ and $(3, 0)$ labeled $y = f(x)$.",
+      "final_answer": "$Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$; Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$$",
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "Correct domain and range for f"
+          "desc": "Correct domain and range of $f$"
         },
         {
           "code": "A1",
-          "desc": "Correct domain and range for f^-1"
+          "desc": "Correct domain and range of $f^{-1}$"
         }
       ],
-      "solution": "Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$\nRange of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$\nDomain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$\nRange of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$",
+      "solution": "From the graph:\nDomain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$\nRange of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$\nDomain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$\nRange of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$",
       "ai_explanation": {
-        "concept_rule": "Domain is the set of $x$-values, range is the set of $y$-values. For an inverse function, domain and range swap.",
+        "concept_rule": "Read domain and range directly from endpoints on the graph. For the inverse function, swap the domain and range.",
         "step_by_step": [
-          "From the graph of $f$, $x$ runs from $0$ to $3$, so domain of $f$ is $[0, 3]$.",
-          "$y$ runs from $-3$ to $0$, so range of $f$ is $[-3, 0]$.",
-          "Swap these to find the domain and range of $f^{-1}$."
+          "Observe the segment for $f$ from $(0, -3)$ to $(3, 0)$: $x \\in [0, 3]$, $y \\in [-3, 0]$.",
+          "Domain of $f$ is $\\{x \\mid 0 \\le x \\le 3\\}$ and range of $f$ is $\\{y \\mid -3 \\le y \\le 0\\}$.",
+          "Domain of $f^{-1}$ is the range of $f$: $\\{x \\mid -3 \\le x \\le 0\\}$.",
+          "Range of $f^{-1}$ is the domain of $f$: $\\{y \\mid 0 \\le y \\le 3\\}$."
         ],
-        "common_pitfalls": "Writing interval bounds in the wrong order, e.g., $0 \\leqslant y \\leqslant -3$."
+        "common_pitfalls": "Mixing up the domain and range of $f$ and $f^{-1}$."
       }
     },
     {
       "subpart": "b",
-      "stem": "",
-      "final_answer": "$Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$, Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$$",
+      "stem": "A curve passing from $(-2, -1)$ through $(0, 0)$ to $(1, 2)$ labeled $y = f(x)$.",
+      "final_answer": "$Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$$",
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "Correct domain and range for f"
+          "desc": "Correct domain and range of $f$"
         },
         {
           "code": "A1",
-          "desc": "Correct domain and range for f^-1"
+          "desc": "Correct domain and range of $f^{-1}$"
         }
       ],
-      "solution": "Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$\nRange of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$\nDomain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$\nRange of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$",
+      "solution": "From the graph:\nDomain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$\nRange of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$\nDomain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$\nRange of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$",
       "ai_explanation": {
-        "concept_rule": "The domain and range of an inverse function are obtained directly by interchanging the domain and range of the original function.",
+        "concept_rule": "The domain and range of $f^{-1}$ are the range and domain of $f$, respectively.",
         "step_by_step": [
-          "Read endpoints of $f$: from $(-2, -1)$ to $(1, 2)$.",
-          "Domain of $f$ is $[-2, 1]$, range is $[-1, 2]$.",
-          "Interchange to get domain of $f^{-1}$ as $[-1, 2]$ and range of $f^{-1}$ as $[-2, 1]$."
+          "Read endpoints of $f$: $(-2, -1)$ and $(1, 2)$.",
+          "Domain of $f$ is $[-2, 1]$; Range of $f$ is $[-1, 2]$.",
+          "Swap to obtain Domain of $f^{-1}$: $[-1, 2]$ and Range of $f^{-1}$: $[-2, 1]$."
         ],
-        "common_pitfalls": "Mixing up $x$ and $y$ notation in the set descriptions."
+        "common_pitfalls": "Confusing the $x$ and $y$ coordinate intervals."
       }
     },
     {
       "subpart": "c",
-      "stem": "",
-      "final_answer": "$Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$, Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$$",
+      "stem": "A curve passing from $(-3, -1)$ through $(0, 0)$ to an open circle at $(6, 2)$ labeled $y = f(x)$.",
+      "final_answer": "$Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$$",
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "Correct domain and range for f (including strict inequality at open circle)"
+          "desc": "Correct domain and range of $f$, respecting open/closed endpoints"
         },
         {
           "code": "A1",
-          "desc": "Correct domain and range for f^-1"
+          "desc": "Correct domain and range of $f^{-1}$, respecting open/closed endpoints"
         }
       ],
-      "solution": "Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$\nRange of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$\nDomain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$\nRange of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$",
+      "solution": "From the graph:\nDomain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$\nRange of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$\nDomain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$\nRange of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$",
       "ai_explanation": {
-        "concept_rule": "Solid circles denote inclusive endpoints ($\\,\\leqslant\\,$), whereas open circles denote exclusive endpoints ($<$).",
+        "concept_rule": "Pay careful attention to open and closed circles: a solid dot indicates inclusive ($\\leqslant$), while an open circle indicates non-inclusive ($<$).",
         "step_by_step": [
-          "The endpoint $(-3, -1)$ is a solid dot, so it is included.",
-          "The endpoint $(6, 2)$ is an open circle, so it is excluded.",
-          "Domain of $f$ is $[-3, 6)$ and range of $f$ is $[-1, 2)$.",
-          "Interchange to find the domain and range of $f^{-1}$."
+          "The endpoint $(-3, -1)$ is a solid circle (inclusive).",
+          "The endpoint $(6, 2)$ is an open circle (strict inequality).",
+          "Thus, Domain of $f$ is $[-3, 6)$ and Range of $f$ is $[-1, 2)$.",
+          "Swap them for $f^{-1}$: Domain is $[-1, 2)$ and Range is $[-3, 6)$."
         ],
-        "common_pitfalls": "Using non-strict inequality $\\leqslant$ at the open circle."
+        "common_pitfalls": "Using non-strict inequalities $\\leqslant$ for the open circle endpoint $(6, 2)$."
       }
     }
   ]
