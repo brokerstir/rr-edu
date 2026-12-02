@@ -54,7 +54,7 @@
     {
       "subpart": "c",
       "stem": "State the domain and range of the function.",
-      "final_answer": "$Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y > -1\\}$$",
+      "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y > -1\\}$$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -79,7 +79,7 @@
     {
       "subpart": "d",
       "stem": "Hence sketch the function.",
-      "final_answer": "$See sketch in solution$",
+      "final_answer": "See sketch in solution",
       "mark_breakdown": [
         {
           "code": "M1",

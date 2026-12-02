@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$y = 4 \\times 2^x$",
-      "final_answer": "$See table and graph in solution$",
+      "final_answer": "See table and graph in solution",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "$y = 7 + 3^{-x}$",
-      "final_answer": "$See table and graph in solution$",
+      "final_answer": "See table and graph in solution",
       "mark_breakdown": [
         {
           "code": "M1",

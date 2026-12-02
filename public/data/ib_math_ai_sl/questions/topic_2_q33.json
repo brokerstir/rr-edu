@@ -3,13 +3,13 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 33,
-  "question_text": "The cost of hiring a car is summarised in the table alongside.\nLet $\\$C$ be the total cost of hiring a car for $t$ days.",
+  "question_text": "The cost of hiring a car is summarised in the table alongside.\nLet $\\$C be the total cost of hiring a car for t$ days.",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Draw a graph of $C$ against $t$ for $0 \\leqslant t \\leqslant 10$.",
-      "final_answer": "$Step graph of cost versus days hired$",
+      "final_answer": "Step graph of cost versus days hired",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -95,7 +95,7 @@
     {
       "subpart": "c",
       "stem": "Georgia and Tim are planning an 8 day holiday. They require a car for the first 2 days, and the last 3 days. Is it cheaper for them to hire one car for the first 2 days and a separate car for the last 3 days, or to hire one car for the whole holiday?",
-      "final_answer": "$Cheaper to hire one car for the first 2 days and a separate car for the last 3 days (costs $\\$179$ vs $\\$232$).$",
+      "final_answer": "Cheaper to hire one car for the first 2 days and a separate car for the last 3 days (costs $\\$179$ vs $\\$232$).",
       "mark_breakdown": [
         {
           "code": "M1",

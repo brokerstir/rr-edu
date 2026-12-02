@@ -82,7 +82,7 @@
     {
       "subpart": "d",
       "stem": "Sketch $y = h(x)$, illustrating your results from a, b, and c.",
-      "final_answer": "$Sketch of $h(x)$ showing vertical asymptote $x = 0$, local maximum at approximately $(0.381, 2)$ / minimum at $(1.28, 2)$, and branch through $(-2, -\\frac{1}{2})$$",
+      "final_answer": "Sketch of $h(x)$ showing vertical asymptote $x = 0$, local maximum at approximately $(0.381, 2)$ / minimum at $(1.28, 2)$, and branch through $(-2, -\\frac{1}{2})$",
       "mark_breakdown": [
         {
           "code": "M1",

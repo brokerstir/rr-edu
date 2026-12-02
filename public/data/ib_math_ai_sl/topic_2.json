@@ -404,7 +404,7 @@
       {
         "subpart": "c",
         "stem": "Draw the graph of $y = 3x + 4$, showing your results from a and b.",
-        "final_answer": "$Graph of $y = 3x + 4$ showing intercepts $(-4/3, 0)$, $(0, 4)$ and points $(1, 1)$ [off line] and $(2, 10)$ [on line].$",
+        "final_answer": "Graph of $y = 3x + 4$ showing intercepts $(-4/3, 0)$, $(0, 4)$ and points $(1, 1)$ [off line] and $(2, 10)$ [on line].",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -433,7 +433,7 @@
     "topic_number": 2,
     "topic_name": "Functions",
     "question_number": 7,
-    "question_text": "Tammy buys tickets to a stage show. Tickets cost $30 for adults, and $15 for children. She spends a total of $120 buying tickets for $x$ adults and $y$ children.",
+    "question_text": "Tammy buys tickets to a stage show. Tickets cost $30 for adults, and $15 for children. She spends a total of $120 buying tickets for $x adults and y$ children.",
     "has_diagram": false,
     "subparts": [
       {
@@ -511,7 +511,7 @@
       {
         "subpart": "d",
         "stem": "Draw the graph of $30x + 15y = 120$. Mark two points on your graph to indicate your answers to b and c.",
-        "final_answer": "$Graph of $30x + 15y = 120$ showing intercepts $(0, 8)$ and $(4, 0)$, and point $(2, 4)$$",
+        "final_answer": "Graph of $30x + 15y = 120$ showing intercepts $(0, 8)$ and $(4, 0)$, and point $(2, 4)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -799,7 +799,7 @@
       {
         "subpart": "a",
         "stem": "Copy and complete the table of values.",
-        "final_answer": "$Values of $f(x)$ for $x = -3, -2, -1, 0, 1, 2, 3$ are $-10, -3, 2, 5, 6, 5, 2$$",
+        "final_answer": "Values of $f(x)$ for $x = -3, -2, -1, 0, 1, 2, 3$ are $-10, -3, 2, 5, 6, 5, 2$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -828,7 +828,7 @@
       {
         "subpart": "b",
         "stem": "Hence sketch the graph of $y = f(x)$.",
-        "final_answer": "$Graph of parabola opening downwards with vertex at $(1, 6)$ and y-intercept at $(0, 5)$$",
+        "final_answer": "Graph of parabola opening downwards with vertex at $(1, 6)$ and y-intercept at $(0, 5)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1519,7 +1519,7 @@
       {
         "subpart": "a",
         "stem": "Copy and complete this table:\n\n| $x$ | 0 | 20 | 40 | 60 | 80 | 100 |\n|---|---|---|---|---|---|---|\n| $P$ | | 100 | | 300 | | 340 |",
-        "final_answer": "$Table with values: $P(0) = -60$, $P(20) = 100$, $P(40) = 220$, $P(60) = 300$, $P(80) = 340$, $P(100) = 340$$",
+        "final_answer": "Table with values: $P(0) = -60$, $P(20) = 100$, $P(40) = 220$, $P(60) = 300$, $P(80) = 340$, $P(100) = 340$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1543,7 +1543,7 @@
       {
         "subpart": "b",
         "stem": "Use the points in a to sketch the graph of $P$ against $x$.",
-        "final_answer": "$A smooth downward-opening parabolic curve passing through the plotted points with vertex at $(90, 345)$$",
+        "final_answer": "A smooth downward-opening parabolic curve passing through the plotted points with vertex at (90, 345)$$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1616,7 +1616,7 @@
       {
         "subpart": "c iii",
         "stem": "Find the number of pies that need to be sold to make a profit of $200",
-        "final_answer": "$Between $37$ and $143$ pies$",
+        "final_answer": "Between $37$ and $143$ pies",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1645,7 +1645,7 @@
       {
         "subpart": "c iv",
         "stem": "Find the amount of money the baker loses if no pies are sold.",
-        "final_answer": "$The baker loses \\$60 if no pies are sold.$",
+        "final_answer": "The baker loses \\$60 if no pies are sold.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1965,7 +1965,7 @@
       {
         "subpart": "b",
         "stem": "Sketch $y = f(x)$.",
-        "final_answer": "$Sketch of $y = \\sqrt{x+4}$ starting at $(-4, 0)$, passing through $(0, 2)$, and ending at $(12, 4)$$",
+        "final_answer": "Sketch of $y = \\sqrt{x+4}$ starting at $(-4, 0)$, passing through $(0, 2)$, and ending at $(12, 4)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2025,7 +2025,7 @@
       {
         "subpart": "a",
         "stem": "$f(x) = \\sqrt{5 - x}$",
-        "final_answer": "$Domain: $\\{x \\mid x \\leqslant 5\\}$; Range: $\\{y \\mid y \\geqslant 0\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\leqslant 5\\}; Range: \\{y \\mid y \\geqslant 0\\}$$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2054,7 +2054,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = \\frac{2}{x + 4}$",
-        "final_answer": "$Domain: $\\{x \\mid x \\ne -4\\}$; Range: $\\{y \\mid y \\ne 0\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\ne -4\\}; Range: \\{y \\mid y \\ne 0\\}$$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2083,7 +2083,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = \\frac{1}{(x - 1)^2}$",
-        "final_answer": "$Domain: $\\{x \\mid x \\ne 1\\}$; Range: $\\{y \\mid y > 0\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\ne 1\\}; Range: \\{y \\mid y > 0\\}$$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2196,7 +2196,7 @@
       {
         "subpart": "d",
         "stem": "Sketch $y = h(x)$, illustrating your results from a, b, and c.",
-        "final_answer": "$Sketch of $h(x)$ showing vertical asymptote $x = 0$, local maximum at approximately $(0.381, 2)$ / minimum at $(1.28, 2)$, and branch through $(-2, -\\frac{1}{2})$$",
+        "final_answer": "Sketch of $h(x)$ showing vertical asymptote $x = 0$, local maximum at approximately $(0.381, 2)$ / minimum at $(1.28, 2)$, and branch through $(-2, -\\frac{1}{2})$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2280,7 +2280,7 @@
       {
         "subpart": "b",
         "stem": "Graph $y = f(x)$ and its inverse function on the same set of axes.",
-        "final_answer": "$The graph of $y = f^{-1}(x)$ is the reflection of the graph $y = f(x)$ in the line $y = x$.$",
+        "final_answer": "The graph of $y = f^{-1}(x)$ is the reflection of the graph $y = f(x)$ in the line $y = x$.",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2305,7 +2305,7 @@
       {
         "subpart": "c",
         "stem": "State the domain and range of $f^{-1}(x)$.",
-        "final_answer": "$Domain of $f^{-1}(x)$: $\\{x \\mid x > 0\\}$; Range of $f^{-1}(x)$: $\\{y \\mid y \\in \\mathbb{R}\\}$$",
+        "final_answer": "Domain of $f^{-1}(x)$: $\\{x \\mid x > 0\\}$; Range of $f^{-1}(x)$: $\\{y \\mid y \\in \\mathbb{R}\\}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2344,7 +2344,7 @@
       {
         "subpart": "a",
         "stem": "A line passing through $(0, -3)$ and $(3, 0)$ labeled $y = f(x)$.",
-        "final_answer": "$Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$; Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$$",
+        "final_answer": "Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$; Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2370,7 +2370,7 @@
       {
         "subpart": "b",
         "stem": "A curve passing from $(-2, -1)$ through $(0, 0)$ to $(1, 2)$ labeled $y = f(x)$.",
-        "final_answer": "$Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$$",
+        "final_answer": "Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2395,7 +2395,7 @@
       {
         "subpart": "c",
         "stem": "A curve passing from $(-3, -1)$ through $(0, 0)$ to an open circle at $(6, 2)$ labeled $y = f(x)$.",
-        "final_answer": "$Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$$",
+        "final_answer": "Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2461,7 +2461,7 @@
       {
         "subpart": "b",
         "stem": "List any assumptions you have made in a.",
-        "final_answer": "$Assumed circular orbit and constant orbital speed$",
+        "final_answer": "Assumed circular orbit and constant orbital speed",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -2643,7 +2643,7 @@
       {
         "subpart": "b",
         "stem": "Discuss any assumptions you have made in a, and whether or not they are reasonable.",
-        "final_answer": "$In a i and a ii: constant rate is likely unreasonable; in a iii: working independently without interference is reasonable.$",
+        "final_answer": "In a i and a ii: constant rate is likely unreasonable; in a iii: working independently without interference is reasonable.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -2671,13 +2671,13 @@
     "topic_number": 2,
     "topic_name": "Functions",
     "question_number": 32,
-    "question_text": "An oven technician charges a call-out fee of $\\$50$ and an additional $\\$20$ per hour for the duration of the appointment.\nLet $\\$C$ be the amount charged for an appointment lasting $t$ hours.",
+    "question_text": "An oven technician charges a call-out fee of $\\$50 and an additional \\$20$ per hour for the duration of the appointment.\nLet $\\$C be the amount charged for an appointment lasting t$ hours.",
     "has_diagram": false,
     "subparts": [
       {
         "subpart": "a",
         "stem": "Sketch the graph of $C$ against $t$ for $0 \\leqslant t \\leqslant 3$.",
-        "final_answer": "$Straight line graph from $(0, 50)$ to $(3, 110)$$",
+        "final_answer": "Straight line graph from $(0, 50)$ to $(3, 110)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2784,13 +2784,13 @@
     "topic_number": 2,
     "topic_name": "Functions",
     "question_number": 33,
-    "question_text": "The cost of hiring a car is summarised in the table alongside.\nLet $\\$C$ be the total cost of hiring a car for $t$ days.",
+    "question_text": "The cost of hiring a car is summarised in the table alongside.\nLet $\\$C be the total cost of hiring a car for t$ days.",
     "has_diagram": true,
     "subparts": [
       {
         "subpart": "a",
         "stem": "Draw a graph of $C$ against $t$ for $0 \\leqslant t \\leqslant 10$.",
-        "final_answer": "$Step graph of cost versus days hired$",
+        "final_answer": "Step graph of cost versus days hired",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2876,7 +2876,7 @@
       {
         "subpart": "c",
         "stem": "Georgia and Tim are planning an 8 day holiday. They require a car for the first 2 days, and the last 3 days. Is it cheaper for them to hire one car for the first 2 days and a separate car for the last 3 days, or to hire one car for the whole holiday?",
-        "final_answer": "$Cheaper to hire one car for the first 2 days and a separate car for the last 3 days (costs $\\$179$ vs $\\$232$).$",
+        "final_answer": "Cheaper to hire one car for the first 2 days and a separate car for the last 3 days (costs $\\$179$ vs $\\$232$).",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3169,7 +3169,7 @@
       {
         "subpart": "a",
         "stem": "Draw the graph of $C$ against $t$.",
-        "final_answer": "$Straight-line graph passing through $(0, 0)$ and $(5, 17.5)$$",
+        "final_answer": "Straight-line graph passing through (0, 0) and (5, 17.5)$$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3285,7 +3285,7 @@
       {
         "subpart": "a",
         "stem": "$x$ is tripled",
-        "final_answer": "$Divided by $3$$",
+        "final_answer": "Divided by $3$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3309,7 +3309,7 @@
       {
         "subpart": "b",
         "stem": "$x$ is divided by $4$",
-        "final_answer": "$Multiplied by $4$$",
+        "final_answer": "Multiplied by $4$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3333,7 +3333,7 @@
       {
         "subpart": "c",
         "stem": "$x$ is multiplied by $\\frac{5}{3}$",
-        "final_answer": "$Multiplied by $\\frac{3}{5}$$",
+        "final_answer": "Multiplied by $\\frac{3}{5}$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3353,7 +3353,7 @@
       {
         "subpart": "d",
         "stem": "$x$ is decreased by $60\\%$.",
-        "final_answer": "$Increased by $150\\%$$",
+        "final_answer": "Increased by $150\\%$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3417,7 +3417,7 @@
       {
         "subpart": "b",
         "stem": "Find the percentage increase in area required to reduce the pressure by $15\\%$.",
-        "final_answer": "$increased by about $17.6\\%$$",
+        "final_answer": "increased by about $17.6\\%$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3609,7 +3609,7 @@
       {
         "subpart": "d",
         "stem": "It is decided that the possible values for the radius should be between $2.5\\text{ cm}$ and $3.5\\text{ cm}$. Can you suggest why this was done?",
-        "final_answer": "$The cones would otherwise be too thin or too wide to be practical to eat.$",
+        "final_answer": "The cones would otherwise be too thin or too wide to be practical to eat.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3639,7 +3639,7 @@
       {
         "subpart": "a",
         "stem": "Calculate $x^2y$, $x^3y$, and $x^4y$ for the marked points.",
-        "final_answer": "$See table in solution$",
+        "final_answer": "See table in solution",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3727,7 +3727,7 @@
       {
         "subpart": "a",
         "stem": "Do you think there is direct variation or inverse variation between the variables? Explain your answer.",
-        "final_answer": "$direct variation between the variables$",
+        "final_answer": "direct variation between the variables",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -4014,7 +4014,7 @@
       {
         "subpart": "a",
         "stem": "$y = 4 \\times 2^x$",
-        "final_answer": "$See table and graph in solution$",
+        "final_answer": "See table and graph in solution",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -4039,7 +4039,7 @@
       {
         "subpart": "b",
         "stem": "$y = 7 + 3^{-x}$",
-        "final_answer": "$See table and graph in solution$",
+        "final_answer": "See table and graph in solution",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -4119,7 +4119,7 @@
       {
         "subpart": "c",
         "stem": "State the domain and range of the function.",
-        "final_answer": "$Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y > -1\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y > -1\\}$$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4144,7 +4144,7 @@
       {
         "subpart": "d",
         "stem": "Hence sketch the function.",
-        "final_answer": "$See sketch in solution$",
+        "final_answer": "See sketch in solution",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -4366,7 +4366,7 @@
       {
         "subpart": "c",
         "stem": "Sketch the graph of the function.",
-        "final_answer": "$See sketch in solution$",
+        "final_answer": "See sketch in solution",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -4391,7 +4391,7 @@
       {
         "subpart": "d",
         "stem": "State the domain and range of the function.",
-        "final_answer": "$Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y > 1\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y > 1\\}$$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5126,7 +5126,7 @@
       {
         "subpart": "a",
         "stem": "Use technology to help sketch the graph of $f(x) = 6 - e^{-0.5x}$.",
-        "final_answer": "$Graph with $y$-intercept $(0, 5)$ and horizontal asymptote $y = 6$$",
+        "final_answer": "Graph with $y$-intercept $(0, 5)$ and horizontal asymptote $y = 6$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5147,7 +5147,7 @@
       {
         "subpart": "b",
         "stem": "State the domain and range of $f(x)$.",
-        "final_answer": "$Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y < 6\\}$$",
+        "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y < 6\\}$$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5172,7 +5172,7 @@
       {
         "subpart": "c",
         "stem": "Describe the behaviour of $y = f(x)$ as $x \\to \\pm\\infty$.",
-        "final_answer": "$As $x \\to -\\infty, f(x) \\to -\\infty$; as $x \\to \\infty, f(x) \\to 6$$",
+        "final_answer": "As $x \\to -\\infty, f(x) \\to -\\infty$; as $x \\to \\infty, f(x) \\to 6$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5246,7 +5246,7 @@
       {
         "subpart": "a",
         "stem": "$f(x) = \\sin 4x$",
-        "final_answer": "$amplitude $= 1$, principal axis is $y = 0$, period $= 90^\\circ$$",
+        "final_answer": "amplitude $= 1$, principal axis is $y = 0$, period $= 90^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5276,7 +5276,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = -2\\sin\\frac{x}{2} - 1$.",
-        "final_answer": "$amplitude $= 2$, principal axis is $y = -1$, period $= 720^\\circ$$",
+        "final_answer": "amplitude $= 2$, principal axis is $y = -1$, period $= 720^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5316,7 +5316,7 @@
       {
         "subpart": "a",
         "stem": "$y = \\sin x + 2$ for $-180^\\circ \\leqslant x \\leqslant 180^\\circ$",
-        "final_answer": "$amplitude $= 1$, principal axis $y = 2$, period $= 360^\\circ$$",
+        "final_answer": "amplitude $= 1$, principal axis $y = 2$, period $= 360^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5341,7 +5341,7 @@
       {
         "subpart": "b",
         "stem": "$y = 3\\cos 2x$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-        "final_answer": "$amplitude $= 3$, principal axis $y = 0$, period $= 180^\\circ$$",
+        "final_answer": "amplitude $= 3$, principal axis $y = 0$, period $= 180^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5366,7 +5366,7 @@
       {
         "subpart": "c",
         "stem": "$y = \\cos\\frac{x}{2} - 1$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-        "final_answer": "$amplitude $= 1$, principal axis $y = -1$, period $= 720^\\circ$$",
+        "final_answer": "amplitude $= 1$, principal axis $y = -1$, period $= 720^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5391,7 +5391,7 @@
       {
         "subpart": "d",
         "stem": "$y = 10 - 6\\sin 3x$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-        "final_answer": "$amplitude $= 6$, principal axis $y = 10$, period $= 120^\\circ$$",
+        "final_answer": "amplitude $= 6$, principal axis $y = 10$, period $= 120^\\circ$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5536,7 +5536,7 @@
       {
         "subpart": "b",
         "stem": "Sketch a graph of the water level in the harbour for $0 \\leqslant t \\leqslant 24$.",
-        "final_answer": "$Graph of $H(t) = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$ for $0 \\le t \\le 24$$",
+        "final_answer": "Graph of $H(t) = 1.2\\cos\\left(\\frac{1200}{41}t\\right)^\\circ + 3.5$ for $0 \\le t \\le 24$",
         "mark_breakdown": [
           {
             "code": "M1",

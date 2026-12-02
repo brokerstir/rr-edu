@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Copy and complete the table of values.",
-      "final_answer": "$Values of $f(x)$ for $x = -3, -2, -1, 0, 1, 2, 3$ are $-10, -3, 2, 5, 6, 5, 2$$",
+      "final_answer": "Values of $f(x)$ for $x = -3, -2, -1, 0, 1, 2, 3$ are $-10, -3, 2, 5, 6, 5, 2$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -38,7 +38,7 @@
     {
       "subpart": "b",
       "stem": "Hence sketch the graph of $y = f(x)$.",
-      "final_answer": "$Graph of parabola opening downwards with vertex at $(1, 6)$ and y-intercept at $(0, 5)$$",
+      "final_answer": "Graph of parabola opening downwards with vertex at $(1, 6)$ and y-intercept at $(0, 5)$",
       "mark_breakdown": [
         {
           "code": "A1",

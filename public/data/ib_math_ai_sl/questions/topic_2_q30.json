@@ -39,7 +39,7 @@
     {
       "subpart": "b",
       "stem": "List any assumptions you have made in a.",
-      "final_answer": "$Assumed circular orbit and constant orbital speed$",
+      "final_answer": "Assumed circular orbit and constant orbital speed",
       "mark_breakdown": [
         {
           "code": "R1",

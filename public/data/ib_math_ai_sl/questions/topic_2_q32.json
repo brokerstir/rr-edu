@@ -3,13 +3,13 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 32,
-  "question_text": "An oven technician charges a call-out fee of $\\$50$ and an additional $\\$20$ per hour for the duration of the appointment.\nLet $\\$C$ be the amount charged for an appointment lasting $t$ hours.",
+  "question_text": "An oven technician charges a call-out fee of $\\$50 and an additional \\$20$ per hour for the duration of the appointment.\nLet $\\$C be the amount charged for an appointment lasting t$ hours.",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Sketch the graph of $C$ against $t$ for $0 \\leqslant t \\leqslant 3$.",
-      "final_answer": "$Straight line graph from $(0, 50)$ to $(3, 110)$$",
+      "final_answer": "Straight line graph from $(0, 50)$ to $(3, 110)$",
       "mark_breakdown": [
         {
           "code": "M1",

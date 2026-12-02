@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "A line passing through $(0, -3)$ and $(3, 0)$ labeled $y = f(x)$.",
-      "final_answer": "$Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$; Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$$",
+      "final_answer": "Domain of $f$: $\\{x \\mid 0 \\leqslant x \\leqslant 3\\}$, Range of $f$: $\\{y \\mid -3 \\leqslant y \\leqslant 0\\}$; Domain of $f^{-1}$: $\\{x \\mid -3 \\leqslant x \\leqslant 0\\}$, Range of $f^{-1}$: $\\{y \\mid 0 \\leqslant y \\leqslant 3\\}$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -35,7 +35,7 @@
     {
       "subpart": "b",
       "stem": "A curve passing from $(-2, -1)$ through $(0, 0)$ to $(1, 2)$ labeled $y = f(x)$.",
-      "final_answer": "$Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$$",
+      "final_answer": "Domain of $f$: $\\{x \\mid -2 \\leqslant x \\leqslant 1\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y \\leqslant 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x \\leqslant 2\\}$, Range of $f^{-1}$: $\\{y \\mid -2 \\leqslant y \\leqslant 1\\}$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -60,7 +60,7 @@
     {
       "subpart": "c",
       "stem": "A curve passing from $(-3, -1)$ through $(0, 0)$ to an open circle at $(6, 2)$ labeled $y = f(x)$.",
-      "final_answer": "$Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$$",
+      "final_answer": "Domain of $f$: $\\{x \\mid -3 \\leqslant x < 6\\}$, Range of $f$: $\\{y \\mid -1 \\leqslant y < 2\\}$; Domain of $f^{-1}$: $\\{x \\mid -1 \\leqslant x < 2\\}$, Range of $f^{-1}$: $\\{y \\mid -3 \\leqslant y < 6\\}$",
       "mark_breakdown": [
         {
           "code": "A1",

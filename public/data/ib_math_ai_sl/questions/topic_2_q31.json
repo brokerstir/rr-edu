@@ -82,7 +82,7 @@
     {
       "subpart": "b",
       "stem": "Discuss any assumptions you have made in a, and whether or not they are reasonable.",
-      "final_answer": "$In a i and a ii: constant rate is likely unreasonable; in a iii: working independently without interference is reasonable.$",
+      "final_answer": "In a i and a ii: constant rate is likely unreasonable; in a iii: working independently without interference is reasonable.",
       "mark_breakdown": [
         {
           "code": "R1",

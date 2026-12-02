@@ -87,7 +87,7 @@
     {
       "subpart": "c",
       "stem": "Draw the graph of $y = 3x + 4$, showing your results from a and b.",
-      "final_answer": "$Graph of $y = 3x + 4$ showing intercepts $(-4/3, 0)$, $(0, 4)$ and points $(1, 1)$ [off line] and $(2, 10)$ [on line].$",
+      "final_answer": "Graph of $y = 3x + 4$ showing intercepts $(-4/3, 0)$, $(0, 4)$ and points $(1, 1)$ [off line] and $(2, 10)$ [on line].",
       "mark_breakdown": [
         {
           "code": "A1",

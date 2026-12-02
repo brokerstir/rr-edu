@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Find the percentage increase in area required to reduce the pressure by $15\\%$.",
-      "final_answer": "$increased by about $17.6\\%$$",
+      "final_answer": "increased by about $17.6\\%$",
       "mark_breakdown": [
         {
           "code": "M1",

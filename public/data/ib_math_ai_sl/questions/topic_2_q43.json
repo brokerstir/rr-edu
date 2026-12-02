@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Calculate $x^2y$, $x^3y$, and $x^4y$ for the marked points.",
-      "final_answer": "$See table in solution$",
+      "final_answer": "See table in solution",
       "mark_breakdown": [
         {
           "code": "A1",

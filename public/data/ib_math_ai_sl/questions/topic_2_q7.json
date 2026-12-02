@@ -3,7 +3,7 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 7,
-  "question_text": "Tammy buys tickets to a stage show. Tickets cost $30 for adults, and $15 for children. She spends a total of $120 buying tickets for $x$ adults and $y$ children.",
+  "question_text": "Tammy buys tickets to a stage show. Tickets cost $30 for adults, and $15 for children. She spends a total of $120 buying tickets for $x adults and y$ children.",
   "has_diagram": false,
   "subparts": [
     {
@@ -81,7 +81,7 @@
     {
       "subpart": "d",
       "stem": "Draw the graph of $30x + 15y = 120$. Mark two points on your graph to indicate your answers to b and c.",
-      "final_answer": "$Graph of $30x + 15y = 120$ showing intercepts $(0, 8)$ and $(4, 0)$, and point $(2, 4)$$",
+      "final_answer": "Graph of $30x + 15y = 120$ showing intercepts $(0, 8)$ and $(4, 0)$, and point $(2, 4)$",
       "mark_breakdown": [
         {
           "code": "A1",

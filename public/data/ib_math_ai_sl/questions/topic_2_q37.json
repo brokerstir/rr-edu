@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Draw the graph of $C$ against $t$.",
-      "final_answer": "$Straight-line graph passing through $(0, 0)$ and $(5, 17.5)$$",
+      "final_answer": "Straight-line graph passing through (0, 0) and (5, 17.5)$$",
       "mark_breakdown": [
         {
           "code": "M1",

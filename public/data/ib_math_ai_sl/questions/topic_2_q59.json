@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Use technology to help sketch the graph of $f(x) = 6 - e^{-0.5x}$.",
-      "final_answer": "$Graph with $y$-intercept $(0, 5)$ and horizontal asymptote $y = 6$$",
+      "final_answer": "Graph with $y$-intercept $(0, 5)$ and horizontal asymptote $y = 6$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -30,7 +30,7 @@
     {
       "subpart": "b",
       "stem": "State the domain and range of $f(x)$.",
-      "final_answer": "$Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y < 6\\}$$",
+      "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y < 6\\}$$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -55,7 +55,7 @@
     {
       "subpart": "c",
       "stem": "Describe the behaviour of $y = f(x)$ as $x \\to \\pm\\infty$.",
-      "final_answer": "$As $x \\to -\\infty, f(x) \\to -\\infty$; as $x \\to \\infty, f(x) \\to 6$$",
+      "final_answer": "As $x \\to -\\infty, f(x) \\to -\\infty$; as $x \\to \\infty, f(x) \\to 6$",
       "mark_breakdown": [
         {
           "code": "A1",

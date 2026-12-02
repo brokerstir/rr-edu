@@ -33,7 +33,7 @@
     {
       "subpart": "b",
       "stem": "Graph $y = f(x)$ and its inverse function on the same set of axes.",
-      "final_answer": "$The graph of $y = f^{-1}(x)$ is the reflection of the graph $y = f(x)$ in the line $y = x$.$",
+      "final_answer": "The graph of $y = f^{-1}(x)$ is the reflection of the graph $y = f(x)$ in the line $y = x$.",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -58,7 +58,7 @@
     {
       "subpart": "c",
       "stem": "State the domain and range of $f^{-1}(x)$.",
-      "final_answer": "$Domain of $f^{-1}(x)$: $\\{x \\mid x > 0\\}$; Range of $f^{-1}(x)$: $\\{y \\mid y \\in \\mathbb{R}\\}$$",
+      "final_answer": "Domain of $f^{-1}(x)$: $\\{x \\mid x > 0\\}$; Range of $f^{-1}(x)$: $\\{y \\mid y \\in \\mathbb{R}\\}$",
       "mark_breakdown": [
         {
           "code": "M1",

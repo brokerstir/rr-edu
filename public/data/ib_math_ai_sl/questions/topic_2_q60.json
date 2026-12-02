@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$f(x) = \\sin 4x$",
-      "final_answer": "$amplitude $= 1$, principal axis is $y = 0$, period $= 90^\\circ$$",
+      "final_answer": "amplitude $= 1$, principal axis is $y = 0$, period $= 90^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -39,7 +39,7 @@
     {
       "subpart": "b",
       "stem": "$f(x) = -2\\sin\\frac{x}{2} - 1$.",
-      "final_answer": "$amplitude $= 2$, principal axis is $y = -1$, period $= 720^\\circ$$",
+      "final_answer": "amplitude $= 2$, principal axis is $y = -1$, period $= 720^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",

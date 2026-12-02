@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$y = \\sin x + 2$ for $-180^\\circ \\leqslant x \\leqslant 180^\\circ$",
-      "final_answer": "$amplitude $= 1$, principal axis $y = 2$, period $= 360^\\circ$$",
+      "final_answer": "amplitude $= 1$, principal axis $y = 2$, period $= 360^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "$y = 3\\cos 2x$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-      "final_answer": "$amplitude $= 3$, principal axis $y = 0$, period $= 180^\\circ$$",
+      "final_answer": "amplitude $= 3$, principal axis $y = 0$, period $= 180^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "$y = \\cos\\frac{x}{2} - 1$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-      "final_answer": "$amplitude $= 1$, principal axis $y = -1$, period $= 720^\\circ$$",
+      "final_answer": "amplitude $= 1$, principal axis $y = -1$, period $= 720^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -84,7 +84,7 @@
     {
       "subpart": "d",
       "stem": "$y = 10 - 6\\sin 3x$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$",
-      "final_answer": "$amplitude $= 6$, principal axis $y = 10$, period $= 120^\\circ$$",
+      "final_answer": "amplitude $= 6$, principal axis $y = 10$, period $= 120^\\circ$",
       "mark_breakdown": [
         {
           "code": "A1",

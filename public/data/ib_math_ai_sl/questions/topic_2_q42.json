@@ -93,7 +93,7 @@
     {
       "subpart": "d",
       "stem": "It is decided that the possible values for the radius should be between $2.5\\text{ cm}$ and $3.5\\text{ cm}$. Can you suggest why this was done?",
-      "final_answer": "$The cones would otherwise be too thin or too wide to be practical to eat.$",
+      "final_answer": "The cones would otherwise be too thin or too wide to be practical to eat.",
       "mark_breakdown": [
         {
           "code": "R1",

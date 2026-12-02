@@ -82,7 +82,7 @@
     {
       "subpart": "b",
       "stem": "Sketch $y = f(x)$.",
-      "final_answer": "$Sketch of $y = \\sqrt{x+4}$ starting at $(-4, 0)$, passing through $(0, 2)$, and ending at $(12, 4)$$",
+      "final_answer": "Sketch of $y = \\sqrt{x+4}$ starting at $(-4, 0)$, passing through $(0, 2)$, and ending at $(12, 4)$",
       "mark_breakdown": [
         {
           "code": "M1",
