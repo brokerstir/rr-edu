@@ -2566,6 +2566,7 @@
     "question_number": 31,
     "question_text": "In one hour, Isabelita can prepare 120 spring rolls, and Arturo can prepare 100 spring rolls.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a i",
