@@ -30,7 +30,7 @@
     {
       "subpart": "b",
       "stem": "State the domain and range of $f(x)$.",
-      "final_answer": "Domain: \\{x \\mid x \\in \\mathbb{R}\\}, Range: \\{y \\mid y < 6\\}$$",
+      "final_answer": "Domain: $\\{x \\mid x \\in \\mathbb{R}\\}$, Range: $\\{y \\mid y < 6\\}$",
       "mark_breakdown": [
         {
           "code": "A1",

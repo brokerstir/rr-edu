@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$f(x) = \\sqrt{5 - x}$",
-      "final_answer": "Domain: \\{x \\mid x \\leqslant 5\\}; Range: \\{y \\mid y \\geqslant 0\\}$$",
+      "final_answer": "Domain: $\\{x \\mid x \\leqslant 5\\}$; Range: $\\{y \\mid y \\geqslant 0\\}$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -38,7 +38,7 @@
     {
       "subpart": "b",
       "stem": "$f(x) = \\frac{2}{x + 4}$",
-      "final_answer": "Domain: \\{x \\mid x \\ne -4\\}; Range: \\{y \\mid y \\ne 0\\}$$",
+      "final_answer": "Domain: $\\{x \\mid x \\ne -4\\}$; Range: $\\{y \\mid y \\ne 0\\}$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -67,7 +67,7 @@
     {
       "subpart": "c",
       "stem": "$f(x) = \\frac{1}{(x - 1)^2}$",
-      "final_answer": "Domain: \\{x \\mid x \\ne 1\\}; Range: \\{y \\mid y > 0\\}$$",
+      "final_answer": "Domain: $\\{x \\mid x \\ne 1\\}$; Range: $\\{y \\mid y > 0\\}$",
       "mark_breakdown": [
         {
           "code": "M1",

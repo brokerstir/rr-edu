@@ -5,6 +5,7 @@
   "question_number": 6,
   "question_text": "Consider the line with equation $y = 3x + 4$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
@@ -107,6 +108,61 @@
           "Plot $(2, 10)$ on the line and $(1, 1)$ off the line."
         ],
         "common_pitfalls": "Misaligning axes scales when plotting points."
+      },
+      "graphSpec": {
+        "domain": [
+          -3,
+          4
+        ],
+        "range": [
+          -4,
+          12
+        ],
+        "xStep": 1,
+        "yStep": 2,
+        "xLabel": "x",
+        "yLabel": "y",
+        "title": "y = 3x + 4",
+        "caption": "Line y = 3x + 4 with intercepts (-4/3, 0) and (0, 4), passing through (2, 10), while (1, 1) lies off the line.",
+        "functions": [
+          {
+            "expr": "3*x + 4",
+            "label": "y = 3x + 4",
+            "color": "#38bdf8",
+            "strokeWidth": 2.2
+          }
+        ],
+        "points": [
+          {
+            "x": -1.3333333333333333,
+            "y": 0,
+            "label": "(-4/3, 0)",
+            "labelPos": "top",
+            "color": "#818cf8"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "label": "(0, 4)",
+            "labelPos": "right",
+            "color": "#818cf8"
+          },
+          {
+            "x": 2,
+            "y": 10,
+            "label": "(2, 10)",
+            "labelPos": "right",
+            "color": "#34d399"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "label": "(1, 1) [off line]",
+            "labelPos": "right",
+            "open": true,
+            "color": "#f43f5e"
+          }
+        ]
       }
     }
   ]

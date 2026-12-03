@@ -3,7 +3,7 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 40,
-  "question_text": "When a constant force is applied by an object, the \\textit{pressure} applied by the object is inversely proportional to the \\textit{area} over which the force is applied. When applied to an area of $2\\text{ m}^2$, the object applies $300\\text{ Pa}$ of pressure.",
+  "question_text": "$When a constant force is applied by an object, the \\textit{pressure} applied by the object is inversely proportional to the \\textit{area} over which the force is applied. When applied to an area of$ $2\\text{ m}^2$, the object applies $300\\text{ Pa}$ of pressure.",
   "has_diagram": false,
   "subparts": [
     {

@@ -33,7 +33,7 @@
     {
       "subpart": "b",
       "stem": "Use the points in a to sketch the graph of $P$ against $x$.",
-      "final_answer": "A smooth downward-opening parabolic curve passing through the plotted points with vertex at (90, 345)$$",
+      "final_answer": "A smooth downward-opening parabolic curve passing through the plotted points with vertex at (90, 345)",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -105,7 +105,7 @@
     },
     {
       "subpart": "c iii",
-      "stem": "Find the number of pies that need to be sold to make a profit of $200",
+      "stem": "Find the number of pies that need to be sold to make a profit of 200",
       "final_answer": "Between $37$ and $143$ pies",
       "mark_breakdown": [
         {
