@@ -3,28 +3,32 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 32,
-  "question_text": "An oven technician charges a call-out fee of $\\$50$ and an additional $\\$20$ per hour for the duration of the appointment.\nLet $\\$C$ be the amount charged for an appointment lasting $t$ hours.",
+  "question_text": "An oven technician charges a call-out fee of $\\$50 and an additional \\$20$ per hour for the duration of the appointment.\nLet $\\$C be the amount charged for an appointment lasting t$ hours.",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Sketch the graph of $C$ against $t$ for $0 \\leqslant t \\leqslant 3$.",
-      "final_answer": "$Graph of $C$ against $t$$",
+      "final_answer": "Straight line graph from $(0, 50)$ to $(3, 110)$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Plotting axes and the initial intercept at (0, 50)"
+        },
+        {
           "code": "A1",
-          "desc": "Draw line starting at (0, 50) and passing through (1, 70), (2, 90), (3, 110)"
+          "desc": "Drawing the correct linear segment up to t = 3"
         }
       ],
-      "solution": "Graph plotted showing the cost $C$ on the vertical axis starting from $(0, 50)$ and increasing linearly with $t$ on the horizontal axis.",
+      "solution": "A line graph of $C$ against $t$ starting at $(0, 50)$ and passing through $(1, 70)$, $(2, 90)$, and $(3, 110)$.",
       "ai_explanation": {
-        "concept_rule": "A linear cost function produces a straight-line graph starting at the fixed cost.",
+        "concept_rule": "Linear relation $C = mt + c$ forms a straight line starting from the vertical intercept.",
         "step_by_step": [
-          "Identify vertical axis as Cost $C$ in dollars.",
-          "Identify horizontal axis as time $t$ in hours.",
-          "Draw line with vertical intercept $50$ and slope $20$."
+          "Mark the initial callout fee at $t = 0, C = 50$.",
+          "Use the hourly rate to plot further points: $(1, 70), (2, 90), (3, 110)$.",
+          "Connect points with a straight line."
         ],
-        "common_pitfalls": "Starting the graph at the origin $(0, 0)$ instead of the intercept $(0, 50)$."
+        "common_pitfalls": "Starting the line from the origin $(0, 0)$ instead of the callout fee $(0, 50)$."
       }
     },
     {
@@ -34,22 +38,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Find intercept (50) and gradient: (70 - 50)/(1 - 0) = 20"
+          "desc": "Calculating the gradient using points from the graph"
         },
         {
           "code": "A1",
-          "desc": "Write equation C = 20t + 50"
+          "desc": "Writing the equation in the form C = mt + c"
         }
       ],
-      "solution": "The $C$-intercept is $50$.\nThe gradient is $\\frac{70 - 50}{1 - 0} = 20$.\n$\\therefore C = 20t + 50$",
+      "solution": "The $C$-intercept is 50.\nThe gradient is $\\frac{70 - 50}{1 - 0} = 20$.\n$\\therefore C = 20t + 50$",
       "ai_explanation": {
-        "concept_rule": "A linear relation has form $y = mx + c$, where $m$ is the gradient and $c$ is the vertical intercept.",
+        "concept_rule": "The equation of a straight line is $y = mx + c$, where $m$ is the gradient and $c$ is the vertical intercept.",
         "step_by_step": [
-          "Read vertical intercept: $c = 50$.",
-          "Calculate slope: $m = \\frac{70 - 50}{1 - 0} = 20$.",
-          "Form the linear equation: $C = 20t + 50$."
+          "Read the vertical intercept: $c = 50$.",
+          "Calculate gradient $m = \\frac{\\Delta C}{\\Delta t} = \\frac{70-50}{1-0} = 20$.",
+          "Formulate equation: $C = 20t + 50$."
         ],
-        "common_pitfalls": "Using standard variables $y$ and $x$ instead of specified variables $C$ and $t$."
+        "common_pitfalls": "Swapping the gradient and intercept."
       }
     },
     {
@@ -59,22 +63,21 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute t = 1.5 into linear equation"
+          "desc": "Substituting t = 1.5 into the linear model"
         },
         {
           "code": "A1",
-          "desc": "Calculate cost $80"
+          "desc": "Obtaining the correct cost of $80"
         }
       ],
-      "solution": "When $t = 1\\frac{1}{2} = \\frac{3}{2}$,\n$C = 20\\left(\\frac{3}{2}\\right) + 50 = 80$\n$\\therefore \\$80$ is charged for a $1\\frac{1}{2}$ hour appointment.",
+      "solution": "When $t = 1\\frac{1}{2} = \\frac{3}{2}$, $C = 20\\left(\\frac{3}{2}\\right) + 50 = 80$\n$\\therefore \\$80$ is charged for a $1\\frac{1}{2}$ hour appointment.",
       "ai_explanation": {
-        "concept_rule": "Substitute the given time value into the cost formula.",
+        "concept_rule": "Substitute the given time value into the linear model.",
         "step_by_step": [
-          "Convert $1\\frac{1}{2}$ hours to decimal $1.5$ or fraction $\\frac{3}{2}$.",
-          "Substitute into $C = 20(1.5) + 50$.",
-          "Compute $30 + 50 = 80$."
+          "Convert $1\\frac{1}{2}$ hours to decimal or fraction: $t = 1.5$ or $\\frac{3}{2}$.",
+          "Substitute into $C = 20t + 50$: $C = 20(1.5) + 50 = 30 + 50 = 80$."
         ],
-        "common_pitfalls": "Omitting the currency symbol."
+        "common_pitfalls": "Adding 1.5 directly to the cost instead of multiplying by the rate."
       }
     },
     {
@@ -84,28 +87,26 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Set C = 118 and solve for t"
+          "desc": "Setting C = 118 and solving for t"
+        },
+        {
+          "code": "M1",
+          "desc": "Converting t = 3.4 hours into hours and minutes"
         },
         {
           "code": "A1",
-          "desc": "Find t = 3.4 hours = 3 hours 24 minutes"
-        },
-        {
-          "code": "A1",
-          "desc": "Add time to 9:00 am to get 12:24 pm"
+          "desc": "Adding the elapsed time to 9:00 am to find the end time"
         }
       ],
-      "solution": "When $C = 118$,\n$118 = 20t + 50$\n$\\therefore 20t = 68$\n$\\therefore t = 3.4$\n$\\therefore$ the appointment lasted $3.4\\text{ hours} = 3\\text{ hours } 24\\text{ minutes}$.\n$12:24\\text{ pm}$ is $3\\text{ hours and } 24\\text{ minutes}$ after $9:00\\text{ am}$.\n$\\therefore$ the technician completed the repairs at $12:24\\text{ pm}$.",
+      "solution": "When $C = 118$, $118 = 20t + 50$\n$\\therefore 20t = 68$\n$\\therefore t = 3.4$\n$\\therefore$ the appointment lasted $3.4\\text{ hours} = 3\\text{ hours } 24\\text{ minutes}$.\n$2:24\\text{ pm}$ is $3\\text{ hours and } 24\\text{ minutes}$ after $9:00\\text{ am}$.\n$\\therefore$ the technician completed the repairs at $12:24\\text{ pm}$.",
       "ai_explanation": {
-        "concept_rule": "Solve a linear equation for $t$, convert decimal hours into minutes ($0.4 \\times 60 = 24$), and add to the start time.",
+        "concept_rule": "Solve the linear equation for $t$, convert decimal hours into hours and minutes, and add to the start time.",
         "step_by_step": [
-          "Set $118 = 20t + 50$.",
-          "Subtract $50$: $20t = 68$.",
-          "Divide by $20$: $t = 3.4\\text{ hours}$.",
-          "Convert $0.4\\text{ hours}$ to minutes: $0.4 \\times 60 = 24\\text{ minutes}$.",
-          "Add $3\\text{ h } 24\\text{ min}$ to $9:00\\text{ am}$: $12:24\\text{ pm}$."
+          "Set $118 = 20t + 50$, giving $20t = 68 \\implies t = 3.4$ hours.",
+          "Convert $0.4$ hours to minutes: $0.4 \\times 60 = 24$ minutes, so duration is $3\\text{ h } 24\\text{ min}$.",
+          "Add duration to $9:00\\text{ am}$: $9:00 + 3\\text{ h } 24\\text{ min} = 12:24\\text{ pm}$."
         ],
-        "common_pitfalls": "Treating $0.4\\text{ hours}$ as $40\\text{ minutes}$ instead of $24\\text{ minutes}$."
+        "common_pitfalls": "Treating $3.4$ hours as 3 hours and 40 minutes."
       }
     }
   ]

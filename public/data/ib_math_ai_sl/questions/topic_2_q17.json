@@ -1,0 +1,61 @@
+{
+  "id": "topic_2_q17",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 17,
+  "question_text": "The quadratic function $f(x) = 2x^2 + bx - 3$ has axis of symmetry $x = 6$.",
+  "has_diagram": false,
+  "verified": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the value of $b$.",
+      "final_answer": "$b = -24$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply the axis of symmetry formula x = -b / (2a)"
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly solve for b = -24"
+        }
+      ],
+      "solution": "$f(x) = 2x^2 + bx - 3$ has $a = 2$, $b = b$, and $c = -3$.\nThe axis of symmetry is $x = 6$, so $-\\frac{b}{2a} = 6$\n$\\therefore -\\frac{b}{2(2)} = 6$\n$\\therefore b = -24$",
+      "ai_explanation": {
+        "concept_rule": "The axis of symmetry for any parabola $y = ax^2 + bx + c$ is given by $x = -\\frac{b}{2a}$.",
+        "step_by_step": [
+          "Identify coefficients: $a = 2$, $c = -3$.",
+          "Set up equation: $-\\frac{b}{2(2)} = 6$.",
+          "Simplify: $-\\frac{b}{4} = 6 \\implies b = -24$."
+        ],
+        "common_pitfalls": "Missing the negative sign in the formula $x = -\\frac{b}{2a}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the coordinates of the vertex.",
+      "final_answer": "$(6, -75)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute x = 6 and b = -24 into f(x) to evaluate the y-coordinate of the vertex"
+        },
+        {
+          "code": "A1",
+          "desc": "State the vertex coordinates as (6, -75)"
+        }
+      ],
+      "solution": "$f(6) = 2(6)^2 - 24(6) - 3$\n$= 72 - 144 - 3$\n$= -75$\nSo, the vertex is $(6, -75)$.",
+      "ai_explanation": {
+        "concept_rule": "The vertex lies on the axis of symmetry; its coordinates are $(x_v, f(x_v))$.",
+        "step_by_step": [
+          "Substitute $x = 6$ into the function $f(x) = 2x^2 - 24x - 3$.",
+          "Compute $f(6) = 2(36) - 144 - 3 = 72 - 144 - 3 = -75$.",
+          "Write the vertex as the coordinate pair $(6, -75)$."
+        ],
+        "common_pitfalls": "Arithmetic errors when multiplying and subtracting large numbers."
+      }
+    }
+  ]
+}

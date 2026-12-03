@@ -8,27 +8,27 @@
   "subparts": [
     {
       "subpart": "a",
-      "stem": "Write down the coordinates of $P$.",
+      "stem": "Write down the coordinates of P.",
       "final_answer": "$(0, 1.5)$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Evaluate $f(0) = 2.5 - a^0$"
+          "desc": "Substitute $x = 0$ into $f(x) = 2.5 - a^x$"
         },
         {
           "code": "A1",
-          "desc": "State the coordinates of $P$"
+          "desc": "State the coordinates of P as $(0, 1.5)$"
         }
       ],
-      "solution": "$f(0) = 2.5 - a^0 = 2.5 - 1 = 1.5 \\quad \\{a > 0\\}$. Therefore, $P$ has coordinates $(0, 1.5)$.",
+      "solution": "$f(0) = 2.5 - a^0 = 2.5 - 1 = 1.5$ (since $a > 0$). Therefore, P has coordinates $(0, 1.5)$.",
       "ai_explanation": {
-        "concept_rule": "Point $P$ is the $y$-intercept where $x = 0$.",
+        "concept_rule": "The $y$-intercept of a function $y = f(x)$ is found by evaluating $f(0)$. For any non-zero base $a$, $a^0 = 1$.",
         "step_by_step": [
-          "Substitute $x = 0$ into $f(x) = 2.5 - a^x$.",
-          "Use $a^0 = 1$ to get $f(0) = 2.5 - 1 = 1.5$.",
-          "State coordinates as $(0, 1.5)$."
+          "Substitute $x = 0$ into the function: $f(0) = 2.5 - a^0$.",
+          "Apply the exponent rule $a^0 = 1$ to get $f(0) = 2.5 - 1 = 1.5$.",
+          "Form the coordinate pair $(0, 1.5)$ for point P."
         ],
-        "common_pitfalls": "Forgetting that $a^0 = 1$ for any $a > 0$."
+        "common_pitfalls": "Incorrectly evaluating $a^0$ as $0$ instead of $1$."
       }
     },
     {
@@ -38,26 +38,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute $(3, -5.5)$ into $f(x)$"
-        },
-        {
-          "code": "M1",
-          "desc": "Solve for $a^3$"
+          "desc": "Substitute $(3, -5.5)$ into the equation $f(x) = 2.5 - a^x$"
         },
         {
           "code": "A1",
-          "desc": "Determine $a = 2$"
+          "desc": "Correctly solve for $a$"
         }
       ],
-      "solution": "The point $(3, -5.5)$ lies on the graph $\\implies f(3) = -5.5 \\implies -5.5 = 2.5 - a^3 \\implies a^3 = 8 \\implies a = 2$.",
+      "solution": "The point $(3, -5.5)$ lies on the graph:\n$$f(3) = -5.5$$\n$$-5.5 = 2.5 - a^3$$\n$$a^3 = 2.5 + 5.5 = 8$$\n$$a = 2$$",
       "ai_explanation": {
-        "concept_rule": "A given point satisfies the equation of the function.",
+        "concept_rule": "If a point $(x, y)$ lies on the curve of a function, substituting the coordinates into the function's equation must satisfy it.",
         "step_by_step": [
-          "Set $-5.5 = 2.5 - a^3$.",
-          "Rearrange to solve for $a^3$: $a^3 = 2.5 + 5.5 = 8$.",
+          "Set $f(3) = -5.5$, leading to $-5.5 = 2.5 - a^3$.",
+          "Rearrange to isolate the variable term: $a^3 = 8$.",
           "Take the cube root: $a = \\sqrt[3]{8} = 2$."
         ],
-        "common_pitfalls": "Sign error when rearranging $-5.5 = 2.5 - a^3$."
+        "common_pitfalls": "Making sign errors when rearranging terms across the equals sign."
       }
     },
     {
@@ -67,18 +63,18 @@
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "State the horizontal asymptote equation"
+          "desc": "State the correct equation of the horizontal asymptote"
         }
       ],
-      "solution": "The horizontal asymptote has equation $y = 2.5$.",
+      "solution": "As $x \\to -\\infty$, $a^x \\to 0$ (since $a = 2 > 1$). Therefore, the horizontal asymptote has equation $y = 2.5$.",
       "ai_explanation": {
-        "concept_rule": "As $x \\to -\\infty$, $a^x \\to 0$ (for $a > 1$), so $f(x) \\to 2.5$.",
+        "concept_rule": "For an exponential function of the form $f(x) = c - a^x$ where $a > 1$, as $x \\to -\\infty$, $a^x \\to 0$, giving a horizontal asymptote at $y = c$.",
         "step_by_step": [
-          "Analyze behavior as $x \\to -\\infty$: $2^x \\to 0$.",
-          "Thus $f(x) \\to 2.5 - 0 = 2.5$.",
-          "The horizontal asymptote is $y = 2.5$."
+          "Observe the behavior of $2.5 - 2^x$ as $x$ becomes large negatively.",
+          "$2^x \\to 0$ as $x \\to -\\infty$, so $f(x) \\to 2.5$.",
+          "State the horizontal line equation as $y = 2.5$."
         ],
-        "common_pitfalls": "Confusing the horizontal asymptote with an axis intercept."
+        "common_pitfalls": "Writing just the value $2.5$ instead of a full line equation $y = 2.5$."
       }
     }
   ]

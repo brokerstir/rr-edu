@@ -3,111 +3,111 @@
   "topic_number": 2,
   "topic_name": "Functions",
   "question_number": 30,
-  "question_text": "The moon is approximately $3.84 \\times 10^5\\text{ km}$ from the Earth, and completes one full orbit in about $28\\text{ days}$.",
+  "question_text": "The moon is approximately $3.84 \\times 10^5\\text{ km}$ from the Earth, and completes one full orbit in about 28 days.",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
-      "stem": "Find a model for the distance $D\\text{ km}$ travelled by the moon in $t\\text{ days}$.",
+      "stem": "Find a model for the distance $D\\text{ km}$ travelled by the moon in $t$ days.",
       "final_answer": "$D = \\frac{192\\,000\\pi}{7}t$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate fraction of orbit completed in t days and corresponding angle"
+          "desc": "Finding the fraction of orbit and angle subtended in t days"
         },
         {
           "code": "M1",
-          "desc": "Apply arc length formula D = (theta / 360) * 2 * pi * r"
+          "desc": "Applying the arc length formula with radius 3.84 * 10^5 km"
         },
         {
           "code": "A1",
-          "desc": "Simplify to get D = (192000*pi/7)*t"
+          "desc": "Obtaining the correct simplified expression for D in terms of t"
         }
       ],
-      "solution": "The moon completes one full orbit in about $28$ days.\n$\\therefore$ it completes $\\frac{t}{28}$ of an orbit after $t$ days.\nSo, after $t$ days the moon has travelled through $\\frac{t}{28} \\times 360^\\circ = \\left(\\frac{90t}{7}\\right)^\\circ$.\n$\\therefore$ the distance $D\\text{ km}$ travelled by the moon in $t$ days is given by\n$D = \\frac{\\frac{90t}{7}}{360} \\times 2\\pi \\times (3.84 \\times 10^5)$\n$= \\frac{192\\,000\\pi}{7}t$",
+      "solution": "The moon completes one full orbit in about 28 days.\n$\\therefore$ it completes $\\frac{t}{28}$ of an orbit after $t$ days.\nSo, after $t$ days the moon has travelled through $\\frac{t}{28} \\times 360^\\circ = \\left(\\frac{90t}{7}\\right)^\\circ$.\n$\\therefore$ the distance $D\\text{ km}$ travelled by the moon in $t$ days is given by\n$D = \\frac{\\frac{90t}{7}}{360} \\times 2\\pi \\times (3.84 \\times 10^5) \\quad \\text{\\{arc length formula\\}}$\n$= \\frac{192\\,000\\pi}{7}t$",
       "ai_explanation": {
-        "concept_rule": "Arc length of a circle of radius $r$ through an angle $\\theta$ is $s = \\frac{\\theta}{360^\\circ} \\times 2\\pi r$.",
+        "concept_rule": "The distance travelled along a circular path is the arc length, given by $s = \\frac{\\theta}{360^\\circ} \\times 2\\pi r$, where $\\theta$ is the angle in degrees.",
         "step_by_step": [
-          "The proportion of orbit in $t$ days is $\\frac{t}{28}$.",
-          "Multiply the full circumference $2\\pi (3.84 \\times 10^5)$ by $\\frac{t}{28}$.",
-          "Simplify $\\frac{2 \\times 3.84 \\times 10^5}{28} = \\frac{768\\,000}{28} = \\frac{192\\,000}{7}$.",
-          "Result: $D = \\frac{192\\,000\\pi}{7}t$."
+          "Determine the fraction of the full orbit completed after $t$ days: $\\frac{t}{28}$.",
+          "Convert this fraction to an angle in degrees: $\\frac{t}{28} \\times 360^\\circ = \\frac{90t}{7}^\\circ$.",
+          "Use the arc length formula: $D = \\frac{90t/7}{360} \\times 2\\pi (3.84 \\times 10^5)$.",
+          "Simplify the fraction to get $D = \\frac{192\\,000\\pi}{7}t$."
         ],
-        "common_pitfalls": "Forgetting to include $\\pi$ or making an arithmetic error when simplifying fractions."
+        "common_pitfalls": "Forgetting to convert the proportion of the period into an angle or miscalculating the fraction with $360$."
       }
     },
     {
       "subpart": "b",
       "stem": "List any assumptions you have made in a.",
-      "final_answer": "$Assumptions: the moon has a circular orbit; the moon moves at a constant speed along its orbit.$",
+      "final_answer": "Assumed circular orbit and constant orbital speed",
       "mark_breakdown": [
         {
           "code": "R1",
-          "desc": "State that the orbit is assumed to be circular"
+          "desc": "Stating that the orbit is assumed to be circular"
         },
         {
           "code": "R1",
-          "desc": "State that the speed is assumed to be constant"
+          "desc": "Stating that the speed is assumed to be constant"
         }
       ],
       "solution": "We have assumed that:\n- the moon has a circular orbit\n- the moon moves at a constant speed along its orbit.",
       "ai_explanation": {
-        "concept_rule": "Mathematical models require simplifying assumptions to apply standard geometric formulas.",
+        "concept_rule": "Mathematical models of orbital motion often simplify elliptical paths to circles and variable velocities to uniform speeds.",
         "step_by_step": [
-          "The model uses the formula for circumference of a circle, which assumes a circular orbit.",
-          "The model assumes proportional travel per day, which assumes constant speed."
+          "Identify the geometric assumption: The orbit is treated as a circle rather than an ellipse.",
+          "Identify the kinematic assumption: The motion is uniform (constant orbital speed)."
         ],
-        "common_pitfalls": "Stating real-world facts rather than the mathematical assumptions of the model."
+        "common_pitfalls": "Only stating one assumption instead of both geometric and kinematic aspects."
       }
     },
     {
       "subpart": "c i",
-      "stem": "Use your model in a to estimate the distance travelled by the moon:\nin one full orbit",
-      "final_answer": "$\\approx 2.41 \\times 10^6\\text{ km}$",
+      "stem": "Use your model in a to estimate the distance travelled by the moon in one full orbit.",
+      "final_answer": "$2.41 \\times 10^6\\text{ km}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute t = 28 into distance formula"
+          "desc": "Substituting t = 28 into the distance formula"
         },
         {
           "code": "A1",
-          "desc": "Calculate distance to 3 s.f."
+          "desc": "Evaluating to 3 significant figures in scientific notation"
         }
       ],
-      "solution": "One full orbit is about $28$ days.\nWhen $t = 28$, $D = \\frac{192\\,000\\pi}{7} \\times 28 \\approx 2.41 \\times 10^6$.\n$\\therefore$ the moon travels about $2.41 \\times 10^6\\text{ km}$ in one full orbit.",
+      "solution": "One full orbit is about 28 days.\nWhen $t = 28$, $D = \\frac{192\\,000\\pi}{7} \\times 28 \\approx 2.41 \\times 10^6$\n$\\therefore$ the moon travels about $2.41 \\times 10^6\\text{ km}$ in one full orbit.",
       "ai_explanation": {
-        "concept_rule": "Substitute the time for one orbit into the linear distance function.",
+        "concept_rule": "Substitute the time $t$ for one full period into the distance equation.",
         "step_by_step": [
           "Set $t = 28$.",
-          "Evaluate $D = \\frac{192\\,000\\pi}{7} \\times 28 = 768\\,000\\pi$.",
-          "Compute $768\\,000\\pi \\approx 2.4127 \\times 10^6 \\approx 2.41 \\times 10^6\\text{ km}$."
+          "Calculate $D = \\frac{192\\,000\\pi}{7} \\times 28 = 768\\,000\\pi$.",
+          "Evaluate numerically: $768\\,000\\pi \\approx 2.41 \\times 10^6\\text{ km}$."
         ],
-        "common_pitfalls": "Rounding to the wrong number of significant figures."
+        "common_pitfalls": "Rounding errors or omitting standard scientific notation."
       }
     },
     {
       "subpart": "c ii",
-      "stem": "Use your model in a to estimate the distance travelled by the moon:\nin 7 days.",
-      "final_answer": "$\\approx 6.03 \\times 10^5\\text{ km}$",
+      "stem": "Use your model in a to estimate the distance travelled by the moon in 7 days.",
+      "final_answer": "$6.03 \\times 10^5\\text{ km}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute t = 7 into distance formula"
+          "desc": "Substituting t = 7 into the distance formula"
         },
         {
           "code": "A1",
-          "desc": "Calculate distance to 3 s.f."
+          "desc": "Evaluating to 3 significant figures in scientific notation"
         }
       ],
-      "solution": "When $t = 7$, $D = \\frac{192\\,000\\pi}{7} \\times 7 \\approx 6.03 \\times 10^5$.\n$\\therefore$ the moon travels about $6.03 \\times 10^5\\text{ km}$ in $7$ days.",
+      "solution": "When $t = 7$, $D = \\frac{192\\,000\\pi}{7} \\times 7 \\approx 6.03 \\times 10^5$\n$\\therefore$ the moon travels about $6.03 \\times 10^5\\text{ km}$ in 7 days.",
       "ai_explanation": {
-        "concept_rule": "Substitute $t = 7$ into the distance formula.",
+        "concept_rule": "Direct substitution of the given time value into the formula.",
         "step_by_step": [
-          "Set $t = 7$.",
-          "Evaluate $D = \\frac{192\\,000\\pi}{7} \\times 7 = 192\\,000\\pi$.",
-          "Compute $192\\,000\\pi \\approx 6.03185 \\times 10^5 \\approx 6.03 \\times 10^5\\text{ km}$."
+          "Substitute $t = 7$ into $D = \\frac{192\\,000\\pi}{7}t$.",
+          "Simplify: $D = 192\\,000\\pi$.",
+          "Evaluate: $192\\,000\\pi \\approx 6.03 \\times 10^5\\text{ km}$."
         ],
-        "common_pitfalls": "Miscalculating powers of ten in scientific notation."
+        "common_pitfalls": "Forgetting $\\pi$ in the calculation."
       }
     },
     {
@@ -117,22 +117,22 @@
       "mark_breakdown": [
         {
           "code": "R1",
-          "desc": "Explain that overestimating orbit time underestimates the fraction per day"
+          "desc": "Explaining that 28 days is an overestimate of the orbital period"
         },
         {
-          "code": "A1",
-          "desc": "Conclude that distance answers in (c) are underestimates"
+          "code": "R1",
+          "desc": "Concluding that the distance calculated is an underestimate"
         }
       ],
       "solution": "In our model, the time it takes for the moon to complete one full orbit is an overestimate.\n$\\therefore$ the fraction of an orbit it has travelled after $t$ days is an underestimate.\n$\\therefore$ our model is an underestimate of the actual distance travelled by the moon in $t$ days.\nSo, our answers in c are underestimates.",
       "ai_explanation": {
-        "concept_rule": "If the period $T$ is an overestimate, then the rate of travel $\\frac{1}{T}$ is an underestimate, leading to an underestimate of distance for a given time.",
+        "concept_rule": "If the period $T$ in the denominator is an overestimate, the rate $\\frac{1}{T}$ and fraction travelled $\\frac{t}{T}$ are underestimates.",
         "step_by_step": [
-          "Actual orbital period is slightly less than 28 days (approx 27.3 days).",
-          "Since $28$ is an overestimate of the denominator, $\\frac{t}{28}$ is an underestimate of the fraction of the orbit completed.",
-          "Therefore, the calculated distances are underestimates."
+          "Real orbital period of the moon is approximately 27.3 days, so 28 days is an overestimate.",
+          "Since $D \\propto \\frac{1}{T}$, a larger $T$ results in a smaller calculated distance $D$.",
+          "Thus, the calculated values are underestimates."
         ],
-        "common_pitfalls": "Thinking that overestimating the period results in an overestimate of the distance."
+        "common_pitfalls": "Confusing whether an overestimate of period causes an over- or under-estimate of distance."
       }
     }
   ]

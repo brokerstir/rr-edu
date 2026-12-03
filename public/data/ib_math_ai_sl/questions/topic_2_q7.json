@@ -1,0 +1,107 @@
+{
+  "id": "topic_2_q7",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 7,
+  "question_text": "Tammy buys tickets to a stage show. Tickets cost $30 for adults, and $15 for children. She spends a total of $120 buying tickets for $x adults and y children.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Explain why $30x + 15y = 120$.",
+      "final_answer": "$30x + 15y = 120$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct linear equation relating total cost to ticket quantities"
+        }
+      ],
+      "solution": "$x$ adult tickets at $\\$30$ each and $y$ child tickets at $\\$15$ costs $\\$120$ in total.\n$$\\therefore 30x + 15y = 120$$",
+      "ai_explanation": {
+        "concept_rule": "Total cost = (price per unit) $\\times$ (quantity).",
+        "step_by_step": [
+          "Cost for adult tickets = $30x$.",
+          "Cost for child tickets = $15y$.",
+          "Sum equals total cost: $30x + 15y = 120$."
+        ],
+        "common_pitfalls": "Swapping the coefficients of $x$ and $y$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "If Tammy bought tickets for 4 children, how many adult tickets did she buy?",
+      "final_answer": "$2\\text{ adult tickets}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $y = 4$ into equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve for $x = 2$ and state answer in context"
+        }
+      ],
+      "solution": "When $y = 4$:\n$$\\begin{aligned} 30x + 15(4) &= 120 \\\\ 30x + 60 &= 120 \\\\ 30x &= 60 \\\\ x &= 2 \\end{aligned}$$\n$$\\therefore \\text{Tammy bought } 2 \\text{ adult tickets.}$$",
+      "ai_explanation": {
+        "concept_rule": "Substitute known variable into the linear model and solve for the unknown.",
+        "step_by_step": [
+          "Substitute $y = 4$ into $30x + 15y = 120$.",
+          "Simplify $15 \\times 4 = 60$.",
+          "Subtract 60: $30x = 60$.",
+          "Divide by 30: $x = 2$."
+        ],
+        "common_pitfalls": "Subtracting 60 incorrectly from 120."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the $x$-intercept of the line $30x + 15y = 120$, and interpret your answer.",
+      "final_answer": "$4\\text{ adult tickets}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ to find the x-intercept"
+        },
+        {
+          "code": "A1",
+          "desc": "Interpret the x-intercept in context"
+        }
+      ],
+      "solution": "When $y = 0$:\n$$\\begin{aligned} 30x + 15(0) &= 120 \\\\ 30x &= 120 \\\\ x &= 4 \\end{aligned}$$\n$$\\therefore \\text{the } x\\text{-intercept of the line } 30x + 15y = 120 \\text{ is } 4.$$\nIf Tammy did not buy any child tickets, then she bought 4 adult tickets.",
+      "ai_explanation": {
+        "concept_rule": "The $x$-intercept represents the situation where $y = 0$.",
+        "step_by_step": [
+          "Set $y = 0$ in $30x + 15y = 120$.",
+          "Solve: $30x = 120 \\implies x = 4$.",
+          "Interpret: with 0 child tickets, Tammy bought 4 adult tickets."
+        ],
+        "common_pitfalls": "Giving only the mathematical intercept without context explanation."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Draw the graph of $30x + 15y = 120$. Mark two points on your graph to indicate your answers to b and c.",
+      "final_answer": "Graph of $30x + 15y = 120$ showing intercepts $(0, 8)$ and $(4, 0)$, and point $(2, 4)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly plotted line with intercepts $(0,8)$ and $(4,0)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Clearly marked point $(2, 4)$"
+        }
+      ],
+      "solution": "Sketch of $30x + 15y = 120$ in the first quadrant connecting $(0, 8)$ and $(4, 0)$, indicating the point $(2, 4)$ on the line.",
+      "ai_explanation": {
+        "concept_rule": "Plot practical linear models restricted to the first quadrant ($x \\ge 0, y \\ge 0$).",
+        "step_by_step": [
+          "Identify $y$-intercept when $x=0$: $15y = 120 \\implies y = 8$.",
+          "Identify $x$-intercept when $y=0$: $30x = 120 \\implies x = 4$.",
+          "Join $(0, 8)$ and $(4, 0)$ with a line segment and label point $(2, 4)$."
+        ],
+        "common_pitfalls": "Extending the line into negative quadrants where ticket counts cannot exist."
+      }
+    }
+  ]
+}

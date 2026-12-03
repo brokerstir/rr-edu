@@ -13,22 +13,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Set up graphs $Y_1 = 5^X$ and $Y_2 = 14$"
+          "desc": "Set up graphs $Y_1 = 5^x$ and $Y_2 = 14$ to find point of intersection"
         },
         {
           "code": "A1",
-          "desc": "Find intersection point $x \\approx 1.64$"
+          "desc": "State the $x$-coordinate to 3 significant figures"
         }
       ],
-      "solution": "We graph $Y_1 = 5^X$ and $Y_2 = 14$ on the same set of axes, and find their point of intersection. The solution is $x \\approx 1.64$.",
+      "solution": "We graph $Y_1 = 5^x$ and $Y_2 = 14$ on the same set of axes, and find their point of intersection.\nThe solution is $x \\approx 1.64$.",
       "ai_explanation": {
-        "concept_rule": "Solve an exponential equation graphically by finding the $x$-coordinate of the intersection of $Y_1$ and $Y_2$.",
+        "concept_rule": "To solve an equation $f(x) = c$ graphically, find the $x$-coordinate of the intersection point between $y = f(x)$ and $y = c$.",
         "step_by_step": [
-          "Plot $Y_1 = 5^x$ and $Y_2 = 14$.",
-          "Find the intersection using the intersect function on technology.",
-          "Round to 3 significant figures: $x \\approx 1.64$."
+          "Enter $Y_1 = 5^x$ and $Y_2 = 14$ on the graphing calculator.",
+          "Use the intersect feature to determine coordinates: $(1.6397..., 14)$.",
+          "Round $x$ to 3 significant figures: $x \\approx 1.64$."
         ],
-        "common_pitfalls": "Reading the $y$-value instead of the $x$-value from the intersection display."
+        "common_pitfalls": "Giving both $x$ and $y$ values instead of just solving for $x$."
       }
     },
     {
@@ -38,22 +38,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Set up graphs $Y_1 = 3 \\times 2^{X-1}$ and $Y_2 = 60$"
+          "desc": "Graph $Y_1 = 3 \\times 2^{x-1}$ and $Y_2 = 60$ and find point of intersection"
         },
         {
           "code": "A1",
-          "desc": "Find intersection point $x \\approx 5.32$"
+          "desc": "State $x \\approx 5.32$"
         }
       ],
-      "solution": "We graph $Y_1 = 3 \\times 2^{X-1}$ and $Y_2 = 60$ on the same set of axes, and find their point of intersection. The solution is $x \\approx 5.32$.",
+      "solution": "We graph $Y_1 = 3 \\times 2^{x-1}$ and $Y_2 = 60$ on the same set of axes, and find their point of intersection.\nThe solution is $x \\approx 5.32$.",
       "ai_explanation": {
-        "concept_rule": "Graphical solution of $3 \\times 2^{x-1} = 60$.",
+        "concept_rule": "Solve an exponential equation using the GDC intersection tool.",
         "step_by_step": [
           "Enter $Y_1 = 3 \\times 2^{x-1}$ and $Y_2 = 60$.",
-          "Calculate intersection point: $x = 5.3219...$",
+          "Find intersection using technology: $x = 5.3219...$",
           "Round to 3 significant figures: $x \\approx 5.32$."
         ],
-        "common_pitfalls": "Entering $3 \\times 2^{x}-1$ instead of $3 \\times 2^{x-1}$ into the calculator."
+        "common_pitfalls": "Entering $3 \\times 2^{x-1}$ without parentheses around $x-1$ in the calculator."
       }
     },
     {
@@ -63,22 +63,22 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Set up graphs $Y_1 = 40 \\times (0.9)^X$ and $Y_2 = 25$"
+          "desc": "Graph $Y_1 = 40 \\times (0.9)^x$ and $Y_2 = 25$ and find point of intersection"
         },
         {
           "code": "A1",
-          "desc": "Find intersection point $x \\approx 4.46$"
+          "desc": "State $x \\approx 4.46$"
         }
       ],
-      "solution": "We graph $Y_1 = 40 \\times (0.9)^X$ and $Y_2 = 25$ on the same set of axes, and find their point of intersection. The solution is $x \\approx 4.46$.",
+      "solution": "We graph $Y_1 = 40 \\times (0.9)^x$ and $Y_2 = 25$ on the same set of axes, and find their point of intersection.\nThe solution is $x \\approx 4.46$.",
       "ai_explanation": {
-        "concept_rule": "Graphical solution of $40 \\times (0.9)^x = 25$.",
+        "concept_rule": "Solve an exponential decay equation graphically by finding the point of intersection.",
         "step_by_step": [
-          "Enter $Y_1 = 40 \\times (0.9)^x$ and $Y_2 = 25$.",
-          "Find the intersection on technology: $x = 4.4629...$",
+          "Graph $Y_1 = 40 \\times (0.9)^x$ and $Y_2 = 25$.",
+          "Find the intersection coordinate: $x = 4.463...$",
           "Round to 3 significant figures: $x \\approx 4.46$."
         ],
-        "common_pitfalls": "Incorrect viewing window preventing the intersection point from being displayed."
+        "common_pitfalls": "Incorrect window settings preventing the intersection point from appearing on the screen."
       }
     }
   ]

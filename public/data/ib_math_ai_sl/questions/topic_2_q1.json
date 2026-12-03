@@ -1,0 +1,56 @@
+{
+  "id": "topic_2_q1",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 1,
+  "question_text": "Find, in gradient-intercept form, the equation of the line which has:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "gradient $-2$ and passes through $(-5, 6)$",
+      "final_answer": "$y = -2x - 4$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute given point and gradient into point-gradient form"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct equation in gradient-intercept form"
+        }
+      ],
+      "solution": "The equation of the line is:\n$$\\begin{aligned} y - 6 &= -2(x - (-5)) \\\\ y - 6 &= -2(x + 5) \\\\ y - 6 &= -2x - 10 \\\\ \\therefore y &= -2x - 4 \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Point-gradient formula: $y - y_1 = m(x - x_1)$.",
+        "step_by_step": [
+          "Substitute $m = -2$ and $(x_1, y_1) = (-5, 6)$ into $y - y_1 = m(x - x_1)$.",
+          "Simplify $x - (-5)$ to $x + 5$.",
+          "Expand brackets: $-2(x + 5) = -2x - 10$.",
+          "Add 6 to both sides to obtain $y = -2x - 4$."
+        ],
+        "common_pitfalls": "Sign error when substituting negative coordinates: $x - (-5) = x + 5$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "gradient $\\frac{5}{3}$ and $y$-intercept 5.",
+      "final_answer": "$y = \\frac{5}{2}x + 5$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct equation of the line"
+        }
+      ],
+      "solution": "The equation of the line is $y = \\frac{5}{2}x + 5$.",
+      "ai_explanation": {
+        "concept_rule": "Gradient-intercept form: $y = mx + c$, where $m$ is gradient and $c$ is y-intercept.",
+        "step_by_step": [
+          "Identify gradient $m = \\frac{5}{2}$ and y-intercept $c = 5$.",
+          "Write the equation: $y = \\frac{5}{2}x + 5$."
+        ],
+        "common_pitfalls": "Confusing gradient and y-intercept positions."
+      }
+    }
+  ]
+}

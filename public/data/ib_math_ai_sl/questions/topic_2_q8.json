@@ -1,0 +1,45 @@
+{
+  "id": "topic_2_q8",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 8,
+  "question_text": "The line $ax + by = 20$ is perpendicular to $y = \\frac{3}{2}x + 1$, and passes through the point $(2, 2)$. Find $a$ and $b$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "The line $ax + by = 20$ is perpendicular to $y = \\frac{3}{2}x + 1$, and passes through the point $(2, 2)$. Find $a$ and $b$.",
+      "final_answer": "$a = 4, b = 6$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Equate gradients to establish relation between $a$ and $b$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute $(2, 2)$ into $ax + by = 20$"
+        },
+        {
+          "code": "M1",
+          "desc": "Solve simultaneous linear equations"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct values of $a$ and $b$"
+        }
+      ],
+      "solution": "$y = \\frac{2}{3}x + 1$ has gradient $\\frac{2}{3}$.\n$$\\begin{aligned} &\\therefore ax + by = 20 \\text{ has gradient } -\\frac{a}{b} \\\\ &\\therefore -\\frac{a}{b} = -\\frac{2}{3} \\\\ &\\therefore 3a = 2b \\\\ &\\therefore a = \\frac{2}{3}b \\quad \\text{--- } (*) \\end{aligned}$$\nNow $ax + by = 20$ passes through $(2, 2)$:\n$$\\begin{aligned} a(2) + b(2) &= 20 \\\\ 2a + 2b &= 20 \\\\ a + b &= 10 \\\\ \\frac{2}{3}b + b &= 10 \\quad \\{\\text{using } (*)\\} \\\\ \\frac{5}{3}b &= 10 \\\\ b &= 6 \\end{aligned}$$\nSubstituting $b = 6$ into $(*)$ gives $a = \\frac{2}{3}(6) = 4$.\nSo, $a = 4$ and $b = 6$.",
+      "ai_explanation": {
+        "concept_rule": "Parallel lines have the same gradient. Rearrange $ax + by = c$ to find gradient $m = -\\frac{a}{b}$.",
+        "step_by_step": [
+          "Rearrange $ax + by = 20$ into $y = -\\frac{a}{b}x + \\frac{20}{b}$. Gradient is $-\\frac{a}{b}$.",
+          "Set $-\\frac{a}{b} = \\frac{2}{3}$ (since it is parallel, gradient is $\\frac{2}{3}$), giving $a = -\\frac{2}{3}b$ or matching signs to get $3a = 2b \\implies a = \\frac{2}{3}b$.",
+          "Substitute $(2, 2)$ into $ax + by = 20$: $2a + 2b = 20 \\implies a + b = 10$.",
+          "Substitute $a = \\frac{2}{3}b$: $\\frac{5}{3}b = 10 \\implies b = 6$.",
+          "Calculate $a = \\frac{2}{3}(6) = 4$."
+        ],
+        "common_pitfalls": "Sign error when finding the gradient of $ax + by = 20$."
+      }
+    }
+  ]
+}

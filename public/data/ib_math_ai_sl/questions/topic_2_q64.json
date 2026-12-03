@@ -1,0 +1,120 @@
+{
+  "id": "topic_2_q64",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 64,
+  "question_text": "The temperature inside Pam's caravan $t$ hours after 12 noon is given by the function $T(t) = 5\\sin(15t)^\\circ + 24\\ ^\\circ\\text{C}$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Sketch the graph of $T$ against $t$ for $0 \\leqslant t \\leqslant 24$.",
+      "final_answer": "$\\text{amplitude} = 5,\\ \\text{period} = 24\\text{ hours},\\ \\text{principal axis is } T = 24$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State the amplitude: $|5| = 5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate the period: $\\frac{360}{15} = 24\\text{ hours}$."
+        },
+        {
+          "code": "A1",
+          "desc": "State the principal axis: $T = 24$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct sketch of one complete cycle over $0 \\le t \\le 24$ with key points $(0, 24)$, $(6, 29)$, $(12, 24)$, $(18, 19)$, and $(24, 24)$."
+        }
+      ],
+      "solution": "For $T(t) = 5\\sin(15t)^\\circ + 24$:\n- The amplitude is $|5| = 5$\n- The period is $\\frac{360}{15} = 24\\text{ hours}$\n- The principal axis is $T = 24$\n\nGraph characteristics for $0 \\le t \\le 24$:\n- At $t = 0$: $T(0) = 24$\n- Maximum at $t = 6$: $T(6) = 24 + 5 = 29$\n- Intercept at $t = 12$: $T(12) = 24$\n- Minimum at $t = 18$: $T(18) = 24 - 5 = 19$\n- Intercept at $t = 24$: $T(24) = 24$",
+      "ai_explanation": {
+        "concept_rule": "For $y = A\\sin(Bt) + D$: amplitude is $|A|$, period is $\\frac{360^\\circ}{B}$, and the principal axis is the line $y = D$.",
+        "step_by_step": [
+          "Identify $A = 5$, giving an amplitude of $5$.",
+          "Identify $B = 15$, giving a period of $\\frac{360}{15} = 24\\text{ hours}$.",
+          "Identify $D = 24$, giving the principal axis $T = 24$.",
+          "Plot the sine curve from $t = 0$ to $t = 24$ with peak at $(6, 29)$ and trough at $(18, 19)$."
+        ],
+        "common_pitfalls": "Confusing period with frequency, or forgetting that standard sine starts on the principal axis and increases."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the temperature inside Pam's caravan at 2 pm.",
+      "final_answer": "$26.5^\\circ\\text{C}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify $t = 2$ for 2 pm and substitute into $T(t)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate to obtain $26.5^\\circ\\text{C}$."
+        }
+      ],
+      "solution": "2 pm is 2 hours after 12 noon, so $t = 2$.\n$$T(2) = 5\\sin(15 \\times 2)^\\circ + 24$$\n$$= 5\\sin 30^\\circ + 24$$\n$$= 5\\left(\\frac{1}{2}\\right) + 24 = 26.5$$\n$\\therefore$ at 2 pm, the temperature inside Pam's caravan is $26.5^\\circ\\text{C}$.",
+      "ai_explanation": {
+        "concept_rule": "Substitute the elapsed time $t$ from the reference point into the given sinusoidal equation.",
+        "step_by_step": [
+          "Determine $t = 2$ since 2 pm is 2 hours past 12 noon.",
+          "Substitute $t = 2$ into $T(t)$: $5\\sin(30^\\circ) + 24$.",
+          "Use $\\sin 30^\\circ = 0.5$ to get $2.5 + 24 = 26.5^\\circ\\text{C}$."
+        ],
+        "common_pitfalls": "Using $t = 14$ instead of measuring elapsed hours after the defined reference time of 12 noon."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the temperature inside Pam's caravan at 9 pm.",
+      "final_answer": "$27.5^\\circ\\text{C}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify $t = 9$ for 9 pm and substitute into $T(t)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate to obtain $5\\left(\\frac{1}{\\sqrt{2}}\\right) + 24 \\approx 27.5^\\circ\\text{C}$."
+        }
+      ],
+      "solution": "9 pm is 9 hours after 12 noon, so $t = 9$.\n$$T(9) = 5\\sin(15 \\times 9)^\\circ + 24$$\n$$= 5\\sin 135^\\circ + 24$$\n$$= 5\\left(\\frac{1}{\\sqrt{2}}\\right) + 24 \\approx 27.5$$\n$\\therefore$ at 9 pm, the temperature inside Pam's caravan is about $27.5^\\circ\\text{C}$.",
+      "ai_explanation": {
+        "concept_rule": "Substitute $t = 9$ into the temperature equation and evaluate $\\sin(135^\\circ)$.",
+        "step_by_step": [
+          "Find elapsed hours: $t = 9$.",
+          "Calculate the argument of sine: $15 \\times 9 = 135^\\circ$.",
+          "Evaluate $\\sin 135^\\circ = \\frac{1}{\\sqrt{2}} \\approx 0.7071$.",
+          "Calculate $5(0.7071) + 24 \\approx 27.5^\\circ\\text{C}$."
+        ],
+        "common_pitfalls": "Incorrectly calculating the angle in degrees or using radian mode on the calculator."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the minimum temperature inside Pam's caravan, and the time at which it occurs.",
+      "final_answer": "$\\text{6 am the following day}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find the minimum value of temperature: $24 - 5 = 19^\\circ\\text{C}$ and corresponding $t = 18$."
+        },
+        {
+          "code": "A1",
+          "desc": "Convert $t = 18$ hours after 12 noon to 6 am the following day."
+        }
+      ],
+      "solution": "The minimum temperature inside Pam's caravan is $24 - 5 = 19^\\circ\\text{C}$, which occurs when $t = 18$.\n18 hours after 12 noon is 6 am the following day.\nSo, the minimum temperature inside Pam's caravan occurs at 6 am the following day.",
+      "ai_explanation": {
+        "concept_rule": "The minimum of $y = A\\sin(Bt) + D$ occurs where the sine function equals $-1$, giving $y_{\\min} = D - |A|$. Then relate the time value $t$ to clock time.",
+        "step_by_step": [
+          "Find minimum value: $24 - 5 = 19^\\circ\\text{C}$.",
+          "Set $\\sin(15t)^\\circ = -1 \\implies 15t = 270^\\circ \\implies t = 18$.",
+          "Add 18 hours to 12 noon: $12 + 18 = 30$ hours, which corresponds to 6 am the following day."
+        ],
+        "common_pitfalls": "Forgetting to specify 'the following day', simply writing '6 am' or '18:00'."
+      }
+    }
+  ]
+}

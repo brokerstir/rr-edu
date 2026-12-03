@@ -1,0 +1,86 @@
+{
+  "id": "topic_2_q9",
+  "topic_number": 2,
+  "topic_name": "Functions",
+  "question_number": 9,
+  "question_text": "Solve for $x$ using the null factor law:",
+  "has_diagram": false,
+  "verified": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$4x(x + 7) = 0$",
+      "final_answer": "$x = 0 \\text{ or } x = -7$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply null factor law"
+        },
+        {
+          "code": "A1",
+          "desc": "Both correct solutions"
+        }
+      ],
+      "solution": "$$\\begin{aligned} 4x(x + 7) &= 0 \\\\ x(x + 7) &= 0 \\\\ \\therefore x = 0 \\quad &\\text{or} \\quad x + 7 = 0 \\quad \\{\\text{null factor law}\\} \\\\ \\therefore x = 0 \\quad &\\text{or} \\quad x = -7 \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Null Factor Law: If $A \\times B = 0$, then $A = 0$ or $B = 0$.",
+        "step_by_step": [
+          "Divide by 4: $x(x + 7) = 0$.",
+          "Set each factor to zero: $x = 0$ or $x + 7 = 0$.",
+          "Solve for $x$: $x = 0$ or $x = -7$."
+        ],
+        "common_pitfalls": "Dividing across by $x$ and losing the solution $x = 0$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$5(x + 6)(3x - 5) = 0$",
+      "final_answer": "$x = -6 \\text{ or } x = \\frac{5}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply null factor law to linear factors"
+        },
+        {
+          "code": "A1",
+          "desc": "Both correct solutions"
+        }
+      ],
+      "solution": "$$\\begin{aligned} 5(x + 6)(3x - 5) &= 0 \\\\ (x + 6)(3x - 5) &= 0 \\\\ \\therefore x + 6 = 0 \\quad &\\text{or} \\quad 3x - 5 = 0 \\quad \\{\\text{null factor law}\\} \\\\ \\therefore x = -6 \\quad &\\text{or} \\quad x = \\frac{5}{3} \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Null factor law applies to each linear factor.",
+        "step_by_step": [
+          "Divide by constant factor 5.",
+          "Set $x + 6 = 0 \\implies x = -6$.",
+          "Set $3x - 5 = 0 \\implies 3x = 5 \\implies x = \\frac{5}{3}$."
+        ],
+        "common_pitfalls": "Setting 5 equal to zero instead of dividing by it."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$-2(x - 3)(4x + 3)^2 = 0$",
+      "final_answer": "$x = 3 \\text{ or } x = -\\frac{3}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply null factor law to each factor"
+        },
+        {
+          "code": "A1",
+          "desc": "Both correct solutions"
+        }
+      ],
+      "solution": "$$\\begin{aligned} -2(x - 3)(4x + 3)^2 &= 0 \\\\ (x - 3)(4x + 3)^2 &= 0 \\\\ \\therefore x - 3 = 0 \\quad &\\text{or} \\quad 4x + 3 = 0 \\quad \\{\\text{null factor law}\\} \\\\ \\therefore x = 3 \\quad &\\text{or} \\quad x = -\\frac{3}{4} \\end{aligned}$$",
+      "ai_explanation": {
+        "concept_rule": "Repeated factors $(ax + b)^2 = 0$ yield the single root $ax + b = 0$.",
+        "step_by_step": [
+          "Divide by $-2$.",
+          "Set $x - 3 = 0 \\implies x = 3$.",
+          "Set $(4x + 3)^2 = 0 \\implies 4x + 3 = 0 \\implies x = -\\frac{3}{4}$."
+        ],
+        "common_pitfalls": "Thinking the squared term produces two different roots."
+      }
+    }
+  ]
+}

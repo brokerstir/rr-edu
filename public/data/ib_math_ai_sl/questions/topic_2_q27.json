@@ -13,23 +13,23 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Substitute x = -2 into h(x)"
+          "desc": "Substitute $x = -2$ into $h(x) = x^2 - 2^{-x} + \\frac{1}{x}$"
         },
         {
           "code": "A1",
-          "desc": "Simplify to get -1/2"
+          "desc": "Simplify to $-\\frac{1}{2}$"
         }
       ],
-      "solution": "$h(-2) = (-2)^2 - 2^{-(-2)} + \\frac{1}{-2} = 4 - 4 - \\frac{1}{2} = -\\frac{1}{2}$",
+      "solution": "$$h(-2) = (-2)^2 - 2^{-(-2)} + \\frac{1}{-2} = 4 - 4 - \\frac{1}{2} = -\\frac{1}{2}$$",
       "ai_explanation": {
-        "concept_rule": "Substitute the value into the function and apply exponent rules: $2^{-(-2)} = 2^2 = 4$.",
+        "concept_rule": "Substitute the value into the function and evaluate negative exponents: $2^{-(-2)} = 2^2 = 4$.",
         "step_by_step": [
           "Compute $(-2)^2 = 4$.",
           "Compute $2^{-(-2)} = 2^2 = 4$.",
           "Compute $\\frac{1}{-2} = -\\frac{1}{2}$.",
-          "Combine terms: $4 - 4 - \\frac{1}{2} = -\\frac{1}{2}$."
+          "Combine: $4 - 4 - \\frac{1}{2} = -\\frac{1}{2}$."
         ],
-        "common_pitfalls": "Sign errors with negative exponents, like treating $-(-2)$ as $-2$."
+        "common_pitfalls": "Confusing negative signs in the exponent, e.g., evaluating $2^{-(-2)}$ as $2^{-2}$."
       }
     },
     {
@@ -39,22 +39,23 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Graph Y1 = h(x) and Y2 = 2 and find intersection points"
+          "desc": "Graph $Y_1 = X^2 - 2^{-X} + \\frac{1}{X}$ and $Y_2 = 2$"
         },
         {
           "code": "A1",
-          "desc": "Obtain x approximately 0.381 and 1.28"
+          "desc": "Find intersections using GDC: $x \\approx 0.381$ or $1.28$"
         }
       ],
       "solution": "We graph $Y_1 = X^2 - 2^{-X} + \\frac{1}{X}$ and $Y_2 = 2$ on the same set of axes, and find their points of intersection.\nThe solution to $h(x) = 2$ is $x \\approx 0.381$ or $1.28$.",
       "ai_explanation": {
-        "concept_rule": "Solutions to $h(x) = c$ correspond to the $x$-coordinates of the intersections between $y = h(x)$ and $y = c$.",
+        "concept_rule": "To solve an equation using a graphing calculator, plot both sides of the equation and find the $x$-coordinates of the intersection points.",
         "step_by_step": [
-          "Enter $Y_1 = x^2 - 2^{-x} + \\frac{1}{x}$ and $Y_2 = 2$ into the GDC.",
-          "Use the intersection feature to locate points where $Y_1 = Y_2$.",
-          "Read off the $x$-values: $x \\approx 0.381$ and $x \\approx 1.28$."
+          "Enter $Y_1 = x^2 - 2^{-x} + \\frac{1}{x}$ and $Y_2 = 2$.",
+          "Use the intersection feature on the calculator.",
+          "Identify the points: $(0.3813..., 2)$ and $(1.276..., 2)$.",
+          "Round to 3 significant figures: $x \\approx 0.381$ or $1.28$."
         ],
-        "common_pitfalls": "Missing one of the intersection branches."
+        "common_pitfalls": "Finding only one intersection point and missing the other."
       }
     },
     {
@@ -64,68 +65,68 @@
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "State the equation of the vertical asymptote x = 0"
+          "desc": "Identify vertical asymptote at $x = 0$ due to the term $\\frac{1}{x}$"
         }
       ],
       "solution": "The vertical asymptote is $x = 0$.",
       "ai_explanation": {
-        "concept_rule": "A vertical asymptote occurs where the function approaches $\\pm\\infty$, typically where a denominator becomes zero.",
+        "concept_rule": "A vertical asymptote occurs where the denominator approaches zero while the numerator remains non-zero.",
         "step_by_step": [
-          "The term $\\frac{1}{x}$ in $h(x)$ is undefined at $x = 0$.",
+          "In the function $h(x) = x^2 - 2^{-x} + \\frac{1}{x}$, the term $\\frac{1}{x}$ is undefined at $x = 0$.",
           "As $x \\to 0$, $|h(x)| \\to \\infty$.",
-          "Thus, the vertical asymptote is the line $x = 0$."
+          "Thus, the vertical asymptote is $x = 0$."
         ],
-        "common_pitfalls": "Writing just '0' instead of the line equation '$x = 0$'."
+        "common_pitfalls": "Writing just '$0$' instead of the line equation '$x = 0$'."
       }
     },
     {
       "subpart": "d",
       "stem": "Sketch $y = h(x)$, illustrating your results from a, b, and c.",
-      "final_answer": "$Sketch of $y = h(x)$ showing asymptotes and key features$",
+      "final_answer": "Sketch of $h(x)$ showing vertical asymptote $x = 0$, local maximum at approximately $(0.381, 2)$ / minimum at $(1.28, 2)$, and branch through $(-2, -\\frac{1}{2})$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Sketch the two branches with vertical asymptote at x = 0"
+          "desc": "Show two branches with vertical asymptote at $x = 0$"
         },
         {
           "code": "A1",
-          "desc": "Indicate key points like (-2, -1/2), (0.381, 2), (1.28, 2)"
+          "desc": "Accurately indicate key points $(0.381, 2)$, $(1.28, 2)$, and $(-2, -\\frac{1}{2})$"
         }
       ],
-      "solution": "Sketch the curve with a vertical asymptote at $x = 0$. For $x < 0$, the curve passes through $(-2, -\\frac{1}{2})$ and has a local maximum below $y = 0.741$. For $x > 0$, the curve has a local minimum at approximately $y = 1.30$, and passes through $(0.381, 2)$ and $(1.28, 2)$.",
+      "solution": "Draw the axes and the vertical dashed line $x = 0$ as the vertical asymptote. Sketch the left branch for $x < 0$ passing through $(-2, -\\frac{1}{2})$. Sketch the right branch for $x > 0$ passing through $(0.381, 2)$ and $(1.28, 2)$ with a local minimum between them.",
       "ai_explanation": {
-        "concept_rule": "Use the features from previous parts (asymptotes, points, intersections) to draw an accurate sketch.",
+        "concept_rule": "Sketching a function from GDC requires representing asymptotes, branch shapes, and key points accurately.",
         "step_by_step": [
-          "Draw the dashed asymptote line at $x = 0$.",
-          "Plot the branch for $x < 0$ showing it approaching $-\\infty$ as $x \\to -\\infty$ and as $x \\to 0^-$.",
-          "Plot the branch for $x > 0$ showing it approaching $+\\infty$ as $x \\to 0^+$ and increasing as $x \\to +\\infty$."
+          "Draw Cartesian plane and label the asymptote $x = 0$.",
+          "Plot points $(-2, -0.5)$, $(0.381, 2)$, and $(1.28, 2)$.",
+          "Draw the smooth curves representing both branches."
         ],
-        "common_pitfalls": "Drawing a continuous curve crossing through the asymptote at $x = 0$."
+        "common_pitfalls": "Connecting the branches across the vertical asymptote."
       }
     },
     {
       "subpart": "e",
       "stem": "Determine the range of $y = h(x)$.",
-      "final_answer": "$\\{y \\mid y < 0.741 \\text{ or } y > 1.30, \\, y \\in \\mathbb{R}\\}$",
+      "final_answer": "$\\{y \\mid y < 0.741 \\text{ or } y > 1.30,\\, y \\in \\mathbb{R}\\}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Find local maximum of left branch and local minimum of right branch"
+          "desc": "Use technology to determine local extrema of $h(x)$"
         },
         {
           "code": "A1",
-          "desc": "Correct range in inequality/set notation"
+          "desc": "State the range: $\\{y \\mid y < 0.741 \\text{ or } y > 1.30,\\, y \\in \\mathbb{R}\\}$"
         }
       ],
-      "solution": "Using technology, the range is $\\{y \\mid y < 0.741 \\text{ or } y > 1.30, \\, y \\in \\mathbb{R}\\}$.",
+      "solution": "Using technology, the range is $\\{y \\mid y < 0.741 \\text{ or } y > 1.30,\\, y \\in \\mathbb{R}\\}$.",
       "ai_explanation": {
-        "concept_rule": "The range corresponds to all possible $y$-values taken by the function across all parts of its domain.",
+        "concept_rule": "The range of a function with multiple branches and turning points is found by identifying the local maximum of the lower branch and local minimum of the upper branch.",
         "step_by_step": [
-          "Use GDC to find the local maximum of the branch $x < 0$, which is approximately $y \\approx 0.741$.",
-          "Find the local minimum of the branch $x > 0$, which is approximately $y \\approx 1.30$.",
-          "Combine the two intervals: $y < 0.741$ or $y > 1.30$."
+          "Find the local maximum of the left branch (or relevant branch) using GDC: $y \\approx 0.741$.",
+          "Find the local minimum of the right branch: $y \\approx 1.30$.",
+          "Combine the intervals to write the full range."
         ],
-        "common_pitfalls": "Overlooking that there is a gap in $y$-values where the function is never defined."
+        "common_pitfalls": "Assuming the range covers all real numbers without checking the gap between branches."
       }
     }
   ]

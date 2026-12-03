@@ -2,6 +2,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import MathText from './components/MathText';
 import SubpartCard from './components/SubpartCard';
+import AnswerGraph from './components/AnswerGraph';
 import GeometryDiagram from './components/GeometryDiagram';
 import StatsDiagram from './components/StatsDiagram';
 import SessionLengthModal from './components/SessionLengthModal';
@@ -796,6 +797,13 @@ function MainApp() {
               </div>
             )}
           </div>
+
+          {/* Top-Level Question Function Graph */}
+          {currentQ?.graphSpec && (
+            <div className="my-4">
+              <AnswerGraph spec={currentQ.graphSpec} />
+            </div>
+          )}
 
           {/* Top-Level Question Geometry Diagram */}
           {currentQ?.diagramSpec && (

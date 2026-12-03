@@ -9,58 +9,58 @@
     {
       "subpart": "a",
       "stem": "Find $A$ when $r = 5$.",
-      "final_answer": "$A = 0.448$",
+      "final_answer": "$0.448$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Determine scale factor for $r$ and cube it"
+          "desc": "Determine the factor by which $r$ and $r^3$ are multiplied"
         },
         {
           "code": "M1",
-          "desc": "Apply reciprocal of scale factor to $A$"
+          "desc": "Apply inverse proportionality to find multiplier for $A$"
         },
         {
           "code": "A1",
-          "desc": "Correct value of $A$"
+          "desc": "Calculate the new value of $A$"
         }
       ],
-      "solution": "$r$ is multiplied by $\\frac{5}{2}$\n$\\therefore r^3$ is multiplied by $\\left(\\frac{5}{2}\\right)^3 = \\frac{125}{8}$\n$\\therefore A$ is multiplied by $\\frac{8}{125}$ {as $A \\propto \\frac{1}{r^3}$}\n$\\therefore A = 7 \\times \\frac{8}{125} = \\frac{56}{125} = 0.448$",
+      "solution": "$r$ is multiplied by $\\frac{5}{2}$.\n$\\therefore r^3$ is multiplied by $\\left(\\frac{5}{2}\\right)^3 = \\frac{125}{8}$.\n$\\therefore A$ is multiplied by $\\frac{8}{125}$ {as $A \\propto \\frac{1}{r^3}$}.\n$\\therefore A = 7 \\times \\frac{8}{125} = \\frac{56}{125} = 0.448$.",
       "ai_explanation": {
-        "concept_rule": "In an inverse cube relationship $A \\propto \\frac{1}{r^3}$, scaling $r$ by $k$ scales $A$ by $\\frac{1}{k^3}$.",
+        "concept_rule": "If $A \\propto \\frac{1}{r^3}$, scaling $r$ by a factor $c$ scales $A$ by $\\frac{1}{c^3}$.",
         "step_by_step": [
-          "Scale factor for $r$ from $2$ to $5$ is $\\frac{5}{2}$.",
+          "Find the scaling factor for $r$: $\\frac{5}{2}$.",
           "Cube the scale factor: $\\left(\\frac{5}{2}\\right)^3 = \\frac{125}{8}$.",
-          "Multiply initial $A = 7$ by reciprocal $\\frac{8}{125}$ to get $0.448$."
+          "Multiply the original $A = 7$ by the reciprocal: $7 \\times \\frac{8}{125} = \\frac{56}{125} = 0.448$."
         ],
-        "common_pitfalls": "Squaring instead of cubing the ratio."
+        "common_pitfalls": "Forgetting to cube the ratio when dealing with $r^3$."
       }
     },
     {
       "subpart": "b",
       "stem": "Find $r$ when $A = 16$.",
-      "final_answer": "$r \\approx 1.52$",
+      "final_answer": "$\\approx 1.52$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Find scale factor for $A$ and determine multiplier for $r^3$"
+          "desc": "Determine the multiplier for $A$ and corresponding multiplier for $r^3$"
         },
         {
           "code": "M1",
-          "desc": "Take cube root of scale factor"
+          "desc": "Take the cube root to find the factor for $r$"
         },
         {
           "code": "A1",
-          "desc": "Correct value of $r$"
+          "desc": "Calculate $r$ correctly rounded"
         }
       ],
-      "solution": "$A$ is multiplied by $\\frac{16}{7}$\n$\\therefore r^3$ is multiplied by $\\frac{7}{16}$ {as $A \\propto \\frac{1}{r^3}$}\n$\\therefore r$ is multiplied by $\\sqrt[3]{\\frac{7}{16}}$\n$\\therefore r = 2 \\times \\sqrt[3]{\\frac{7}{16}} \\approx 1.52$",
+      "solution": "$A$ is multiplied by $\\frac{16}{7}$.\n$\\therefore r^3$ is multiplied by $\\frac{7}{16}$ {as $A \\propto \\frac{1}{r^3}$}.\n$\\therefore r$ is multiplied by $\\sqrt[3]{\\frac{7}{16}}$.\n$\\therefore r = 2 \\times \\sqrt[3]{\\frac{7}{16}} \\approx 1.52$.",
       "ai_explanation": {
-        "concept_rule": "To find $r$ when $A$ is scaled, invert the scale factor of $A$ and take the cube root.",
+        "concept_rule": "When $A \\propto \\frac{1}{r^3}$, $r \\propto \\frac{1}{\\sqrt[3]{A}}$.",
         "step_by_step": [
-          "Scale factor for $A$ from $7$ to $16$ is $\\frac{16}{7}$.",
-          "Since $r^3 \\propto \\frac{1}{A}$, $r^3$ is multiplied by $\\frac{7}{16}$.",
-          "Take cube root: factor for $r$ is $\\sqrt[3]{\\frac{7}{16}}$.",
-          "Multiply initial $r = 2$ by $\\sqrt[3]{\\frac{7}{16}}$ to get $\\approx 1.52$."
+          "Determine the factor by which $A$ changes from $7$ to $16$: $\\frac{16}{7}$.",
+          "The factor for $r^3$ is the reciprocal: $\\frac{7}{16}$.",
+          "Take the cube root to find the multiplier for $r$: $\\sqrt[3]{\\frac{7}{16}}$.",
+          "Multiply the known value $r = 2$ by $\\sqrt[3]{\\frac{7}{16}}$ to obtain $r \\approx 1.52$."
         ],
         "common_pitfalls": "Taking the square root instead of the cube root."
       }
