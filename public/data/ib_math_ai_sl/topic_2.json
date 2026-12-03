@@ -3082,6 +3082,7 @@
     "question_number": 36,
     "question_text": "The potential difference $V$ across a resistor is proportional to the current $I$ running through it. When the potential difference is $9\\text{ volts}$, the current is $0.01\\text{ amps}$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -3282,6 +3283,7 @@
     "question_number": 39,
     "question_text": "Suppose $y$ is inversely proportional to $x$. Explain what happens to $y$ if:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -3866,6 +3868,7 @@
     "question_number": 46,
     "question_text": "If $f(x) = 2 \\times 3^{-x}$, find:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -4818,6 +4821,7 @@
     "question_number": 56,
     "question_text": "The number of people $N$ on a small island $t$ years after settlement, increases according to the formula $N = 120 \\times (1.04)^t$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",

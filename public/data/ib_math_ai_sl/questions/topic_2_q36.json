@@ -5,6 +5,7 @@
   "question_number": 36,
   "question_text": "The potential difference $V$ across a resistor is proportional to the current $I$ running through it. When the potential difference is $9\\text{ volts}$, the current is $0.01\\text{ amps}$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

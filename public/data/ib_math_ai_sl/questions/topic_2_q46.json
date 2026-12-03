@@ -5,6 +5,7 @@
   "question_number": 46,
   "question_text": "If $f(x) = 2 \\times 3^{-x}$, find:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
