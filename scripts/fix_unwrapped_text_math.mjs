@@ -11,8 +11,8 @@
  *   ./scripts/fix_unwrapped_text_math.mjs <course_id> <topic_number> [--dry-run | --apply]
  *
  * Examples:
- *   ./scripts/fix_unwrapped_text_math.mjs ib_math_aa_sl 4 --dry-run
- *   ./scripts/fix_unwrapped_text_math.mjs ib_math_aa_sl 4 --apply
+ *   ./scripts/fix_unwrapped_text_math.mjs ib_math_ai_sl 2 --dry-run
+ *   ./scripts/fix_unwrapped_text_math.mjs ib_math_ai_sl 2 --apply
  */
 
 import fs from 'node:fs';

@@ -9,6 +9,7 @@ groups them by topic, and rebuilds `public/data/topic_{N}.json` and
 Usage:
   python3 scripts/sync_topic_bundles.py            # Syncs all topics found
   python3 scripts/sync_topic_bundles.py --topic 2   # Syncs only Topic 2 bundle
+  python3 scripts/sync_topic_bundles.py --course_id "ib_math_ai_sl" --topic 2   # Syncs only Topic 2 bundle
 """
 
 import argparse
