@@ -218,6 +218,8 @@ export function computeAgeNormedIq(theta, sem, birthYear, currentYear = new Date
  */
 export function sanitizeItemForClient(item) {
   if (!item) return null;
-  const { correctOption, rationale, ...publicItem } = item;
+  const publicItem = { ...item };
+  delete publicItem.correctOption;
+  delete publicItem.rationale;
   return publicItem;
 }
