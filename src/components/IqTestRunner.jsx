@@ -21,6 +21,7 @@ import MatrixGridDiagram from './MatrixGridDiagram';
 
 const IQ_API_URL = (import.meta.env.VITE_IQ_API_URL || '').replace(/\/+$/, '');
 const SLOW_ITEM_THRESHOLD_MS = 150000; // 2.5 minutes
+const INTER_STIMULUS_GAP_MS = 150; // Brief pulse between consecutive tokens
 
 const DOMAIN_LABELS = {
   matrix: 'Matrix & Spatial Reasoning',
@@ -91,31 +92,97 @@ function computeDomainBreakdown(itemHistory) {
   return breakdown;
 }
 
-function WorkingMemoryQuestion({ item, selectedOption, onSelectOption, disabled }) {
+function WorkingMemoryQuestion({
+  item,
+  selectedOption,
+  onSelectOption,
+  onStartSequence,
+  disabled
+}) {
   const sequence = item.stimulusSequence || [];
   const displayMs = item.displayDurationMs || 1000;
+  // 3-stage state machine: 'ready' -> 'flashing' -> 'recall' (reset on item.id change via key)
+  const [wmPhase, setWmPhase] = useState('ready');
   const [stepIndex, setStepIndex] = useState(0);
-  const isRecallPhase = stepIndex >= sequence.length;
+  const [isInterStimulusGap, setIsInterStimulusGap] = useState(false);
   const isReverse = item.recallMode === 'reverse';
 
+  const handleStartSequence = useCallback(() => {
+    if (disabled || wmPhase !== 'ready') return;
+    setStepIndex(0);
+    setIsInterStimulusGap(false);
+    setWmPhase('flashing');
+    onStartSequence?.();
+  }, [disabled, wmPhase, onStartSequence]);
+
+  // Allow Enter or Space to start the sequence from the 'ready' instruction gate
   useEffect(() => {
-    if (stepIndex >= sequence.length) return;
-    const timer = setTimeout(() => {
+    if (wmPhase !== 'ready' || disabled) return;
+
+    const handleKeyDown = (e) => {
+      if (e.repeat) return;
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const target = e.target;
+      if (
+        target instanceof HTMLElement &&
+        target.closest('header, input, textarea, select')
+      ) {
+        return;
+      }
+      if (
+        target instanceof HTMLElement &&
+        target.tagName === 'BUTTON' &&
+        target.dataset.wmStart !== 'true'
+      ) {
+        return;
+      }
+      e.preventDefault();
+      handleStartSequence();
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [wmPhase, disabled, handleStartSequence]);
+
+  // Single one-time playback across stimulusSequence with ~150ms inter-stimulus pulse
+  useEffect(() => {
+    if (wmPhase !== 'flashing') return;
+
+    if (sequence.length === 0) {
+      const emptyTimer = setTimeout(() => {
+        setWmPhase('recall');
+      }, 0);
+      return () => clearTimeout(emptyTimer);
+    }
+
+    if (!isInterStimulusGap) {
+      const tokenTimer = setTimeout(() => {
+        if (stepIndex + 1 >= sequence.length) {
+          setWmPhase('recall');
+        } else {
+          setIsInterStimulusGap(true);
+        }
+      }, displayMs);
+      return () => clearTimeout(tokenTimer);
+    }
+
+    const gapTimer = setTimeout(() => {
+      setIsInterStimulusGap(false);
       setStepIndex((prev) => prev + 1);
-    }, displayMs);
-    return () => clearTimeout(timer);
-  }, [stepIndex, sequence.length, displayMs]);
+    }, INTER_STIMULUS_GAP_MS);
+    return () => clearTimeout(gapTimer);
+  }, [wmPhase, isInterStimulusGap, stepIndex, sequence.length, displayMs]);
 
   const recallBadge = (
     <span
-      className={`inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border ${
+      className={`inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1.5 rounded-full border shadow-sm ${
         isReverse
-          ? 'bg-amber-500/10 text-amber-300 border-amber-500/30'
-          : 'bg-sky-500/10 text-sky-300 border-sky-500/30'
+          ? 'bg-amber-500/15 text-amber-200 border-amber-400/50'
+          : 'bg-sky-500/15 text-sky-200 border-sky-400/50'
       }`}
     >
       <span>{isReverse ? '↺' : '→'}</span>
-      <span>{isReverse ? 'Reverse Order Recall' : 'Forward Order Recall'}</span>
+      <span>{isReverse ? 'Reverse Order' : 'Forward Order'}</span>
     </span>
   );
 
@@ -133,12 +200,46 @@ function WorkingMemoryQuestion({ item, selectedOption, onSelectOption, disabled 
           {item.prompt}
         </p>
 
-        {!isRecallPhase ? (
+        {wmPhase === 'ready' && (
+          <div className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col items-center justify-center text-center space-y-5">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">
+              <span className="text-indigo-400 font-bold">{sequence.length} items</span>
+              <span className="text-slate-600">·</span>
+              <span>One-time sequence playback</span>
+            </div>
+
+            <p className="text-xs text-slate-400 max-w-sm leading-relaxed">
+              Each item will flash once for {(displayMs / 1000).toFixed(1).replace(/\.0$/, '')}s.
+              Memorize the sequence to recall it in{' '}
+              <span className={isReverse ? 'text-amber-300 font-bold' : 'text-sky-300 font-bold'}>
+                {isReverse ? 'Reverse Order' : 'Forward Order'}
+              </span>
+              .
+            </p>
+
+            <button
+              type="button"
+              data-wm-start="true"
+              disabled={disabled}
+              onClick={handleStartSequence}
+              className="px-7 py-3.5 bg-indigo-600 hover:bg-indigo-500 disabled:opacity-50 text-white font-extrabold text-sm rounded-xl shadow-lg shadow-indigo-600/25 transition-all cursor-pointer"
+            >
+              Start Sequence →
+            </button>
+
+            <p className="text-[11px] text-slate-500">
+              Press <kbd className="px-1.5 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-300 font-mono">Enter</kbd> or{' '}
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-300 font-mono">Space</kbd> when ready.
+            </p>
+          </div>
+        )}
+
+        {wmPhase === 'flashing' && (
           <div className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col items-center justify-center space-y-6">
             <div className="w-full flex items-center justify-between text-xs text-slate-400">
               <span>Memorize each item in sequence</span>
               <span className="font-mono font-semibold text-indigo-300">
-                Token {stepIndex + 1} of {sequence.length}
+                Token {Math.min(stepIndex + 1, sequence.length)} of {sequence.length}
               </span>
             </div>
 
@@ -158,10 +259,16 @@ function WorkingMemoryQuestion({ item, selectedOption, onSelectOption, disabled 
               ))}
             </div>
 
-            {/* Active token display */}
-            <div className="h-32 w-32 rounded-3xl bg-slate-900 border-2 border-indigo-500/40 flex items-center justify-center shadow-inner">
+            {/* Active token display with brief inter-stimulus pulse */}
+            <div
+              className={`h-32 w-32 rounded-3xl flex items-center justify-center transition-all duration-100 ${
+                isInterStimulusGap
+                  ? 'bg-slate-950 border-2 border-slate-800 scale-95 opacity-30'
+                  : 'bg-slate-900 border-2 border-indigo-500/50 shadow-inner scale-100 opacity-100'
+              }`}
+            >
               <span className="text-5xl sm:text-6xl font-mono font-extrabold text-white tracking-wider">
-                {sequence[stepIndex]}
+                {isInterStimulusGap ? '' : sequence[stepIndex]}
               </span>
             </div>
 
@@ -169,13 +276,15 @@ function WorkingMemoryQuestion({ item, selectedOption, onSelectOption, disabled 
               Options will appear automatically once the sequence finishes.
             </p>
           </div>
-        ) : (
+        )}
+
+        {wmPhase === 'recall' && (
           <div className="space-y-3 pt-1">
             <div className="flex items-center justify-between text-xs text-slate-400 px-1">
               <span>
                 Select the matching{' '}
-                <span className="text-slate-200 font-semibold">
-                  {isReverse ? 'reversed' : 'forward'}
+                <span className={isReverse ? 'text-amber-300 font-semibold' : 'text-sky-300 font-semibold'}>
+                  {isReverse ? 'Reverse Order' : 'Forward Order'}
                 </span>{' '}
                 sequence:
               </span>
@@ -298,6 +407,8 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
   const [errorMessage, setErrorMessage] = useState('');
 
   const localSessionRef = useRef(null);
+  const itemStartRef = useRef(0);
+  const slowReminderTimerRef = useRef(null);
   const itemTelemetryRef = useRef({
     shownAtPerfMs: 0,
     shownAtEpochMs: 0,
@@ -433,8 +544,10 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
     if (!activeItemId) return;
 
     const nowMs = Date.now();
+    const perfNow = typeof performance !== 'undefined' ? performance.now() : nowMs;
+    itemStartRef.current = perfNow;
     itemTelemetryRef.current = {
-      shownAtPerfMs: typeof performance !== 'undefined' ? performance.now() : nowMs,
+      shownAtPerfMs: perfNow,
       shownAtEpochMs: nowMs,
       tabBlurCount: 0,
       hiddenDurationMs: 0,
@@ -469,7 +582,8 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
     window.addEventListener('blur', markHidden);
     window.addEventListener('focus', markVisible);
 
-    const slowReminderTimer = setTimeout(() => {
+    clearTimeout(slowReminderTimerRef.current);
+    slowReminderTimerRef.current = setTimeout(() => {
       setShowSlowItemReminder(true);
     }, SLOW_ITEM_THRESHOLD_MS);
 
@@ -477,9 +591,26 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
       document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('blur', markHidden);
       window.removeEventListener('focus', markVisible);
-      clearTimeout(slowReminderTimer);
+      clearTimeout(slowReminderTimerRef.current);
     };
   }, [activeItemId]);
+
+  // Reset active item response timer when user starts a Working Memory sequence
+  const handleStartWorkingMemorySequence = useCallback(() => {
+    const nowMs = Date.now();
+    const perfNow = typeof performance !== 'undefined' ? performance.now() : nowMs;
+    itemStartRef.current = perfNow;
+    itemTelemetryRef.current.shownAtPerfMs = perfNow;
+    itemTelemetryRef.current.shownAtEpochMs = nowMs;
+    if (localSessionRef.current) {
+      localSessionRef.current.lastItemServedAt = nowMs;
+    }
+    setShowSlowItemReminder(false);
+    clearTimeout(slowReminderTimerRef.current);
+    slowReminderTimerRef.current = setTimeout(() => {
+      setShowSlowItemReminder(true);
+    }, SLOW_ITEM_THRESHOLD_MS);
+  }, []);
 
   const submitAnswer = useCallback(
     async ({ isExpiryFinalization = false } = {}) => {
@@ -501,7 +632,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
         0,
         Math.round(
           (typeof performance !== 'undefined' ? performance.now() : Date.now()) -
-            tel.shownAtPerfMs
+            itemStartRef.current
         )
       );
       const tabBlurCount = tel.tabBlurCount;
@@ -1091,6 +1222,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
               item={currentItem}
               selectedOption={selectedOption}
               onSelectOption={(optId) => !submitting && setSelectedOption(optId)}
+              onStartSequence={handleStartWorkingMemorySequence}
               disabled={submitting}
             />
           )}
