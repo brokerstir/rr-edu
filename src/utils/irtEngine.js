@@ -7,12 +7,12 @@
 
 export const TEST_CONFIG = {
   GLOBAL_CEILING_MS: 25 * 60 * 1000, // 25 minutes
-  MIN_ITEMS: 10,
-  MAX_ITEMS: 12,                     // Expandable to 20 once bank grows to 24+ items
-  TARGET_SEM: 0.30,
+  MIN_ITEMS: 12,
+  MAX_ITEMS: 20,
+  TARGET_SEM: 0.28,
   RAPID_GUESS_MS: 2500,
-  MAX_VALID_ITEM_MS: 240000,         // 4 minutes
-  MAX_HIDDEN_TAB_MS: 30000,          // 30 seconds
+  MAX_VALID_ITEM_MS: 240000,
+  MAX_HIDDEN_TAB_MS: 30000,
 };
 
 // 61-point quadrature grid over theta in [-3.5, +3.5]
