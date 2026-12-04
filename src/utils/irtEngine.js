@@ -7,9 +7,14 @@
 
 export const TEST_CONFIG = {
   GLOBAL_CEILING_MS: 25 * 60 * 1000, // 25 minutes
-  MIN_ITEMS: 12,
-  MAX_ITEMS: 20,
-  TARGET_SEM: 0.28,
+  MIN_ITEMS: 15,
+  MAX_ITEMS: 15,
+  TARGET_SEM: 0.05,
+  DOMAIN_QUOTAS: {
+    matrix: 6,
+    quantitative: 5,
+    working_memory: 4,
+  },
   RAPID_GUESS_MS: 2500,
   MAX_VALID_ITEM_MS: 240000,
   MAX_HIDDEN_TAB_MS: 30000,
@@ -121,40 +126,114 @@ export function estimateAbilityEAP(responses, itemBankById) {
 }
 
 /**
- * Selects the next unanswered item maximizing Fisher Information at current theta,
- * with light domain balancing across matrix, quantitative, and working_memory.
+ * Selects the next unanswered item using quota-enforced randomesque top-K selection:
+ * 1. Restricts candidates to domains that have not yet reached DOMAIN_QUOTAS
+ *    (falling back to any unanswered item only if all quotas are met).
+ * 2. Prioritizes under-represented domains (domainCounts[d] / quota[d]) alongside
+ *    Fisher Information at current theta.
+ * 3. Takes the top K candidates (4 on Question 1 by default, topK thereafter)
+ *    and chooses one uniformly at random.
  */
-export function selectNextItem(theta, answeredIds, allItems, domainCounts = {}) {
+export function selectNextItem(
+  theta,
+  answeredIds = [],
+  itemBank = [],
+  domainCounts = {},
+  topK = 3
+) {
   const answeredSet = new Set(answeredIds);
-  const candidates = allItems.filter((item) => !answeredSet.has(item.id));
-  if (candidates.length === 0) return null;
+  const unanswered = itemBank.filter((item) => !answeredSet.has(item.id));
+  if (unanswered.length === 0) return null;
 
-  // Target proportions across domains
-  const targetWeights = {
-    matrix: 0.42,
-    quantitative: 0.33,
-    working_memory: 0.25,
-  };
+  const quotas = TEST_CONFIG.DOMAIN_QUOTAS || {};
+  const totalQuota =
+    Object.values(quotas).reduce((sum, q) => sum + q, 0) || TEST_CONFIG.MAX_ITEMS;
 
-  const totalAnswered = Math.max(1, answeredIds.length);
-  let bestItem = null;
-  let bestScore = -Infinity;
+  // Step 1: Enforce domain quotas; fall back to any unanswered item only when all quotas are met
+  const quotaEligible = unanswered.filter((item) => {
+    const quota = quotas[item.domain];
+    if (typeof quota !== 'number') return true;
+    return (domainCounts[item.domain] || 0) < quota;
+  });
+  const candidates = quotaEligible.length > 0 ? quotaEligible : unanswered;
 
-  for (const item of candidates) {
+  // Step 2: Prioritize under-represented domains relative to target proportion (domainCounts[d] / quota[d])
+  const expectedRatio = Math.min(1, answeredIds.length / totalQuota);
+
+  const scored = candidates.map((item) => {
     const info = fisherInformation(theta, item);
-    const currentShare = (domainCounts[item.domain] || 0) / totalAnswered;
-    const targetShare = targetWeights[item.domain] ?? 0.33;
-    // Slight boost for underrepresented domains without overriding psychometric fit
-    const balanceMultiplier = 1 + Math.max(-0.2, Math.min(0.35, targetShare - currentShare));
-    const score = info * balanceMultiplier;
+    const quota = quotas[item.domain];
+    const fillRatio =
+      typeof quota === 'number' && quota > 0
+        ? (domainCounts[item.domain] || 0) / quota
+        : 0;
+    const deficit = expectedRatio - fillRatio;
+    const balanceMultiplier = 1 + Math.max(-0.35, Math.min(0.65, deficit * 2.0));
+    const score = info > 0 ? info * balanceMultiplier : (1 - fillRatio) * 1e-6;
+    return { item, info, score };
+  });
 
-    if (score > bestScore) {
-      bestScore = score;
-      bestItem = item;
-    }
+  scored.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return b.info - a.info;
+  });
+
+  // Step 3: Randomesque top-K pick (vary opening items with topK = 4 on Question 1)
+  const effectiveTopK =
+    answeredIds.length === 0 && topK === 3 ? 4 : Math.max(1, topK);
+  const pool = scored.slice(0, Math.min(effectiveTopK, scored.length));
+  const picked = pool[Math.floor(Math.random() * pool.length)];
+
+  return picked ? picked.item : null;
+}
+
+const OPTION_LABELS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+
+/**
+ * Randomly shuffles an item's options (or matrixSpec.options for matrix items),
+ * reassigns sequential display labels ('A', 'B', 'C', ...), and updates
+ * correctOption to match the shuffled position without mutating the source item.
+ */
+export function shuffleItemOptions(item) {
+  if (!item) return null;
+
+  const isMatrix = Boolean(item.matrixSpec?.options?.length);
+  const sourceOptions = isMatrix ? item.matrixSpec.options : item.options;
+
+  if (!Array.isArray(sourceOptions) || sourceOptions.length === 0) {
+    return { ...item };
   }
 
-  return bestItem;
+  const shuffled = sourceOptions.map((opt) => ({ ...opt }));
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  let nextCorrectOption = item.correctOption;
+  const relabeled = shuffled.map((opt, idx) => {
+    const newId = OPTION_LABELS[idx] || String(idx + 1);
+    if (item.correctOption !== undefined && opt.id === item.correctOption) {
+      nextCorrectOption = newId;
+    }
+    return { ...opt, id: newId };
+  });
+
+  const cloned = { ...item };
+  if (item.correctOption !== undefined) {
+    cloned.correctOption = nextCorrectOption;
+  }
+
+  if (isMatrix) {
+    cloned.matrixSpec = {
+      ...item.matrixSpec,
+      options: relabeled,
+    };
+  } else {
+    cloned.options = relabeled;
+  }
+
+  return cloned;
 }
 
 /**

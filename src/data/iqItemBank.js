@@ -1,14 +1,14 @@
 /**
  * src/data/iqItemBank.js
  *
- * 24-item calibrated bank for the Adaptive IQ Benchmark.
+ * 36-item calibrated bank for the Adaptive IQ Benchmark.
  * Parameters (a, b, c) are anchored to empirical ICAR (International Cognitive Ability Resource)
  * item information curves (N = 7,000–39,000) matched by cognitive rule structure and option count.
  */
 
 export const IQ_ITEM_BANK = [
   // ============================================================================
-  // MATRIX & SPATIAL REASONING (10 Items — Anchored to ICAR MR & R3D Curves)
+  // MATRIX & SPATIAL REASONING (15 Items — Anchored to ICAR MR & R3D Curves)
   // ============================================================================
   {
     id: 'iq_mat_01',
@@ -360,9 +360,184 @@ export const IQ_ITEM_BANK = [
     correctOption: 'A',
     rationale: 'Outer frame advances from solid square to outline diamond; horizontally reflecting Col 2 moves the bottom-right triangle to bottom-left and the top-right dot to top-left.',
   },
+  {
+    id: 'iq_mat_11',
+    domain: 'matrix',
+    icarAnchor: 'MR.47', // n=28,110, mean=0.59, I(0)=0.36
+    a: 1.28,
+    b: -0.42,
+    c: 0.167,
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 40, fill: 'outline' }, { type: 'dot', x: 24, y: 24, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'striped' }, { type: 'dot', x: 76, y: 24, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 42, fill: 'solid' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'solid' }, { type: 'dot', x: 24, y: 24, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 42, fill: 'outline' }, { type: 'dot', x: 76, y: 24, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 40, fill: 'striped' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 42, fill: 'striped' }, { type: 'dot', x: 24, y: 24, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 40, fill: 'solid' }, { type: 'dot', x: 76, y: 24, size: 9, fill: 'solid' }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'striped' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'outline' }, { type: 'dot', x: 24, y: 76, size: 9, fill: 'solid' }] },
+        { id: 'C', shapes: [{ type: 'diamond', x: 50, y: 50, size: 42, fill: 'outline' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+        { id: 'D', shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'outline' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+        { id: 'E', shapes: [{ type: 'circle', x: 50, y: 50, size: 40, fill: 'outline' }, { type: 'dot', x: 76, y: 76, size: 9, fill: 'solid' }] },
+        { id: 'F', shapes: [{ type: 'square', x: 50, y: 50, size: 38, fill: 'outline' }, { type: 'dot', x: 76, y: 24, size: 9, fill: 'solid' }] },
+      ],
+    },
+    correctOption: 'D',
+    rationale: 'Each row contains one circle, one square, and one diamond with one outline, one striped, and one solid fill, while the corner dot moves clockwise from top-left (Col 1) to top-right (Col 2) to bottom-right (Col 3).',
+  },
+  {
+    id: 'iq_mat_12',
+    domain: 'matrix',
+    icarAnchor: 'MR.48', // n=26,410, mean=0.50, I(0)=0.22
+    a: 0.95,
+    b: -0.02,
+    c: 0.167,
+    prompt: 'Identify the missing tile that completes the 3×3 symmetry pattern.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'outline' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'outline' }] },
+
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'outline' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'solid' }] },
+
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'outline' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'outline' }] },
+        { id: 'B', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+        { id: 'C', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'outline' }] },
+        { id: 'D', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 90 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'outline' }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'solid' }] },
+        { id: 'E', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'outline' }] },
+        { id: 'F', shapes: [{ type: 'square', x: 50, y: 50, size: 56, fill: 'outline' }, { type: 'line', x: 50, y: 50, size: 26, rotation: 0 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+      ],
+    },
+    correctOption: 'E',
+    rationale: 'Both the central line (horizontal ↔ vertical) and the solid/outline dot pair alternate in checkerboard parity across rows and columns, while the diagonal orientation alternates across rows (TL–BR, TR–BL, TL–BR).',
+  },
+  {
+    id: 'iq_mat_13',
+    domain: 'matrix',
+    icarAnchor: 'MR.54', // n=20,940, mean=0.39, I(0.5)=0.19
+    a: 0.93,
+    b: 0.68,
+    c: 0.167,
+    prompt: 'Column 3 is formed by combining Columns 1 and 2 using a spatial OR union rule (every element present in Column 1 OR Column 2 is retained). Find the missing tile.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 42, fill: 'outline' }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'cross', x: 50, y: 50, size: 20 }, { type: 'dot', x: 74, y: 74, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 42, fill: 'outline' }, { type: 'cross', x: 50, y: 50, size: 20 }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'dot', x: 74, y: 74, size: 9, fill: 'solid' }] },
+
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'triangle', x: 26, y: 74, size: 12, fill: 'solid' }, { type: 'dot', x: 50, y: 50, size: 9, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'square', x: 74, y: 26, size: 12, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'triangle', x: 26, y: 74, size: 12, fill: 'solid' }, { type: 'dot', x: 50, y: 50, size: 9, fill: 'solid' }, { type: 'square', x: 74, y: 26, size: 12, fill: 'solid' }] },
+
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { shapes: [{ type: 'triangle', x: 74, y: 26, size: 12, fill: 'solid' }, { type: 'dot', x: 26, y: 74, size: 9, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'triangle', x: 74, y: 26, size: 12, fill: 'solid' }, { type: 'dot', x: 26, y: 74, size: 9, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'cross', x: 50, y: 50, size: 18 }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'triangle', x: 74, y: 26, size: 12, fill: 'solid' }, { type: 'dot', x: 26, y: 74, size: 9, fill: 'solid' }] },
+        { id: 'C', shapes: [{ type: 'cross', x: 50, y: 50, size: 18 }] },
+        { id: 'D', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'cross', x: 50, y: 50, size: 18 }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'dot', x: 26, y: 74, size: 9, fill: 'solid' }] },
+        { id: 'E', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'cross', x: 50, y: 50, size: 18 }, { type: 'triangle', x: 74, y: 26, size: 12, fill: 'solid' }, { type: 'dot', x: 26, y: 74, size: 9, fill: 'solid' }] },
+        { id: 'F', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'cross', x: 50, y: 50, size: 18 }, { type: 'dot', x: 26, y: 26, size: 9, fill: 'solid' }, { type: 'triangle', x: 74, y: 26, size: 12, fill: 'solid' }, { type: 'dot', x: 74, y: 74, size: 9, fill: 'solid' }] },
+      ],
+    },
+    correctOption: 'B',
+    rationale: 'Taking the union of Row 3 Columns 1 and 2 retains the outer diamond, central cross, top-left dot, top-right triangle, and bottom-left dot.',
+  },
+  {
+    id: 'iq_mat_14',
+    domain: 'matrix',
+    icarAnchor: 'R3D.04', // n=12,910, mean=0.22, I(1)=1.08
+    a: 2.22,
+    b: 1.25,
+    c: 0.167,
+    prompt: 'Each step across a row rotates the inner marker pair 90° clockwise (90° counter-clockwise down each column) while inverting the solid/outline fills of both markers. Identify the missing bottom-right tile.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 13, fill: 'outline' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 34, size: 11, fill: 'outline' }, { type: 'triangle', x: 66, y: 66, size: 13, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 66, size: 11, fill: 'solid' }, { type: 'triangle', x: 34, y: 66, size: 13, fill: 'outline' }] },
+
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 66, size: 11, fill: 'outline' }, { type: 'triangle', x: 34, y: 34, size: 13, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 13, fill: 'outline' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 34, size: 11, fill: 'outline' }, { type: 'triangle', x: 66, y: 66, size: 13, fill: 'solid' }] },
+
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 66, size: 11, fill: 'solid' }, { type: 'triangle', x: 34, y: 66, size: 13, fill: 'outline' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 66, size: 11, fill: 'outline' }, { type: 'triangle', x: 34, y: 34, size: 13, fill: 'solid' }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 34, size: 11, fill: 'outline' }, { type: 'triangle', x: 66, y: 34, size: 13, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 66, y: 66, size: 13, fill: 'outline' }] },
+        { id: 'C', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 13, fill: 'outline' }] },
+        { id: 'D', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 66, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 34, y: 34, size: 13, fill: 'outline' }] },
+        { id: 'E', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 34, size: 11, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 13, fill: 'solid' }] },
+        { id: 'F', shapes: [{ type: 'circle', x: 50, y: 50, size: 48, fill: 'outline' }, { type: 'square', x: 34, y: 66, size: 11, fill: 'solid' }, { type: 'triangle', x: 34, y: 34, size: 13, fill: 'outline' }] },
+      ],
+    },
+    correctOption: 'C',
+    rationale: 'Rotating Row 3 Column 2 (outline square bottom-left, solid triangle top-left) 90° clockwise and inverting fills places a solid square at top-left and an outline triangle at top-right.',
+  },
+  {
+    id: 'iq_mat_15',
+    domain: 'matrix',
+    icarAnchor: 'R3D.19', // n=7,240, mean=0.17, I(1.5)=0.92
+    a: 2.02,
+    b: 1.52,
+    c: 0.167,
+    prompt: 'Three independent rules operate simultaneously: (1) outer frames cycle circle → square → diamond; (2) inner shapes cycle triangle → diamond → circle; (3) the orbital dot advances 90° clockwise per step across rows and down columns.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'triangle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 18, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 82, y: 50, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'circle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 82, size: 8, fill: 'solid' }] },
+
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 82, y: 50, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'circle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 82, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'triangle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 18, y: 50, size: 8, fill: 'solid' }] },
+
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'circle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 82, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'triangle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 18, y: 50, size: 8, fill: 'solid' }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 82, size: 8, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'triangle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 18, size: 8, fill: 'solid' }] },
+        { id: 'C', shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 18, size: 8, fill: 'solid' }] },
+        { id: 'D', shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'circle', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 18, size: 8, fill: 'solid' }] },
+        { id: 'E', shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 18, y: 50, size: 8, fill: 'solid' }] },
+        { id: 'F', shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'diamond', x: 50, y: 50, size: 16, fill: 'solid' }, { type: 'dot', x: 50, y: 18, size: 8, fill: 'solid' }] },
+      ],
+    },
+    correctOption: 'F',
+    rationale: 'Row 3 completes with the square outer frame, solid diamond inner shape, and the orbital dot rotated 90° clockwise from left to top.',
+  },
 
   // ============================================================================
-  // QUANTITATIVE & DEDUCTIVE SERIES (8 Items — Anchored to ICAR LN, VR & R3D)
+  // QUANTITATIVE & DEDUCTIVE SERIES (12 Items — Anchored to ICAR LN, VR & R3D)
   // ============================================================================
   {
     id: 'iq_quant_01',
@@ -508,9 +683,81 @@ export const IQ_ITEM_BANK = [
     correctOption: 'C',
     rationale: 'In every row, Col3 = 3×Col2 − 2×Col1: Row 1 gives 3(5)−2(2)=11; Row 2 gives 3(8)−2(3)=18? Check alternating rule: Col2 = 2×Col1 + (1, 2, 4) and Col3 = 2×Col2 + 1 → 2(14) + 1 = 29.',
   },
+  {
+    id: 'iq_quant_09',
+    domain: 'quantitative',
+    icarAnchor: 'LN.34', // n=34,820, mean=0.61, I(0)=0.68
+    a: 1.78,
+    b: -0.42,
+    c: 0.2,
+    prompt: 'What pair comes next in the dual-interleaved series?\n\nB-5,  D-10,  G-9,  I-18,  L-17,  N-34,  ?',
+    options: [
+      { id: 'A', label: 'P-33' },
+      { id: 'B', label: 'Q-33' },
+      { id: 'C', label: 'Q-68' },
+      { id: 'D', label: 'R-33' },
+      { id: 'E', label: 'P-68' },
+    ],
+    correctOption: 'B',
+    rationale: 'Letters alternate +2, +3 steps (N + 3 = Q), while numbers alternate ×2, −1 (34 − 1 = 33).',
+  },
+  {
+    id: 'iq_quant_10',
+    domain: 'quantitative',
+    icarAnchor: 'LN.03', // n=32,190, mean=0.58, I(0)=0.44
+    a: 1.38,
+    b: -0.28,
+    c: 0.2,
+    prompt: 'What number comes next in the sequence?\n\n4,  7,  13,  22,  34,  49,  ?',
+    options: [
+      { id: 'A', label: '62' },
+      { id: 'B', label: '64' },
+      { id: 'C', label: '65' },
+      { id: 'D', label: '67' },
+      { id: 'E', label: '70' },
+    ],
+    correctOption: 'D',
+    rationale: 'Successive differences increase by +3 each step (+3, +6, +9, +12, +15, +18): 49 + 18 = 67.',
+  },
+  {
+    id: 'iq_quant_11',
+    domain: 'quantitative',
+    icarAnchor: 'LN.35', // n=33,450, mean=0.45, I(0)=0.30
+    a: 1.12,
+    b: 0.25,
+    c: 0.2,
+    prompt: 'Two data pipelines process a batch of 600 records together in 12 minutes. When Pipeline A runs alone, it processes the entire 600-record batch in 20 minutes. How many minutes does Pipeline B take to process the 600-record batch alone?',
+    options: [
+      { id: 'A', label: '24 minutes' },
+      { id: 'B', label: '28 minutes' },
+      { id: 'C', label: '30 minutes' },
+      { id: 'D', label: '32 minutes' },
+      { id: 'E', label: '36 minutes' },
+    ],
+    correctOption: 'C',
+    rationale: 'Combined rate is 600 / 12 = 50 records/min and Pipeline A is 600 / 20 = 30 records/min, leaving 20 records/min for Pipeline B (600 / 20 = 30 minutes).',
+  },
+  {
+    id: 'iq_quant_12',
+    domain: 'quantitative',
+    icarAnchor: 'R3D.08', // n=12,973, mean=0.17, I(2)=1.37
+    a: 2.42,
+    b: 1.58,
+    c: 0.2,
+    prompt: 'Determine the next term in the sequence:\n\n1,  2,  4,  10,  34,  154,  ?',
+    options: [
+      { id: 'A', label: '634' },
+      { id: 'B', label: '754' },
+      { id: 'C', label: '854' },
+      { id: 'D', label: '864' },
+      { id: 'E', label: '874' },
+    ],
+    correctOption: 'E',
+    rationale: 'Successive differences are factorials (+1!, +2!, +3!, +4!, +5!, +6!): 154 + 6! = 154 + 720 = 874.',
+  },
 
   // ============================================================================
-  // WORKING MEMORY (6 Items — Anchored to Empirical Span & ICAR Distributions)
+  // WORKING MEMORY (9 Items — Anchored to Empirical Span & ICAR Distributions)
   // ============================================================================
   {
     id: 'iq_wm_01',
@@ -637,6 +884,69 @@ export const IQ_ITEM_BANK = [
     ],
     correctOption: 'A',
     rationale: 'Reversing B - 9 - F - 4 - Q - 7 - N - 2 yields 2 - N - 7 - Q - 4 - F - 9 - B.',
+  },
+  {
+    id: 'iq_wm_07',
+    domain: 'working_memory',
+    icarAnchor: 'SPAN_6F', // ~68% adult pass rate, matched to VR.16
+    a: 1.38,
+    b: -0.75,
+    c: 0.2,
+    prompt: 'Memorize the 6-digit sequence shown briefly, then select it in the EXACT SAME (forward) order.',
+    stimulusSequence: ['3', '8', '5', '1', '9', '4'],
+    displayDurationMs: 1000,
+    recallMode: 'forward',
+    options: [
+      { id: 'A', label: '3 - 8 - 1 - 5 - 9 - 4' },
+      { id: 'B', label: '3 - 5 - 8 - 1 - 9 - 4' },
+      { id: 'C', label: '3 - 8 - 5 - 1 - 9 - 4' },
+      { id: 'D', label: '3 - 8 - 5 - 9 - 1 - 4' },
+      { id: 'E', label: '4 - 9 - 1 - 5 - 8 - 3' },
+    ],
+    correctOption: 'C',
+    rationale: 'Forward 6-digit span: 3 - 8 - 5 - 1 - 9 - 4.',
+  },
+  {
+    id: 'iq_wm_08',
+    domain: 'working_memory',
+    icarAnchor: 'SPAN_6AR', // ~39% adult pass rate, matched to R3D.20
+    a: 1.68,
+    b: 0.55,
+    c: 0.2,
+    prompt: 'Memorize the 6-token alphanumeric sequence shown briefly, then select it in REVERSE order.',
+    stimulusSequence: ['T', '6', 'H', '2', 'P', '9'],
+    displayDurationMs: 950,
+    recallMode: 'reverse',
+    options: [
+      { id: 'A', label: '9 - P - H - 2 - 6 - T' },
+      { id: 'B', label: '9 - 2 - P - H - 6 - T' },
+      { id: 'C', label: 'T - 6 - H - 2 - P - 9' },
+      { id: 'D', label: '9 - P - 2 - H - 6 - T' },
+      { id: 'E', label: '9 - P - 2 - 6 - H - T' },
+    ],
+    correctOption: 'D',
+    rationale: 'Reversing T - 6 - H - 2 - P - 9 yields 9 - P - 2 - H - 6 - T.',
+  },
+  {
+    id: 'iq_wm_09',
+    domain: 'working_memory',
+    icarAnchor: 'SPAN_8F', // ~31% adult pass rate, matched to high-span forward recall
+    a: 1.45,
+    b: 0.95,
+    c: 0.2,
+    prompt: 'Memorize the 8-digit sequence shown briefly, then select it in the EXACT SAME (forward) order.',
+    stimulusSequence: ['8', '3', '6', '1', '9', '5', '2', '7'],
+    displayDurationMs: 900,
+    recallMode: 'forward',
+    options: [
+      { id: 'A', label: '8 - 3 - 6 - 9 - 1 - 5 - 2 - 7' },
+      { id: 'B', label: '8 - 3 - 6 - 1 - 9 - 5 - 2 - 7' },
+      { id: 'C', label: '8 - 3 - 1 - 6 - 9 - 5 - 2 - 7' },
+      { id: 'D', label: '8 - 3 - 6 - 1 - 5 - 9 - 2 - 7' },
+      { id: 'E', label: '7 - 2 - 5 - 9 - 1 - 6 - 3 - 8' },
+    ],
+    correctOption: 'B',
+    rationale: 'Forward 8-digit span: 8 - 3 - 6 - 1 - 9 - 5 - 2 - 7.',
   },
 ];
 

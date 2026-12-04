@@ -12,6 +12,7 @@ import {
   evaluateResponseTelemetry,
   estimateAbilityEAP,
   selectNextItem,
+  shuffleItemOptions,
   shouldStopTest,
   computeAgeNormedIq,
   sanitizeItemForClient
@@ -101,11 +102,19 @@ function WorkingMemoryQuestion({
 }) {
   const sequence = item.stimulusSequence || [];
   const displayMs = item.displayDurationMs || 1000;
-  // 3-stage state machine: 'ready' -> 'flashing' -> 'recall' (reset on item.id change via key)
+  // 3-stage state machine: 'ready' -> 'flashing' -> 'recall' (reset whenever item.id changes)
+  const [prevItemId, setPrevItemId] = useState(item.id);
   const [wmPhase, setWmPhase] = useState('ready');
   const [stepIndex, setStepIndex] = useState(0);
   const [isInterStimulusGap, setIsInterStimulusGap] = useState(false);
   const isReverse = item.recallMode === 'reverse';
+
+  if (prevItemId !== item.id) {
+    setPrevItemId(item.id);
+    setWmPhase('ready');
+    setStepIndex(0);
+    setIsInterStimulusGap(false);
+  }
 
   const handleStartSequence = useCallback(() => {
     if (disabled || wmPhase !== 'ready') return;
@@ -474,7 +483,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
           ? crypto.randomUUID()
           : `iq_${now}_${Math.random().toString(36).slice(2, 8)}`;
       const expiresAt = now + TEST_CONFIG.GLOBAL_CEILING_MS;
-      const firstItem = selectNextItem(0.0, [], IQ_ITEM_BANK, {});
+      const firstItem = shuffleItemOptions(selectNextItem(0.0, [], IQ_ITEM_BANK, {}, 4));
 
       localSessionRef.current = {
         sessionId,
@@ -482,6 +491,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
         startedAt: now,
         expiresAt,
         lastItemServedAt: now,
+        currentCorrectOption: firstItem?.correctOption || null,
         answeredIds: [],
         domainCounts: {},
         itemHistory: [],
@@ -698,8 +708,10 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
         const now = Date.now();
         const isExpired = isExpiryFinalization || now > local.expiresAt;
         const serverResponseMs = Math.max(0, now - (local.lastItemServedAt || local.startedAt));
+        const expectedCorrectOption = local.currentCorrectOption || item.correctOption;
         const isCorrect =
-          Boolean(chosenOption) && String(chosenOption).toUpperCase() === item.correctOption;
+          Boolean(chosenOption) &&
+          String(chosenOption).toUpperCase() === expectedCorrectOption;
 
         const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
           item,
@@ -738,10 +750,11 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
               };
 
         const { theta, sem } = estimateAbilityEAP(updatedHistory, IQ_ITEM_BANK_BY_ID);
-        const nextItem =
+        const rawNextItem =
           isExpired || shouldStopTest(updatedAnsweredIds.length, sem)
             ? null
             : selectNextItem(theta, updatedAnsweredIds, IQ_ITEM_BANK, updatedDomainCounts);
+        const nextItem = rawNextItem ? shuffleItemOptions(rawNextItem) : null;
 
         if (!nextItem) {
           const finalStatus = isExpired ? 'expired' : 'completed';
@@ -799,6 +812,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
           theta,
           sem,
           lastItemServedAt: now,
+          currentCorrectOption: nextItem.correctOption,
           answeredIds: updatedAnsweredIds,
           domainCounts: updatedDomainCounts,
           itemHistory: updatedHistory
@@ -1126,7 +1140,7 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
                 </span>
               </div>
               <p className="text-[11px] text-slate-400">
-                Item {sessionMeta.questionNumber} of ~{sessionMeta.maxQuestions} · {domainLabel}
+                Item {sessionMeta.questionNumber} of {sessionMeta.maxQuestions} · {domainLabel}
               </p>
             </div>
           </div>

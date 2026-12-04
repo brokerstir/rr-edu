@@ -25,6 +25,7 @@ import {
   evaluateResponseTelemetry,
   estimateAbilityEAP,
   selectNextItem,
+  shuffleItemOptions,
   shouldStopTest,
   computeAgeNormedIq,
   sanitizeItemForClient,
@@ -124,7 +125,7 @@ async function handleStart(userId, body) {
 
   const sessionId = crypto.randomUUID();
   const expiresAt = now + TEST_CONFIG.GLOBAL_CEILING_MS;
-  const firstItem = selectNextItem(0.0, [], IQ_ITEM_BANK, {});
+  const firstItem = shuffleItemOptions(selectNextItem(0.0, [], IQ_ITEM_BANK, {}, 4));
 
   const sessionItem = {
     PK: pk,
@@ -140,6 +141,7 @@ async function handleStart(userId, body) {
     expiresAt,
     lastItemServedAt: now,
     currentItemId: firstItem.id,
+    currentCorrectOption: firstItem.correctOption,
     answeredIds: [],
     domainCounts: {},
     itemHistory: [],
@@ -211,7 +213,11 @@ async function handleAnswer(userId, body) {
 
   const isExpired = now > session.expiresAt;
   const serverResponseMs = Math.max(0, now - (session.lastItemServedAt || session.startedAt));
-  const isCorrect = String(selectedOption || '').toUpperCase() === item.correctOption;
+  const expectedCorrectOption =
+    session.currentItemId === questionId && session.currentCorrectOption
+      ? session.currentCorrectOption
+      : item.correctOption;
+  const isCorrect = String(selectedOption || '').toUpperCase() === expectedCorrectOption;
 
   const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
     item,
@@ -240,10 +246,11 @@ async function handleAnswer(userId, body) {
   };
 
   const { theta, sem } = estimateAbilityEAP(updatedHistory, IQ_ITEM_BANK_BY_ID);
-  const nextItem =
+  const rawNextItem =
     isExpired || shouldStopTest(updatedAnsweredIds.length, sem)
       ? null
       : selectNextItem(theta, updatedAnsweredIds, IQ_ITEM_BANK, updatedDomainCounts);
+  const nextItem = rawNextItem ? shuffleItemOptions(rawNextItem) : null;
 
   if (!nextItem) {
     const finalStatus = isExpired ? 'expired' : 'completed';
@@ -270,7 +277,7 @@ async function handleAnswer(userId, body) {
         TableName: TABLE_NAME,
         Key: { PK: pk, SK: sk },
         UpdateExpression:
-          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, summary = :sum REMOVE currentItemId',
+          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, summary = :sum REMOVE currentItemId, currentCorrectOption',
         ExpressionAttributeNames: { '#st': 'status' },
         ExpressionAttributeValues: {
           ':st': finalStatus,
@@ -296,7 +303,7 @@ async function handleAnswer(userId, body) {
       TableName: TABLE_NAME,
       Key: { PK: pk, SK: sk },
       UpdateExpression:
-        'SET theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, lastItemServedAt = :now, currentItemId = :nextId',
+        'SET theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, lastItemServedAt = :now, currentItemId = :nextId, currentCorrectOption = :nextCorrect',
       ExpressionAttributeValues: {
         ':th': theta,
         ':sem': sem,
@@ -305,6 +312,7 @@ async function handleAnswer(userId, body) {
         ':ih': updatedHistory,
         ':now': now,
         ':nextId': nextItem.id,
+        ':nextCorrect': nextItem.correctOption,
       },
     })
   );
