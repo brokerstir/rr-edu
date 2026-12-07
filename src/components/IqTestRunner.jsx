@@ -15,6 +15,8 @@ import {
   shuffleItemOptions,
   shouldStopTest,
   computeAgeNormedIq,
+  computeSpeedAdjustment,
+  getIqClassification,
   sanitizeItemForClient
 } from '../utils/irtEngine';
 import { IQ_ITEM_BANK, IQ_ITEM_BANK_BY_ID } from '../data/iqItemBank';
@@ -27,6 +29,12 @@ const INTER_STIMULUS_GAP_MS = 150; // Brief pulse between consecutive tokens
 const DOMAIN_LABELS = {
   matrix: 'Matrix & Spatial Reasoning',
   quantitative: 'Quantitative Reasoning',
+  working_memory: 'Working Memory'
+};
+
+const COMPACT_DOMAIN_LABELS = {
+  matrix: 'Matrix & Spatial',
+  quantitative: 'Quantitative',
   working_memory: 'Working Memory'
 };
 
@@ -395,7 +403,7 @@ function QuantitativeQuestion({ item, selectedOption, onSelectOption, disabled }
   );
 }
 
-export default function IqTestRunner({ onExit, onFinishTest }) {
+export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
   const { user, loading: authLoading } = useAuth();
 
   const [phase, setPhase] = useState('checking_profile');
@@ -723,7 +731,9 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
           questionId: item.id,
           domain: item.domain,
           selectedOption: chosenOption,
+          correctOption: expectedCorrectOption,
           isCorrect,
+          responseTimeMs: serverResponseMs,
           serverResponseMs,
           clientRenderMs,
           tabBlurCount,
@@ -758,22 +768,54 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
 
         if (!nextItem) {
           const finalStatus = isExpired ? 'expired' : 'completed';
-          const normResult = computeAgeNormedIq(theta, sem, local.birthYear);
+          const speedStats = computeSpeedAdjustment(updatedHistory, IQ_ITEM_BANK_BY_ID);
+          const normResult = computeAgeNormedIq(
+            theta,
+            sem,
+            local.birthYear,
+            new Date().getFullYear(),
+            speedStats.deltaTheta
+          );
           const domainBreakdown = computeDomainBreakdown(updatedHistory);
+          const correctCount = updatedHistory.filter((h) => h.isCorrect).length;
+          const missedCount = updatedHistory.filter((h) => !h.isCorrect).length;
+          const itemReview = updatedHistory.map((h) => {
+            const bankItem = IQ_ITEM_BANK_BY_ID[h.questionId];
+            return {
+              questionId: h.questionId,
+              domain: h.domain,
+              prompt: bankItem?.prompt || '',
+              userAnswer: h.selectedOption,
+              correctAnswer: h.correctOption ?? bankItem?.correctOption ?? null,
+              isCorrect: h.isCorrect,
+              rationale: bankItem?.rationale || '',
+              responseTimeMs: h.responseTimeMs ?? h.serverResponseMs ?? null
+            };
+          });
 
           const finalSummary = {
             sessionId: local.sessionId,
             status: finalStatus,
             iq: normResult.iq,
+            classificationLabel: normResult.classificationLabel,
             percentile: normResult.percentile,
             confidenceBand: normResult.confidenceBand,
             theta,
             adjustedTheta: normResult.adjustedTheta,
             sem,
             itemsAnswered: updatedAnsweredIds.length,
-            correctCount: updatedHistory.filter((h) => h.isCorrect).length,
+            correctCount,
+            missedCount,
             totalDurationMs: now - local.startedAt,
-            domainBreakdown
+            speedStats,
+            domainBreakdown,
+            reportUnlocked: false,
+            detailedReport: {
+              domainBreakdown,
+              theta,
+              sem,
+              itemReview
+            }
           };
 
           const sessionRecord = {
@@ -1012,26 +1054,52 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
   }
 
   if (phase === 'finished' && summary) {
-    const breakdownEntries = Object.entries(summary.domainBreakdown || {});
+    const sessionResult = summary;
+    const classification =
+      sessionResult.classificationLabel || getIqClassification(sessionResult.iq);
+    const missedCount =
+      typeof sessionResult.missedCount === 'number'
+        ? sessionResult.missedCount
+        : Math.max(0, (sessionResult.itemsAnswered || 0) - (sessionResult.correctCount || 0));
+    const domainBreakdown =
+      sessionResult.detailedReport?.domainBreakdown || sessionResult.domainBreakdown || {};
+    const breakdownEntries = Object.entries(domainBreakdown);
+    const speedStats = sessionResult.speedStats || {
+      deltaTheta: 0,
+      deltaIq: 0,
+      avgTimeSec: null,
+      speedTier: 'Standard'
+    };
+    const itemReview = sessionResult.detailedReport?.itemReview || [];
+    const isUnlocked = sessionResult.reportUnlocked === true;
+
+    const handleUnlockClick = () => {
+      if (onUnlockReport) {
+        onUnlockReport(sessionResult);
+      } else {
+        setSummary((prev) => (prev ? { ...prev, reportUnlocked: true } : prev));
+      }
+    };
+
     return (
-      <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center justify-center p-4">
-        <div className="bg-slate-900 border border-slate-800 rounded-3xl max-w-xl w-full p-6 sm:p-8 space-y-6 shadow-2xl">
+      <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center justify-center p-4 py-10">
+        <div className="bg-slate-900 border border-slate-800 rounded-3xl max-w-2xl w-full p-6 sm:p-8 space-y-6 shadow-2xl">
           <div className="text-center space-y-2">
             <div className="inline-flex p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-3xl">
               🧠
             </div>
             <div>
               <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-400">
-                {summary.status === 'expired' ? 'Time Limit Reached' : 'Session Complete'} ·{' '}
+                {sessionResult.status === 'expired' ? 'Time Limit Reached' : 'Session Complete'} ·{' '}
                 {sessionMeta?.mode === 'api' ? 'Cloud CAT-IRT Engine' : 'Local CAT-IRT Engine'}
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white">
-              Assessment Calibrated
+              Assessment Complete
             </h1>
             <p className="text-xs text-slate-400">
-              {user?.attributes?.email || 'Student'} · {summary.itemsAnswered} items ·{' '}
-              {formatDurationMs(summary.totalDurationMs)}
+              {user?.attributes?.email || 'Student'} · {sessionResult.itemsAnswered} items ·{' '}
+              {formatDurationMs(sessionResult.totalDurationMs)}
             </p>
           </div>
 
@@ -1041,65 +1109,264 @@ export default function IqTestRunner({ onExit, onFinishTest }) {
             </div>
           )}
 
-          {/* Primary Composite Score Card */}
+          {/* Free Human-Readable Summary Card */}
           <div className="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-4">
-            <div className="flex items-center justify-between border-b border-slate-800/80 pb-3">
-              <span className="text-xs text-slate-400">Age-Normed Composite IQ</span>
-              <div className="text-right">
-                <span className="text-2xl font-extrabold text-white">{summary.iq}</span>
-                {Array.isArray(summary.confidenceBand) && (
-                  <span className="block text-[11px] text-slate-400">
-                    95% CI: {summary.confidenceBand[0]}–{summary.confidenceBand[1]}
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4">
+              <div className="space-y-1">
+                <span className="text-xs font-medium text-slate-400">Estimated IQ Score</span>
+                <div>
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">
+                    {classification}
                   </span>
-                )}
+                </div>
+              </div>
+              <div className="text-right">
+                <span className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white">
+                  {sessionResult.iq}
+                </span>
               </div>
             </div>
 
-            <div className="flex items-center justify-between border-b border-slate-800/80 pb-3">
-              <span className="text-xs text-slate-400">Percentile Rank</span>
-              <span className="text-sm font-bold text-emerald-400">
-                {summary.percentile}th percentile
-              </span>
-            </div>
+            {Array.isArray(sessionResult.confidenceBand) && (
+              <div className="flex items-center justify-between border-b border-slate-800/80 pb-3.5">
+                <span className="text-xs text-slate-400">Typical Score Range</span>
+                <span className="text-sm font-bold text-slate-200">
+                  {sessionResult.confidenceBand[0]} – {sessionResult.confidenceBand[1]}
+                </span>
+              </div>
+            )}
 
-            <div className="flex items-center justify-between border-b border-slate-800/80 pb-3">
-              <span className="text-xs text-slate-400">Latent Trait (&theta;) &amp; SE</span>
-              <span className="text-sm font-mono font-bold text-indigo-400">
-                {summary.theta >= 0 ? `+${Number(summary.theta).toFixed(2)}` : Number(summary.theta).toFixed(2)}{' '}
-                <span className="text-slate-400 font-normal">(±{Number(summary.sem).toFixed(2)})</span>
+            <div className="flex items-start justify-between gap-4 border-b border-slate-800/80 pb-3.5">
+              <div>
+                <span className="text-xs text-slate-400 block">Percentile Rank</span>
+                <span className="text-[11px] text-slate-500">
+                  Outperformed {sessionResult.percentile}% of peers in your age group
+                </span>
+              </div>
+              <span className="text-sm font-bold text-emerald-400 shrink-0">
+                {sessionResult.percentile}th percentile
               </span>
             </div>
 
             <div className="flex items-center justify-between">
-              <span className="text-xs text-slate-400">Accuracy</span>
+              <span className="text-xs text-slate-400">Questions Answered Correctly</span>
               <span className="text-sm font-semibold text-slate-200">
-                {summary.correctCount} / {summary.itemsAnswered} correct
+                {sessionResult.correctCount} / {sessionResult.itemsAnswered} correct
               </span>
             </div>
           </div>
 
-          {/* Domain Breakdown */}
-          {breakdownEntries.length > 0 && (
-            <div className="space-y-2.5">
-              <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400 px-1">
-                Domain Breakdown
-              </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                {breakdownEntries.map(([domainKey, stats]) => (
-                  <div
-                    key={domainKey}
-                    className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5 space-y-1"
-                  >
-                    <p className="text-[11px] font-semibold text-slate-400 truncate">
-                      {DOMAIN_LABELS[domainKey] || domainKey}
+          {/* Locked vs. Unlocked Detailed Diagnostic Report */}
+          {!isUnlocked ? (
+            <div className="relative bg-slate-950/80 border border-indigo-500/30 rounded-2xl p-5 sm:p-6 space-y-5 overflow-hidden">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="text-base" aria-hidden="true">🔒</span>
+                  <h2 className="text-sm font-extrabold text-white tracking-tight">
+                    Detailed Diagnostic Report
+                  </h2>
+                </div>
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                  Locked Preview
+                </span>
+              </div>
+
+              <p className="text-xs text-slate-300 leading-relaxed">
+                You missed{' '}
+                <span className="font-bold text-white">
+                  {missedCount} {missedCount === 1 ? 'question' : 'questions'}
+                </span>{' '}
+                — unlock your domain scores, processing speed rating, and step-by-step solutions.
+              </p>
+
+              {/* Blurred / Locked Preview Cards */}
+              <div className="space-y-3 select-none pointer-events-none" aria-hidden="true">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 blur-[3px] opacity-60">
+                  {(['matrix', 'quantitative', 'working_memory']).map((domainKey) => {
+                    const stats = domainBreakdown[domainKey] || {
+                      score: 108,
+                      correct: 4,
+                      answered: 5
+                    };
+                    return (
+                      <div
+                        key={domainKey}
+                        className="bg-slate-900 border border-slate-800 rounded-xl p-3.5 space-y-1"
+                      >
+                        <p className="text-[11px] font-semibold text-slate-300">
+                          {COMPACT_DOMAIN_LABELS[domainKey]}
+                        </p>
+                        <p className="text-lg font-extrabold text-white">{stats.score}</p>
+                        <p className="text-[11px] text-slate-500">
+                          {stats.correct}/{stats.answered} correct
+                        </p>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="bg-slate-900 border border-slate-800 rounded-xl p-3.5 flex items-center justify-between blur-[3px] opacity-60">
+                  <div>
+                    <p className="text-[11px] font-semibold text-slate-300">
+                      Processing Speed Profile
                     </p>
-                    <p className="text-lg font-extrabold text-white">{stats.score}</p>
-                    <p className="text-[11px] text-slate-500">
-                      {stats.correct}/{stats.answered} correct
+                    <p className="text-xs text-slate-500">
+                      Avg response pace &amp; speed adjustment
                     </p>
                   </div>
-                ))}
+                  <div className="text-right">
+                    <p className="text-sm font-bold text-indigo-300">
+                      {speedStats.speedTier || 'Standard'}
+                    </p>
+                    <p className="text-[11px] text-slate-500">
+                      {speedStats.deltaIq >= 0 ? `+${speedStats.deltaIq}` : speedStats.deltaIq} IQ pts
+                    </p>
+                  </div>
+                </div>
               </div>
+
+              <button
+                type="button"
+                onClick={handleUnlockClick}
+                className="w-full py-3.5 px-4 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-extrabold text-xs sm:text-sm rounded-xl shadow-lg shadow-indigo-600/25 transition-all cursor-pointer"
+              >
+                Unlock Full Diagnostic Report →
+              </button>
+            </div>
+          ) : (
+            <div className="space-y-5">
+              {/* Unlocked Domain Breakdown */}
+              {breakdownEntries.length > 0 && (
+                <div className="space-y-2.5">
+                  <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400 px-1">
+                    Domain Breakdown
+                  </h2>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    {breakdownEntries.map(([domainKey, stats]) => (
+                      <div
+                        key={domainKey}
+                        className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5 space-y-1"
+                      >
+                        <p className="text-[11px] font-semibold text-slate-300">
+                          {COMPACT_DOMAIN_LABELS[domainKey] || DOMAIN_LABELS[domainKey] || domainKey}
+                        </p>
+                        <p className="text-xl font-extrabold text-white">{stats.score}</p>
+                        <p className="text-[11px] text-slate-500">
+                          {stats.correct}/{stats.answered} correct
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Unlocked Processing Speed Card */}
+              <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+                <div className="space-y-0.5">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                    Processing Speed Profile
+                  </h3>
+                  <p className="text-xs text-slate-400">
+                    {speedStats.avgTimeSec !== null
+                      ? `Average ${speedStats.avgTimeSec}s per timed correct reasoning item`
+                      : 'Fewer than 3 timed correct Matrix/Quantitative items'}
+                  </p>
+                </div>
+                <div className="text-right">
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                    {speedStats.speedTier || 'Standard'}
+                  </span>
+                  <p className="text-[11px] text-slate-400 mt-1">
+                    Speed adjustment:{' '}
+                    <span className="font-semibold text-slate-200">
+                      {speedStats.deltaIq > 0 ? `+${speedStats.deltaIq}` : speedStats.deltaIq} IQ pts
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              {/* Unlocked Question-by-Question Review */}
+              {itemReview.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between px-1">
+                    <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                      Question-by-Question Review
+                    </h2>
+                    <span className="text-[11px] text-slate-500">
+                      {missedCount} missed · {sessionResult.correctCount} correct
+                    </span>
+                  </div>
+                  <div className="space-y-2.5 max-h-96 overflow-y-auto pr-1">
+                    {itemReview.map((entry, idx) => (
+                      <div
+                        key={`${entry.questionId}-${idx}`}
+                        className={`rounded-xl p-4 border space-y-2 ${
+                          entry.isCorrect
+                            ? 'bg-slate-950/60 border-slate-800'
+                            : 'bg-rose-950/20 border-rose-500/40'
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex items-center gap-2">
+                            <span
+                              className={`text-[10px] font-bold uppercase px-2 py-0.5 rounded-full border ${
+                                entry.isCorrect
+                                  ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                                  : 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+                              }`}
+                            >
+                              {entry.isCorrect ? 'Correct' : 'Missed'}
+                            </span>
+                            <span className="text-xs font-semibold text-slate-300">
+                              Q{idx + 1} ·{' '}
+                              {COMPACT_DOMAIN_LABELS[entry.domain] ||
+                                DOMAIN_LABELS[entry.domain] ||
+                                entry.domain}
+                            </span>
+                          </div>
+                          {typeof entry.responseTimeMs === 'number' && (
+                            <span className="text-[11px] font-mono text-slate-500">
+                              {formatDurationMs(entry.responseTimeMs)}
+                            </span>
+                          )}
+                        </div>
+
+                        {entry.prompt && (
+                          <p className="text-xs text-slate-200 leading-relaxed">{entry.prompt}</p>
+                        )}
+
+                        <div className="flex flex-wrap items-center gap-4 text-xs">
+                          <span className="text-slate-400">
+                            Your answer:{' '}
+                            <span
+                              className={`font-bold ${
+                                entry.isCorrect ? 'text-emerald-300' : 'text-rose-300'
+                              }`}
+                            >
+                              {entry.userAnswer || '—'}
+                            </span>
+                          </span>
+                          {!entry.isCorrect && (
+                            <span className="text-slate-400">
+                              Correct answer:{' '}
+                              <span className="font-bold text-emerald-300">
+                                {entry.correctAnswer || '—'}
+                              </span>
+                            </span>
+                          )}
+                        </div>
+
+                        {entry.rationale && (
+                          <p className="text-xs text-slate-300 bg-slate-900/80 border border-slate-800/80 rounded-lg p-2.5 leading-relaxed">
+                            <span className="font-semibold text-indigo-300">Explanation: </span>
+                            {entry.rationale}
+                          </p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           )}
 

@@ -6,7 +6,7 @@
  */
 
 export const TEST_CONFIG = {
-  GLOBAL_CEILING_MS: 25 * 60 * 1000, // 25 minutes
+  GLOBAL_CEILING_MS: 15 * 60 * 1000, // 15 minutes (1 min/item pace)
   MIN_ITEMS: 15,
   MAX_ITEMS: 15,
   TARGET_SEM: 0.05,
@@ -82,7 +82,7 @@ export function estimateAbilityEAP(responses, itemBankById) {
     let logLikelihood = 0;
 
     for (const resp of responses) {
-      const item = itemBankById[resp.questionId];
+      const item = itemBankById[resp.questionId ?? resp.itemId];
       if (!item) continue;
 
       let p = probability3PL(theta, item);
@@ -131,15 +131,15 @@ export function estimateAbilityEAP(responses, itemBankById) {
  *    (falling back to any unanswered item only if all quotas are met).
  * 2. Prioritizes under-represented domains (domainCounts[d] / quota[d]) alongside
  *    Fisher Information at current theta.
- * 3. Takes the top K candidates (4 on Question 1 by default, topK thereafter)
- *    and chooses one uniformly at random.
+ * 3. Escalates sharpness as the session progresses: topK = 4 on Q1, topK = 2 on Q2–Q4,
+ *    and topK = 1 (peak Fisher Information) from Q5 onward.
  */
 export function selectNextItem(
   theta,
   answeredIds = [],
   itemBank = [],
   domainCounts = {},
-  topK = 3
+  topK = null
 ) {
   const answeredSet = new Set(answeredIds);
   const unanswered = itemBank.filter((item) => !answeredSet.has(item.id));
@@ -178,10 +178,18 @@ export function selectNextItem(
     return b.info - a.info;
   });
 
-  // Step 3: Randomesque top-K pick (vary opening items with topK = 4 on Question 1)
-  const effectiveTopK =
-    answeredIds.length === 0 && topK === 3 ? 4 : Math.max(1, topK);
-  const pool = scored.slice(0, Math.min(effectiveTopK, scored.length));
+  // Step 3: Progressive randomesque top-K (vary Q1 with 4, narrow Q2–Q4 with 2, lock peak info Q5+ with 1)
+  const answeredCount = answeredIds.length;
+  const resolvedTopK =
+    typeof topK === 'number'
+      ? Math.max(1, topK)
+      : answeredCount === 0
+      ? 4
+      : answeredCount < 4
+      ? 2
+      : 1;
+
+  const pool = scored.slice(0, Math.min(resolvedTopK, scored.length));
   const picked = pool[Math.floor(Math.random() * pool.length)];
 
   return picked ? picked.item : null;
@@ -246,11 +254,69 @@ export function shouldStopTest(itemsAnswered, sem, maxItems = TEST_CONFIG.MAX_IT
 }
 
 /**
+ * Computes a bounded processing-speed adjustment in theta units ([-0.15, +0.27], ~ -2 to +4 IQ pts)
+ * based on response times for CORRECTLY answered Matrix & Quantitative items.
+ */
+export function computeSpeedAdjustment(responses = [], itemBankById = {}) {
+  const timedCorrect = responses.filter((r) => {
+    if (!r.isCorrect || r.isRapidGuess || typeof r.responseTimeMs !== 'number') return false;
+    const item = itemBankById[r.questionId ?? r.itemId];
+    return item && (item.domain === 'matrix' || item.domain === 'quantitative');
+  });
+
+  if (timedCorrect.length < 3) {
+    return { deltaTheta: 0, deltaIq: 0, avgTimeSec: null, speedTier: 'Standard' };
+  }
+
+  let totalRatio = 0;
+  let totalMs = 0;
+  for (const r of timedCorrect) {
+    const item = itemBankById[r.questionId ?? r.itemId];
+    // Harder items naturally warrant more time: 30s baseline + 10s per unit of difficulty above 0
+    const expectedMs = (30 + 10 * Math.max(0, item?.b || 0)) * 1000;
+    totalRatio += expectedMs / Math.max(4000, r.responseTimeMs);
+    totalMs += r.responseTimeMs;
+  }
+
+  const meanSpeedRatio = totalRatio / timedCorrect.length; // >1.0 means faster than expected
+  const avgTimeSec = Math.round((totalMs / timedCorrect.length / 1000) * 10) / 10;
+
+  // Map speed ratio smoothly into [-0.15, +0.27] theta (~ -2 to +4 IQ points)
+  const rawDelta = (meanSpeedRatio - 1.0) * 0.25;
+  const deltaTheta = Math.max(-0.15, Math.min(0.27, rawDelta));
+  const deltaIq = Math.round(deltaTheta * 15);
+
+  const speedTier =
+    deltaIq >= 3 ? 'Rapid' : deltaIq >= 1 ? 'Brisk' : deltaIq <= -2 ? 'Deliberate' : 'Standard';
+
+  return { deltaTheta, deltaIq, avgTimeSec, speedTier };
+}
+
+/**
+ * Maps an IQ score to a human-readable psychometric classification label.
+ */
+export function getIqClassification(iq) {
+  if (iq >= 130) return 'Very Superior';
+  if (iq >= 120) return 'Superior';
+  if (iq >= 110) return 'High Average';
+  if (iq >= 90) return 'Average';
+  if (iq >= 80) return 'Low Average';
+  return 'Below Average';
+}
+
+/**
  * Continuous lifespan age-normed IQ conversion (mu = 100, sigma = 15).
  * Adjusts raw fluid/working-memory theta slightly for adolescents and older adults
- * so 15-18 IB students and adults are normed fairly on the same scale.
+ * so 15-18 IB students and adults are normed fairly on the same scale, and applies
+ * an optional bounded processing-speed adjustment (speedDeltaTheta).
  */
-export function computeAgeNormedIq(theta, sem, birthYear, currentYear = new Date().getFullYear()) {
+export function computeAgeNormedIq(
+  theta,
+  sem,
+  birthYear,
+  currentYear = new Date().getFullYear(),
+  speedDeltaTheta = 0
+) {
   let ageOffset = 0;
 
   if (birthYear && Number.isFinite(Number(birthYear))) {
@@ -264,7 +330,7 @@ export function computeAgeNormedIq(theta, sem, birthYear, currentYear = new Date
     }
   }
 
-  const adjustedTheta = theta - ageOffset;
+  const adjustedTheta = theta - ageOffset + (Number(speedDeltaTheta) || 0);
   const rawIq = 100 + 15 * adjustedTheta;
   const iq = Math.round(Math.max(55, Math.min(145, rawIq)));
 
@@ -289,6 +355,7 @@ export function computeAgeNormedIq(theta, sem, birthYear, currentYear = new Date
     confidenceBand,
     adjustedTheta: Number(adjustedTheta.toFixed(4)),
     iqMargin,
+    classificationLabel: getIqClassification(iq),
   };
 }
 

@@ -948,6 +948,118 @@ export const IQ_ITEM_BANK = [
     correctOption: 'B',
     rationale: 'Forward 8-digit span: 8 - 3 - 6 - 1 - 9 - 5 - 2 - 7.',
   },
+  // ============================================================================
+  // HIGH-CEILING ADDITIONS (4 Items — Anchored to Upper-Tail ICAR R3D Curves)
+  // ============================================================================
+  {
+    id: 'iq_mat_16',
+    domain: 'matrix',
+    icarAnchor: 'R3D.07', // n=7,745, mean=0.12, I(2)=1.55 (upper-tail spatial transformation)
+    a: 2.55,
+    b: 1.85,
+    c: 0.167,
+    prompt: 'Two coupled rules apply across each row: (1) the outer frame cycles square → triangle → diamond; (2) the inner pair rotates 90° clockwise from Col 1 to Col 2, then reflects across the main diagonal (top-left to bottom-right) from Col 2 to Col 3.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'solid' }, { type: 'cross', x: 66, y: 34, size: 12 }] },
+        { shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'dot', x: 66, y: 34, size: 8, fill: 'solid' }, { type: 'cross', x: 66, y: 66, size: 12 }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'dot', x: 34, y: 66, size: 8, fill: 'solid' }, { type: 'cross', x: 66, y: 66, size: 12 }] },
+
+        { shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'striped' }, { type: 'dot', x: 34, y: 66, size: 8, fill: 'solid' }, { type: 'square', x: 66, y: 66, size: 10, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'striped' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'solid' }, { type: 'square', x: 34, y: 66, size: 10, fill: 'solid' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'striped' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'solid' }, { type: 'square', x: 66, y: 34, size: 10, fill: 'solid' }] },
+
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 66, size: 8, fill: 'outline' }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 66, y: 66, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'outline' }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 34, y: 34, size: 11, fill: 'outline' }, { type: 'dot', x: 66, y: 66, size: 8, fill: 'outline' }] },
+        { id: 'B', shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 66, y: 66, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'outline' }] },
+        { id: 'C', shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'outline' }, { type: 'triangle', x: 66, y: 66, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'outline' }] },
+        { id: 'D', shapes: [{ type: 'diamond', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 66, y: 66, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 34, size: 8, fill: 'outline' }] },
+        { id: 'E', shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 34, y: 66, size: 11, fill: 'outline' }, { type: 'dot', x: 66, y: 34, size: 8, fill: 'outline' }] },
+        { id: 'F', shapes: [{ type: 'triangle', x: 50, y: 50, size: 46, fill: 'solid' }, { type: 'triangle', x: 66, y: 34, size: 11, fill: 'outline' }, { type: 'dot', x: 34, y: 66, size: 8, fill: 'outline' }] },
+      ],
+    },
+    correctOption: 'B',
+    rationale: 'Outer frame advances from solid square to solid triangle; reflecting Col 2 across the main diagonal (x ↔ y) leaves both diagonal corners (34,34) and (66,66) invariant.',
+  },
+  {
+    id: 'iq_mat_17',
+    domain: 'matrix',
+    icarAnchor: 'R3D.11', // n=7,165, mean=0.09, I(2)=1.23 (extreme ceiling matrix)
+    a: 2.35,
+    b: 2.18,
+    c: 0.167,
+    prompt: 'Column 3 displays ONLY the elements that appear an ODD number of times across the entire row when combining Columns 1 and 2 (modulo-2 parity overlay with center rotation). Find the missing tile.',
+    matrixSpec: {
+      gridSize: 3,
+      cells: [
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 28, y: 28, size: 8, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { shapes: [{ type: 'circle', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 72, y: 28, size: 8, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'dot', x: 28, y: 28, size: 8, fill: 'solid' }, { type: 'dot', x: 72, y: 28, size: 8, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'dot', x: 72, y: 28, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'square', x: 72, y: 72, size: 10, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { shapes: [{ type: 'square', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 72, y: 28, size: 8, fill: 'solid' }, { type: 'square', x: 72, y: 72, size: 10, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 28, y: 28, size: 8, fill: 'solid' }, { type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }] },
+        { shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 28, y: 28, size: 8, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        null,
+      ],
+      options: [
+        { id: 'A', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { id: 'C', shapes: [{ type: 'dot', x: 28, y: 28, size: 8, fill: 'solid' }, { type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }] },
+        { id: 'D', shapes: [{ type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { id: 'E', shapes: [{ type: 'diamond', x: 50, y: 50, size: 44, fill: 'outline' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }, { type: 'cross', x: 50, y: 50, size: 18 }] },
+        { id: 'F', shapes: [{ type: 'square', x: 72, y: 28, size: 10, fill: 'solid' }, { type: 'triangle', x: 28, y: 72, size: 12, fill: 'solid' }, { type: 'dot', x: 72, y: 72, size: 8, fill: 'solid' }] },
+      ],
+    },
+    correctOption: 'B',
+    rationale: 'Both the outer diamond and top-left dot appear twice (canceling out), leaving the top-right square, bottom-left triangle, bottom-right dot, and center cross.',
+  },
+  {
+    id: 'iq_quant_13',
+    domain: 'quantitative',
+    icarAnchor: 'R3D.24', // n=7,000, mean=0.19, I(2)=2.03 (high-ceiling polynomial/recurrence series)
+    a: 2.95,
+    b: 1.92,
+    c: 0.2,
+    prompt: 'Determine the next term in the sequence:\n\n2,  5,  14,  41,  122,  365,  ?',
+    options: [
+      { id: 'A', label: '731' },
+      { id: 'B', label: '1093' },
+      { id: 'C', label: '1094' },
+      { id: 'D', label: '1095' },
+      { id: 'E', label: '1102' },
+    ],
+    correctOption: 'C',
+    rationale: 'Each term follows a(n) = 3·a(n−1) − 1 (or 3^n + 1)/2: 3(365) − 1 = 1094.',
+  },
+  {
+    id: 'iq_wm_10',
+    domain: 'working_memory',
+    icarAnchor: 'R3D.18', // n=6,988, mean=0.13, I(2)=1.95 (extreme-ceiling dual-stream reverse span)
+    a: 2.85,
+    b: 2.05,
+    c: 0.2,
+    prompt: 'Memorize the 9-token alphanumeric sequence shown briefly, then select it in REVERSE order.',
+    stimulusSequence: ['R', '4', 'T', '9', 'W', '2', 'H', '6', 'M'],
+    displayDurationMs: 850,
+    recallMode: 'reverse',
+    options: [
+      { id: 'A', label: 'M - 6 - H - 2 - W - 9 - T - 4 - R' },
+      { id: 'B', label: 'M - 6 - H - 2 - 9 - W - T - 4 - R' },
+      { id: 'C', label: 'M - 6 - 2 - H - W - 9 - T - 4 - R' },
+      { id: 'D', label: 'M - 6 - H - 2 - W - 9 - 4 - T - R' },
+      { id: 'E', label: 'R - 4 - T - 9 - W - 2 - H - 6 - M' },
+    ],
+    correctOption: 'A',
+    rationale: 'Reversing R - 4 - T - 9 - W - 2 - H - 6 - M yields M - 6 - H - 2 - W - 9 - T - 4 - R.',
+  },
 ];
 
 export const IQ_ITEM_BANK_BY_ID = Object.fromEntries(
