@@ -71,6 +71,50 @@ function validateBirthYear(rawValue, currentYear = new Date().getFullYear()) {
   return { valid: true, birthYear: parsed };
 }
 
+function normalizeSessionResult(raw) {
+  if (!raw) return null;
+  const iq = raw.iq ?? raw.compositeIq ?? 100;
+  const ciLow = raw.ciLow ?? raw.confidenceBand?.[0] ?? Math.max(55, iq - 5);
+  const ciHigh = raw.ciHigh ?? raw.confidenceBand?.[1] ?? Math.min(145, iq + 5);
+  const itemsAnswered = raw.itemsAnswered ?? raw.totalItems ?? 0;
+  const correctCount = raw.correctCount ?? raw.totalCorrect ?? 0;
+  const missedCount =
+    typeof raw.missedCount === 'number'
+      ? raw.missedCount
+      : Math.max(0, itemsAnswered - correctCount);
+  const totalDurationMs = raw.totalDurationMs ?? raw.durationMs ?? 0;
+  const reportUnlocked = raw.reportUnlocked === true;
+  const classificationLabel = raw.classificationLabel || getIqClassification(iq);
+
+  const normalized = {
+    sessionId: raw.sessionId,
+    status: raw.status,
+    iq,
+    compositeIq: iq,
+    ciLow,
+    ciHigh,
+    confidenceBand: [ciLow, ciHigh],
+    percentile: raw.percentile ?? 50,
+    classificationLabel,
+    itemsAnswered,
+    totalItems: itemsAnswered,
+    correctCount,
+    totalCorrect: correctCount,
+    missedCount,
+    totalDurationMs,
+    durationMs: totalDurationMs,
+    reportUnlocked,
+    speedStats: raw.detailedReport?.speedStats ?? raw.speedStats ?? null,
+    domainBreakdown: raw.detailedReport?.domainBreakdown ?? raw.domainBreakdown ?? null
+  };
+
+  if (raw.detailedReport) {
+    normalized.detailedReport = raw.detailedReport;
+  }
+
+  return normalized;
+}
+
 function computeDomainBreakdown(itemHistory) {
   const domains = ['matrix', 'quantitative', 'working_memory'];
   const breakdown = {};
@@ -678,9 +722,10 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
 
           const data = await res.json().catch(() => ({}));
           if (res.status === 409 && data.summary) {
-            setSummary(data.summary);
+            const normalized = normalizeSessionResult(data.summary);
+            setSummary(normalized);
             setPhase('finished');
-            onFinishTest?.(data.summary);
+            onFinishTest?.(normalized);
             return;
           }
           if (!res.ok) {
@@ -688,9 +733,10 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
           }
 
           if (data.completed) {
-            setSummary(data.summary);
+            const normalized = normalizeSessionResult(data.summary);
+            setSummary(normalized);
             setPhase('finished');
-            onFinishTest?.(data.summary);
+            onFinishTest?.(normalized);
             return;
           }
 
@@ -843,9 +889,9 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
             );
           }
 
-          setSummary(finalSummary);
+          setSummary(normalizeSessionResult(finalSummary));
           setPhase('finished');
-          onFinishTest?.(finalSummary);
+          onFinishTest?.(normalizeSessionResult(finalSummary));
           return;
         }
 
@@ -1064,12 +1110,14 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
     const domainBreakdown =
       sessionResult.detailedReport?.domainBreakdown || sessionResult.domainBreakdown || {};
     const breakdownEntries = Object.entries(domainBreakdown);
-    const speedStats = sessionResult.speedStats || {
-      deltaTheta: 0,
-      deltaIq: 0,
-      avgTimeSec: null,
-      speedTier: 'Standard'
-    };
+    const speedStats =
+      sessionResult.detailedReport?.speedStats ||
+      sessionResult.speedStats || {
+        deltaTheta: 0,
+        deltaIq: 0,
+        avgTimeSec: null,
+        speedTier: 'Standard'
+      };
     const itemReview = sessionResult.detailedReport?.itemReview || [];
     const isUnlocked = sessionResult.reportUnlocked === true;
 
@@ -1250,9 +1298,11 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
                         <p className="text-[11px] font-semibold text-slate-300">
                           {COMPACT_DOMAIN_LABELS[domainKey] || DOMAIN_LABELS[domainKey] || domainKey}
                         </p>
-                        <p className="text-xl font-extrabold text-white">{stats.score}</p>
+                        <p className="text-xl font-extrabold text-white">
+                          {stats.iq ?? stats.score}
+                        </p>
                         <p className="text-[11px] text-slate-500">
-                          {stats.correct}/{stats.answered} correct
+                          {stats.correct}/{stats.total ?? stats.answered} correct
                         </p>
                       </div>
                     ))}

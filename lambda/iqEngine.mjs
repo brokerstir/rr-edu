@@ -5,6 +5,7 @@
  * Routes:
  *   POST /iq/start
  *   POST /iq/answer
+ *   GET  /iq/session/:sessionId
  *
  * Uses existing single-table DynamoDB schema:
  *   PK: USER#<userId>
@@ -28,6 +29,8 @@ import {
   shuffleItemOptions,
   shouldStopTest,
   computeAgeNormedIq,
+  computeSpeedAdjustment,
+  getIqClassification,
   sanitizeItemForClient,
 } from '../src/utils/irtEngine.js';
 import { IQ_ITEM_BANK, IQ_ITEM_BANK_BY_ID } from '../src/data/iqItemBank.js';
@@ -45,7 +48,7 @@ function jsonResponse(statusCode, payload) {
       'Content-Type': 'application/json',
       'Access-Control-Allow-Origin': '*',
       'Access-Control-Allow-Headers': 'Content-Type,Authorization',
-      'Access-Control-Allow-Methods': 'POST,OPTIONS',
+      'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
     },
     body: JSON.stringify(payload),
   };
@@ -63,9 +66,10 @@ function getAuthenticatedUserId(event) {
   return null;
 }
 
-function computeDomainBreakdown(itemHistory) {
+function computeDomainBreakdown(itemHistory, birthYear = null) {
   const domains = ['matrix', 'quantitative', 'working_memory'];
   const breakdown = {};
+  const currentYear = new Date().getFullYear();
 
   for (const domain of domains) {
     const domainItems = itemHistory.filter((h) => h.domain === domain);
@@ -76,21 +80,85 @@ function computeDomainBreakdown(itemHistory) {
     }));
 
     if (domainResponses.length === 0) {
-      breakdown[domain] = { answered: 0, correct: 0, theta: 0, score: 100 };
-    } else {
-      const { theta } = estimateAbilityEAP(domainResponses, IQ_ITEM_BANK_BY_ID);
-      const correct = domainItems.filter((h) => h.isCorrect).length;
-      const score = Math.round(Math.max(55, Math.min(145, 100 + 15 * theta)));
       breakdown[domain] = {
-        answered: domainItems.length,
+        iq: 100,
+        percentile: 50,
+        correct: 0,
+        total: 0,
+      };
+    } else {
+      const { theta, sem } = estimateAbilityEAP(domainResponses, IQ_ITEM_BANK_BY_ID);
+      const norm = computeAgeNormedIq(theta, sem, birthYear, currentYear, 0);
+      const correct = domainItems.filter((h) => h.isCorrect).length;
+      breakdown[domain] = {
+        iq: norm.iq,
+        percentile: norm.percentile,
         correct,
-        theta,
-        score,
+        total: domainItems.length,
       };
     }
   }
 
   return breakdown;
+}
+
+/**
+ * Formats a persisted IQ_SESSION record for client consumption.
+ * Strictly strips `detailedReport` unless `reportUnlocked === true`.
+ */
+export function formatSessionForClient(sessionRecord) {
+  if (!sessionRecord) return null;
+
+  const reportUnlocked = sessionRecord.reportUnlocked === true;
+  const summary = sessionRecord.summary || {};
+  const compositeIq =
+    sessionRecord.compositeIq ?? summary.compositeIq ?? summary.iq ?? 100;
+  const ciLow =
+    sessionRecord.ciLow ??
+    summary.ciLow ??
+    summary.confidenceBand?.[0] ??
+    Math.max(55, compositeIq - 5);
+  const ciHigh =
+    sessionRecord.ciHigh ??
+    summary.ciHigh ??
+    summary.confidenceBand?.[1] ??
+    Math.min(145, compositeIq + 5);
+  const percentile = sessionRecord.percentile ?? summary.percentile ?? 50;
+  const classificationLabel =
+    sessionRecord.classificationLabel ||
+    summary.classificationLabel ||
+    getIqClassification(compositeIq);
+  const totalCorrect =
+    sessionRecord.totalCorrect ?? summary.totalCorrect ?? summary.correctCount ?? 0;
+  const totalItems =
+    sessionRecord.totalItems ?? summary.totalItems ?? summary.itemsAnswered ?? 0;
+  const durationMs =
+    sessionRecord.durationMs ?? summary.durationMs ?? summary.totalDurationMs ?? 0;
+  const missedCount =
+    typeof sessionRecord.missedCount === 'number'
+      ? sessionRecord.missedCount
+      : Math.max(0, totalItems - totalCorrect);
+
+  const payload = {
+    sessionId: sessionRecord.sessionId,
+    status: sessionRecord.status,
+    compositeIq,
+    ciLow,
+    ciHigh,
+    percentile,
+    classificationLabel,
+    totalCorrect,
+    totalItems,
+    durationMs,
+    missedCount,
+    reportUnlocked,
+  };
+
+  if (reportUnlocked && sessionRecord.detailedReport) {
+    payload.detailedReport = sessionRecord.detailedReport;
+  }
+
+  return payload;
 }
 
 async function handleStart(userId, body) {
@@ -197,7 +265,7 @@ async function handleAnswer(userId, body) {
     return jsonResponse(409, {
       error: 'Session already finalized',
       status: session.status,
-      summary: session.summary || null,
+      summary: formatSessionForClient(session),
     });
   }
 
@@ -229,7 +297,9 @@ async function handleAnswer(userId, body) {
     questionId,
     domain: item.domain,
     selectedOption: selectedOption || null,
+    correctOption: expectedCorrectOption,
     isCorrect,
+    responseTimeMs: serverResponseMs,
     serverResponseMs,
     tabBlurCount: Number(tabBlurCount) || 0,
     hiddenDurationMs: Number(hiddenDurationMs) || 0,
@@ -254,31 +324,78 @@ async function handleAnswer(userId, body) {
 
   if (!nextItem) {
     const finalStatus = isExpired ? 'expired' : 'completed';
-    const normResult = computeAgeNormedIq(theta, sem, session.birthYear);
-    const domainBreakdown = computeDomainBreakdown(updatedHistory);
+    const speedStats = computeSpeedAdjustment(updatedHistory, IQ_ITEM_BANK_BY_ID);
+    const normResult = computeAgeNormedIq(
+      theta,
+      sem,
+      session.birthYear,
+      new Date().getFullYear(),
+      speedStats.deltaTheta
+    );
+    const domainBreakdown = computeDomainBreakdown(updatedHistory, session.birthYear);
+    const totalCorrect = updatedHistory.filter((h) => h.isCorrect).length;
+    const totalItems = updatedAnsweredIds.length;
+    const missedCount = updatedHistory.filter((h) => !h.isCorrect).length;
+    const durationMs = now - session.startedAt;
+    const reportUnlocked = session.reportUnlocked === true;
+
+    const itemReview = updatedHistory.map((h) => {
+      const bankItem = IQ_ITEM_BANK_BY_ID[h.questionId];
+      return {
+        questionId: h.questionId,
+        domain: h.domain,
+        prompt: bankItem?.prompt || '',
+        userAnswer: h.selectedOption,
+        correctAnswer: h.correctOption ?? bankItem?.correctOption ?? null,
+        isCorrect: h.isCorrect,
+        rationale: bankItem?.rationale || '',
+        responseTimeMs: h.responseTimeMs ?? h.serverResponseMs ?? null,
+      };
+    });
+
+    const detailedReport = {
+      domainBreakdown,
+      speedStats,
+      theta,
+      sem,
+      itemReview,
+    };
 
     const summary = {
       sessionId,
       status: finalStatus,
-      iq: normResult.iq,
+      compositeIq: normResult.iq,
+      ciLow: normResult.confidenceBand[0],
+      ciHigh: normResult.confidenceBand[1],
       percentile: normResult.percentile,
-      confidenceBand: normResult.confidenceBand,
-      theta,
-      adjustedTheta: normResult.adjustedTheta,
-      sem,
-      itemsAnswered: updatedAnsweredIds.length,
-      correctCount: updatedHistory.filter((h) => h.isCorrect).length,
-      totalDurationMs: now - session.startedAt,
-      domainBreakdown,
+      classificationLabel: normResult.classificationLabel,
+      totalCorrect,
+      totalItems,
+      durationMs,
+      missedCount,
+      reportUnlocked,
     };
+
+    console.log('Finalizing IQ session:', {
+      sessionId,
+      userId,
+      finalStatus,
+      totalItems,
+      totalCorrect,
+      missedCount,
+      compositeIq: normResult.iq,
+    });
 
     await docClient.send(
       new UpdateCommand({
         TableName: TABLE_NAME,
         Key: { PK: pk, SK: sk },
         UpdateExpression:
-          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, summary = :sum REMOVE currentItemId, currentCorrectOption',
-        ExpressionAttributeNames: { '#st': 'status' },
+          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, reportUnlocked = :ru, missedCount = :mc, compositeIq = :iq, ciLow = :cil, ciHigh = :cih, #pct = :pct, classificationLabel = :cls, totalCorrect = :tc, totalItems = :ti, durationMs = :dur, detailedReport = :dr, summary = :sum REMOVE currentItemId, currentCorrectOption',
+        ExpressionAttributeNames: {
+          '#st': 'status',
+          '#pct': 'percentile',
+        },
         ExpressionAttributeValues: {
           ':st': finalStatus,
           ':th': theta,
@@ -287,14 +404,48 @@ async function handleAnswer(userId, body) {
           ':dc': updatedDomainCounts,
           ':ih': updatedHistory,
           ':now': now,
+          ':ru': reportUnlocked,
+          ':mc': missedCount,
+          ':iq': normResult.iq,
+          ':cil': normResult.confidenceBand[0],
+          ':cih': normResult.confidenceBand[1],
+          ':pct': normResult.percentile,
+          ':cls': normResult.classificationLabel,
+          ':tc': totalCorrect,
+          ':ti': totalItems,
+          ':dur': durationMs,
+          ':dr': detailedReport,
           ':sum': summary,
         },
       })
     );
 
+    const completedRecord = {
+      ...session,
+      status: finalStatus,
+      theta,
+      sem,
+      answeredIds: updatedAnsweredIds,
+      domainCounts: updatedDomainCounts,
+      itemHistory: updatedHistory,
+      completedAt: now,
+      reportUnlocked,
+      missedCount,
+      compositeIq: normResult.iq,
+      ciLow: normResult.confidenceBand[0],
+      ciHigh: normResult.confidenceBand[1],
+      percentile: normResult.percentile,
+      classificationLabel: normResult.classificationLabel,
+      totalCorrect,
+      totalItems,
+      durationMs,
+      detailedReport,
+      summary,
+    };
+
     return jsonResponse(200, {
       completed: true,
-      summary,
+      summary: formatSessionForClient(completedRecord),
     });
   }
 
@@ -326,6 +477,60 @@ async function handleAnswer(userId, body) {
   });
 }
 
+async function handleGetSession(userId, sessionId) {
+  if (!sessionId) {
+    return jsonResponse(400, { error: 'Missing sessionId' });
+  }
+
+  const pk = `USER#${userId}`;
+  const sk = `IQ_SESSION#${sessionId}`;
+
+  const sessionRes = await docClient.send(
+    new GetCommand({
+      TableName: TABLE_NAME,
+      Key: { PK: pk, SK: sk },
+    })
+  );
+
+  const session = sessionRes.Item;
+  if (!session) {
+    return jsonResponse(404, { error: 'IQ session not found' });
+  }
+
+  return jsonResponse(200, {
+    session: formatSessionForClient(session),
+  });
+}
+
+/**
+ * Internal / webhook-ready helper to unlock a completed session's detailed diagnostic report.
+ */
+export async function unlockSessionReport(userId, sessionId) {
+  if (!userId || !sessionId) {
+    throw new Error('userId and sessionId are required to unlock a session report');
+  }
+
+  const pk = `USER#${userId}`;
+  const sk = `IQ_SESSION#${sessionId}`;
+  const unlockedAt = new Date().toISOString();
+
+  const updateRes = await docClient.send(
+    new UpdateCommand({
+      TableName: TABLE_NAME,
+      Key: { PK: pk, SK: sk },
+      UpdateExpression: 'SET reportUnlocked = :ru, unlockedAt = :ua',
+      ConditionExpression: 'attribute_exists(PK) AND attribute_exists(SK)',
+      ExpressionAttributeValues: {
+        ':ru': true,
+        ':ua': unlockedAt,
+      },
+      ReturnValues: 'ALL_NEW',
+    })
+  );
+
+  return formatSessionForClient(updateRes.Attributes);
+}
+
 export async function handler(event) {
   const method = event.requestContext?.http?.method || event.httpMethod || 'POST';
   if (method === 'OPTIONS') {
@@ -348,6 +553,12 @@ export async function handler(event) {
   }
 
   try {
+    if (method === 'GET') {
+      const sessionMatch = rawPath.match(/\/iq\/session\/([^/]+)\/?$/);
+      if (sessionMatch) {
+        return await handleGetSession(userId, decodeURIComponent(sessionMatch[1]));
+      }
+    }
     if (rawPath.endsWith('/iq/start')) {
       return await handleStart(userId, body);
     }
