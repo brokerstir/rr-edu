@@ -9,7 +9,7 @@ import { useId } from 'react';
  */
 
 // Helper to render individual declarative shape primitives
-function renderShape(shape, cellCenterX, cellCenterY, patternMap, index) {
+function renderShape(shape, cellCenterX, cellCenterY, patternMap, index, coordScale = 1, isPercentCoords = false) {
   const {
     type = 'circle',
     x = 0,
@@ -21,10 +21,11 @@ function renderShape(shape, cellCenterX, cellCenterY, patternMap, index) {
     strokeWidth = 2
   } = shape;
 
-  // Local coordinates: if x/y are within [-60, 60], treat as offset from center.
-  // If absolute within [0, 100], offset from 50.
-  const cx = cellCenterX + (Math.abs(x) > 40 && x > 0 ? x - 50 : x);
-  const cy = cellCenterY + (Math.abs(y) > 40 && y > 0 ? y - 50 : y);
+  // Support both centered offsets ([-50, 50]) and [0, 100] cell-percent coordinates
+  const rawDx = isPercentCoords ? x - 50 : (Math.abs(x) > 40 && x > 0 ? x - 50 : x);
+  const rawDy = isPercentCoords ? y - 50 : (Math.abs(y) > 40 && y > 0 ? y - 50 : y);
+  const cx = cellCenterX + rawDx * coordScale;
+  const cy = cellCenterY + rawDy * coordScale;
 
   const rotTransform = rotation ? `rotate(${rotation} ${cx} ${cy})` : undefined;
 
@@ -126,7 +127,9 @@ function renderShape(shape, cellCenterX, cellCenterY, patternMap, index) {
           cx={cx}
           cy={cy}
           r={size ? Math.max(size / 4, 3.5) : 4}
-          fill={color}
+          fill={fill === 'outline' ? '#0b0f19' : color}
+          stroke={fill === 'outline' ? color : undefined}
+          strokeWidth={fill === 'outline' ? 1.8 : undefined}
         />
       );
 
@@ -153,27 +156,29 @@ function renderShape(shape, cellCenterX, cellCenterY, patternMap, index) {
 
 export default function MatrixGridDiagram({
   matrixSpec,
+  spec,
   selectedOption = null,
   onSelectOption = null,
   interactive = true,
   className = ''
 }) {
   const uniqueId = useId().replace(/:/g, '');
+  const activeSpec = spec || matrixSpec;
 
-  if (!matrixSpec) return null;
+  if (!activeSpec) return null;
 
-  const gridSize = matrixSpec.gridSize === 2 ? 2 : 3;
+  const gridSize = activeSpec.gridSize === 2 ? 2 : 3;
   const totalCells = gridSize * gridSize;
 
   // Build cells array
-  const rawCells = matrixSpec.cells || [];
+  const rawCells = activeSpec.cells || [];
   const cells = [];
 
   for (let r = 0; r < gridSize; r++) {
     for (let c = 0; c < gridSize; c++) {
       const idx = r * gridSize + c;
       const cellSpec =
-        rawCells.find((item) => item.row === r && item.col === c) ||
+        rawCells.find((item) => item && item.row === r && item.col === c) ||
         rawCells[idx] ||
         {};
       const isTarget =
@@ -190,7 +195,17 @@ export default function MatrixGridDiagram({
     }
   }
 
-  const options = matrixSpec.options || [];
+  const options = activeSpec.options || [];
+
+  // Detect whether shapes use [0, 100] cell-percent coordinates (e.g. iqItemBank.js) vs centered offsets (0, 0)
+  const allShapes = [
+    ...cells.flatMap((c) => c.shapes || []),
+    ...options.flatMap((o) => o.shapes || [])
+  ];
+  const isPercentCoords =
+    allShapes.length > 0 &&
+    allShapes.every((s) => (s.x ?? 0) >= 10 && (s.y ?? 0) >= 10) &&
+    allShapes.some((s) => (s.x ?? 0) > 20 || (s.y ?? 0) > 20);
 
   // Collect unique colors used in striped fills to create dynamic patterns
   const stripedColors = new Set();
@@ -220,13 +235,13 @@ export default function MatrixGridDiagram({
   return (
     <div className={`w-full max-w-xl mx-auto flex flex-col items-center select-none ${className}`}>
       {/* Matrix Header / Question Prompt */}
-      {matrixSpec.title && (
+      {activeSpec.title && (
         <div className="w-full text-left mb-3">
           <span className="text-xs font-bold uppercase tracking-wider text-indigo-400">
-            {matrixSpec.title}
+            {activeSpec.title}
           </span>
-          {matrixSpec.subtitle && (
-            <p className="text-xs text-slate-400 mt-0.5">{matrixSpec.subtitle}</p>
+          {activeSpec.subtitle && (
+            <p className="text-xs text-slate-400 mt-0.5">{activeSpec.subtitle}</p>
           )}
         </div>
       )}
@@ -339,7 +354,7 @@ export default function MatrixGridDiagram({
                 />
                 {/* Shapes inside this cell */}
                 {cell.shapes.map((shape, sIdx) =>
-                  renderShape(shape, cx, cy, patternMap, sIdx)
+                  renderShape(shape, cx, cy, patternMap, sIdx, 1, isPercentCoords)
                 )}
               </g>
             );
@@ -431,7 +446,7 @@ export default function MatrixGridDiagram({
                       Object.entries(patternMap).forEach(([color, patId]) => {
                         optPatternMap[color] = `opt-${opt.id}-${patId}`;
                       });
-                      return renderShape(scaledShape, cx, cy, optPatternMap, sIdx);
+                      return renderShape(scaledShape, cx, cy, optPatternMap, sIdx, 0.75, isPercentCoords);
                     })}
                   </svg>
                 </button>

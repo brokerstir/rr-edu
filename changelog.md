@@ -1,5 +1,31 @@
 # Changelog
 
+## [Released] - `feature-iq-test-phase-2` - 2026-12-03
+## Adaptive IQ Assessment — Phase 2 MVP (CAT-IRT Engine & Adaptive Runner)
+
+### Completed
+* **3PL CAT-IRT Psychometric Engine (`src/utils/irtEngine.js`):**
+  * Implemented 3-Parameter Logistic (3PL) probability modeling, Fisher Information item selection with multi-domain balancing, and 61-point quadrature Expected A Posteriori (EAP) ability ($\theta$) and Standard Error ($SEM$) estimation.
+  * Added hybrid timing and effort-moderated telemetry rules (`25:00` global ceiling, `< 2.5s` rapid-guess likelihood dampening, and `> 240s` / `> 30s` tab-blur calibration exclusion flags).
+  * Implemented continuous lifespan age-normed IQ conversion ($\mu = 100, \sigma = 15$, clamped to `[55, 145]`) with percentile rank and 95% confidence band calculation.
+* **12-Item Calibrated Starter Bank (`src/data/iqItemBank.js`):**
+  * Authored 12 psychometrically calibrated items spanning $b \in [-1.5, +1.9]$ across **Matrix & Spatial Reasoning** (5 items), **Quantitative Reasoning** (4 items), and **Working Memory** (3 forward/reverse span items).
+* **DynamoDB Persistence & Birth-Year Gate (`src/services/dbService.js`, `src/components/IqTestRunner.jsx`):**
+  * Added `saveUserBirthYear`, `saveIqSession`, and `fetchUserIqSessions` using single-table keys (`PK: USER#<userId>`, `SK: PROFILE` / `SK: IQ_SESSION#<sessionId>`), while preserving profile attributes across logins.
+  * Added a pre-test **Birth Year Gate** (validating ages 13+) for age-normalized scoring.
+* **Live Multi-Domain Test Runner (`src/components/IqTestRunner.jsx`, `src/components/MatrixGridDiagram.jsx`):**
+  * Replaced the 2-question placeholder with the full adaptive loop supporting both AWS API mode (`VITE_IQ_API_URL`) and S3 static client fallback mode.
+  * Built domain-specific renderers (SVG progressive matrices with `[0, 100]` cell-percent centering, quantitative cards, and timed sequential stimulus flashes for working memory), live global countdown timer, per-item focus/tab-blur listeners, and a gentle `> 2.5 min` pacing nudge.
+* **Serverless Backend Handler Scaffold (`lambda/iqEngine.mjs`):**
+  * Created Node.js 20 AWS Lambda handler (`POST /iq/start` and `POST /iq/answer`) with Cognito JWT verification, server-authoritative response timing, and answer-key stripping.
+
+### Next Up (Remaining Phase 2 Tasks)
+* [ ] **End-to-End S3 Dev QA:** Run a full adaptive test session on the dev S3 deployment to verify Matrix, Quantitative, and Working Memory rendering, timer expiration handling, and DynamoDB `IQ_SESSION` persistence.
+* [ ] **Results Scorecard UI Polish:** Redesign the post-test results view from raw psychometric telemetry ($\theta$, $SE$) into a user-friendly scorecard featuring a bold IQ readout, percentile badge, plain-English score range, visual bell curve marker, collapsible psychometric details, and a CTA funnel into the IB Math courses.
+* [ ] **Landing Page Preview Polish:** Evaluate and refine the interactive matrix preview question on `/iq-test` (adjust difficulty or toggle visibility).
+* [ ] **Expand Calibrated Item Bank (`12` → `24+` items):** Author 12 additional items across upper-ceiling ($b \in [+1.2, +2.4]$) and lower-floor ($b \in [-2.0, -1.0]$) difficulties and raise `TEST_CONFIG.MAX_ITEMS` to `20`.
+* [ ] **Production Lambda & API Gateway Deployment:** Package `lambda/iqEngine.mjs` with `irtEngine.js` and `iqItemBank.js`, attach Cognito JWT authorization on HTTP API Gateway (`POST /iq/start`, `POST /iq/answer`), and configure `VITE_IQ_API_URL` so answer keys and timers are enforced server-side.
+
 ## [Released] - `feature-add-graphs` - 2026-11-25
 ## [Released] - `feature-basic-analytics` - 2026-11-25
 

@@ -1,5 +1,12 @@
 import { DynamoDBClient } from '@aws-sdk/client-dynamodb';
-import { DynamoDBDocumentClient, GetCommand, PutCommand, QueryCommand, DeleteCommand } from '@aws-sdk/lib-dynamodb';
+import {
+  DynamoDBDocumentClient,
+  GetCommand,
+  PutCommand,
+  UpdateCommand,
+  QueryCommand,
+  DeleteCommand
+} from '@aws-sdk/lib-dynamodb';
 import { fetchAuthSession } from '@aws-amplify/auth';
 
 const TABLE_NAME = 'rr-edu-data-dev';
@@ -96,6 +103,7 @@ export async function syncUserProfile(user, options = {}) {
     const createdAt = existingProfile?.createdAt || new Date().toISOString();
 
     const profile = {
+      ...(existingProfile || {}),
       PK: `USER#${userId}`,
       SK: 'PROFILE',
       email,
@@ -442,6 +450,88 @@ export async function getVerifiedQuestions(courseId, topicId) {
     return res.Items || [];
   } catch (err) {
     console.error('Error fetching verified questions:', err);
+    return [];
+  }
+}
+
+/**
+ * Persist birthYear to the authenticated user's PROFILE item (PK: USER#<userId>, SK: PROFILE).
+ */
+export async function saveUserBirthYear(userId, birthYear) {
+  const resolvedUserId = resolveUserId(userId);
+  if (!resolvedUserId) {
+    throw new Error('User authentication required to save birth year.');
+  }
+
+  const numericYear = Number(birthYear);
+  if (!Number.isInteger(numericYear)) {
+    throw new Error('Birth year must be a valid integer.');
+  }
+
+  const db = await getDbClient();
+  const updatedAt = new Date().toISOString();
+
+  await db.send(new UpdateCommand({
+    TableName: TABLE_NAME,
+    Key: { PK: `USER#${resolvedUserId}`, SK: 'PROFILE' },
+    UpdateExpression: 'SET birthYear = :by, updatedAt = :now',
+    ExpressionAttributeValues: {
+      ':by': numericYear,
+      ':now': updatedAt
+    }
+  }));
+
+  return { birthYear: numericYear, updatedAt };
+}
+
+/**
+ * Persist a completed or expired local IQ adaptive session (PK: USER#<userId>, SK: IQ_SESSION#<sessionId>).
+ */
+export async function saveIqSession(userId, sessionRecord) {
+  const resolvedUserId = resolveUserId(userId);
+  if (!resolvedUserId) {
+    throw new Error('User authentication required to save IQ session.');
+  }
+  if (!sessionRecord?.sessionId) {
+    throw new Error('sessionId is required to save IQ session.');
+  }
+
+  const db = await getDbClient();
+  const item = {
+    ...sessionRecord,
+    PK: `USER#${resolvedUserId}`,
+    SK: `IQ_SESSION#${sessionRecord.sessionId}`,
+    entityType: 'IQ_SESSION',
+    userId: resolvedUserId
+  };
+
+  await db.send(new PutCommand({
+    TableName: TABLE_NAME,
+    Item: item
+  }));
+
+  return item;
+}
+
+/**
+ * Fetch all IQ assessment sessions for a user.
+ */
+export async function fetchUserIqSessions(userId) {
+  try {
+    const resolvedUserId = resolveUserId(userId);
+    if (!resolvedUserId) return [];
+    const db = await getDbClient();
+    const res = await db.send(new QueryCommand({
+      TableName: TABLE_NAME,
+      KeyConditionExpression: 'PK = :pk AND begins_with(SK, :skPrefix)',
+      ExpressionAttributeValues: {
+        ':pk': `USER#${resolvedUserId}`,
+        ':skPrefix': 'IQ_SESSION#'
+      }
+    }));
+    return res.Items || [];
+  } catch (err) {
+    console.error('Error fetching IQ sessions:', err);
     return [];
   }
 }
