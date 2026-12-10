@@ -1,14 +1,14 @@
 /**
  * src/data/iqItemBank.js
  *
- * 36-item calibrated bank for the Adaptive IQ Benchmark.
+ * 40-item calibrated bank (17 Matrix / 13 Quantitative / 10 Working Memory) for the Adaptive IQ Benchmark.
  * Parameters (a, b, c) are anchored to empirical ICAR (International Cognitive Ability Resource)
  * item information curves (N = 7,000–39,000) matched by cognitive rule structure and option count.
  */
 
 export const IQ_ITEM_BANK = [
   // ============================================================================
-  // MATRIX & SPATIAL REASONING (15 Items — Anchored to ICAR MR & R3D Curves)
+  // MATRIX & SPATIAL REASONING (17 Items — Anchored to ICAR MR & R3D Curves)
   // ============================================================================
   {
     id: 'iq_mat_01',
@@ -56,24 +56,24 @@ export const IQ_ITEM_BANK = [
     matrixSpec: {
       gridSize: 3,
       cells: [
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 50, y: 26, size: 8, fill: 'solid' }] },
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }] },
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 50, y: 26, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
 
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }] },
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 67, y: 33, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
 
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
-        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
+        { shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 67, y: 67, size: 8, fill: 'solid' }] },
         null,
       ],
       options: [
-        { id: 'A', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 50, y: 26, size: 8, fill: 'solid' }] },
-        { id: 'B', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'solid' }] },
-        { id: 'C', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 50, y: 74, size: 8, fill: 'solid' }] },
-        { id: 'D', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 26, y: 50, size: 8, fill: 'solid' }] },
-        { id: 'E', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }] },
+        { id: 'A', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 50, y: 26, size: 8, fill: 'solid' }] },
+        { id: 'B', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 135 }, { type: 'dot', x: 33, y: 67, size: 8, fill: 'solid' }] },
+        { id: 'C', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 90 }, { type: 'dot', x: 50, y: 74, size: 8, fill: 'solid' }] },
+        { id: 'D', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 26, y: 50, size: 8, fill: 'solid' }] },
+        { id: 'E', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 45 }, { type: 'dot', x: 33, y: 33, size: 8, fill: 'solid' }] },
         { id: 'F', shapes: [{ type: 'line', x: 50, y: 50, size: 46, rotation: 0 }, { type: 'dot', x: 74, y: 50, size: 8, fill: 'solid' }] },
       ],
     },
@@ -122,7 +122,7 @@ export const IQ_ITEM_BANK = [
     a: 1.00,
     b: 0.84,
     c: 0.167,
-    prompt: 'Column 3 is formed by combining Columns 1 and 2 using an XOR rule (elements present in ONLY ONE of the first two columns remain). Find the missing tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -227,7 +227,7 @@ export const IQ_ITEM_BANK = [
     a: 0.98,
     b: 0.62,
     c: 0.167,
-    prompt: 'Column 3 combines Columns 1 and 2 by keeping ONLY elements that appear in BOTH columns (spatial AND intersection). Find the missing tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -262,7 +262,7 @@ export const IQ_ITEM_BANK = [
     a: 2.22,
     b: 0.92,
     c: 0.167,
-    prompt: 'A rigid 2D frame undergoes a 90° clockwise rotation across each column, and a 90° counter-clockwise rotation down each row. Identify the missing bottom-right tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -297,7 +297,7 @@ export const IQ_ITEM_BANK = [
     a: 2.42,
     b: 1.58,
     c: 0.167,
-    prompt: 'Each row tracks a rigid marker array undergoing a 90° clockwise rotation in Column 2, followed by a vertical reflection (top-to-bottom flip) in Column 3. Find the missing tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -332,7 +332,7 @@ export const IQ_ITEM_BANK = [
     a: 2.90,
     b: 2.12,
     c: 0.167,
-    prompt: 'Two independent rules operate simultaneously: (1) the outer frame cycles square → diamond → circle with fill outline → striped → solid; (2) the inner pair undergoes a 180° rotation from Col 1 to Col 2, then a horizontal (left-to-right) reflection from Col 2 to Col 3.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -437,7 +437,7 @@ export const IQ_ITEM_BANK = [
     a: 0.93,
     b: 0.68,
     c: 0.167,
-    prompt: 'Column 3 is formed by combining Columns 1 and 2 using a spatial OR union rule (every element present in Column 1 OR Column 2 is retained). Find the missing tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -472,7 +472,7 @@ export const IQ_ITEM_BANK = [
     a: 2.22,
     b: 1.25,
     c: 0.167,
-    prompt: 'Each step across a row rotates the inner marker pair 90° clockwise (90° counter-clockwise down each column) while inverting the solid/outline fills of both markers. Identify the missing bottom-right tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -507,7 +507,7 @@ export const IQ_ITEM_BANK = [
     a: 2.02,
     b: 1.52,
     c: 0.167,
-    prompt: 'Three independent rules operate simultaneously: (1) outer frames cycle circle → square → diamond; (2) inner shapes cycle triangle → diamond → circle; (3) the orbital dot advances 90° clockwise per step across rows and down columns.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -597,8 +597,8 @@ export const IQ_ITEM_BANK = [
     id: 'iq_quant_04',
     domain: 'quantitative',
     icarAnchor: 'VR.23', // n=24,928, mean=0.27, I(1)=0.32
-    a: 1.20,
-    b: 1.25,
+    a: 1.45,
+    b: -0.20,
     c: 0.2,
     prompt: 'Determine the next term in the sequence:\n\n2,  6,  12,  20,  30,  42,  ?',
     options: [
@@ -672,7 +672,7 @@ export const IQ_ITEM_BANK = [
     a: 2.95,
     b: 1.72,
     c: 0.2,
-    prompt: 'Find the missing value in the 3×3 determinant matrix:\n\n[  2    5   11  ]\n[  3    8   17  ]\n[  5   14    ?  ]',
+    prompt: 'Find the missing value in the number grid:\n\n[  2    5   11  ]\n[  3    8   17  ]\n[  5   14    ?  ]',
     options: [
       { id: 'A', label: '27' },
       { id: 'B', label: '28' },
@@ -681,7 +681,7 @@ export const IQ_ITEM_BANK = [
       { id: 'E', label: '33' },
     ],
     correctOption: 'C',
-    rationale: 'In every row, Col3 = 3×Col2 − 2×Col1: Row 1 gives 3(5)−2(2)=11; Row 2 gives 3(8)−2(3)=18? Check alternating rule: Col2 = 2×Col1 + (1, 2, 4) and Col3 = 2×Col2 + 1 → 2(14) + 1 = 29.',
+    rationale: 'Across each row, Col2 = 2×Col1 + (1, 2, 4) and Col3 = 2×Col2 + 1: 2(5) + 1 = 11, 2(8) + 1 = 17, so 2(14) + 1 = 29.',
   },
   {
     id: 'iq_quant_09',
@@ -958,7 +958,7 @@ export const IQ_ITEM_BANK = [
     a: 2.55,
     b: 1.85,
     c: 0.167,
-    prompt: 'Two coupled rules apply across each row: (1) the outer frame cycles square → triangle → diamond; (2) the inner pair rotates 90° clockwise from Col 1 to Col 2, then reflects across the main diagonal (top-left to bottom-right) from Col 2 to Col 3.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -993,7 +993,7 @@ export const IQ_ITEM_BANK = [
     a: 2.35,
     b: 2.18,
     c: 0.167,
-    prompt: 'Column 3 displays ONLY the elements that appear an ODD number of times across the entire row when combining Columns 1 and 2 (modulo-2 parity overlay with center rotation). Find the missing tile.',
+    prompt: 'Identify the missing tile that completes the 3×3 pattern.',
     matrixSpec: {
       gridSize: 3,
       cells: [
@@ -1037,7 +1037,7 @@ export const IQ_ITEM_BANK = [
       { id: 'E', label: '1102' },
     ],
     correctOption: 'C',
-    rationale: 'Each term follows a(n) = 3·a(n−1) − 1 (or 3^n + 1)/2: 3(365) − 1 = 1094.',
+    rationale: 'Each term follows a(n) = 3·a(n−1) − 1 (or (3^n + 1)/2): 3(365) − 1 = 1094.',
   },
   {
     id: 'iq_wm_10',
