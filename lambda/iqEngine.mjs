@@ -30,6 +30,7 @@ import {
   shouldStopTest,
   computeAgeNormedIq,
   computeSpeedAdjustment,
+  computeDomainSubscores,
   getIqClassification,
   sanitizeItemForClient,
 } from '../src/utils/irtEngine.js';
@@ -66,40 +67,14 @@ function getAuthenticatedUserId(event) {
   return null;
 }
 
-function computeDomainBreakdown(itemHistory, birthYear = null) {
-  const domains = ['matrix', 'quantitative', 'working_memory'];
-  const breakdown = {};
-  const currentYear = new Date().getFullYear();
-
-  for (const domain of domains) {
-    const domainItems = itemHistory.filter((h) => h.domain === domain);
-    const domainResponses = domainItems.map((h) => ({
-      questionId: h.questionId,
-      isCorrect: h.isCorrect,
-      isRapidGuess: h.isRapidGuess,
-    }));
-
-    if (domainResponses.length === 0) {
-      breakdown[domain] = {
-        iq: 100,
-        percentile: 50,
-        correct: 0,
-        total: 0,
-      };
-    } else {
-      const { theta, sem } = estimateAbilityEAP(domainResponses, IQ_ITEM_BANK_BY_ID);
-      const norm = computeAgeNormedIq(theta, sem, birthYear, currentYear, 0);
-      const correct = domainItems.filter((h) => h.isCorrect).length;
-      breakdown[domain] = {
-        iq: norm.iq,
-        percentile: norm.percentile,
-        correct,
-        total: domainItems.length,
-      };
-    }
+function resolveOptionLabel(optionId, options) {
+  if (!optionId) return null;
+  const target = String(optionId).toUpperCase();
+  const match = (options || []).find((opt) => String(opt?.id || '').toUpperCase() === target);
+  if (match?.label) {
+    return `${optionId} · ${match.label}`;
   }
-
-  return breakdown;
+  return String(optionId);
 }
 
 /**
@@ -210,6 +185,8 @@ async function handleStart(userId, body) {
     lastItemServedAt: now,
     currentItemId: firstItem.id,
     currentCorrectOption: firstItem.correctOption,
+    currentOptions: firstItem.options || firstItem.matrixSpec?.options || [],
+    currentMatrixSpec: firstItem.matrixSpec || null,
     answeredIds: [],
     domainCounts: {},
     itemHistory: [],
@@ -225,6 +202,7 @@ async function handleStart(userId, body) {
   return jsonResponse(200, {
     sessionId,
     expiresAt,
+    serverNow: now,
     questionNumber: 1,
     maxQuestions: TEST_CONFIG.MAX_ITEMS,
     birthYear: birthYear || null,
@@ -240,8 +218,9 @@ async function handleAnswer(userId, body) {
     tabBlurCount = 0,
     hiddenDurationMs = 0,
   } = body || {};
+  const isExpiryFinalization = Boolean(body?.isExpiryFinalization);
 
-  if (!sessionId || !questionId) {
+  if (!sessionId || (!questionId && !isExpiryFinalization)) {
     return jsonResponse(400, { error: 'Missing sessionId or questionId' });
   }
 
@@ -269,53 +248,75 @@ async function handleAnswer(userId, body) {
     });
   }
 
-  const item = IQ_ITEM_BANK_BY_ID[questionId];
-  if (!item) {
-    return jsonResponse(400, { error: `Unknown questionId: ${questionId}` });
+  const isExpired = now > session.expiresAt || isExpiryFinalization;
+  const skipUnansweredFinalItem = isExpired && !selectedOption;
+
+  let updatedHistory = session.itemHistory || [];
+  let updatedAnsweredIds = session.answeredIds || [];
+  let updatedDomainCounts = session.domainCounts || {};
+
+  if (!skipUnansweredFinalItem) {
+    const item = IQ_ITEM_BANK_BY_ID[questionId];
+    if (!item) {
+      return jsonResponse(400, { error: `Unknown questionId: ${questionId}` });
+    }
+
+    // Prevent duplicate submission of an already-answered item
+    if (updatedAnsweredIds.includes(questionId)) {
+      return jsonResponse(409, { error: 'Question already answered in this session' });
+    }
+
+    const serverResponseMs = Math.max(0, now - (session.lastItemServedAt || session.startedAt));
+    const expectedCorrectOption =
+      session.currentItemId === questionId && session.currentCorrectOption
+        ? session.currentCorrectOption
+        : item.correctOption;
+    const isCorrect = String(selectedOption || '').toUpperCase() === expectedCorrectOption;
+
+    const servedOptions =
+      session.currentItemId === questionId && Array.isArray(session.currentOptions)
+        ? session.currentOptions
+        : item.options || item.matrixSpec?.options || [];
+    const servedMatrixSpec =
+      item.domain === 'matrix'
+        ? session.currentItemId === questionId && session.currentMatrixSpec
+          ? session.currentMatrixSpec
+          : item.matrixSpec || null
+        : null;
+
+    const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
+      item,
+      serverResponseMs,
+      Number(hiddenDurationMs) || 0
+    );
+
+    const historyEntry = {
+      questionId,
+      domain: item.domain,
+      selectedOption: selectedOption || null,
+      userAnswerLabel: resolveOptionLabel(selectedOption, servedOptions),
+      correctOption: expectedCorrectOption,
+      correctAnswerLabel: resolveOptionLabel(expectedCorrectOption, servedOptions),
+      ...(servedMatrixSpec ? { matrixSpec: servedMatrixSpec } : {}),
+      isCorrect,
+      responseTimeMs: serverResponseMs,
+      serverResponseMs,
+      tabBlurCount: Number(tabBlurCount) || 0,
+      hiddenDurationMs: Number(hiddenDurationMs) || 0,
+      isRapidGuess,
+      excludeFromCalibration,
+      answeredAt: now,
+    };
+
+    updatedHistory = [...updatedHistory, historyEntry];
+    updatedAnsweredIds = [...updatedAnsweredIds, questionId];
+    updatedDomainCounts = {
+      ...updatedDomainCounts,
+      [item.domain]: (updatedDomainCounts[item.domain] || 0) + 1,
+    };
   }
 
-  // Prevent duplicate submission of an already-answered item
-  if (session.answeredIds.includes(questionId)) {
-    return jsonResponse(409, { error: 'Question already answered in this session' });
-  }
-
-  const isExpired = now > session.expiresAt;
-  const serverResponseMs = Math.max(0, now - (session.lastItemServedAt || session.startedAt));
-  const expectedCorrectOption =
-    session.currentItemId === questionId && session.currentCorrectOption
-      ? session.currentCorrectOption
-      : item.correctOption;
-  const isCorrect = String(selectedOption || '').toUpperCase() === expectedCorrectOption;
-
-  const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
-    item,
-    serverResponseMs,
-    Number(hiddenDurationMs) || 0
-  );
-
-  const historyEntry = {
-    questionId,
-    domain: item.domain,
-    selectedOption: selectedOption || null,
-    correctOption: expectedCorrectOption,
-    isCorrect,
-    responseTimeMs: serverResponseMs,
-    serverResponseMs,
-    tabBlurCount: Number(tabBlurCount) || 0,
-    hiddenDurationMs: Number(hiddenDurationMs) || 0,
-    isRapidGuess,
-    excludeFromCalibration,
-    answeredAt: now,
-  };
-
-  const updatedHistory = [...session.itemHistory, historyEntry];
-  const updatedAnsweredIds = [...session.answeredIds, questionId];
-  const updatedDomainCounts = {
-    ...(session.domainCounts || {}),
-    [item.domain]: ((session.domainCounts || {})[item.domain] || 0) + 1,
-  };
-
-  const { theta, sem } = estimateAbilityEAP(updatedHistory, IQ_ITEM_BANK_BY_ID);
+  const { theta, sem, rapidGuessCount } = estimateAbilityEAP(updatedHistory, IQ_ITEM_BANK_BY_ID);
   const rawNextItem =
     isExpired || shouldStopTest(updatedAnsweredIds.length, sem)
       ? null
@@ -332,21 +333,36 @@ async function handleAnswer(userId, body) {
       new Date().getFullYear(),
       speedStats.deltaTheta
     );
-    const domainBreakdown = computeDomainBreakdown(updatedHistory, session.birthYear);
+    const domainBreakdown = computeDomainSubscores(
+      updatedHistory,
+      IQ_ITEM_BANK_BY_ID,
+      theta,
+      session.birthYear
+    );
     const totalCorrect = updatedHistory.filter((h) => h.isCorrect).length;
     const totalItems = updatedAnsweredIds.length;
     const missedCount = updatedHistory.filter((h) => !h.isCorrect).length;
     const durationMs = now - session.startedAt;
     const reportUnlocked = session.reportUnlocked === true;
+    const lowEffortFlag = rapidGuessCount >= 4;
 
     const itemReview = updatedHistory.map((h) => {
       const bankItem = IQ_ITEM_BANK_BY_ID[h.questionId];
+      const fallbackOptions = bankItem?.options || bankItem?.matrixSpec?.options || [];
       return {
         questionId: h.questionId,
         domain: h.domain,
         prompt: bankItem?.prompt || '',
         userAnswer: h.selectedOption,
+        userAnswerLabel:
+          h.userAnswerLabel ?? resolveOptionLabel(h.selectedOption, fallbackOptions),
         correctAnswer: h.correctOption ?? bankItem?.correctOption ?? null,
+        correctAnswerLabel:
+          h.correctAnswerLabel ??
+          resolveOptionLabel(h.correctOption ?? bankItem?.correctOption ?? null, fallbackOptions),
+        ...(h.matrixSpec || bankItem?.matrixSpec
+          ? { matrixSpec: h.matrixSpec ?? bankItem?.matrixSpec }
+          : {}),
         isCorrect: h.isCorrect,
         rationale: bankItem?.rationale || '',
         responseTimeMs: h.responseTimeMs ?? h.serverResponseMs ?? null,
@@ -358,6 +374,8 @@ async function handleAnswer(userId, body) {
       speedStats,
       theta,
       sem,
+      rapidGuessCount,
+      lowEffortFlag,
       itemReview,
     };
 
@@ -373,6 +391,8 @@ async function handleAnswer(userId, body) {
       totalItems,
       durationMs,
       missedCount,
+      rapidGuessCount,
+      lowEffortFlag,
       reportUnlocked,
     };
 
@@ -383,6 +403,7 @@ async function handleAnswer(userId, body) {
       totalItems,
       totalCorrect,
       missedCount,
+      rapidGuessCount,
       compositeIq: normResult.iq,
     });
 
@@ -391,7 +412,7 @@ async function handleAnswer(userId, body) {
         TableName: TABLE_NAME,
         Key: { PK: pk, SK: sk },
         UpdateExpression:
-          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, reportUnlocked = :ru, missedCount = :mc, compositeIq = :iq, ciLow = :cil, ciHigh = :cih, #pct = :pct, classificationLabel = :cls, totalCorrect = :tc, totalItems = :ti, durationMs = :dur, detailedReport = :dr, summary = :sum REMOVE currentItemId, currentCorrectOption',
+          'SET #st = :st, theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, completedAt = :now, reportUnlocked = :ru, missedCount = :mc, compositeIq = :iq, ciLow = :cil, ciHigh = :cih, #pct = :pct, classificationLabel = :cls, totalCorrect = :tc, totalItems = :ti, durationMs = :dur, detailedReport = :dr, summary = :sum REMOVE currentItemId, currentCorrectOption, currentOptions, currentMatrixSpec',
         ExpressionAttributeNames: {
           '#st': 'status',
           '#pct': 'percentile',
@@ -454,7 +475,7 @@ async function handleAnswer(userId, body) {
       TableName: TABLE_NAME,
       Key: { PK: pk, SK: sk },
       UpdateExpression:
-        'SET theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, lastItemServedAt = :now, currentItemId = :nextId, currentCorrectOption = :nextCorrect',
+        'SET theta = :th, sem = :sem, answeredIds = :aids, domainCounts = :dc, itemHistory = :ih, lastItemServedAt = :now, currentItemId = :nextId, currentCorrectOption = :nextCorrect, currentOptions = :nextOpts, currentMatrixSpec = :nextSpec',
       ExpressionAttributeValues: {
         ':th': theta,
         ':sem': sem,
@@ -464,6 +485,8 @@ async function handleAnswer(userId, body) {
         ':now': now,
         ':nextId': nextItem.id,
         ':nextCorrect': nextItem.correctOption,
+        ':nextOpts': nextItem.options || nextItem.matrixSpec?.options || [],
+        ':nextSpec': nextItem.matrixSpec || null,
       },
     })
   );

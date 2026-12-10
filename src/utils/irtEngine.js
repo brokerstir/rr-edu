@@ -66,14 +66,14 @@ export function evaluateResponseTelemetry(item, responseTimeMs, hiddenDurationMs
 }
 
 /**
- * Expected A Posteriori (EAP) estimation of latent ability (theta) and Standard Error (SEM)
- * across the user's full response history.
+ * Internal EAP quadrature helper over THETA_GRID with an arbitrary prior weight array.
  */
-export function estimateAbilityEAP(responses, itemBankById) {
+function runEapQuadrature(responses, itemBankById, priorWeights) {
   if (!responses || responses.length === 0) {
-    return { theta: 0.0, sem: 1.0 };
+    return { theta: 0.0, sem: 1.0, rapidGuessCount: 0 };
   }
 
+  const rapidGuessCount = responses.filter((r) => Boolean(r?.isRapidGuess)).length;
   const posterior = new Float64Array(THETA_GRID.length);
   let normConstant = 0;
 
@@ -85,26 +85,20 @@ export function estimateAbilityEAP(responses, itemBankById) {
       const item = itemBankById[resp.questionId ?? resp.itemId];
       if (!item) continue;
 
-      let p = probability3PL(theta, item);
-
       // Effort-moderated adjustment: if the user rapid-guessed (<2.5s) on a non-trivial item,
-      // shrink the likelihood impact toward chance so one impatient click doesn't crash theta.
-      if (resp.isRapidGuess) {
-        const c = item.c ?? 0.167;
-        p = resp.isCorrect ? 0.5 * p + 0.5 * c : 0.25 * p + 0.75 * c;
-      }
-
+      // treat the response as pure chance (zero information) symmetrically for correct & incorrect.
+      const p = resp.isRapidGuess ? (item.c ?? 0.167) : probability3PL(theta, item);
       const safeP = Math.max(1e-6, Math.min(1 - 1e-6, p));
       logLikelihood += resp.isCorrect ? Math.log(safeP) : Math.log(1 - safeP);
     }
 
-    const weight = PRIOR_WEIGHTS[i] * Math.exp(logLikelihood);
+    const weight = priorWeights[i] * Math.exp(logLikelihood);
     posterior[i] = weight;
     normConstant += weight;
   }
 
   if (normConstant <= 0) {
-    return { theta: 0.0, sem: 1.0 };
+    return { theta: 0.0, sem: 1.0, rapidGuessCount };
   }
 
   let meanTheta = 0;
@@ -122,7 +116,16 @@ export function estimateAbilityEAP(responses, itemBankById) {
   return {
     theta: Number(meanTheta.toFixed(4)),
     sem: Number(Math.sqrt(variance).toFixed(4)),
+    rapidGuessCount,
   };
+}
+
+/**
+ * Expected A Posteriori (EAP) estimation of latent ability (theta) and Standard Error (SEM)
+ * across the user's full response history.
+ */
+export function estimateAbilityEAP(responses, itemBankById) {
+  return runEapQuadrature(responses, itemBankById, PRIOR_WEIGHTS);
 }
 
 /**
@@ -268,17 +271,17 @@ export function computeSpeedAdjustment(responses = [], itemBankById = {}) {
     return { deltaTheta: 0, deltaIq: 0, avgTimeSec: null, speedTier: 'Standard' };
   }
 
-  let totalRatio = 0;
+  let totalLogRatio = 0;
   let totalMs = 0;
   for (const r of timedCorrect) {
     const item = itemBankById[r.questionId ?? r.itemId];
     // Harder items naturally warrant more time: 30s baseline + 10s per unit of difficulty above 0
     const expectedMs = (30 + 10 * Math.max(0, item?.b || 0)) * 1000;
-    totalRatio += expectedMs / Math.max(4000, r.responseTimeMs);
+    totalLogRatio += Math.log(expectedMs / Math.max(4000, r.responseTimeMs));
     totalMs += r.responseTimeMs;
   }
 
-  const meanSpeedRatio = totalRatio / timedCorrect.length; // >1.0 means faster than expected
+  const meanSpeedRatio = Math.exp(totalLogRatio / timedCorrect.length); // >1.0 means faster than expected
   const avgTimeSec = Math.round((totalMs / timedCorrect.length / 1000) * 10) / 10;
 
   // Map speed ratio smoothly into [-0.15, +0.27] theta (~ -2 to +4 IQ points)
@@ -357,6 +360,69 @@ export function computeAgeNormedIq(
     iqMargin,
     classificationLabel: getIqClassification(iq),
   };
+}
+
+/**
+ * Computes empirical-Bayes domain subscores centered on compositeTheta (N(compositeTheta, 1.15))
+ * and converts each domain via computeAgeNormedIq(domainTheta, domainSem, birthYear, currentYear, 0).
+ */
+export function computeDomainSubscores(
+  responses = [],
+  itemBankById = {},
+  compositeTheta = 0,
+  birthYear = null,
+  currentYear = new Date().getFullYear()
+) {
+  const domains = ['matrix', 'quantitative', 'working_memory'];
+  const priorMean = Number.isFinite(Number(compositeTheta)) ? Number(compositeTheta) : 0;
+  const priorSd = 1.15;
+  const domainPriorWeights = THETA_GRID.map((t) =>
+    Math.exp(-0.5 * Math.pow((t - priorMean) / priorSd, 2))
+  );
+
+  const breakdown = {};
+
+  for (const domain of domains) {
+    const domainResponses = (responses || []).filter((r) => {
+      const item = itemBankById[r.questionId ?? r.itemId];
+      return (r.domain ?? item?.domain) === domain;
+    });
+
+    if (domainResponses.length === 0) {
+      breakdown[domain] = {
+        iq: 100,
+        score: 100,
+        percentile: 50,
+        theta: 0,
+        sem: 1.0,
+        correct: 0,
+        total: 0,
+        answered: 0,
+      };
+      continue;
+    }
+
+    const { theta: domainTheta, sem: domainSem } = runEapQuadrature(
+      domainResponses,
+      itemBankById,
+      domainPriorWeights
+    );
+    const norm = computeAgeNormedIq(domainTheta, domainSem, birthYear, currentYear, 0);
+    const correct = domainResponses.filter((r) => r.isCorrect).length;
+
+    breakdown[domain] = {
+      iq: norm.iq,
+      score: norm.iq,
+      percentile: norm.percentile,
+      theta: domainTheta,
+      sem: domainSem,
+      correct,
+      total: domainResponses.length,
+      answered: domainResponses.length,
+    };
+  }
+
+  return breakdown;
 }
 
 /**

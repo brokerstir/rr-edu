@@ -16,6 +16,7 @@ import {
   shouldStopTest,
   computeAgeNormedIq,
   computeSpeedAdjustment,
+  computeDomainSubscores,
   getIqClassification,
   sanitizeItemForClient
 } from '../utils/irtEngine';
@@ -104,6 +105,8 @@ function normalizeSessionResult(raw) {
     totalDurationMs,
     durationMs: totalDurationMs,
     reportUnlocked,
+    rapidGuessCount: raw.rapidGuessCount ?? raw.detailedReport?.rapidGuessCount ?? 0,
+    lowEffortFlag: raw.lowEffortFlag ?? raw.detailedReport?.lowEffortFlag ?? false,
     speedStats: raw.detailedReport?.speedStats ?? raw.speedStats ?? null,
     domainBreakdown: raw.detailedReport?.domainBreakdown ?? raw.domainBreakdown ?? null
   };
@@ -115,34 +118,14 @@ function normalizeSessionResult(raw) {
   return normalized;
 }
 
-function computeDomainBreakdown(itemHistory) {
-  const domains = ['matrix', 'quantitative', 'working_memory'];
-  const breakdown = {};
-
-  for (const domain of domains) {
-    const domainItems = itemHistory.filter((h) => h.domain === domain);
-    const domainResponses = domainItems.map((h) => ({
-      questionId: h.questionId,
-      isCorrect: h.isCorrect,
-      isRapidGuess: h.isRapidGuess
-    }));
-
-    if (domainResponses.length === 0) {
-      breakdown[domain] = { answered: 0, correct: 0, theta: 0, score: 100 };
-    } else {
-      const { theta } = estimateAbilityEAP(domainResponses, IQ_ITEM_BANK_BY_ID);
-      const correct = domainItems.filter((h) => h.isCorrect).length;
-      const score = Math.round(Math.max(55, Math.min(145, 100 + 15 * theta)));
-      breakdown[domain] = {
-        answered: domainItems.length,
-        correct,
-        theta,
-        score
-      };
-    }
+function resolveOptionLabel(optionId, options) {
+  if (!optionId) return null;
+  const target = String(optionId).toUpperCase();
+  const match = (options || []).find((opt) => String(opt?.id || '').toUpperCase() === target);
+  if (match?.label) {
+    return `${optionId} · ${match.label}`;
   }
-
-  return breakdown;
+  return String(optionId);
 }
 
 function WorkingMemoryQuestion({
@@ -479,6 +462,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
   });
   const submittingRef = useRef(false);
   const expiryTriggeredRef = useRef(false);
+  const pendingExpiryRef = useRef(false);
 
   const getCognitoBearerToken = useCallback(async () => {
     const authSession = await fetchAuthSession();
@@ -494,6 +478,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
   const startTestSession = useCallback(
     async (birthYear) => {
       expiryTriggeredRef.current = false;
+      pendingExpiryRef.current = false;
       submittingRef.current = false;
       setErrorMessage('');
       setPersistWarning('');
@@ -515,15 +500,19 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
           throw new Error(data.error || `Failed to start adaptive session (HTTP ${res.status}).`);
         }
 
+        const clockOffsetMs = (data.serverNow ?? Date.now()) - Date.now();
         setSessionMeta({
           sessionId: data.sessionId,
           expiresAt: data.expiresAt,
+          clockOffsetMs,
           questionNumber: data.questionNumber || 1,
           maxQuestions: data.maxQuestions || TEST_CONFIG.MAX_ITEMS,
           mode: 'api'
         });
         setCurrentItem(data.item);
-        setSecondsRemaining(Math.max(0, Math.ceil((data.expiresAt - Date.now()) / 1000)));
+        setSecondsRemaining(
+          Math.max(0, Math.ceil((data.expiresAt - (Date.now() + clockOffsetMs)) / 1000))
+        );
         setPhase('testing');
         return;
       }
@@ -544,6 +533,8 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
         expiresAt,
         lastItemServedAt: now,
         currentCorrectOption: firstItem?.correctOption || null,
+        currentOptions: firstItem?.options || firstItem?.matrixSpec?.options || [],
+        currentMatrixSpec: firstItem?.matrixSpec || null,
         answeredIds: [],
         domainCounts: {},
         itemHistory: [],
@@ -554,6 +545,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
       setSessionMeta({
         sessionId,
         expiresAt,
+        clockOffsetMs: 0,
         questionNumber: 1,
         maxQuestions: TEST_CONFIG.MAX_ITEMS,
         mode: 'local'
@@ -700,6 +692,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
       const tabBlurCount = tel.tabBlurCount;
       const hiddenDurationMs = tel.hiddenDurationMs;
       const chosenOption = selectedOption || null;
+      let sessionFinalized = false;
 
       try {
         if (sessionMeta.mode === 'api' && IQ_API_URL) {
@@ -714,6 +707,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
               sessionId: sessionMeta.sessionId,
               questionId: currentItem.id,
               selectedOption: chosenOption,
+              isExpiryFinalization,
               clientRenderMs,
               tabBlurCount,
               hiddenDurationMs
@@ -722,6 +716,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
 
           const data = await res.json().catch(() => ({}));
           if (res.status === 409 && data.summary) {
+            sessionFinalized = true;
             const normalized = normalizeSessionResult(data.summary);
             setSummary(normalized);
             setPhase('finished');
@@ -733,6 +728,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
           }
 
           if (data.completed) {
+            sessionFinalized = true;
             const normalized = normalizeSessionResult(data.summary);
             setSummary(normalized);
             setPhase('finished');
@@ -761,51 +757,65 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
 
         const now = Date.now();
         const isExpired = isExpiryFinalization || now > local.expiresAt;
-        const serverResponseMs = Math.max(0, now - (local.lastItemServedAt || local.startedAt));
-        const expectedCorrectOption = local.currentCorrectOption || item.correctOption;
-        const isCorrect =
-          Boolean(chosenOption) &&
-          String(chosenOption).toUpperCase() === expectedCorrectOption;
+        const skipUnansweredFinalItem = isExpired && !chosenOption;
 
-        const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
-          item,
-          serverResponseMs,
-          hiddenDurationMs
+        let updatedHistory = local.itemHistory;
+        let updatedAnsweredIds = local.answeredIds;
+        let updatedDomainCounts = local.domainCounts;
+
+        if (!skipUnansweredFinalItem) {
+          const serverResponseMs = Math.max(0, now - (local.lastItemServedAt || local.startedAt));
+          const expectedCorrectOption = local.currentCorrectOption || item.correctOption;
+          const isCorrect =
+            Boolean(chosenOption) &&
+            String(chosenOption).toUpperCase() === expectedCorrectOption;
+
+          const servedOptions =
+            Array.isArray(local.currentOptions) && local.currentOptions.length > 0
+              ? local.currentOptions
+              : item.options || item.matrixSpec?.options || [];
+          const servedMatrixSpec =
+            item.domain === 'matrix'
+              ? local.currentMatrixSpec || item.matrixSpec || null
+              : null;
+
+          const { isRapidGuess, excludeFromCalibration } = evaluateResponseTelemetry(
+            item,
+            serverResponseMs,
+            hiddenDurationMs
+          );
+
+          const historyEntry = {
+            questionId: item.id,
+            domain: item.domain,
+            selectedOption: chosenOption,
+            userAnswerLabel: resolveOptionLabel(chosenOption, servedOptions),
+            correctOption: expectedCorrectOption,
+            correctAnswerLabel: resolveOptionLabel(expectedCorrectOption, servedOptions),
+            ...(servedMatrixSpec ? { matrixSpec: servedMatrixSpec } : {}),
+            isCorrect,
+            responseTimeMs: serverResponseMs,
+            serverResponseMs,
+            clientRenderMs,
+            tabBlurCount,
+            hiddenDurationMs,
+            isRapidGuess,
+            excludeFromCalibration,
+            answeredAt: now
+          };
+
+          updatedHistory = [...local.itemHistory, historyEntry];
+          updatedAnsweredIds = [...local.answeredIds, item.id];
+          updatedDomainCounts = {
+            ...local.domainCounts,
+            [item.domain]: (local.domainCounts[item.domain] || 0) + 1
+          };
+        }
+
+        const { theta, sem, rapidGuessCount } = estimateAbilityEAP(
+          updatedHistory,
+          IQ_ITEM_BANK_BY_ID
         );
-
-        const historyEntry = {
-          questionId: item.id,
-          domain: item.domain,
-          selectedOption: chosenOption,
-          correctOption: expectedCorrectOption,
-          isCorrect,
-          responseTimeMs: serverResponseMs,
-          serverResponseMs,
-          clientRenderMs,
-          tabBlurCount,
-          hiddenDurationMs,
-          isRapidGuess,
-          excludeFromCalibration,
-          answeredAt: now
-        };
-
-        const updatedHistory =
-          isExpiryFinalization && !chosenOption
-            ? local.itemHistory
-            : [...local.itemHistory, historyEntry];
-        const updatedAnsweredIds =
-          isExpiryFinalization && !chosenOption
-            ? local.answeredIds
-            : [...local.answeredIds, item.id];
-        const updatedDomainCounts =
-          isExpiryFinalization && !chosenOption
-            ? local.domainCounts
-            : {
-                ...local.domainCounts,
-                [item.domain]: (local.domainCounts[item.domain] || 0) + 1
-              };
-
-        const { theta, sem } = estimateAbilityEAP(updatedHistory, IQ_ITEM_BANK_BY_ID);
         const rawNextItem =
           isExpired || shouldStopTest(updatedAnsweredIds.length, sem)
             ? null
@@ -822,17 +832,32 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
             new Date().getFullYear(),
             speedStats.deltaTheta
           );
-          const domainBreakdown = computeDomainBreakdown(updatedHistory);
+          const domainBreakdown = computeDomainSubscores(
+            updatedHistory,
+            IQ_ITEM_BANK_BY_ID,
+            theta,
+            local.birthYear
+          );
           const correctCount = updatedHistory.filter((h) => h.isCorrect).length;
           const missedCount = updatedHistory.filter((h) => !h.isCorrect).length;
+          const lowEffortFlag = rapidGuessCount >= 4;
           const itemReview = updatedHistory.map((h) => {
             const bankItem = IQ_ITEM_BANK_BY_ID[h.questionId];
+            const fallbackOptions = bankItem?.options || bankItem?.matrixSpec?.options || [];
             return {
               questionId: h.questionId,
               domain: h.domain,
               prompt: bankItem?.prompt || '',
               userAnswer: h.selectedOption,
+              userAnswerLabel:
+                h.userAnswerLabel ?? resolveOptionLabel(h.selectedOption, fallbackOptions),
               correctAnswer: h.correctOption ?? bankItem?.correctOption ?? null,
+              correctAnswerLabel:
+                h.correctAnswerLabel ??
+                resolveOptionLabel(h.correctOption ?? bankItem?.correctOption ?? null, fallbackOptions),
+              ...(h.matrixSpec || bankItem?.matrixSpec
+                ? { matrixSpec: h.matrixSpec ?? bankItem?.matrixSpec }
+                : {}),
               isCorrect: h.isCorrect,
               rationale: bankItem?.rationale || '',
               responseTimeMs: h.responseTimeMs ?? h.serverResponseMs ?? null
@@ -853,6 +878,8 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
             correctCount,
             missedCount,
             totalDurationMs: now - local.startedAt,
+            rapidGuessCount,
+            lowEffortFlag,
             speedStats,
             domainBreakdown,
             reportUnlocked: false,
@@ -860,6 +887,8 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
               domainBreakdown,
               theta,
               sem,
+              rapidGuessCount,
+              lowEffortFlag,
               itemReview
             }
           };
@@ -889,6 +918,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
             );
           }
 
+          sessionFinalized = true;
           setSummary(normalizeSessionResult(finalSummary));
           setPhase('finished');
           onFinishTest?.(normalizeSessionResult(finalSummary));
@@ -901,6 +931,8 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
           sem,
           lastItemServedAt: now,
           currentCorrectOption: nextItem.correctOption,
+          currentOptions: nextItem.options || nextItem.matrixSpec?.options || [],
+          currentMatrixSpec: nextItem.matrixSpec || null,
           answeredIds: updatedAnsweredIds,
           domainCounts: updatedDomainCounts,
           itemHistory: updatedHistory
@@ -916,6 +948,9 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
       } catch (err) {
         setErrorMessage(err?.message || 'Error submitting response. Please try again.');
       } finally {
+        if (sessionFinalized) {
+          pendingExpiryRef.current = false;
+        }
         submittingRef.current = false;
         setSubmitting(false);
       }
@@ -923,26 +958,45 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
     [currentItem, sessionMeta, selectedOption, getCognitoBearerToken, onFinishTest, user]
   );
 
-  // Global 25:00 countdown timer from expiresAt
+  // Flush any timer expiry that fired while an answer submission was in flight
+  useEffect(() => {
+    if (
+      !submitting &&
+      phase === 'testing' &&
+      pendingExpiryRef.current &&
+      !expiryTriggeredRef.current
+    ) {
+      pendingExpiryRef.current = false;
+      expiryTriggeredRef.current = true;
+      submitAnswer({ isExpiryFinalization: true });
+    }
+  }, [submitting, phase, submitAnswer]);
+
+  // Global 15:00 countdown timer from expiresAt
   const expiresAt = phase === 'testing' ? sessionMeta?.expiresAt : null;
+  const clockOffsetMs = sessionMeta?.clockOffsetMs ?? 0;
   useEffect(() => {
     if (!expiresAt) return;
 
     const tick = () => {
-      const remainingMs = expiresAt - Date.now();
+      const remainingMs = expiresAt - (Date.now() + clockOffsetMs);
       const nextSecs = Math.max(0, Math.ceil(remainingMs / 1000));
       setSecondsRemaining(nextSecs);
 
       if (remainingMs <= 0 && !expiryTriggeredRef.current) {
-        expiryTriggeredRef.current = true;
-        submitAnswer({ isExpiryFinalization: true });
+        if (submittingRef.current) {
+          pendingExpiryRef.current = true;
+        } else {
+          expiryTriggeredRef.current = true;
+          submitAnswer({ isExpiryFinalization: true });
+        }
       }
     };
 
     tick();
     const interval = setInterval(tick, 500);
     return () => clearInterval(interval);
-  }, [expiresAt, submitAnswer]);
+  }, [expiresAt, clockOffsetMs, submitAnswer]);
 
   const handleBirthYearSubmit = async (e) => {
     e.preventDefault();
@@ -1385,6 +1439,17 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
                           <p className="text-xs text-slate-200 leading-relaxed">{entry.prompt}</p>
                         )}
 
+                        {entry.matrixSpec && (
+                          <div className="py-1">
+                            <MatrixGridDiagram
+                              spec={entry.matrixSpec}
+                              selectedOption={entry.userAnswer}
+                              interactive={false}
+                              className="max-w-sm"
+                            />
+                          </div>
+                        )}
+
                         <div className="flex flex-wrap items-center gap-4 text-xs">
                           <span className="text-slate-400">
                             Your answer:{' '}
@@ -1393,14 +1458,14 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
                                 entry.isCorrect ? 'text-emerald-300' : 'text-rose-300'
                               }`}
                             >
-                              {entry.userAnswer || '—'}
+                              {entry.userAnswerLabel || entry.userAnswer || '—'}
                             </span>
                           </span>
                           {!entry.isCorrect && (
                             <span className="text-slate-400">
                               Correct answer:{' '}
                               <span className="font-bold text-emerald-300">
-                                {entry.correctAnswer || '—'}
+                                {entry.correctAnswerLabel || entry.correctAnswer || '—'}
                               </span>
                             </span>
                           )}
@@ -1506,7 +1571,7 @@ export default function IqTestRunner({ onExit, onFinishTest, onUnlockReport }) {
               className="w-full bg-amber-500/10 border border-amber-500/25 rounded-xl px-4 py-2 text-xs text-amber-200 flex items-center justify-between gap-2"
             >
               <span>
-                ⏱ You have spent over 2.5 minutes on this item — feel free to select your best answer and keep moving within the 25-minute limit.
+                ⏱ You have spent over 2.5 minutes on this item — feel free to select your best answer and keep moving within the 15-minute limit.
               </span>
             </div>
           )}
