@@ -38,8 +38,11 @@
 #   8. View verified audit questions for a course:
 #      ./scripts/db_query.sh verified "ib_math_aa_sl"
 #
+#   9. Unverify one or more questions (deletes DynamoDB AUDIT# record and clears local JSON verified flags):
+#      ./scripts/db_query.sh unverify "ib_math_ai_sl" "topic_3_q1" "topic_3_q2"
+#
 # ── ATTEMPT ANALYTICS COMMANDS ───────────────────────────────────────────────
-#   9.  All PROGRESS items grouped by user, with per-question breakdown
+#   10. All PROGRESS items grouped by user, with per-question breakdown
 #       and subpart outcomes from the latest graded history entry:
 #       ./scripts/db_query.sh attempts
 #       ./scripts/db_query.sh attempts ib_math_aa_sl
@@ -69,12 +72,16 @@ COURSE_ID=$3
 
 USAGE_SHORT="Usage: $0 <command> [args...]
   User commands:      users | profile | courses | progress | all
-  Issue/Audit:        issues | close-issue | verified
-  Analytics commands: attempts | user-summary | question-stats | topic-stats | question-attempts"
+  Issue/Audit:        issues | close-issue | verified | unverify
+  Analytics commands: attempts | user-summary | question-stats | topic-stats | question-attempts
 
-if [ -z "$COMMAND" ]; then
+Examples:
+  $0 verified ib_math_ai_sl
+  $0 unverify ib_math_ai_sl topic_3_q1 topic_3_q2"
+
+if [ -z "$COMMAND" ] || [ "$COMMAND" = "--help" ] || [ "$COMMAND" = "-h" ] || [ "$COMMAND" = "help" ]; then
   echo "$USAGE_SHORT"
-  exit 1
+  exit 0
 fi
 
 # ─── Helper: paginated full-table scan of PROGRESS items ─────────────────────
@@ -359,6 +366,74 @@ case $COMMAND in
     else
       echo "$RAW_RES"
     fi
+    ;;
+
+  # 9. Unverify one or more questions (clears DynamoDB AUDIT# record & local JSON verified flags)
+  # Usage: ./scripts/db_query.sh unverify <course_id> <question_id_1> [question_id_2 ...]
+  unverify)
+    TARGET_COURSE="$2"
+    if [ -z "$TARGET_COURSE" ] || [ -z "$3" ]; then
+      echo "Error: course_id and at least one question_id are required"
+      echo "Usage: $0 unverify <course_id> <question_id_1> [question_id_2 ...]"
+      echo "Example: $0 unverify ib_math_ai_sl topic_3_q1 topic_3_q2"
+      exit 1
+    fi
+    shift 2
+
+    SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+    REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+    AUDIT_RES=$(aws dynamodb query \
+      --table-name "$TABLE_NAME" \
+      --key-condition-expression "PK = :pk" \
+      --expression-attribute-values "{\":pk\":{\"S\":\"AUDIT#${TARGET_COURSE}\"}}" \
+      --output json) || { echo "Error querying DynamoDB audit records for $TARGET_COURSE"; exit 1; }
+
+    for QID in "$@"; do
+      echo "Unverifying $TARGET_COURSE / $QID..."
+
+      # 1. Remove DynamoDB AUDIT#<course_id> record if present
+      MATCHED_SK=$(echo "$AUDIT_RES" | jq -r --arg qid "$QID" '
+        [.Items[] | select((.questionId.S // "") == $qid or ((.SK.S // "") | endswith("#Q#" + $qid)))] | first | .SK.S // empty
+      ')
+
+      if [ -n "$MATCHED_SK" ]; then
+        aws dynamodb delete-item \
+          --table-name "$TABLE_NAME" \
+          --key "{\"PK\":{\"S\":\"AUDIT#${TARGET_COURSE}\"},\"SK\":{\"S\":\"${MATCHED_SK}\"}}" >/dev/null
+        echo "  ✅ DynamoDB: deleted audit record ($MATCHED_SK)"
+      else
+        echo "  ℹ️  DynamoDB: no audit record found (already unverified)"
+      fi
+
+      # 2. Clear verified metadata in local question JSON and topic bundle if present
+      Q_FILE="${REPO_ROOT}/public/data/${TARGET_COURSE}/questions/${QID}.json"
+      if [ -f "$Q_FILE" ]; then
+        HAS_VERIFIED=$(jq -r 'has("verified") or has("verifiedAt") or has("verifiedBy")' "$Q_FILE")
+        if [ "$HAS_VERIFIED" = "true" ]; then
+          TMP_Q=$(mktemp)
+          jq 'del(.verified, .verifiedAt, .verifiedBy)' "$Q_FILE" > "$TMP_Q" && mv "$TMP_Q" "$Q_FILE"
+          echo "  ✅ Local JSON: cleared verified flag in public/data/${TARGET_COURSE}/questions/${QID}.json"
+        else
+          echo "  ℹ️  Local JSON: public/data/${TARGET_COURSE}/questions/${QID}.json already unverified"
+        fi
+
+        TOPIC_NUM=$(jq -r '.topic_number // empty' "$Q_FILE")
+        if [ -n "$TOPIC_NUM" ]; then
+          BUNDLE_FILE="${REPO_ROOT}/public/data/${TARGET_COURSE}/topic_${TOPIC_NUM}.json"
+          if [ -f "$BUNDLE_FILE" ]; then
+            BUNDLE_HAS_VERIFIED=$(jq -r --arg qid "$QID" '[.[] | select(.id == $qid) | (has("verified") or has("verifiedAt") or has("verifiedBy"))] | any' "$BUNDLE_FILE")
+            if [ "$BUNDLE_HAS_VERIFIED" = "true" ]; then
+              TMP_B=$(mktemp)
+              jq --arg qid "$QID" 'map(if .id == $qid then del(.verified, .verifiedAt, .verifiedBy) else . end)' "$BUNDLE_FILE" > "$TMP_B" && mv "$TMP_B" "$BUNDLE_FILE"
+              echo "  ✅ Bundle JSON: cleared verified flag in public/data/${TARGET_COURSE}/topic_${TOPIC_NUM}.json"
+            fi
+          fi
+        fi
+      else
+        echo "  ⚠️  Local JSON: file not found at public/data/${TARGET_COURSE}/questions/${QID}.json"
+      fi
+    done
     ;;
 
   # ── ANALYTICS: 8. All PROGRESS items grouped by user ─────────────────────
