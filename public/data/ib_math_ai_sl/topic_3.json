@@ -23,7 +23,129 @@
         "solution": "",
         "ai_explanation": null
       }
-    ]
+    ],
+    "diagramSpec": {
+      "title": "Annular Sector",
+      "caption": "Diagram not to scale",
+      "points": [
+        {
+          "id": "O",
+          "x": 0,
+          "y": 0,
+          "label": "",
+          "dot": true
+        },
+        {
+          "id": "I1",
+          "x": -9,
+          "y": 10.72,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "I2",
+          "x": -9,
+          "y": -10.72,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "O1",
+          "x": -18,
+          "y": 21.45,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "O2",
+          "x": -18,
+          "y": -21.45,
+          "label": "",
+          "dot": false
+        }
+      ],
+      "annularSectors": [
+        {
+          "cx": 0,
+          "cy": 0,
+          "innerR": 14,
+          "outerR": 28,
+          "startAngle": 230,
+          "endAngle": 490,
+          "fill": "rgba(148, 163, 184, 0.16)"
+        }
+      ],
+      "circles": [
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 14,
+          "startAngle": 230,
+          "endAngle": 490,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 28,
+          "startAngle": 230,
+          "endAngle": 490,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        }
+      ],
+      "segments": [
+        {
+          "from": "O",
+          "to": "I1",
+          "dashed": true,
+          "ticks": 1,
+          "color": "#94a3b8",
+          "tickColor": "#cbd5e1",
+          "strokeWidth": 1.5
+        },
+        {
+          "from": "O",
+          "to": "I2",
+          "dashed": true,
+          "ticks": 1,
+          "color": "#94a3b8",
+          "tickColor": "#cbd5e1",
+          "strokeWidth": 1.5
+        },
+        {
+          "from": "I1",
+          "to": "O1",
+          "ticks": 1,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "from": "I2",
+          "to": "O2",
+          "label": "14 cm",
+          "labelOffset": [
+            -26,
+            -6
+          ],
+          "ticks": 1,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        }
+      ],
+      "angles": [
+        {
+          "vertex": "O",
+          "from": "I2",
+          "to": "I1",
+          "label": "260°",
+          "radius": 20,
+          "color": "#818cf8",
+          "reflex": true
+        }
+      ]
+    }
   },
   {
     "id": "topic_3_q2",
@@ -39,7 +161,221 @@
         "final_answer": "",
         "mark_breakdown": [],
         "solution": "",
-        "ai_explanation": null
+        "ai_explanation": null,
+        "diagramSpec": {
+          "title": "Right Square-Based Pyramid",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 15,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FL",
+              "x": -5,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FR",
+              "x": 3,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BR",
+              "x": 5,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BL",
+              "x": -3,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Center",
+              "x": 0,
+              "y": -1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "RightArm",
+              "x": 1,
+              "y": -1,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "FL",
+              "to": "FR",
+              "label": "10 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "ticks": 1,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FR",
+              "to": "BR",
+              "ticks": 1,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "BR",
+              "to": "BL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "BL",
+              "to": "FL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "Apex",
+              "to": "FL",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "FR",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "BR",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "BL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "Apex",
+              "to": "Center",
+              "label": "20 cm",
+              "labelOffset": [
+                -20,
+                0
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "Center",
+              "to": "RightArm",
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.2
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "Center",
+              "arm1": "RightArm",
+              "arm2": "Apex",
+              "size": 10,
+              "color": "#38bdf8"
+            }
+          ]
+        },
+        "answerDiagramSpec": {
+          "title": "Vertical Cross-Section (Slant Height h)",
+          "caption": "Right-angled triangle formed by vertical height (20 cm), half-base (5 cm), and slant height h.",
+          "points": [
+            {
+              "id": "M",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "E",
+              "x": 5,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 20,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "M",
+              "to": "Apex",
+              "label": "20 cm",
+              "labelOffset": [
+                -22,
+                0
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "M",
+              "to": "E",
+              "label": "5 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "E",
+              "to": "Apex",
+              "label": "h cm",
+              "labelOffset": [
+                16,
+                -2
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "M",
+              "arm1": "E",
+              "arm2": "Apex",
+              "size": 12,
+              "color": "#cbd5e1"
+            }
+          ]
+        }
       },
       {
         "subpart": "b",
@@ -47,7 +383,156 @@
         "final_answer": "",
         "mark_breakdown": [],
         "solution": "",
-        "ai_explanation": null
+        "ai_explanation": null,
+        "diagramSpec": {
+          "title": "Sector Prism",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "O1",
+              "x": -2,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "A1",
+              "x": -6.53,
+              "y": 2.11,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B1",
+              "x": 2.53,
+              "y": 2.11,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "O2",
+              "x": 2,
+              "y": 3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "A2",
+              "x": -2.53,
+              "y": 5.11,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B2",
+              "x": 6.53,
+              "y": 5.11,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "ArcRef",
+              "x": -2,
+              "y": -5,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "O1",
+              "to": "A1",
+              "label": "5 cm",
+              "labelOffset": [
+                -14,
+                -10
+              ],
+              "ticks": 1,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O1",
+              "to": "B1",
+              "ticks": 1,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O2",
+              "to": "A2",
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "O2",
+              "to": "B2",
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "O1",
+              "to": "O2",
+              "label": "6 cm",
+              "labelOffset": [
+                14,
+                -10
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "A1",
+              "to": "A2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B1",
+              "to": "B2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "ArcRef",
+              "to": "O2",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.2
+            }
+          ],
+          "circles": [
+            {
+              "cx": -2,
+              "cy": 0,
+              "r": 5,
+              "startAngle": 155,
+              "endAngle": 385,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "cx": 2,
+              "cy": 3,
+              "r": 5,
+              "startAngle": 155,
+              "endAngle": 385,
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            }
+          ],
+          "angles": [
+            {
+              "vertex": "O1",
+              "from": "A1",
+              "to": "B1",
+              "label": "230°",
+              "radius": 22,
+              "color": "#818cf8",
+              "reflex": true
+            }
+          ]
+        }
       },
       {
         "subpart": "c",
@@ -55,7 +540,106 @@
         "final_answer": "",
         "mark_breakdown": [],
         "solution": "",
-        "ai_explanation": null
+        "ai_explanation": null,
+        "diagramSpec": {
+          "title": "Composite Solid (Cone on Hemisphere)",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 6,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "RightEdge",
+              "x": 4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "LeftEdge",
+              "x": -4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "Apex",
+              "to": "LeftEdge",
+              "label": "7 cm",
+              "labelOffset": [
+                -14,
+                -6
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "RightEdge",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O",
+              "to": "RightEdge",
+              "label": "4 cm",
+              "labelOffset": [
+                0,
+                -12
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            }
+          ],
+          "ellipses": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 4,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ]
+        }
       }
     ]
   },

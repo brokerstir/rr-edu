@@ -16,8 +16,16 @@ export default function GeometryDiagram({ spec }) {
   const anglesList = spec.angles || [];
   const circlesList = spec.circles || [];
   const ellipsesList = spec.ellipses || spec.ellipticalArcs || [];
+  const annularSectorsList = spec.annularSectors || [];
 
-  if (pointsList.length === 0 && circlesList.length === 0 && ellipsesList.length === 0) return null;
+  if (
+    pointsList.length === 0 &&
+    circlesList.length === 0 &&
+    ellipsesList.length === 0 &&
+    annularSectorsList.length === 0
+  ) {
+    return null;
+  }
 
   // 1. Build lookup dictionary for points by ID
   const pointMap = {};
@@ -57,6 +65,16 @@ export default function GeometryDiagram({ spec }) {
     if (cx + rx > maxX) maxX = cx + rx;
     if (cy - ry < minY) minY = cy - ry;
     if (cy + ry > maxY) maxY = cy + ry;
+  });
+
+  annularSectorsList.forEach((sec) => {
+    const cx = Number(sec.cx || 0);
+    const cy = Number(sec.cy || 0);
+    const outerR = Number(sec.outerR || 0);
+    if (cx - outerR < minX) minX = cx - outerR;
+    if (cx + outerR > maxX) maxX = cx + outerR;
+    if (cy - outerR < minY) minY = cy - outerR;
+    if (cy + outerR > maxY) maxY = cy + outerR;
   });
 
   if (!isFinite(minX)) {
@@ -118,6 +136,45 @@ export default function GeometryDiagram({ spec }) {
               <line x1={toSvgX(0)} y1={0} x2={toSvgX(0)} y2={viewBoxHeight} />
             </g>
           )}
+
+          {/* Filled Annular Sectors */}
+          {annularSectorsList.map((sec, idx) => {
+            const scx = toSvgX(sec.cx || 0);
+            const scy = toSvgY(sec.cy || 0);
+            const rIn = (sec.innerR || 0) * scale;
+            const rOut = (sec.outerR || 1) * scale;
+            const startRad = ((sec.startAngle || 0) * Math.PI) / 180;
+            const endRad = ((sec.endAngle || 0) * Math.PI) / 180;
+
+            let angleDiff = (sec.endAngle || 0) - (sec.startAngle || 0);
+            while (angleDiff < 0) angleDiff += 360;
+            const largeArcFlag = angleDiff > 180 ? 1 : 0;
+
+            const ox1 = scx + rOut * Math.cos(startRad);
+            const oy1 = scy - rOut * Math.sin(startRad);
+            const ox2 = scx + rOut * Math.cos(endRad);
+            const oy2 = scy - rOut * Math.sin(endRad);
+
+            const ix2 = scx + rIn * Math.cos(endRad);
+            const iy2 = scy - rIn * Math.sin(endRad);
+            const ix1 = scx + rIn * Math.cos(startRad);
+            const iy1 = scy - rIn * Math.sin(startRad);
+
+            const d =
+              rIn > 0
+                ? `M ${ox1} ${oy1} A ${rOut} ${rOut} 0 ${largeArcFlag} 0 ${ox2} ${oy2} L ${ix2} ${iy2} A ${rIn} ${rIn} 0 ${largeArcFlag} 1 ${ix1} ${iy1} Z`
+                : `M ${scx} ${scy} L ${ox1} ${oy1} A ${rOut} ${rOut} 0 ${largeArcFlag} 0 ${ox2} ${oy2} Z`;
+
+            return (
+              <path
+                key={`annular-sector-${idx}`}
+                d={d}
+                fill={sec.fill || 'rgba(56, 189, 248, 0.14)'}
+                stroke={sec.stroke || 'none'}
+                strokeWidth={sec.strokeWidth || 1.8}
+              />
+            );
+          })}
 
           {/* Circles & circular arcs */}
           {circlesList.map((c, idx) => {
@@ -292,11 +349,12 @@ export default function GeometryDiagram({ spec }) {
             const labelDist = (rSvg + 12) / scale;
             const labelMathX = v.x + Math.cos(midAngle) * labelDist;
             const labelMathY = v.y + Math.sin(midAngle) * labelDist;
+            const largeArcFlag = ang.reflex && sweep > Math.PI ? 1 : 0;
 
             return (
               <g key={`angle-${idx}`}>
                 <path
-                  d={`M ${sx1} ${sy1} A ${rSvg} ${rSvg} 0 0 0 ${sx2} ${sy2}`}
+                  d={`M ${sx1} ${sy1} A ${rSvg} ${rSvg} 0 ${largeArcFlag} 0 ${sx2} ${sy2}`}
                   fill="none"
                   stroke={arcColor}
                   strokeWidth="1.6"
@@ -349,6 +407,12 @@ export default function GeometryDiagram({ spec }) {
             const lx = customDx !== 0 || customDy !== 0 ? mx + customDx : mx + perpX * defaultDist;
             const ly = customDx !== 0 || customDy !== 0 ? my + customDy : my + perpY * defaultDist;
 
+            const tickCount = seg.ticks || 0;
+            const ux = dx / len;
+            const uy = dy / len;
+            const tickHalfLen = 4.5;
+            const tickSpacing = 4;
+
             return (
               <g key={`seg-${idx}`}>
                 <line
@@ -361,6 +425,24 @@ export default function GeometryDiagram({ spec }) {
                   strokeDasharray={seg.dashed ? '5 4' : undefined}
                   strokeLinecap="round"
                 />
+                {tickCount > 0 &&
+                  Array.from({ length: tickCount }, (_, tIdx) => {
+                    const offset = (tIdx - (tickCount - 1) / 2) * tickSpacing;
+                    const cx = mx + ux * offset;
+                    const cy = my + uy * offset;
+                    return (
+                      <line
+                        key={`tick-${idx}-${tIdx}`}
+                        x1={cx - perpX * tickHalfLen}
+                        y1={cy - perpY * tickHalfLen}
+                        x2={cx + perpX * tickHalfLen}
+                        y2={cy + perpY * tickHalfLen}
+                        stroke={seg.tickColor || color}
+                        strokeWidth={1.5}
+                        strokeLinecap="round"
+                      />
+                    );
+                  })}
                 {seg.label && (
                   <text
                     x={lx}

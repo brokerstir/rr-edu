@@ -22,5 +22,127 @@
       "solution": "",
       "ai_explanation": null
     }
-  ]
+  ],
+  "diagramSpec": {
+    "title": "Annular Sector",
+    "caption": "Diagram not to scale",
+    "points": [
+      {
+        "id": "O",
+        "x": 0,
+        "y": 0,
+        "label": "",
+        "dot": true
+      },
+      {
+        "id": "I1",
+        "x": -9,
+        "y": 10.72,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "I2",
+        "x": -9,
+        "y": -10.72,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "O1",
+        "x": -18,
+        "y": 21.45,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "O2",
+        "x": -18,
+        "y": -21.45,
+        "label": "",
+        "dot": false
+      }
+    ],
+    "annularSectors": [
+      {
+        "cx": 0,
+        "cy": 0,
+        "innerR": 14,
+        "outerR": 28,
+        "startAngle": 230,
+        "endAngle": 490,
+        "fill": "rgba(148, 163, 184, 0.16)"
+      }
+    ],
+    "circles": [
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 14,
+        "startAngle": 230,
+        "endAngle": 490,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 28,
+        "startAngle": 230,
+        "endAngle": 490,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      }
+    ],
+    "segments": [
+      {
+        "from": "O",
+        "to": "I1",
+        "dashed": true,
+        "ticks": 1,
+        "color": "#94a3b8",
+        "tickColor": "#cbd5e1",
+        "strokeWidth": 1.5
+      },
+      {
+        "from": "O",
+        "to": "I2",
+        "dashed": true,
+        "ticks": 1,
+        "color": "#94a3b8",
+        "tickColor": "#cbd5e1",
+        "strokeWidth": 1.5
+      },
+      {
+        "from": "I1",
+        "to": "O1",
+        "ticks": 1,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "from": "I2",
+        "to": "O2",
+        "label": "14 cm",
+        "labelOffset": [
+          -26,
+          -6
+        ],
+        "ticks": 1,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      }
+    ],
+    "angles": [
+      {
+        "vertex": "O",
+        "from": "I2",
+        "to": "I1",
+        "label": "260°",
+        "radius": 20,
+        "color": "#818cf8",
+        "reflex": true
+      }
+    ]
+  }
 }
