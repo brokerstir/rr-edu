@@ -9,10 +9,27 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$x \\approx 10.2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use cosine ratio in the shaded right-angled triangle: cos(70 deg) = 3.5 / x"
+        },
+        {
+          "code": "A1",
+          "desc": "Rearrange and solve for x"
+        }
+      ],
+      "solution": "$\\text{In the shaded right angled triangle}, \\quad \\cos 70^\\circ = \\frac{3.5}{x}$\n\n$\\therefore x = \\frac{3.5}{\\cos 70^\\circ} \\approx 10.2$",
+      "ai_explanation": {
+        "concept_rule": "In a right triangle, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$.",
+        "step_by_step": [
+          "Identify the angle $70^\\circ$, adjacent side $3.5\\text{ m}$, and hypotenuse $x\\text{ m}$.",
+          "Set up the equation: $\\cos 70^\\circ = \\frac{3.5}{x}$.",
+          "Solve for $x$: $x = \\frac{3.5}{\\cos 70^\\circ} \\approx 10.2$."
+        ],
+        "common_pitfalls": "Multiplying $3.5 \\times \\cos 70^\\circ$ instead of dividing by $\\cos 70^\\circ$."
+      }
     },
     {
       "subpart": "b",

@@ -9,26 +9,79 @@
     {
       "subpart": "a",
       "stem": "Draw a diagram and label it with the given information.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\text{Diagram drawn}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct sketch of rhombus showing bisected diagonals forming right-angled triangles with half-lengths 4 cm and 2.5 cm"
+        }
+      ],
+      "solution": "[Rhombus diagram showing perpendicular diagonals bisecting each other with half-lengths $4\\text{ cm}$ and $2.5\\text{ cm}$, side length $x\\text{ cm}$].",
+      "ai_explanation": {
+        "concept_rule": "The diagonals of a rhombus are perpendicular bisectors of each other, dividing the rhombus into four congruent right-angled triangles.",
+        "step_by_step": [
+          "Draw a rhombus.",
+          "Draw its two diagonals intersecting at $90^\\circ$.",
+          "Label the half-diagonals as $4\\text{ cm}$ and $2.5\\text{ cm}$, and the side length as $x\\text{ cm}$."
+        ],
+        "common_pitfalls": "Labeling full diagonal lengths instead of half-diagonal lengths."
+      }
     },
     {
       "subpart": "b",
       "stem": "Find the length of the sides of the rhombus.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\approx 4.72 \\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply Pythagoras' theorem in one of the right triangles formed by the diagonals"
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate x to find the side length"
+        }
+      ],
+      "solution": "Let $x\\text{ cm}$ be the side length of the rhombus.\n\n$\\therefore x^2 = 4^2 + (2.5)^2 \\quad \\{\\text{Pythagoras}\\}$\n$\\therefore x^2 = 22.25$\n$\\therefore x = \\sqrt{22.25} \\quad \\{x > 0\\}$\n$\\therefore x \\approx 4.72$\n\n$\\therefore \\text{the length of the rhombus' sides are approximately } 4.72\\text{ cm}.$",
+      "ai_explanation": {
+        "concept_rule": "In a rhombus, each side is the hypotenuse of a right triangle whose legs are half the lengths of the diagonals: $s^2 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2$.",
+        "step_by_step": [
+          "Identify legs of the right triangle: $a = 4\\text{ cm}$ and $b = 2.5\\text{ cm}$.",
+          "Apply Pythagoras' theorem: $x^2 = 4^2 + 2.5^2 = 16 + 6.25 = 22.25$.",
+          "Take the square root: $x = \\sqrt{22.25} \\approx 4.72\\text{ cm}$."
+        ],
+        "common_pitfalls": "Using the full diagonal lengths instead of half-lengths in the Pythagorean theorem."
+      }
     },
     {
       "subpart": "c",
       "stem": "Find the measure of the larger angle in the rhombus.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\approx 116^\\circ$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Recognize that the larger diagonal bisects the larger angle, or use tan(theta/2) = 4 / 2.5"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve for half-angle"
+        },
+        {
+          "code": "A1",
+          "desc": "Multiply by 2 to obtain the full obtuse angle theta"
+        }
+      ],
+      "solution": "Let $\\theta$ be the larger angle in the rhombus.\n\n$\\therefore \\text{A}\\widehat{\\text{C}}\\text{B} = \\frac{\\theta}{2} \\quad \\{\\text{diagonals of a rhombus bisect its angles}\\}$\n\n$\\therefore \\tan\\frac{\\theta}{2} = \\frac{4}{2.5}$\n\n$\\therefore \\frac{\\theta}{2} = \\tan^{-1}\\left(\\frac{4}{2.5}\\right)$\n\n$\\therefore \\theta = 2\\tan^{-1}\\left(\\frac{4}{2.5}\\right) \\approx 116^\\circ$",
+      "ai_explanation": {
+        "concept_rule": "The diagonals of a rhombus bisect the vertex angles. The larger interior angle faces the longer diagonal.",
+        "step_by_step": [
+          "The larger angle $\\theta$ faces the longer half-diagonal ($4\\text{ cm}$).",
+          "The diagonal bisects $\\theta$, so half the angle is in a right triangle with opposite side $4$ and adjacent side $2.5$.",
+          "Set up $\\tan\\left(\\frac{\\theta}{2}\\right) = \\frac{4}{2.5} = 1.6$.",
+          "Calculate $\\frac{\\theta}{2} = \\arctan(1.6) \\approx 57.99^\\circ$.",
+          "Multiply by 2 to find $\\theta = 2 \\times 57.99^\\circ \\approx 116^\\circ$."
+        ],
+        "common_pitfalls": "Forgetting to multiply the half-angle by 2, or calculating the smaller angle ($2\\tan^{-1}(2.5/4) \\approx 64^\\circ$) instead of the larger angle."
+      }
     }
   ]
 }

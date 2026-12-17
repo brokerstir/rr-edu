@@ -9,10 +9,32 @@
     {
       "subpart": "",
       "stem": "Suppose $\\text{A}$ is $(3, 4, -6)$, and $\\text{M}(-\\frac{1}{2}, 9, -7)$ is the midpoint of $[AB]$. Find the coordinates of $\\text{B}$.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$(-4, 14, -8)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up the 3D midpoint equation using coordinates of A and unknown B"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve each component equation independently for x, y, and z"
+        },
+        {
+          "code": "A1",
+          "desc": "State the final coordinates of point B"
+        }
+      ],
+      "solution": "$\\text{A}$ is $(3, 4, -6)$ and $\\text{M}$ is $(-\\frac{1}{2}, 9, -7)$.\n\nLet $\\text{B}$ have coordinates $(x, y, z)$.\n\n$\\therefore \\left(\\frac{x + 3}{2}, \\frac{y + 4}{2}, \\frac{z - 6}{2}\\right) = \\left(-\\frac{1}{2}, 9, -7\\right)$\n\n$\\therefore \\frac{x + 3}{2} = -\\frac{1}{2}, \\quad \\frac{y + 4}{2} = 9, \\quad \\text{and} \\quad \\frac{z - 6}{2} = -7$\n\n$\\therefore x + 3 = -1, \\quad y + 4 = 18, \\quad \\text{and} \\quad z - 6 = -14$\n\n$\\therefore x = -4, \\quad y = 14, \\quad \\text{and} \\quad z = -8$\n\n$\\text{So, B has coordinates } (-4, 14, -8).$",
+      "ai_explanation": {
+        "concept_rule": "The midpoint $M$ of segment $AB$ with endpoints $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ is given by $M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}, \\frac{z_1 + z_2}{2}\\right)$.",
+        "step_by_step": [
+          "Express the midpoint of $A(3, 4, -6)$ and $B(x, y, z)$ in component form.",
+          "Equate each component to the given midpoint coordinates $(-\\frac{1}{2}, 9, -7)$.",
+          "Multiply both sides of each equation by 2.",
+          "Isolate $x$, $y$, and $z$ to find the coordinates of point B."
+        ],
+        "common_pitfalls": "Confusing the midpoint with an endpoint and calculating the midpoint of A and M instead of solving for endpoint B."
+      }
     }
   ]
 }

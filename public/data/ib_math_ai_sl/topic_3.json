@@ -652,10 +652,37 @@
       {
         "subpart": "",
         "stem": "The distance from $\\text{P}(k, 6, -5)$ to $\\text{Q}(2, -1, -8)$ is $9$ units. Find the possible values of $k$.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$k \\approx -2.80 \\text{ or } 6.80$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Substitute coordinates of P and Q into the 3D distance formula"
+          },
+          {
+            "code": "A1",
+            "desc": "Simplify distance expression under the square root to k^2 - 4k + 62"
+          },
+          {
+            "code": "M1",
+            "desc": "Set the distance equal to 9 and square both sides to form a quadratic equation"
+          },
+          {
+            "code": "A1",
+            "desc": "Solve the quadratic equation k^2 - 4k - 19 = 0 using technology or the quadratic formula"
+          }
+        ],
+        "solution": "$\\text{P}(k, 6, -5)$ and $\\text{Q}(2, -1, -8)$\n\n$\\text{PQ} = \\sqrt{(2 - k)^2 + (-1 - 6)^2 + (-8 - (-5))^2}$\n$= \\sqrt{(2 - k)^2 + (-7)^2 + (-3)^2}$\n$= \\sqrt{4 - 4k + k^2 + 49 + 9}$\n$= \\sqrt{k^2 - 4k + 62}$\n\nNow $\\text{PQ} = 9\\text{ units}$\n\n$\\therefore \\sqrt{k^2 - 4k + 62} = 9$\n$\\therefore k^2 - 4k + 62 = 81$\n$\\therefore k^2 - 4k - 19 = 0$\n$\\therefore k \\approx -2.80 \\text{ or } 6.80 \\quad \\{\\text{technology}\\}$",
+        "ai_explanation": {
+          "concept_rule": "The distance between two points $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ in three dimensions is given by $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.",
+          "step_by_step": [
+            "Apply the distance formula to points P and Q in terms of $k$.",
+            "Simplify the algebraic terms under the radical.",
+            "Equate the radical expression to the given distance of 9.",
+            "Square both sides to eliminate the square root and rearrange into standard quadratic form $k^2 - 4k - 19 = 0$.",
+            "Solve for $k$ using the quadratic formula $k = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-19)}}{2} = 2 \\pm \\sqrt{23} \\approx -2.80 \\text{ or } 6.80$."
+          ],
+          "common_pitfalls": "Sign errors when subtracting negative coordinates (e.g., $-8 - (-5) = -3$) or incorrectly expanding $(2 - k)^2$."
+        }
       }
     ]
   },
@@ -670,10 +697,32 @@
       {
         "subpart": "",
         "stem": "Suppose $\\text{A}$ is $(3, 4, -6)$, and $\\text{M}(-\\frac{1}{2}, 9, -7)$ is the midpoint of $[AB]$. Find the coordinates of $\\text{B}$.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$(-4, 14, -8)$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set up the 3D midpoint equation using coordinates of A and unknown B"
+          },
+          {
+            "code": "A1",
+            "desc": "Solve each component equation independently for x, y, and z"
+          },
+          {
+            "code": "A1",
+            "desc": "State the final coordinates of point B"
+          }
+        ],
+        "solution": "$\\text{A}$ is $(3, 4, -6)$ and $\\text{M}$ is $(-\\frac{1}{2}, 9, -7)$.\n\nLet $\\text{B}$ have coordinates $(x, y, z)$.\n\n$\\therefore \\left(\\frac{x + 3}{2}, \\frac{y + 4}{2}, \\frac{z - 6}{2}\\right) = \\left(-\\frac{1}{2}, 9, -7\\right)$\n\n$\\therefore \\frac{x + 3}{2} = -\\frac{1}{2}, \\quad \\frac{y + 4}{2} = 9, \\quad \\text{and} \\quad \\frac{z - 6}{2} = -7$\n\n$\\therefore x + 3 = -1, \\quad y + 4 = 18, \\quad \\text{and} \\quad z - 6 = -14$\n\n$\\therefore x = -4, \\quad y = 14, \\quad \\text{and} \\quad z = -8$\n\n$\\text{So, B has coordinates } (-4, 14, -8).$",
+        "ai_explanation": {
+          "concept_rule": "The midpoint $M$ of segment $AB$ with endpoints $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ is given by $M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}, \\frac{z_1 + z_2}{2}\\right)$.",
+          "step_by_step": [
+            "Express the midpoint of $A(3, 4, -6)$ and $B(x, y, z)$ in component form.",
+            "Equate each component to the given midpoint coordinates $(-\\frac{1}{2}, 9, -7)$.",
+            "Multiply both sides of each equation by 2.",
+            "Isolate $x$, $y$, and $z$ to find the coordinates of point B."
+          ],
+          "common_pitfalls": "Confusing the midpoint with an endpoint and calculating the midpoint of A and M instead of solving for endpoint B."
+        }
       }
     ]
   },
@@ -688,10 +737,38 @@
       {
         "subpart": "",
         "stem": "Sydney tower in Australia is the second tallest observation tower in the Southern Hemisphere. Find the volume of the tower.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\approx 14\\,500 \\text{ m}^3$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Determine the height and radius for each of the four cylindrical sections from the given 3D coordinates"
+          },
+          {
+            "code": "M1",
+            "desc": "Calculate the volume of each cylinder using V = pi * r^2 * h"
+          },
+          {
+            "code": "A1",
+            "desc": "Sum all volumes to obtain the exact total in terms of pi"
+          },
+          {
+            "code": "A1",
+            "desc": "Evaluate to correct number of significant figures"
+          }
+        ],
+        "solution": "$\\text{Height of cylinder A} = 247\\text{ m}$\n$\\text{Radius of cylinder A} = 3\\text{ m}$\n\n$\\text{Height of cylinder B} = 258 - 247 = 11\\text{ m}$\n$\\text{Radius of cylinder B} = \\sqrt{6.94^2 + (-8.27)^2} = \\sqrt{116.5565}\\text{ m}$\n\n$\\text{Height of cylinder C} = 279 - 258 = 21\\text{ m}$\n$\\text{Radius of cylinder C} = \\sqrt{5.91^2 + 4.13^2} = \\sqrt{51.985}\\text{ m}$\n\n$\\text{Height of cylinder D} = 309 - 279 = 30\\text{ m}$\n$\\text{Radius of cylinder D} = 0.6\\text{ m}$\n\n$\\text{Volume of tower} = \\text{volume of cylinder A} + \\text{volume of cylinder B} + \\text{volume of cylinder C} + \\text{volume of cylinder D}$\n$= \\pi(3)^2 \\times 247 + \\pi(\\sqrt{116.5565})^2 \\times 11 + \\pi(\\sqrt{51.985})^2 \\times 21 + \\pi(0.6)^2 \\times 30$\n$= 2223\\pi + 1282.1215\\pi + 1091.685\\pi + 10.8\\pi$\n$= 4607.6065\\pi$\n$\\approx 14\\,475.22$\n$\\approx 14\\,500\\text{ m}^3$",
+        "ai_explanation": {
+          "concept_rule": "The volume of a cylinder is $V = \\pi r^2 h$. For a vertical cylinder centered on the $z$-axis, height is the difference in $z$-coordinates, and radius is $\\sqrt{x^2 + y^2}$.",
+          "step_by_step": [
+            "Find height and radius for cylinder A: $h_A = 247$, $r_A = 3$.",
+            "Find height and radius for cylinder B: $h_B = 258 - 247 = 11$, $r_B^2 = 6.94^2 + (-8.27)^2 = 116.5565$.",
+            "Find height and radius for cylinder C: $h_C = 279 - 258 = 21$, $r_C^2 = 5.91^2 + 4.13^2 = 51.985$.",
+            "Find height and radius for cylinder D: $h_D = 309 - 279 = 30$, $r_D = 0.6$.",
+            "Compute each volume $\\pi r^2 h$ and sum them up.",
+            "Round the final answer appropriately (e.g. to 3 significant figures)."
+          ],
+          "common_pitfalls": "Forgetting to square the radius or using cumulative $z$-heights instead of the individual segment heights."
+        }
       }
     ]
   },
@@ -706,26 +783,89 @@
       {
         "subpart": "a",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$x \\approx 16.8, \\; y \\approx 26.1$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set up trigonometric ratios for tan(40 deg) and cos(40 deg)"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate x correctly"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate y correctly"
+          }
+        ],
+        "solution": "$\\tan 40^\\circ = \\frac{x}{20} \\implies x = 20 \\tan 40^\\circ \\approx 16.8$\n\n$\\cos 40^\\circ = \\frac{20}{y} \\implies y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$",
+        "ai_explanation": {
+          "concept_rule": "In a right triangle, $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$ and $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$.",
+          "step_by_step": [
+            "Identify the given side: adjacent $= 20\\text{ m}$, angle $= 40^\\circ$.",
+            "Use $\\tan 40^\\circ = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{x}{20}$ to find $x = 20\\tan 40^\\circ \\approx 16.8$.",
+            "Use $\\cos 40^\\circ = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{20}{y}$ to find $y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$."
+          ],
+          "common_pitfalls": "Writing $y = 20\\cos 40^\\circ$ instead of dividing by $\\cos 40^\\circ$ since $y$ is the hypotenuse."
+        }
       },
       {
         "subpart": "b",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$x \\approx 3.54, \\; y \\approx 1.87$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set up trigonometric ratios for sin(58 deg) and tan(58 deg)"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate x correctly"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate y correctly"
+          }
+        ],
+        "solution": "$\\sin 58^\\circ = \\frac{3}{x} \\implies x = \\frac{3}{\\sin 58^\\circ} \\approx 3.54$\n\n$\\tan 58^\\circ = \\frac{3}{y} \\implies y = \\frac{3}{\\tan 58^\\circ} \\approx 1.87$",
+        "ai_explanation": {
+          "concept_rule": "In a right triangle, $\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$ and $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+          "step_by_step": [
+            "Identify the given side: opposite to $58^\\circ$ is $3\\text{ cm}$.",
+            "To find hypotenuse $x$: $\\sin 58^\\circ = \\frac{3}{x} \\implies x = \\frac{3}{\\sin 58^\\circ} \\approx 3.54$.",
+            "To find adjacent side $y$: $\\tan 58^\\circ = \\frac{3}{y} \\implies y = \\frac{3}{\\tan 58^\\circ} \\approx 1.87$."
+          ],
+          "common_pitfalls": "Multiplying by the trigonometric function instead of dividing when solving for a denominator."
+        }
       },
       {
         "subpart": "c",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$x \\approx 9.23, \\; y \\approx 5.99$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set up trigonometric ratios for cos(33 deg) and sin(33 deg)"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate x correctly"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate y correctly"
+          }
+        ],
+        "solution": "$\\cos 33^\\circ = \\frac{x}{11} \\implies x = 11 \\cos 33^\\circ \\approx 9.23$\n\n$\\sin 33^\\circ = \\frac{y}{11} \\implies y = 11 \\sin 33^\\circ \\approx 5.99$",
+        "ai_explanation": {
+          "concept_rule": "In a right-angled triangle, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$ and $\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$.",
+          "step_by_step": [
+            "Identify hypotenuse $= 11\\text{ cm}$ and angle $= 33^\\circ$.",
+            "For adjacent side $x$, $\\cos 33^\\circ = \\frac{x}{11} \\implies x = 11\\cos 33^\\circ \\approx 9.23$.",
+            "For opposite side $y$, $\\sin 33^\\circ = \\frac{y}{11} \\implies y = 11\\sin 33^\\circ \\approx 5.99$."
+          ],
+          "common_pitfalls": "Confusing opposite and adjacent sides with respect to the $33^\\circ$ angle."
+        }
       }
     ]
   },
@@ -740,26 +880,92 @@
       {
         "subpart": "a",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\theta \\approx 51.3^\\circ, \\; \\phi \\approx 38.7^\\circ$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify correct trigonometric ratios for theta and phi"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate theta using inverse cosine"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate phi using inverse sine or complementary angles"
+          }
+        ],
+        "solution": "$\\cos\\theta = \\frac{5}{8} \\implies \\theta = \\cos^{-1}\\left(\\frac{5}{8}\\right) \\approx 51.3^\\circ$\n\n$\\sin\\phi = \\frac{5}{8} \\implies \\phi = \\sin^{-1}\\left(\\frac{5}{8}\\right) \\approx 38.7^\\circ$",
+        "ai_explanation": {
+          "concept_rule": "Use inverse trigonometric ratios: $\\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}}$ and $\\sin\\phi = \\frac{\\text{opp}}{\\text{hyp}}$.",
+          "step_by_step": [
+            "With respect to $\\theta$, side 5 is adjacent and 8 is hypotenuse, so $\\cos\\theta = \\frac{5}{8}$.",
+            "Calculate $\\theta = \\arccos(5/8) \\approx 51.3^\\circ$.",
+            "With respect to $\\phi$, side 5 is opposite and 8 is hypotenuse, so $\\sin\\phi = \\frac{5}{8}$.",
+            "Calculate $\\phi = \\arcsin(5/8) \\approx 38.7^\\circ$."
+          ],
+          "common_pitfalls": "Calculator in radian mode instead of degree mode."
+        }
       },
       {
         "subpart": "b",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\theta \\approx 52.1^\\circ, \\; \\phi \\approx 37.9^\\circ$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify correct trigonometric ratios for theta and phi"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate theta using inverse sine"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate phi using inverse cosine"
+          }
+        ],
+        "solution": "$\\sin\\theta = \\frac{15}{19} \\implies \\theta = \\sin^{-1}\\left(\\frac{15}{19}\\right) \\approx 52.1^\\circ$\n\n$\\cos\\phi = \\frac{15}{19} \\implies \\phi = \\cos^{-1}\\left(\\frac{15}{19}\\right) \\approx 37.9^\\circ$",
+        "ai_explanation": {
+          "concept_rule": "Use inverse trigonometric functions based on the side of length 15 (opposite to $\\theta$, adjacent to $\\phi$) and hypotenuse of length 19.",
+          "step_by_step": [
+            "For $\\theta$: opposite $= 15$, hypotenuse $= 19$, so $\\sin\\theta = \\frac{15}{19}$.",
+            "Solve for $\\theta = \\arcsin(15/19) \\approx 52.1^\\circ$.",
+            "For $\\phi$: adjacent $= 15$, hypotenuse $= 19$, so $\\cos\\phi = \\frac{15}{19}$.",
+            "Solve for $\\phi = \\arccos(15/19) \\approx 37.9^\\circ$."
+          ],
+          "common_pitfalls": "Swapping the trigonometric functions for $\\theta$ and $\\phi$."
+        }
       },
       {
         "subpart": "c",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\theta \\approx 57.5^\\circ, \\; \\phi \\approx 32.5^\\circ$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set up inverse tangent ratios for theta and phi"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate theta"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate phi"
+          }
+        ],
+        "solution": "$\\tan\\theta = \\frac{11}{7} \\implies \\theta = \\tan^{-1}\\left(\\frac{11}{7}\\right) \\approx 57.5^\\circ$\n\n$\\tan\\phi = \\frac{7}{11} \\implies \\phi = \\tan^{-1}\\left(\\frac{7}{11}\\right) \\approx 32.5^\\circ$",
+        "ai_explanation": {
+          "concept_rule": "In a right triangle where two legs are known, use $\\tan = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+          "step_by_step": [
+            "For $\\theta$, the opposite leg is 11 and adjacent leg is 7: $\\tan\\theta = \\frac{11}{7}$.",
+            "Evaluate $\\theta = \\arctan(11/7) \\approx 57.5^\\circ$.",
+            "For $\\phi$, the opposite leg is 7 and adjacent leg is 11: $\\tan\\phi = \\frac{7}{11}$.",
+            "Evaluate $\\phi = \\arctan(7/11) \\approx 32.5^\\circ$."
+          ],
+          "common_pitfalls": "Inverting the ratio $\\frac{\\text{opp}}{\\text{adj}}$."
+        }
       }
     ]
   },
@@ -774,18 +980,71 @@
       {
         "subpart": "a",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\text{Perimeter} \\approx 25.7\\text{ cm}, \\; \\text{Area} \\approx 28.2\\text{ cm}^2$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Find AB using sin(41 deg) and BC using tan(41 deg)"
+          },
+          {
+            "code": "A1",
+            "desc": "Compute perimeter: AB + BC + AC"
+          },
+          {
+            "code": "M1",
+            "desc": "Use formula Area = 1/2 * base * height"
+          },
+          {
+            "code": "A1",
+            "desc": "Compute area correctly"
+          }
+        ],
+        "solution": "$\\sin 41^\\circ = \\frac{7}{\\text{AB}} \\implies \\text{AB} = \\frac{7}{\\sin 41^\\circ}$\n\nand $\\tan 41^\\circ = \\frac{7}{\\text{BC}} \\implies \\text{BC} = \\frac{7}{\\tan 41^\\circ}$\n\n$\\text{Perimeter} = \\text{AB} + \\text{BC} + \\text{AC}$\n$= \\frac{7}{\\sin 41^\\circ} + \\frac{7}{\\tan 41^\\circ} + 7$\n$\\approx 25.7\\text{ cm}$\n\n$\\text{Area} = \\frac{1}{2} \\times \\text{AC} \\times \\text{BC}$\n$= \\frac{1}{2} \\times 7 \\times \\frac{7}{\\tan 41^\\circ}$\n$\\approx 28.2\\text{ cm}^2$",
+        "ai_explanation": {
+          "concept_rule": "Use trigonometry in the right triangle to find missing sides, then calculate perimeter by summing all sides and area using $\\frac{1}{2}ab$.",
+          "step_by_step": [
+            "From angle $B = 41^\\circ$ and opposite side $AC = 7$, find hypotenuse $AB = \\frac{7}{\\sin 41^\\circ} \\approx 10.67$.",
+            "Find adjacent side $BC = \\frac{7}{\\tan 41^\\circ} \\approx 8.05$.",
+            "Perimeter $= AB + BC + AC \\approx 10.67 + 8.05 + 7 \\approx 25.7\\text{ cm}$.",
+            "Area $= \\frac{1}{2} \\times 7 \\times 8.05 \\approx 28.2\\text{ cm}^2$."
+          ],
+          "common_pitfalls": "Premature rounding of intermediate lengths leading to inaccurate perimeter or area."
+        }
       },
       {
         "subpart": "b",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\text{Perimeter} \\approx 24.0\\text{ m}, \\; \\text{Area} \\approx 21.5\\text{ m}^2$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Find angle ABC using angle sum in triangle BCD"
+          },
+          {
+            "code": "M1",
+            "desc": "Find sides BC and AB using tan(62 deg) and sin(62 deg) in right triangle ABC"
+          },
+          {
+            "code": "A1",
+            "desc": "Compute perimeter = AB + BC + AC"
+          },
+          {
+            "code": "A1",
+            "desc": "Compute area = 1/2 * AC * BC"
+          }
+        ],
+        "solution": "$\\text{A}\\widehat{\\text{B}}\\text{C} = 90^\\circ - 28^\\circ = 62^\\circ \\quad \\{\\text{angles in triangle BCD}\\}$\n\nNow in triangle $\\text{ABC}$:\n$\\tan 62^\\circ = \\frac{9}{\\text{BC}} \\implies \\text{BC} = \\frac{9}{\\tan 62^\\circ}$\n\nand $\\sin 62^\\circ = \\frac{9}{\\text{AB}} \\implies \\text{AB} = \\frac{9}{\\sin 62^\\circ}$\n\n$\\text{Perimeter} = \\text{AB} + \\text{BC} + \\text{AC}$\n$= \\frac{9}{\\sin 62^\\circ} + \\frac{9}{\\tan 62^\\circ} + 9$\n$\\approx 24.0\\text{ m}$\n\n$\\text{Area} = \\frac{1}{2} \\times \\text{AC} \\times \\text{BC}$\n$= \\frac{1}{2} \\times 9 \\times \\frac{9}{\\tan 62^\\circ}$\n$\\approx 21.5\\text{ m}^2$",
+        "ai_explanation": {
+          "concept_rule": "Find unknown angles in a composite right-angled figure, then use basic trigonometry in the relevant triangle to find sides, perimeter, and area.",
+          "step_by_step": [
+            "In right-angled triangle $BCD$, the top angle is $28^\\circ$, so angle $B = 90^\\circ - 28^\\circ = 62^\\circ$.",
+            "In right-angled triangle $ABC$, $AC = 9\\text{ m}$.",
+            "Find $BC = \\frac{9}{\\tan 62^\\circ} \\approx 4.785\\text{ m}$ and $AB = \\frac{9}{\\sin 62^\\circ} \\approx 10.193\\text{ m}$.",
+            "Compute perimeter $= 10.193 + 4.785 + 9 \\approx 24.0\\text{ m}$.",
+            "Compute area $= \\frac{1}{2} \\times 9 \\times 4.785 \\approx 21.5\\text{ m}^2$."
+          ],
+          "common_pitfalls": "Confusing the inner altitude line $CD$ with side $AC$ when calculating triangle measurements."
+        }
       }
     ]
   },
@@ -800,18 +1059,71 @@
       {
         "subpart": "a",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$x \\approx 5.16, \\; \\theta \\approx 47.5^\\circ, \\; y \\approx 12.1$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Use right triangle trigonometry in triangle ABC to find x"
+          },
+          {
+            "code": "M1",
+            "desc": "Use right triangle trigonometry in triangle ACD to find theta"
+          },
+          {
+            "code": "M1",
+            "desc": "Calculate angle DAB and use the cosine rule in triangle DAB to find y"
+          },
+          {
+            "code": "A1",
+            "desc": "Obtain final values for x, theta, and y"
+          }
+        ],
+        "solution": "$\\text{In triangle ABC}, \\quad \\sin 35^\\circ = \\frac{x}{9} \\implies x = 9 \\sin 35^\\circ \\approx 5.16$\n\n$\\text{In triangle ACD}, \\quad \\sin\\theta = \\frac{x}{7} = \\frac{9\\sin 35^\\circ}{7}$\n$\\therefore \\theta = \\sin^{-1}\\left(\\frac{9\\sin 35^\\circ}{7}\\right) \\approx 47.5^\\circ$\n\n$\\text{D}\\widehat{\\text{A}}\\text{B} \\approx 180^\\circ - 35^\\circ - 47.5^\\circ \\quad \\{\\text{angles in triangle DAB}\\}$\n$\\approx 97.5^\\circ$\n\n$\\text{Using the cosine rule in triangle DAB}, \\quad y \\approx \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$",
+        "ai_explanation": {
+          "concept_rule": "Use right-angle trigonometry for shared perpendicular height, then use the cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ to find the third side of a non-right-angled triangle.",
+          "step_by_step": [
+            "From right triangle $ABC$, find height $x = 9\\sin 35^\\circ \\approx 5.16$.",
+            "From right triangle $ACD$, find angle $\\theta = \\sin^{-1}(x/7) \\approx 47.5^\\circ$.",
+            "Angle $DAB = 180^\\circ - 35^\\circ - \\theta \\approx 97.5^\\circ$.",
+            "Apply the cosine rule in triangle $DAB$ with sides 7 and 9 and included angle $97.5^\\circ$: $y = \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$."
+          ],
+          "common_pitfalls": "Using rounded values for $x$ and $\\theta$ during intermediate steps, which can cause inaccuracy in the cosine rule calculation."
+        }
       },
       {
         "subpart": "b",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\theta \\approx 36.7^\\circ, \\; x \\approx 0.485$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Find AD using tan(40 deg) in triangle ACD"
+          },
+          {
+            "code": "M1",
+            "desc": "Find theta using tan(theta) = 5 / AD in triangle ADE"
+          },
+          {
+            "code": "M1",
+            "desc": "Find AE and angle EAB"
+          },
+          {
+            "code": "A1",
+            "desc": "Use cos(angle EAB) = x / AE to find x"
+          }
+        ],
+        "solution": "$\\text{In triangle ACD}, \\quad \\tan 40^\\circ = \\frac{\\text{AD}}{8} \\implies \\text{AD} = 8\\tan 40^\\circ$\n\n$\\text{In triangle ADE}, \\quad \\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{5}{8\\tan 40^\\circ}\\right) \\approx 36.68^\\circ \\approx 36.7^\\circ$\n\n$\\text{and } \\sin 36.68^\\circ \\approx \\frac{5}{\\text{AE}} \\implies \\text{AE} \\approx \\frac{5}{\\sin 36.68^\\circ}$\n\n$\\text{Now } \\text{D}\\widehat{\\text{A}}\\text{C} = 90^\\circ - 40^\\circ = 50^\\circ \\quad \\{\\text{angles in triangle ACD}\\}$\n$\\therefore \\text{E}\\widehat{\\text{A}}\\text{B} \\approx 50^\\circ + 36.68^\\circ \\approx 86.68^\\circ$\n\n$\\text{In triangle ABE}, \\quad \\cos \\text{E}\\widehat{\\text{A}}\\text{B} = \\frac{x}{\\text{AE}}$\n$\\therefore \\cos 86.68^\\circ \\approx \\frac{x}{\\left(\\frac{5}{\\sin 36.68^\\circ}\\right)}$\n$\\therefore x \\approx \\frac{5\\cos 86.68^\\circ}{\\sin 36.68^\\circ} \\approx 0.485$",
+        "ai_explanation": {
+          "concept_rule": "Use nested right-angled triangles to step-by-step resolve side lengths and angles using trigonometric definitions.",
+          "step_by_step": [
+            "In right $\\triangle ACD$, $\\text{AD} = 8\\tan 40^\\circ$.",
+            "In right $\\triangle ADE$, $\\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ} \\implies \\theta \\approx 36.68^\\circ$.",
+            "Find length $AE = \\frac{5}{\\sin\\theta}$.",
+            "Determine angle $EAB = DAC + DAE = (90^\\circ - 40^\\circ) + 36.68^\\circ = 86.68^\\circ$.",
+            "In right $\\triangle ABE$, $\\cos(EAB) = \\frac{x}{AE} \\implies x = AE\\cos(86.68^\\circ) \\approx 0.485$."
+          ],
+          "common_pitfalls": "Confusing which angle corresponds to which triangle vertex."
+        }
       }
     ]
   },
@@ -826,26 +1138,79 @@
       {
         "subpart": "a",
         "stem": "Draw a diagram and label it with the given information.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\text{Diagram drawn}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct sketch of rhombus showing bisected diagonals forming right-angled triangles with half-lengths 4 cm and 2.5 cm"
+          }
+        ],
+        "solution": "[Rhombus diagram showing perpendicular diagonals bisecting each other with half-lengths $4\\text{ cm}$ and $2.5\\text{ cm}$, side length $x\\text{ cm}$].",
+        "ai_explanation": {
+          "concept_rule": "The diagonals of a rhombus are perpendicular bisectors of each other, dividing the rhombus into four congruent right-angled triangles.",
+          "step_by_step": [
+            "Draw a rhombus.",
+            "Draw its two diagonals intersecting at $90^\\circ$.",
+            "Label the half-diagonals as $4\\text{ cm}$ and $2.5\\text{ cm}$, and the side length as $x\\text{ cm}$."
+          ],
+          "common_pitfalls": "Labeling full diagonal lengths instead of half-diagonal lengths."
+        }
       },
       {
         "subpart": "b",
         "stem": "Find the length of the sides of the rhombus.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\approx 4.72 \\text{ cm}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Apply Pythagoras' theorem in one of the right triangles formed by the diagonals"
+          },
+          {
+            "code": "A1",
+            "desc": "Evaluate x to find the side length"
+          }
+        ],
+        "solution": "Let $x\\text{ cm}$ be the side length of the rhombus.\n\n$\\therefore x^2 = 4^2 + (2.5)^2 \\quad \\{\\text{Pythagoras}\\}$\n$\\therefore x^2 = 22.25$\n$\\therefore x = \\sqrt{22.25} \\quad \\{x > 0\\}$\n$\\therefore x \\approx 4.72$\n\n$\\therefore \\text{the length of the rhombus' sides are approximately } 4.72\\text{ cm}.$",
+        "ai_explanation": {
+          "concept_rule": "In a rhombus, each side is the hypotenuse of a right triangle whose legs are half the lengths of the diagonals: $s^2 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2$.",
+          "step_by_step": [
+            "Identify legs of the right triangle: $a = 4\\text{ cm}$ and $b = 2.5\\text{ cm}$.",
+            "Apply Pythagoras' theorem: $x^2 = 4^2 + 2.5^2 = 16 + 6.25 = 22.25$.",
+            "Take the square root: $x = \\sqrt{22.25} \\approx 4.72\\text{ cm}$."
+          ],
+          "common_pitfalls": "Using the full diagonal lengths instead of half-lengths in the Pythagorean theorem."
+        }
       },
       {
         "subpart": "c",
         "stem": "Find the measure of the larger angle in the rhombus.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$\\approx 116^\\circ$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Recognize that the larger diagonal bisects the larger angle, or use tan(theta/2) = 4 / 2.5"
+          },
+          {
+            "code": "A1",
+            "desc": "Solve for half-angle"
+          },
+          {
+            "code": "A1",
+            "desc": "Multiply by 2 to obtain the full obtuse angle theta"
+          }
+        ],
+        "solution": "Let $\\theta$ be the larger angle in the rhombus.\n\n$\\therefore \\text{A}\\widehat{\\text{C}}\\text{B} = \\frac{\\theta}{2} \\quad \\{\\text{diagonals of a rhombus bisect its angles}\\}$\n\n$\\therefore \\tan\\frac{\\theta}{2} = \\frac{4}{2.5}$\n\n$\\therefore \\frac{\\theta}{2} = \\tan^{-1}\\left(\\frac{4}{2.5}\\right)$\n\n$\\therefore \\theta = 2\\tan^{-1}\\left(\\frac{4}{2.5}\\right) \\approx 116^\\circ$",
+        "ai_explanation": {
+          "concept_rule": "The diagonals of a rhombus bisect the vertex angles. The larger interior angle faces the longer diagonal.",
+          "step_by_step": [
+            "The larger angle $\\theta$ faces the longer half-diagonal ($4\\text{ cm}$).",
+            "The diagonal bisects $\\theta$, so half the angle is in a right triangle with opposite side $4$ and adjacent side $2.5$.",
+            "Set up $\\tan\\left(\\frac{\\theta}{2}\\right) = \\frac{4}{2.5} = 1.6$.",
+            "Calculate $\\frac{\\theta}{2} = \\arctan(1.6) \\approx 57.99^\\circ$.",
+            "Multiply by 2 to find $\\theta = 2 \\times 57.99^\\circ \\approx 116^\\circ$."
+          ],
+          "common_pitfalls": "Forgetting to multiply the half-angle by 2, or calculating the smaller angle ($2\\tan^{-1}(2.5/4) \\approx 64^\\circ$) instead of the larger angle."
+        }
       }
     ]
   },
@@ -860,10 +1225,27 @@
       {
         "subpart": "a",
         "stem": "",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
+        "final_answer": "$x \\approx 10.2$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Use cosine ratio in the shaded right-angled triangle: cos(70 deg) = 3.5 / x"
+          },
+          {
+            "code": "A1",
+            "desc": "Rearrange and solve for x"
+          }
+        ],
+        "solution": "$\\text{In the shaded right angled triangle}, \\quad \\cos 70^\\circ = \\frac{3.5}{x}$\n\n$\\therefore x = \\frac{3.5}{\\cos 70^\\circ} \\approx 10.2$",
+        "ai_explanation": {
+          "concept_rule": "In a right triangle, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$.",
+          "step_by_step": [
+            "Identify the angle $70^\\circ$, adjacent side $3.5\\text{ m}$, and hypotenuse $x\\text{ m}$.",
+            "Set up the equation: $\\cos 70^\\circ = \\frac{3.5}{x}$.",
+            "Solve for $x$: $x = \\frac{3.5}{\\cos 70^\\circ} \\approx 10.2$."
+          ],
+          "common_pitfalls": "Multiplying $3.5 \\times \\cos 70^\\circ$ instead of dividing by $\\cos 70^\\circ$."
+        }
       },
       {
         "subpart": "b",

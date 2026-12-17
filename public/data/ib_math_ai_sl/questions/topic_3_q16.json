@@ -9,18 +9,71 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$x \\approx 5.16, \\; \\theta \\approx 47.5^\\circ, \\; y \\approx 12.1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use right triangle trigonometry in triangle ABC to find x"
+        },
+        {
+          "code": "M1",
+          "desc": "Use right triangle trigonometry in triangle ACD to find theta"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate angle DAB and use the cosine rule in triangle DAB to find y"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain final values for x, theta, and y"
+        }
+      ],
+      "solution": "$\\text{In triangle ABC}, \\quad \\sin 35^\\circ = \\frac{x}{9} \\implies x = 9 \\sin 35^\\circ \\approx 5.16$\n\n$\\text{In triangle ACD}, \\quad \\sin\\theta = \\frac{x}{7} = \\frac{9\\sin 35^\\circ}{7}$\n$\\therefore \\theta = \\sin^{-1}\\left(\\frac{9\\sin 35^\\circ}{7}\\right) \\approx 47.5^\\circ$\n\n$\\text{D}\\widehat{\\text{A}}\\text{B} \\approx 180^\\circ - 35^\\circ - 47.5^\\circ \\quad \\{\\text{angles in triangle DAB}\\}$\n$\\approx 97.5^\\circ$\n\n$\\text{Using the cosine rule in triangle DAB}, \\quad y \\approx \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$",
+      "ai_explanation": {
+        "concept_rule": "Use right-angle trigonometry for shared perpendicular height, then use the cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ to find the third side of a non-right-angled triangle.",
+        "step_by_step": [
+          "From right triangle $ABC$, find height $x = 9\\sin 35^\\circ \\approx 5.16$.",
+          "From right triangle $ACD$, find angle $\\theta = \\sin^{-1}(x/7) \\approx 47.5^\\circ$.",
+          "Angle $DAB = 180^\\circ - 35^\\circ - \\theta \\approx 97.5^\\circ$.",
+          "Apply the cosine rule in triangle $DAB$ with sides 7 and 9 and included angle $97.5^\\circ$: $y = \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$."
+        ],
+        "common_pitfalls": "Using rounded values for $x$ and $\\theta$ during intermediate steps, which can cause inaccuracy in the cosine rule calculation."
+      }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\theta \\approx 36.7^\\circ, \\; x \\approx 0.485$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find AD using tan(40 deg) in triangle ACD"
+        },
+        {
+          "code": "M1",
+          "desc": "Find theta using tan(theta) = 5 / AD in triangle ADE"
+        },
+        {
+          "code": "M1",
+          "desc": "Find AE and angle EAB"
+        },
+        {
+          "code": "A1",
+          "desc": "Use cos(angle EAB) = x / AE to find x"
+        }
+      ],
+      "solution": "$\\text{In triangle ACD}, \\quad \\tan 40^\\circ = \\frac{\\text{AD}}{8} \\implies \\text{AD} = 8\\tan 40^\\circ$\n\n$\\text{In triangle ADE}, \\quad \\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{5}{8\\tan 40^\\circ}\\right) \\approx 36.68^\\circ \\approx 36.7^\\circ$\n\n$\\text{and } \\sin 36.68^\\circ \\approx \\frac{5}{\\text{AE}} \\implies \\text{AE} \\approx \\frac{5}{\\sin 36.68^\\circ}$\n\n$\\text{Now } \\text{D}\\widehat{\\text{A}}\\text{C} = 90^\\circ - 40^\\circ = 50^\\circ \\quad \\{\\text{angles in triangle ACD}\\}$\n$\\therefore \\text{E}\\widehat{\\text{A}}\\text{B} \\approx 50^\\circ + 36.68^\\circ \\approx 86.68^\\circ$\n\n$\\text{In triangle ABE}, \\quad \\cos \\text{E}\\widehat{\\text{A}}\\text{B} = \\frac{x}{\\text{AE}}$\n$\\therefore \\cos 86.68^\\circ \\approx \\frac{x}{\\left(\\frac{5}{\\sin 36.68^\\circ}\\right)}$\n$\\therefore x \\approx \\frac{5\\cos 86.68^\\circ}{\\sin 36.68^\\circ} \\approx 0.485$",
+      "ai_explanation": {
+        "concept_rule": "Use nested right-angled triangles to step-by-step resolve side lengths and angles using trigonometric definitions.",
+        "step_by_step": [
+          "In right $\\triangle ACD$, $\\text{AD} = 8\\tan 40^\\circ$.",
+          "In right $\\triangle ADE$, $\\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ} \\implies \\theta \\approx 36.68^\\circ$.",
+          "Find length $AE = \\frac{5}{\\sin\\theta}$.",
+          "Determine angle $EAB = DAC + DAE = (90^\\circ - 40^\\circ) + 36.68^\\circ = 86.68^\\circ$.",
+          "In right $\\triangle ABE$, $\\cos(EAB) = \\frac{x}{AE} \\implies x = AE\\cos(86.68^\\circ) \\approx 0.485$."
+        ],
+        "common_pitfalls": "Confusing which angle corresponds to which triangle vertex."
+      }
     }
   ]
 }

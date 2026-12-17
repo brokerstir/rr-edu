@@ -9,26 +9,92 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\theta \\approx 51.3^\\circ, \\; \\phi \\approx 38.7^\\circ$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify correct trigonometric ratios for theta and phi"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate theta using inverse cosine"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi using inverse sine or complementary angles"
+        }
+      ],
+      "solution": "$\\cos\\theta = \\frac{5}{8} \\implies \\theta = \\cos^{-1}\\left(\\frac{5}{8}\\right) \\approx 51.3^\\circ$\n\n$\\sin\\phi = \\frac{5}{8} \\implies \\phi = \\sin^{-1}\\left(\\frac{5}{8}\\right) \\approx 38.7^\\circ$",
+      "ai_explanation": {
+        "concept_rule": "Use inverse trigonometric ratios: $\\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}}$ and $\\sin\\phi = \\frac{\\text{opp}}{\\text{hyp}}$.",
+        "step_by_step": [
+          "With respect to $\\theta$, side 5 is adjacent and 8 is hypotenuse, so $\\cos\\theta = \\frac{5}{8}$.",
+          "Calculate $\\theta = \\arccos(5/8) \\approx 51.3^\\circ$.",
+          "With respect to $\\phi$, side 5 is opposite and 8 is hypotenuse, so $\\sin\\phi = \\frac{5}{8}$.",
+          "Calculate $\\phi = \\arcsin(5/8) \\approx 38.7^\\circ$."
+        ],
+        "common_pitfalls": "Calculator in radian mode instead of degree mode."
+      }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\theta \\approx 52.1^\\circ, \\; \\phi \\approx 37.9^\\circ$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify correct trigonometric ratios for theta and phi"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate theta using inverse sine"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi using inverse cosine"
+        }
+      ],
+      "solution": "$\\sin\\theta = \\frac{15}{19} \\implies \\theta = \\sin^{-1}\\left(\\frac{15}{19}\\right) \\approx 52.1^\\circ$\n\n$\\cos\\phi = \\frac{15}{19} \\implies \\phi = \\cos^{-1}\\left(\\frac{15}{19}\\right) \\approx 37.9^\\circ$",
+      "ai_explanation": {
+        "concept_rule": "Use inverse trigonometric functions based on the side of length 15 (opposite to $\\theta$, adjacent to $\\phi$) and hypotenuse of length 19.",
+        "step_by_step": [
+          "For $\\theta$: opposite $= 15$, hypotenuse $= 19$, so $\\sin\\theta = \\frac{15}{19}$.",
+          "Solve for $\\theta = \\arcsin(15/19) \\approx 52.1^\\circ$.",
+          "For $\\phi$: adjacent $= 15$, hypotenuse $= 19$, so $\\cos\\phi = \\frac{15}{19}$.",
+          "Solve for $\\phi = \\arccos(15/19) \\approx 37.9^\\circ$."
+        ],
+        "common_pitfalls": "Swapping the trigonometric functions for $\\theta$ and $\\phi$."
+      }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\theta \\approx 57.5^\\circ, \\; \\phi \\approx 32.5^\\circ$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up inverse tangent ratios for theta and phi"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate theta"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi"
+        }
+      ],
+      "solution": "$\\tan\\theta = \\frac{11}{7} \\implies \\theta = \\tan^{-1}\\left(\\frac{11}{7}\\right) \\approx 57.5^\\circ$\n\n$\\tan\\phi = \\frac{7}{11} \\implies \\phi = \\tan^{-1}\\left(\\frac{7}{11}\\right) \\approx 32.5^\\circ$",
+      "ai_explanation": {
+        "concept_rule": "In a right triangle where two legs are known, use $\\tan = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+        "step_by_step": [
+          "For $\\theta$, the opposite leg is 11 and adjacent leg is 7: $\\tan\\theta = \\frac{11}{7}$.",
+          "Evaluate $\\theta = \\arctan(11/7) \\approx 57.5^\\circ$.",
+          "For $\\phi$, the opposite leg is 7 and adjacent leg is 11: $\\tan\\phi = \\frac{7}{11}$.",
+          "Evaluate $\\phi = \\arctan(7/11) \\approx 32.5^\\circ$."
+        ],
+        "common_pitfalls": "Inverting the ratio $\\frac{\\text{opp}}{\\text{adj}}$."
+      }
     }
   ]
 }

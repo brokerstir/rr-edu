@@ -9,26 +9,89 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$x \\approx 16.8, \\; y \\approx 26.1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up trigonometric ratios for tan(40 deg) and cos(40 deg)"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate x correctly"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate y correctly"
+        }
+      ],
+      "solution": "$\\tan 40^\\circ = \\frac{x}{20} \\implies x = 20 \\tan 40^\\circ \\approx 16.8$\n\n$\\cos 40^\\circ = \\frac{20}{y} \\implies y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$",
+      "ai_explanation": {
+        "concept_rule": "In a right triangle, $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$ and $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$.",
+        "step_by_step": [
+          "Identify the given side: adjacent $= 20\\text{ m}$, angle $= 40^\\circ$.",
+          "Use $\\tan 40^\\circ = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{x}{20}$ to find $x = 20\\tan 40^\\circ \\approx 16.8$.",
+          "Use $\\cos 40^\\circ = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{20}{y}$ to find $y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$."
+        ],
+        "common_pitfalls": "Writing $y = 20\\cos 40^\\circ$ instead of dividing by $\\cos 40^\\circ$ since $y$ is the hypotenuse."
+      }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$x \\approx 3.54, \\; y \\approx 1.87$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up trigonometric ratios for sin(58 deg) and tan(58 deg)"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate x correctly"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate y correctly"
+        }
+      ],
+      "solution": "$\\sin 58^\\circ = \\frac{3}{x} \\implies x = \\frac{3}{\\sin 58^\\circ} \\approx 3.54$\n\n$\\tan 58^\\circ = \\frac{3}{y} \\implies y = \\frac{3}{\\tan 58^\\circ} \\approx 1.87$",
+      "ai_explanation": {
+        "concept_rule": "In a right triangle, $\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$ and $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+        "step_by_step": [
+          "Identify the given side: opposite to $58^\\circ$ is $3\\text{ cm}$.",
+          "To find hypotenuse $x$: $\\sin 58^\\circ = \\frac{3}{x} \\implies x = \\frac{3}{\\sin 58^\\circ} \\approx 3.54$.",
+          "To find adjacent side $y$: $\\tan 58^\\circ = \\frac{3}{y} \\implies y = \\frac{3}{\\tan 58^\\circ} \\approx 1.87$."
+        ],
+        "common_pitfalls": "Multiplying by the trigonometric function instead of dividing when solving for a denominator."
+      }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$x \\approx 9.23, \\; y \\approx 5.99$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up trigonometric ratios for cos(33 deg) and sin(33 deg)"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate x correctly"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate y correctly"
+        }
+      ],
+      "solution": "$\\cos 33^\\circ = \\frac{x}{11} \\implies x = 11 \\cos 33^\\circ \\approx 9.23$\n\n$\\sin 33^\\circ = \\frac{y}{11} \\implies y = 11 \\sin 33^\\circ \\approx 5.99$",
+      "ai_explanation": {
+        "concept_rule": "In a right-angled triangle, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$ and $\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$.",
+        "step_by_step": [
+          "Identify hypotenuse $= 11\\text{ cm}$ and angle $= 33^\\circ$.",
+          "For adjacent side $x$, $\\cos 33^\\circ = \\frac{x}{11} \\implies x = 11\\cos 33^\\circ \\approx 9.23$.",
+          "For opposite side $y$, $\\sin 33^\\circ = \\frac{y}{11} \\implies y = 11\\sin 33^\\circ \\approx 5.99$."
+        ],
+        "common_pitfalls": "Confusing opposite and adjacent sides with respect to the $33^\\circ$ angle."
+      }
     }
   ]
 }

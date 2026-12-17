@@ -9,18 +9,71 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\text{Perimeter} \\approx 25.7\\text{ cm}, \\; \\text{Area} \\approx 28.2\\text{ cm}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find AB using sin(41 deg) and BC using tan(41 deg)"
+        },
+        {
+          "code": "A1",
+          "desc": "Compute perimeter: AB + BC + AC"
+        },
+        {
+          "code": "M1",
+          "desc": "Use formula Area = 1/2 * base * height"
+        },
+        {
+          "code": "A1",
+          "desc": "Compute area correctly"
+        }
+      ],
+      "solution": "$\\sin 41^\\circ = \\frac{7}{\\text{AB}} \\implies \\text{AB} = \\frac{7}{\\sin 41^\\circ}$\n\nand $\\tan 41^\\circ = \\frac{7}{\\text{BC}} \\implies \\text{BC} = \\frac{7}{\\tan 41^\\circ}$\n\n$\\text{Perimeter} = \\text{AB} + \\text{BC} + \\text{AC}$\n$= \\frac{7}{\\sin 41^\\circ} + \\frac{7}{\\tan 41^\\circ} + 7$\n$\\approx 25.7\\text{ cm}$\n\n$\\text{Area} = \\frac{1}{2} \\times \\text{AC} \\times \\text{BC}$\n$= \\frac{1}{2} \\times 7 \\times \\frac{7}{\\tan 41^\\circ}$\n$\\approx 28.2\\text{ cm}^2$",
+      "ai_explanation": {
+        "concept_rule": "Use trigonometry in the right triangle to find missing sides, then calculate perimeter by summing all sides and area using $\\frac{1}{2}ab$.",
+        "step_by_step": [
+          "From angle $B = 41^\\circ$ and opposite side $AC = 7$, find hypotenuse $AB = \\frac{7}{\\sin 41^\\circ} \\approx 10.67$.",
+          "Find adjacent side $BC = \\frac{7}{\\tan 41^\\circ} \\approx 8.05$.",
+          "Perimeter $= AB + BC + AC \\approx 10.67 + 8.05 + 7 \\approx 25.7\\text{ cm}$.",
+          "Area $= \\frac{1}{2} \\times 7 \\times 8.05 \\approx 28.2\\text{ cm}^2$."
+        ],
+        "common_pitfalls": "Premature rounding of intermediate lengths leading to inaccurate perimeter or area."
+      }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\text{Perimeter} \\approx 24.0\\text{ m}, \\; \\text{Area} \\approx 21.5\\text{ m}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find angle ABC using angle sum in triangle BCD"
+        },
+        {
+          "code": "M1",
+          "desc": "Find sides BC and AB using tan(62 deg) and sin(62 deg) in right triangle ABC"
+        },
+        {
+          "code": "A1",
+          "desc": "Compute perimeter = AB + BC + AC"
+        },
+        {
+          "code": "A1",
+          "desc": "Compute area = 1/2 * AC * BC"
+        }
+      ],
+      "solution": "$\\text{A}\\widehat{\\text{B}}\\text{C} = 90^\\circ - 28^\\circ = 62^\\circ \\quad \\{\\text{angles in triangle BCD}\\}$\n\nNow in triangle $\\text{ABC}$:\n$\\tan 62^\\circ = \\frac{9}{\\text{BC}} \\implies \\text{BC} = \\frac{9}{\\tan 62^\\circ}$\n\nand $\\sin 62^\\circ = \\frac{9}{\\text{AB}} \\implies \\text{AB} = \\frac{9}{\\sin 62^\\circ}$\n\n$\\text{Perimeter} = \\text{AB} + \\text{BC} + \\text{AC}$\n$= \\frac{9}{\\sin 62^\\circ} + \\frac{9}{\\tan 62^\\circ} + 9$\n$\\approx 24.0\\text{ m}$\n\n$\\text{Area} = \\frac{1}{2} \\times \\text{AC} \\times \\text{BC}$\n$= \\frac{1}{2} \\times 9 \\times \\frac{9}{\\tan 62^\\circ}$\n$\\approx 21.5\\text{ m}^2$",
+      "ai_explanation": {
+        "concept_rule": "Find unknown angles in a composite right-angled figure, then use basic trigonometry in the relevant triangle to find sides, perimeter, and area.",
+        "step_by_step": [
+          "In right-angled triangle $BCD$, the top angle is $28^\\circ$, so angle $B = 90^\\circ - 28^\\circ = 62^\\circ$.",
+          "In right-angled triangle $ABC$, $AC = 9\\text{ m}$.",
+          "Find $BC = \\frac{9}{\\tan 62^\\circ} \\approx 4.785\\text{ m}$ and $AB = \\frac{9}{\\sin 62^\\circ} \\approx 10.193\\text{ m}$.",
+          "Compute perimeter $= 10.193 + 4.785 + 9 \\approx 24.0\\text{ m}$.",
+          "Compute area $= \\frac{1}{2} \\times 9 \\times 4.785 \\approx 21.5\\text{ m}^2$."
+        ],
+        "common_pitfalls": "Confusing the inner altitude line $CD$ with side $AC$ when calculating triangle measurements."
+      }
     }
   ]
 }
