@@ -3,47 +3,63 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 37,
-  "question_text": "The 5th hole at the Flagstaff golf course has the layout shown. From T to A on the fairway, the distance is 240 m, and from A to F the distance is 135 m.",
+  "question_text": "The 5th hole at the Flagstaff golf course has the layout shown.\nFrom T to A on the fairway, the distance is 240 m, and from A to F the distance is 135 m.",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Find the distance from T to F in a straight line.",
-      "final_answer": "$Strong, positive correlation$",
+      "final_answer": "$340\\text{ m}$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Correct setup of cosine rule for distance x"
+        },
+        {
           "code": "A1",
-          "desc": "Correct description of the relationship"
+          "desc": "Evaluation of x ≈ 340.18 m"
+        },
+        {
+          "code": "A1",
+          "desc": "Appropriately rounded final value"
         }
       ],
-      "solution": "There is a strong, positive correlation between the age of an individual and their annual income.",
+      "solution": "Let the distance from T to F be $x\\text{ m}$.\nUsing the cosine rule,\n$$x^2 = 240^2 + 135^2 - 2 \\times 240 \\times 135\\cos 128^\\circ$$\n$$\\therefore x \\approx 340.18$$\nSo, the distance is about $340\\text{ m}$.",
       "ai_explanation": {
-        "concept_rule": "Look at the direction and dispersion of points in the scatter plot to deduce strength and direction.",
+        "concept_rule": "The cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ calculates the third side from two sides and the included obtuse angle.",
         "step_by_step": [
-          "As age increases, annual income generally increases, showing a positive direction.",
-          "The points lie closely along an upward trend line, showing strong correlation."
+          "Identify known quantities: $TA = 240\\text{ m}$, $AF = 135\\text{ m}$, and included angle $\\angle TAF = 128^\\circ$.",
+          "Set up: $x^2 = 240^2 + 135^2 - 2(240)(135)\\cos 128^\\circ$.",
+          "Evaluate $x^2 \\approx 57600 + 18225 - 64800(-0.61566) \\approx 115719.8$.",
+          "Take square root to find $x \\approx 340.18\\text{ m}$, rounded to $340\\text{ m}$."
         ],
-        "common_pitfalls": "Using vague terms instead of standard statistical descriptors."
+        "common_pitfalls": "Minus-negative mistake when evaluating $-2ab\\cos(128^\\circ)$."
       }
     },
     {
       "subpart": "b",
-      "stem": "Find the measure of $\\mathrm{A}\\hat{\\mathrm{T}}\\mathrm{F}$.",
-      "final_answer": "$No$",
+      "stem": "Find the measure of $\\mathrm{A}\\widehat{\\mathrm{T}}\\mathrm{F}$.",
+      "final_answer": "$18.2^\\circ$",
       "mark_breakdown": [
         {
-          "code": "R1",
-          "desc": "Justification explaining that age alone does not cause higher income"
+          "code": "M1",
+          "desc": "Application of sine rule"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct inverse sine evaluation to find angle ATF"
         }
       ],
-      "solution": "No, the relationship is more likely dependent on the amount of professional experience or qualifications an individual has.",
+      "solution": "Using the sine rule,\n$$\\frac{\\sin \\text{A}\\hat{\\text{T}}\\text{F}}{135} = \\frac{\\sin 128^\\circ}{340.18}$$\n$$\\therefore \\text{A}\\hat{\\text{T}}\\text{F} \\approx \\sin^{-1}\\left(\\frac{135\\sin 128^\\circ}{340.18}\\right) \\approx 18.2^\\circ$$",
       "ai_explanation": {
-        "concept_rule": "Correlation does not imply causation; confounding variables like experience often drive the association.",
+        "concept_rule": "The sine rule gives $\\sin A = \\frac{a\\sin C}{c}$.",
         "step_by_step": [
-          "Consider whether growing older directly causes someone's salary to increase automatically.",
-          "Recognise that increased experience, promotions, and qualifications over time are the real underlying drivers."
+          "Side opposite to angle $\\text{A}\\hat{\\text{T}}\\text{F}$ is $135\\text{ m}$.",
+          "Side opposite to $128^\\circ$ is $TF \\approx 340.18\\text{ m}$.",
+          "Form equation: $\\frac{\\sin \\text{A}\\hat{\\text{T}}\\text{F}}{135} = \\frac{\\sin 128^\\circ}{340.18}$.",
+          "Solve for $\\text{A}\\hat{\\text{T}}\\text{F} = \\sin^{-1}\\left(\\frac{135\\sin 128^\\circ}{340.18}\\right) \\approx 18.2^\\circ$."
         ],
-        "common_pitfalls": "Assuming an observed trend automatically proves a direct cause-and-effect relationship."
+        "common_pitfalls": "Using the rounded value $340$ directly without maintaining intermediate precision."
       }
     }
   ]

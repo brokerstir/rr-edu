@@ -9,81 +9,92 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$45.6^\\circ$",
+      "final_answer": "$\\theta \\approx 45.6^\\circ$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Recognize angle in a semicircle is a right angle"
+          "code": "R1",
+          "desc": "Stating that $\\text{A}\\widehat{\\text{C}}\\text{B} = 90^\\circ$ as an angle in a semicircle"
         },
         {
           "code": "M1",
-          "desc": "Identify hypotenuse as diameter (10 cm)"
+          "desc": "Setting up the cosine ratio: $\\cos\\theta = \\frac{7}{10}$ (where diameter is $10\\text{ cm}$)"
         },
         {
           "code": "A1",
-          "desc": "Solve for theta using cosine"
+          "desc": "Calculating $\\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$"
         }
       ],
-      "solution": "$A\\hat{C}B = 90^\\circ$ {angle in a semi-circle}, so $\\triangle ABC$ is right angled at $C$. Since the radius is $5\\text{ cm}$, the diameter is $AB = 10\\text{ cm}$. $\\cos\\theta = \\frac{7}{AB} = \\frac{7}{10} \\implies \\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$.",
+      "solution": "$\\text{A}\\widehat{\\text{C}}\\text{B} = 90^\\circ$ {angle in a semi-circle}\n$\\therefore \\Delta\\text{ABC}$ is right angled at C.\n$\\therefore \\cos\\theta = \\frac{7}{\\text{AB}}$\n$\\therefore \\cos\\theta = \\frac{7}{10}$\n$\\therefore \\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Thales's theorem: An angle inscribed in a semicircle is a right angle ($90^\\circ$).",
+        "concept_rule": "Thales's Theorem states that the angle subtended by a diameter at any point on the circumference of a circle is a right angle ($90^\\circ$).",
         "step_by_step": [
-          "Recognize that $\\triangle ABC$ is a right-angled triangle with hypotenuse equal to the diameter $2 \\times 5 = 10\\text{ cm}$.",
-          "Set up $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{7}{10}$.",
-          "Calculate $\\theta = \\cos^{-1}(0.7) \\approx 45.6^\\circ$."
+          "Recognize that segment $AB$ is the diameter, having length $2 \\times 5\\text{ cm} = 10\\text{ cm}$.",
+          "Use Thales's theorem to identify that $\\angle ACB = 90^\\circ$, making $\\triangle ABC$ a right-angled triangle.",
+          "Use the cosine ratio for angle $\\theta$: $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{7}{10}$.",
+          "Evaluate $\\theta = \\cos^{-1}(0.7) \\approx 45.6^\\circ$."
         ],
-        "common_pitfalls": "Using the radius $5\\text{ cm}$ as the hypotenuse instead of the diameter $10\\text{ cm}$."
+        "common_pitfalls": "Using the radius $5\\text{ cm}$ as the hypotenuse instead of the full diameter $10\\text{ cm}$."
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$61.6$",
+      "final_answer": "$x \\approx 61.6$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Use tangent-radius property to identify right angle"
+          "desc": "Recognizing the tangent to a circle is perpendicular to the radius, creating a right triangle with angle $18^\\circ$ and opposite side $20\\text{ m}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan 18^\\circ = \\frac{20}{x}$"
         },
         {
           "code": "A1",
-          "desc": "Solve for x using tangent"
+          "desc": "Solving for $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$"
         }
       ],
-      "solution": "We construct the right angled triangle as shown. For the shaded triangle, $\\tan 18^\\circ = \\frac{20}{x} \\implies x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$.",
+      "solution": "We construct the right angled triangle as shown.\nFor the shaded triangle, $\\tan 18^\\circ = \\frac{20}{x}$\n$\\therefore x = \\frac{20}{\\tan 18^\\circ}$\n$\\therefore x \\approx 61.6$",
       "ai_explanation": {
-        "concept_rule": "A tangent to a circle is perpendicular to the radius at the point of contact.",
+        "concept_rule": "A tangent to a circle is perpendicular to the radius drawn to the point of contact, forming a right-angled triangle.",
         "step_by_step": [
-          "Identify that the radius of $20\\text{ m}$ is perpendicular to the tangent line.",
-          "In the resulting right triangle, set up $\\tan 18^\\circ = \\frac{20}{x}$.",
-          "Solve for $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$."
+          "Connect the centre of the circle to the point of tangency; the angle formed is $90^\\circ$.",
+          "In the right-angled triangle formed, the opposite side to $18^\\circ$ is the radius $20\\text{ m}$ and the adjacent side is $x$.",
+          "Apply the tangent definition: $\\tan 18^\\circ = \\frac{20}{x}$.",
+          "Rearrange and solve: $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6\\text{ m}$."
         ],
-        "common_pitfalls": "Confusing sine and tangent when dealing with tangent lines to circles."
+        "common_pitfalls": "Multiplying by $\\tan 18^\\circ$ instead of dividing, i.e., incorrectly writing $x = 20\\tan 18^\\circ$."
       }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "$97.2^\\circ$",
+      "final_answer": "$\\theta \\approx 97.2^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Construct altitude to split chord and apex angle"
+          "desc": "Dropping an altitude from the centre to the chord of length $6\\text{ m}$, bisecting it into segments of $3\\text{ m}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up the sine ratio in the shaded right triangle: $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$"
         },
         {
           "code": "A1",
-          "desc": "Solve for theta using sine"
+          "desc": "Calculating $\\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$"
         }
       ],
-      "solution": "We construct the altitude as shown. For the shaded triangle, $\\sin\\frac{\\theta}{2} = \\frac{3}{4} \\implies \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{3}{4}\\right) \\implies \\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$.",
+      "solution": "We construct the altitude as shown.\nFor the shaded triangle, $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$\n$\\therefore \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{3}{4}\\right)$\n$\\therefore \\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right)$\n$\\therefore \\theta \\approx 97.2^\\circ$",
       "ai_explanation": {
-        "concept_rule": "The perpendicular from the center of a circle to a chord bisects the chord and the central angle.",
+        "concept_rule": "A perpendicular from the centre of a circle to a chord bisects the chord and the central angle subtended by the chord.",
         "step_by_step": [
-          "The chord of length $6\\text{ m}$ is bisected into two segments of $3\\text{ m}$.",
-          "The radius of $4\\text{ m}$ serves as the hypotenuse.",
-          "Formulate $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$.",
-          "Compute $\\theta = 2\\sin^{-1}(0.75) \\approx 97.2^\\circ$."
+          "Construct the altitude from the centre of the circle to the chord, dividing the chord into two lengths of $3\\text{ m}$.",
+          "This altitude also bisects the central angle $\\theta$ into $\\frac{\\theta}{2}$.",
+          "In the resulting right triangle, the opposite side is $3\\text{ m}$ and the hypotenuse (radius) is $4\\text{ m}$.",
+          "Use the sine ratio: $\\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{3}{4}$.",
+          "Compute $\\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$."
         ],
-        "common_pitfalls": "Using $6$ instead of $3$ as the opposite side length."
+        "common_pitfalls": "Using the full chord length of $6\\text{ m}$ in the sine ratio instead of half the chord ($3\\text{ m}$)."
       }
     }
   ]

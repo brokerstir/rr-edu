@@ -3,83 +3,98 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 23,
-  "question_text": "Consider the rectangular prism shown. Find the angle between the following line segments and the base plane ABCO:",
+  "question_text": "Consider the rectangular prism shown. Find the angle between the following line segments and the base plane ABCD:",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "[CD]",
-      "final_answer": "$\\text{minimum} = 85,\\ Q_1 = 107,\\ \\text{median} = 121.5,\\ Q_3 = 137.5,\\ \\text{maximum} = 156$",
+      "final_answer": "$\\approx 40.6^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Identifying that the projection of [CD] onto the base plane is [CO], so the angle is $\\text{O}\\widehat{\\text{C}}\\text{D}$"
+        },
+        {
           "code": "M1",
-          "desc": "Identification of medians/quartiles from 24 data values"
+          "desc": "Setting up $\\tan\\theta = \\frac{6}{7}$"
         },
         {
           "code": "A1",
-          "desc": "Correct five-number summary values"
+          "desc": "Evaluating $\\theta = \\tan^{-1}\\left(\\frac{6}{7}\\right) \\approx 40.6^\\circ$"
         }
       ],
-      "solution": "The ordered data set is: $85, 96, 98, 100, 105, 106, 108, 108, 112, 112, 118, 120, 123, 125, 126, 128, 133, 135, 140, 144, 144, 148, 148, 156$ (24 data values).\n$\\text{median} = \\frac{120 + 123}{2} = 121.5$\nLower half has 12 values: $Q_1 = \\frac{106 + 108}{2} = 107$\nUpper half has 12 values: $Q_3 = \\frac{135 + 140}{2} = 137.5$\n$\\text{minimum} = 85$, $\\text{maximum} = 156$\nSo the five-number summary is:\n$\\text{minimum} = 85$, $Q_1 = 107$, $\\text{median} = 121.5$, $Q_3 = 137.5$, $\\text{maximum} = 156$",
+      "solution": "The projection of [CD] onto the base plane is [CO].\n$\\therefore$ the required angle is $\\text{O}\\widehat{\\text{C}}\\text{D}$.\n$\\tan\\theta = \\frac{6}{7}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{6}{7}\\right) \\approx 40.6^\\circ$\nThe angle is about $40.6^\n\\circ$.",
       "ai_explanation": {
-        "concept_rule": "The five-number summary consists of the minimum, lower quartile ($Q_1$), median, upper quartile ($Q_3$), and maximum.",
+        "concept_rule": "The angle between a line and the coordinate base plane $XY$ is found using the vertical height ($Z$-coordinate) and the horizontal length on the base plane.",
         "step_by_step": [
-          "Ensure the $24$ values are ordered.",
-          "Find the median between the 12th and 13th values: $(120+123)/2 = 121.5$.",
-          "Find $Q_1$ as the median of the first 12 values: $(106+108)/2 = 107$.",
-          "Find $Q_3$ as the median of the upper 12 values: $(135+140)/2 = 137.5$.",
-          "Identify min $= 85$ and max $= 156$."
+          "Point $D$ has coordinates $(0, 0, 6)$, so its projection onto the base plane is the origin $O(0, 0, 0)$.",
+          "Point $C$ has coordinates $(0, 7, 0)$, giving $OC = 7$ units and $OD = 6$ units.",
+          "In the right triangle $\\triangle DOC$, $\\tan\\theta = \\frac{OD}{OC} = \\frac{6}{7}$.",
+          "Evaluate $\\theta = \\tan^{-1}\\left(\\frac{6}{7}\\right) \\approx 40.6^\\circ$."
         ],
-        "common_pitfalls": "Forgetting to take the average of the two middle numbers for an even number of data points."
+        "common_pitfalls": "Inverting the ratio to $\\frac{7}{6}$, which would calculate the complementary angle $\\angle ODC$."
       }
     },
     {
       "subpart": "b",
       "stem": "[OF]",
-      "final_answer": "$Boxplot drawn with Min = 85, $Q_1 = 107$, Median = 121.5, $Q_3 = 137.5$, Max = 156$",
+      "final_answer": "$\\approx 34.9^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Appropriate scale drawn covering 80 to 160"
+          "desc": "Calculating the length of base projection [OB]: $OB = \\sqrt{5^2 + 7^2} = \\sqrt{74}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\theta = \\frac{FB}{OB} = \\frac{6}{\\sqrt{74}}$"
         },
         {
           "code": "A1",
-          "desc": "Boxplot correctly plotted using the five-number summary"
+          "desc": "Evaluating $\\theta = \\tan^{-1}\\left(\\frac{6}{\\sqrt{74}}\\right) \\approx 34.9^\\circ$"
         }
       ],
-      "solution": "Draw an axis from 80 to 160 with labels. Construct a box with edges at $Q_1 = 107$ and $Q_3 = 137.5$, with a line through the median $121.5$. Extend whiskers to the minimum $85$ and maximum $156$.",
+      "solution": "The projection of [OF] onto the base plane is [OB].\n$\\therefore$ the required angle is $\\text{B}\\widehat{\\text{O}}\\text{F}$.\nNow $\\text{FB} = 6\\text{ units}$\nand $\\text{OB} = \\sqrt{(5-0)^2 + (7-0)^2 + (0-0)^2} = \\sqrt{25 + 49} = \\sqrt{74}\\text{ units}$\n$\\therefore \\tan\\theta = \\frac{6}{\\sqrt{74}}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{6}{\\sqrt{74}}\\right) \\approx 34.9^\\circ$\nThe angle is about $34.9^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "A boxplot visually displays the five-number summary along a uniform number line.",
+        "concept_rule": "The distance between two points in 3D space $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ is $\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$.",
         "step_by_step": [
-          "Draw an axis with an even scale covering from at least 85 to 156.",
-          "Draw vertical lines at $Q_1 = 107$, median $= 121.5$, and $Q_3 = 137.5$ and connect them to form a box.",
-          "Draw whiskers extending from the box to the minimum ($85$) and maximum ($156$)."
+          "Identify $F$ as $(5, 7, 6)$ and its projection on the base plane as $B(5, 7, 0)$.",
+          "The required angle with the base is $\\angle BOF$.",
+          "Find $OB = \\sqrt{5^2 + 7^2} = \\sqrt{74}$ and $FB = 6$.",
+          "Apply $\\tan\\theta = \\frac{6}{\\sqrt{74}}$.",
+          "Evaluate $\\theta = \\tan^{-1}\\left(\\frac{6}{\\sqrt{74}}\right) \\approx 34.9^\\circ$."
         ],
-        "common_pitfalls": "Using an uneven scale or misplotting points between tick marks."
+        "common_pitfalls": "Using the 3D distance $OF$ in the denominator instead of the projected base distance $OB$."
       }
     },
     {
       "subpart": "c",
       "stem": "[AG]",
-      "final_answer": "$\\text{Range} = 71,\\ \\text{IQR} = 30.5$",
+      "final_answer": "$\\approx 34.9^\\circ$",
       "mark_breakdown": [
         {
-          "code": "A1",
-          "desc": "Correct range calculation"
+          "code": "M1",
+          "desc": "Calculating the base projection length [AC]: $AC = \\sqrt{(0-5)^2 + (7-0)^2} = \\sqrt{74}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\theta = \\frac{GC}{AC} = \\frac{6}{\\sqrt{74}}$"
         },
         {
           "code": "A1",
-          "desc": "Correct IQR calculation"
+          "desc": "Evaluating $\\theta = \\tan^{-1}\\left(\\frac{6}{\\sqrt{74}}\right) \\approx 34.9^\\circ$"
         }
       ],
-      "solution": "$\\text{Range} = \\text{maximum} - \\text{minimum} = 156 - 85 = 71$\n$\\text{IQR} = Q_3 - Q_1 = 137.5 - 107 = 30.5$",
+      "solution": "The projection of [AG] onto the base plane is [AC].\n$\\therefore$ the required angle is $\\text{G}\\widehat{\\text{A}}\\text{C}$.\nNow $\\text{GC} = 6\\text{ units}$\nand $\\text{AC} = \\sqrt{(0-5)^2 + (7-0)^2 + (0-0)^2} = \\sqrt{25 + 49} = \\sqrt{74}\\text{ units}$\n$\\therefore \\tan\\theta = \\frac{6}{\\sqrt{74}}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{6}{\\sqrt{74}}\right) \\approx 34.9^\\circ$\nThe angle is about $34.9^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "$\\text{Range} = \\text{maximum} - \\text{minimum}$; $\\text{IQR} = Q_3 - Q_1$.",
+        "concept_rule": "Symmetry in rectangular prisms leads to equal base diagonal lengths and corresponding identical inclination angles.",
         "step_by_step": [
-          "Subtract minimum from maximum: $156 - 85 = 71$.",
-          "Subtract lower quartile from upper quartile: $137.5 - 107 = 30.5$."
+          "The orthogonal projection of $G(0, 7, 6)$ onto the base plane is $C(0, 7, 0)$, so the projection of $[AG]$ is $[AC]$.",
+          "Compute $AC = \\sqrt{(0-5)^2 + (7-0)^2} = \\sqrt{74}\\text{ units}$.",
+          "The vertical rise is $GC = 6\\text{ units}$.",
+          "Calculate $\\tan\\theta = \\frac{6}{\\sqrt{74}}$, yielding $\\theta \\approx 34.9^\\circ$."
         ],
-        "common_pitfalls": "Confusing the definitions of range and interquartile range."
+        "common_pitfalls": "Incorrect coordinate subtraction signs when finding the distance between $A(5,0,0)$ and $C(0,7,0)$."
       }
     }
   ]

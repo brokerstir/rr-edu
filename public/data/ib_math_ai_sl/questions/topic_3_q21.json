@@ -9,51 +9,51 @@
     {
       "subpart": "a",
       "stem": "Find the helicopter's distance from its starting point.",
-      "final_answer": "$\\text{minimum} = 4,\\; Q_1 = 12,\\; \\text{median} = 16,\\; Q_3 = 18,\\; \\text{maximum} = 31$",
+      "final_answer": "$x \\approx 8.60\\text{ km}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Find median and quartiles from the 19 ordered values"
+          "desc": "Applying the Pythagorean theorem: $x^2 = 7^2 + 5^2 = 74$"
         },
         {
           "code": "A1",
-          "desc": "Correctly state the five-number summary"
+          "desc": "Taking square root to find $x = \\sqrt{74} \\approx 8.60\\text{ km}$"
         }
       ],
-      "solution": "The ordered data set is:\n$4, 9, 10, 12, 12, 14, 14, 15, 16, 16, 16, 17, 18, 18, 18, 20, 23, 26, 31$ ($19$ data values)\n$$\\text{median} = 16 \\quad (\\text{10th value})$$\nLower half ($9$ values): $4, 9, 10, 12, 12, 14, 14, 15, 16 \\implies Q_1 = 12$\nUpper half ($9$ values): $16, 17, 18, 18, 18, 20, 23, 26, 31 \\implies Q_3 = 18$\nSo the five-number summary is:\n$$\\begin{cases} \\text{minimum} = 4 \\\\ Q_1 = 12 \\\\ \\text{median} = 16 \\\\ Q_3 = 18 \\\\ \\text{maximum} = 31 \\end{cases}$$",
+      "solution": "Suppose the helicopter starts at S and lands at F.\nNow $x^2 = 7^2 + 5^2$ {Pythagoras}\n$= 74$\n$\\therefore x = \\sqrt{74} \\quad \\{x > 0\\}$\n$\\approx 8.60$\n$\\therefore$ the helicopter is about $8.60\\text{ km}$ from its starting point.",
       "ai_explanation": {
-        "concept_rule": "The five-number summary consists of the minimum, first quartile ($Q_1$), median, third quartile ($Q_3$), and maximum.",
+        "concept_rule": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides ($a^2 + b^2 = c^2$).",
         "step_by_step": [
-          "Identify min $= 4$ and max $= 31$.",
-          "There are 19 values. The median is the 10th value, which is 16.",
-          "Excluding the 10th value gives 9 values below it; the median of these 9 values is the 5th value: $Q_1 = 12$.",
-          "Excluding the 10th value gives 9 values above it; the median of these 9 values is the 15th value overall (5th of the upper half): $Q_3 = 18$."
+          "Form a right-angled triangle representing the east and south displacement components ($5\\text{ km}$ and $7\\text{ km}$).",
+          "Calculate $x^2 = 7^2 + 5^2 = 49 + 25 = 74$.",
+          "Take the positive square root: $x = \\sqrt{74} \\approx 8.60\\text{ km}$."
         ],
-        "common_pitfalls": "Including the median when finding the quartiles of an odd-sized dataset."
+        "common_pitfalls": "Adding the distances directly ($5 + 7 = 12$) instead of using the Pythagorean displacement."
       }
     },
     {
       "subpart": "b",
       "stem": "Find the helicopter's bearing from its starting point.",
-      "final_answer": "$6$",
+      "final_answer": "$\\approx 144.5^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate $Q_3 - Q_1$"
+          "desc": "Finding the angle $\\theta$ inside the triangle: $\\tan\\theta = \\frac{7}{5} \\implies \\theta \\approx 54.5^\\circ$"
         },
         {
           "code": "A1",
-          "desc": "Obtain $18 - 12 = 6$"
+          "desc": "Adding $90^\\circ$ to find the true bearing: $90^\\circ + 54.5^\\circ \\approx 144.5^\\circ$"
         }
       ],
-      "solution": "$$\\text{IQR} = Q_3 - Q_1 = 18 - 12 = 6$$",
+      "solution": "$\\tan\\theta = \\frac{7}{5}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{7}{5}\\right) \\approx 54.5^\\circ$\nSo, the bearing $\\approx 90^\\circ + 54.5^\\circ$\n$\\approx 144.5^\\circ$",
       "ai_explanation": {
-        "concept_rule": "IQR is $Q_3 - Q_1$.",
+        "concept_rule": "Bearings are measured clockwise from North ($000^\\circ$).",
         "step_by_step": [
-          "Subtract $Q_1 = 12$ from $Q_3 = 18$.",
-          "$18 - 12 = 6$."
+          "Identify the angle $\\theta$ south of East using right triangle trigonometry: $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{7}{5}$.",
+          "Calculate $\\theta = \\tan^{-1}(1.4) \\approx 54.5^\\circ$.",
+          "Since East is at a bearing of $090^\\circ$, add $\\theta$ to $90^\\circ$ to get the three-figure bearing: $90^\\circ + 54.5^\\circ = 144.5^\\circ$."
         ],
-        "common_pitfalls": "Using the wrong quartile values."
+        "common_pitfalls": "Reporting the triangle's interior angle $54.5^\\circ$ as the bearing, forgetting bearings start from North."
       }
     }
   ]

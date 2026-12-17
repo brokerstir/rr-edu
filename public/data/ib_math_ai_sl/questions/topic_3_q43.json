@@ -3,57 +3,59 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 43,
-  "question_text": "Consider the Voronoi diagram alongside.\nRedraw the diagram with a new site added at:",
+  "question_text": "Consider the Voronoi diagram alongside. Redraw the diagram with a new site added at:",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "$(2, -5)$",
-      "final_answer": "$\\text{Voronoi diagram with added site}$",
+      "final_answer": "$\\text{Diagram}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Drawing perpendicular bisectors between the new site and surrounding sites"
+          "desc": "Perpendicular bisectors constructed for new site"
         },
         {
           "code": "A1",
-          "desc": "Correct resulting cell boundaries"
+          "desc": "Completed updated Voronoi diagram"
         }
       ],
       "solution": "We construct the perpendicular bisectors between the new site and each of the original ones, within their respective cells. We then remove the segments of edges which lie within the new cell, giving us the Voronoi diagram which includes the new site.",
       "ai_explanation": {
-        "concept_rule": "The incremental algorithm for Voronoi diagrams adds a site by constructing perpendicular bisectors with adjacent sites in existing cells, then deleting redundant internal edges.",
+        "concept_rule": "Incremental Voronoi diagram construction algorithm.",
         "step_by_step": [
-          "Identify adjacent sites to the new site.",
-          "Construct perpendicular bisector segments within the respective existing cells.",
-          "Delete internal Voronoi edges to form the new cell."
+          "Identify the new site.",
+          "Construct perpendicular bisectors between the new site and existing sites whose cells it intersects.",
+          "Delete the interior edges of the old cells that now fall inside the new site's cell.",
+          "Finalize the new cell's boundary edges."
         ],
-        "common_pitfalls": "Failing to remove the old boundary segments that lie inside the new cell."
+        "common_pitfalls": "Failing to erase the obsolete internal segments of edges."
       }
     },
     {
       "subpart": "b",
       "stem": "the vertex of the existing diagram.",
-      "final_answer": "$\\text{Voronoi diagram with added site}$",
+      "final_answer": "$\\text{Diagram}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Drawing perpendicular bisectors between the new site and surrounding sites"
+          "desc": "Perpendicular bisectors constructed for new site"
         },
         {
           "code": "A1",
-          "desc": "Correct resulting cell boundaries"
+          "desc": "Completed updated Voronoi diagram"
         }
       ],
       "solution": "We construct the perpendicular bisectors between the new site and each of the original ones, within their respective cells. We then remove the segments of edges which lie within the new cell, giving us the Voronoi diagram which includes the new site.",
       "ai_explanation": {
-        "concept_rule": "The incremental algorithm for Voronoi diagrams adds a site by constructing perpendicular bisectors with adjacent sites in existing cells, then deleting redundant internal edges.",
+        "concept_rule": "Incremental Voronoi diagram construction algorithm.",
         "step_by_step": [
-          "Identify adjacent sites to the new site.",
-          "Construct perpendicular bisector segments within the respective existing cells.",
-          "Delete internal Voronoi edges to form the new cell."
+          "Identify new site position.",
+          "Draw perpendicular bisectors to each adjacent site within their corresponding regions.",
+          "Remove obsolete internal edges.",
+          "Form the new polygon enclosing the new site."
         ],
-        "common_pitfalls": "Failing to remove the old boundary segments that lie inside the new cell."
+        "common_pitfalls": "Incorrect perpendicular slopes when drawing bisectors on the coordinate grid."
       }
     }
   ]

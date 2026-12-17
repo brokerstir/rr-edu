@@ -9,81 +9,130 @@
     {
       "subpart": "a",
       "stem": "[AE]",
-      "final_answer": "$4\\text{ cm}$",
+      "final_answer": "$\\approx 21.8^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Identifying that the projection of [AE] onto the base plane is [DE], so the angle is $\\text{A}\\widehat{\\text{E}}\\text{D}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\theta = \\frac{4}{10}$"
+        },
+        {
           "code": "A1",
-          "desc": "Correct minimum value identified from the boxplot"
+          "desc": "Evaluating $\\theta = \\tan^{-1}\\left(\\frac{4}{10}\\right) \\approx 21.8^\\circ$"
         }
       ],
-      "solution": "From the boxplot, the left whisker terminates at $4$.\n$\\text{minimum value} = 4\\text{ cm}$",
+      "solution": "The projection of [AE] onto the base plane is [DE].\n$\\therefore$ the required angle is $\\text{A}\\widehat{\\text{E}}\\text{D}$.\n$\\tan\\theta = \\frac{4}{10}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{4}{10}\\right) \\approx 21.8^\\circ$\nThe angle is about $21.8^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "The minimum value on a boxplot corresponds to the leftmost point of the lower whisker.",
+        "concept_rule": "The angle between a line and a plane is the angle between the line and its orthogonal projection onto that plane.",
         "step_by_step": [
-          "Locate the left end of the whisker on the horizontal axis.",
-          "Read off the value at this point, which is $4\\text{ cm}$."
+          "Project line segment $[AE]$ onto the base plane; since $[AD]$ is perpendicular to the base, the projection is $[DE]$.",
+          "In right-angled triangle $\\triangle ADE$, $AD = 4\\text{ cm}$ (opposite) and $DE = 10\\text{ cm}$ (adjacent).",
+          "Calculate $\\tan\\theta = \\frac{4}{10}$.",
+          "Compute $\\theta = \\tan^{-1}(0.4) \\approx 21.8^\\circ$."
         ],
-        "common_pitfalls": "Confusing the minimum with the lower quartile (the left edge of the box)."
+        "common_pitfalls": "Using the wrong adjacent side dimension (e.g., using $11\\text{ cm}$ instead of $10\\text{ cm}$)."
       }
     },
     {
       "subpart": "b",
       "stem": "[BD]",
-      "final_answer": "$22\\text{ cm}$",
+      "final_answer": "$\\approx 20.0^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Identifying that the projection of [BD] onto the base plane is [CD], so the angle is $\\text{B}\\widehat{\\text{D}}\\text{C}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\theta = \\frac{4}{11}$"
+        },
+        {
           "code": "A1",
-          "desc": "Correct maximum value identified from the boxplot"
+          "desc": "Evaluating $\\theta = \\tan^{-1}\\left(\\frac{4}{11}\\right) \\approx 20.0^\\circ$"
         }
       ],
-      "solution": "From the boxplot, the right whisker terminates at $22$.\n$\\text{maximum value} = 22\\text{ cm}$",
+      "solution": "The projection of [BD] onto the base plane is [CD].\n$\\therefore$ the required angle is $\\text{B}\\widehat{\\text{D}}\\text{C}$.\n$\\tan\\theta = \\frac{4}{11}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{4}{11}\\right) \\approx 20.0^\\circ$\nThe angle is about $20.0^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "The maximum value on a boxplot corresponds to the rightmost point of the upper whisker.",
+        "concept_rule": "The angle between a diagonal line $[BD]$ and the horizontal base is found by projecting $B$ vertically down to $C$.",
         "step_by_step": [
-          "Locate the right end of the whisker on the horizontal axis.",
-          "Read off the value at this point, which is $22\\text{ cm}$."
+          "The vertical edge is $[BC] = 4\\text{ cm}$, and the base line is $[CD] = 11\\text{ cm}$.",
+          "The angle of inclination is $\\angle BDC$.",
+          "Use the tangent ratio: $\\tan\\theta = \\frac{BC}{CD} = \\frac{4}{11}$.",
+          "Evaluate $\\theta = \\tan^{-1}\\left(\\frac{4}{11}\\right) \\approx 20.0^\\circ$."
         ],
-        "common_pitfalls": "Confusing the maximum with the upper quartile (the right edge of the box)."
+        "common_pitfalls": "Confusing edge lengths of the cuboid/prism base."
       }
     },
     {
       "subpart": "c",
       "stem": "[BE]",
-      "final_answer": "$17\\text{ cm}$",
+      "final_answer": "$\\approx 15.1^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Identifying that the projection of [BE] onto the base plane is [CE], giving angle $\\text{B}\\widehat{\\text{E}}\\text{C}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculating base diagonal $CE$: $x = \\sqrt{10^2 + 11^2} = \\sqrt{221}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\alpha = \\frac{4}{\\sqrt{221}}$"
+        },
+        {
           "code": "A1",
-          "desc": "Correct median value identified from the boxplot"
+          "desc": "Evaluating $\\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{221}}\\right) \\approx 15.1^\\circ$"
         }
       ],
-      "solution": "From the boxplot, the vertical line inside the box is at $17$.\n$\\text{median} = 17\\text{ cm}$",
+      "solution": "The projection of [BE] onto the base plane is [CE].\n$\\therefore$ the required angle is $\\text{B}\\widehat{\\text{E}}\\text{C}$.\nLet CE be $x\\text{ cm}$.\nUsing Pythagoras in $\\Delta\\text{ECF}$, $x^2 = 10^2 + 11^2$\n$\\therefore x^2 = 221$\n$\\therefore x = \\sqrt{221} \\quad \\{x > 0\\}$\nLet $\\text{B}\\widehat{\\text{E}}\\text{C}$ be $\\alpha$.\n$\\therefore \\tan\\alpha = \\frac{4}{\\sqrt{221}}$\n$\\therefore \\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{221}}\\right) \\approx 15.1^\\circ$\nThe angle is about $15.1^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "The median in a boxplot is indicated by the vertical line dividing the box into two parts.",
+        "concept_rule": "To find the angle between a 3D line and a base plane, first determine the length of the projected segment on the base using Pythagoras' theorem.",
         "step_by_step": [
-          "Identify the line inside the central box.",
-          "Read off the corresponding value on the scale, which is $17\\text{ cm}$."
+          "Determine that $[CE]$ is the projection of $[BE]$ on the base.",
+          "Find $CE$ using right triangle $\\triangle ECF$: $CE = \\sqrt{10^2 + 11^2} = \\sqrt{221}$.",
+          "In right triangle $\\triangle BCE$, height $BC = 4\\text{ cm}$ is opposite to angle $\\alpha$, and $CE$ is adjacent.",
+          "Calculate $\\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{221}}\\right) \\approx 15.1^\\circ$."
         ],
-        "common_pitfalls": "Mistaking the midpoint of the box for the median line."
+        "common_pitfalls": "Using the 3D space diagonal length in place of the base diagonal $CE$."
       }
     },
     {
       "subpart": "d",
       "stem": "[AM]",
-      "final_answer": "$19\\text{ cm}$",
+      "final_answer": "$\\approx 18.3^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Identifying that the projection of [AM] onto the base plane is [DM], giving angle $\\text{A}\\widehat{\\text{M}}\\text{D}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculating base distance $DM$: $x = \\sqrt{11^2 + 5^2} = \\sqrt{146}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan\\alpha = \\frac{4}{\\sqrt{146}}$"
+        },
+        {
           "code": "A1",
-          "desc": "Correct upper quartile identified from the boxplot"
+          "desc": "Evaluating $\\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{146}}\\right) \\approx 18.3^\\circ$"
         }
       ],
-      "solution": "From the boxplot, the right edge of the box is at $19$.\n$\\text{upper quartile} = 19\\text{ cm}$",
+      "solution": "The projection of [AM] onto the base plane is [DM].\n$\\therefore$ the required angle is $\\text{A}\\widehat{\\text{M}}\\text{D}$.\nLet DM be $x\\text{ cm}$.\nUsing Pythagoras in $\\Delta\\text{DCM}$, $x^2 = 11^2 + 5^2$\n$\\therefore x^2 = 146$\n$\\therefore x = \\sqrt{146} \\quad \\{x > 0\\}$\nLet $\\text{A}\\widehat{\\text{M}}\\text{D}$ be $\\alpha$.\n$\\therefore \\tan\\alpha = \\frac{4}{\\sqrt{146}}$\n$\\therefore \\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{146}}\\right) \\approx 18.3^\\circ$\nThe angle is about $18.3^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "The upper quartile ($Q_3$) is represented by the right boundary of the box.",
+        "concept_rule": "When $M$ is the midpoint of an edge, its distance from a base vertex is found using a right triangle with half the edge length as one side.",
         "step_by_step": [
-          "Locate the right-hand boundary of the rectangular box.",
-          "Read the value on the axis, which is $19\\text{ cm}$."
+          "The vertical projection of $A$ is $D$, so the projection of $[AM]$ is $[DM]$.",
+          "Since $M$ is the midpoint of the $10\\text{ cm}$ side, $CM = 5\\text{ cm}$.",
+          "Using $\\triangle DCM$, find $DM = \\sqrt{11^2 + 5^2} = \\sqrt{121 + 25} = \\sqrt{146}$.",
+          "In $\\triangle ADM$, $AD = 4\\text{ cm}$ is vertical, so $\\tan\\alpha = \\frac{4}{\\sqrt{146}}$.",
+          "Evaluate $\\alpha = \\tan^{-1}\\left(\\frac{4}{\\sqrt{146}}\right) \\approx 18.3^\\circ$."
         ],
-        "common_pitfalls": "Reading the maximum value at the end of the whisker instead of the box boundary."
+        "common_pitfalls": "Using the full edge length $10\\text{ cm}$ instead of the half-length $5\\text{ cm}$ for $CM$."
       }
     }
   ]

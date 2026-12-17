@@ -9,56 +9,81 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$Positively skewed, no outliers$",
+      "final_answer": "$1000\\text{ m}^3$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Splitting the composite prism cross-section into rectangular components to find volume."
+        },
+        {
           "code": "A1",
-          "desc": "Correct statement describing the positive skewness and lack of outliers"
+          "desc": "Obtaining the correct total volume of $1000\\text{ m}^3$."
         }
       ],
-      "solution": "The data is positively skewed. There are no outliers.",
+      "solution": "$\\text{Volume} = 2 \\times (15 \\times 5 \\times 4) + (16 \\times 5 \\times 5)$\n$= 1000\\text{ m}^3$",
       "ai_explanation": {
-        "concept_rule": "Skewness describes the asymmetry of a distribution; when the tail extends toward higher values, it is positively skewed.",
+        "concept_rule": "The volume of a U-shaped solid can be calculated by decomposing it into rectangular prisms and summing their volumes.",
         "step_by_step": [
-          "Observe the shape of the data distribution.",
-          "Identify that data stretches more to the right, showing positive skew.",
-          "Check for any data points lying far beyond the whiskers or main cluster to conclude there are no outliers."
+          "Identify the two symmetrical side legs of dimensions $15\\text{ m} \\times 5\\text{ m} \\times 4\\text{ m}$, volume = $2 \\times (15 \\times 5 \\times 4) = 600\\text{ m}^3$.",
+          "Identify the connecting rectangular block of dimensions $16\\text{ m} \\times 5\\text{ m} \\times 5\\text{ m}$, volume = $16 \\times 5 \\times 5 = 400\\text{ m}^3$.",
+          "Add the volumes: $600 + 400 = 1000\\text{ m}^3$."
         ],
-        "common_pitfalls": "Confusing positively skewed (tail to the right) with negatively skewed (tail to the left)."
+        "common_pitfalls": "Double counting overlapping regions when decomposing the 3D block."
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$29.2\\%$",
+      "final_answer": "$96.3\\text{ cm}^3$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Adding frequencies for 3 or more children and dividing by total frequency"
+          "desc": "Formulating total volume as the sum of cylinder volume and sphere volume."
         },
         {
           "code": "A1",
-          "desc": "Correct calculation to obtain approximately 29.2%"
+          "desc": "Evaluating to $\\frac{92\\pi}{3} \\approx 96.3\\text{ cm}^3$."
         }
       ],
-      "solution": "$\\frac{3 + 3 + 1}{24} \\times 100\\% \\approx 29.2\\%$ of families have 3 or more children.",
+      "solution": "$\\text{Volume} = \\text{volume of sphere} + \\text{volume of cylinder}$\n$= \\frac{4}{3}\\pi(2)^3 + \\pi(2)^2 \\times 5$\n$= \\frac{32\\pi}{3} + 20\\pi$\n$\\approx 96.3\\text{ cm}^3$",
       "ai_explanation": {
-        "concept_rule": "The percentage is calculated as the favorable count divided by the total count multiplied by 100%.",
+        "concept_rule": "The two hemispherical ends combine to form a full sphere of radius $r = 2\\text{ cm}$. The central section is a cylinder of radius $r = 2\\text{ cm}$ and height $h = 5\\text{ cm}$.",
         "step_by_step": [
-          "Count the families having 3, 4, or more children: $3 + 3 + 1 = 7$.",
-          "Divide by the total number of families, $24$.",
-          "Multiply by $100\\%$ to get $29.166...\\% \\approx 29.2\\%$."
+          "Volume of the sphere from the two hemispherical caps: $\\frac{4}{3}\\pi(2)^3 = \\frac{32\\pi}{3}$.",
+          "Volume of the central cylinder: $\\pi(2)^2(5) = 20\\pi$.",
+          "Total volume: $\\frac{32\\pi}{3} + 20\\pi = \\frac{92\\pi}{3} \\approx 96.3\\text{ cm}^3$."
         ],
-        "common_pitfalls": "Forgetting to include all categories that meet the '3 or more' condition."
+        "common_pitfalls": "Adding the diameter instead of radius into the sphere volume formula."
       }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$2500\\text{ cm}^3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Using Pythagoras' theorem to determine the perpendicular height of the triangular cross-section."
+        },
+        {
+          "code": "M1",
+          "desc": "Calculating volume as cross-sectional area multiplied by length."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluating to $\\approx 2500\\text{ cm}^3$."
+        }
+      ],
+      "solution": "Let the height of the triangular cross-section be $h\\text{ cm}$.\n$\\therefore h^2 + \\left(\\frac{15}{2}\\right)^2 = 20^2 \\quad \\{\\text{Pythagoras}\\}$\n$\\therefore h^2 + \\frac{225}{4} = 400$\n$\\therefore h^2 = \\frac{1375}{4}$\n$\\therefore h = \\frac{\\sqrt{1375}}{2} \\quad \\{h > 0\\}$\n$\\therefore \\text{volume} = \\text{cross-sectional area} \\times \\text{length}$\n$= \\left(\\frac{1}{2} \\times h \\times 15\\right) \\times 18$\n$= \\frac{1}{2} \\times \\frac{\\sqrt{1375}}{2} \\times 15 \\times 18$\n$\\approx 2500\\text{ cm}^3$",
+      "ai_explanation": {
+        "concept_rule": "The volume of a prism is $V = A_{\\text{cross}} \\times L$. For an isosceles triangular face with base $b$ and side $a$, its height is $h = \\sqrt{a^2 - (b/2)^2}$.",
+        "step_by_step": [
+          "Calculate triangular height using Pythagoras' theorem: $h = \\sqrt{20^2 - 7.5^2} = \\sqrt{400 - 56.25} = \\sqrt{343.75} = \\frac{\\sqrt{1375}}{2}$.",
+          "Calculate the triangular cross-sectional area: $\\frac{1}{2} \\times 15 \\times h$.",
+          "Multiply by the length of the prism ($18\\text{ cm}$) to find the volume: $\\approx 2500\\text{ cm}^3$."
+        ],
+        "common_pitfalls": "Using the side length 20 directly as the height of the triangle rather than calculating the perpendicular height."
+      }
     }
   ]
 }

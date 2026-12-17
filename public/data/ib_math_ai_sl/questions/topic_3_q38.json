@@ -3,92 +3,119 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 38,
-  "question_text": "The diagram below shows the routes of two triangular orienteering courses ABC and DEF. The distance from E to F is 20% longer than the distance from A to C.",
+  "question_text": "The diagram below shows the routes of two triangular orienteering courses ABC and DEF. The distance from E to F is 20% longer than the distance from A to C.\nFind:",
   "has_diagram": true,
   "subparts": [
     {
       "subpart": "a",
-      "stem": "Find the length of [EF].",
-      "final_answer": "$Scatter plot of Mass vs Volume$",
+      "stem": "the length of [EF]",
+      "final_answer": "$7.96\\text{ km}$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Using sine rule in triangle ABC to find AC"
+        },
+        {
+          "code": "M1",
+          "desc": "Applying the 20% increase to AC (EF = 1.2 * AC)"
+        },
+        {
           "code": "A1",
-          "desc": "Correct scatter plot plotted with all points"
+          "desc": "Accurate length of EF"
         }
       ],
-      "solution": "Plot the points $(x, y)$ representing Volume and Mass: $(3, 40)$, $(6, 95)$, $(4, 50)$, $(7, 160)$, $(16, 285)$, $(8, 130)$, $(5, 65)$, $(12, 210)$, $(9, 155)$, $(6, 90)$, $(10, 170)$, $(11, 190)$.",
+      "solution": "By the sine rule in $\\Delta \\text{ABC}$:\n$$\\frac{\\text{AC}}{\\sin 72^\\circ} = \\frac{4.1}{\\sin 36^\\circ}$$\n$$\\therefore \\text{AC} = \\frac{4.1\\sin 72^\\circ}{\\sin 36^\\circ}$$\nNow $[\\text{EF}]$ is $20\\%$ longer than $[\\text{AC}]$.\n$$\\therefore \\text{EF} = 1.2 \\times \\text{AC} = 1.2 \\times \\frac{4.1\\sin 72^\\circ}{\\sin 36^\\circ} \\approx 7.96\\text{ km}$$",
       "ai_explanation": {
-        "concept_rule": "Plotting pairs of data values $(x, y)$ on a Cartesian graph.",
+        "concept_rule": "Use the sine rule to determine an unknown side of a triangle, and apply percentage increase via scalar multiplication by $(1 + r)$.",
         "step_by_step": [
-          "Set the horizontal axis as Volume ($x\\text{ cm}^3$) and the vertical axis as Mass ($y\\text{ g}$).",
-          "Accurately plot all 12 points."
+          "Set up sine rule in $\\Delta \\text{ABC}$: $\\frac{\\text{AC}}{\\sin 72^\\circ} = \\frac{4.1}{\\sin 36^\\circ}$.",
+          "Rearrange to express $\\text{AC} = \\frac{4.1\\sin 72^\\circ}{\\sin 36^\\circ} \\approx 6.634\\text{ km}$.",
+          "Calculate $EF = 1.20 \\times \\text{AC} = 1.20 \\times 6.634 \\approx 7.96\\text{ km}$."
         ],
-        "common_pitfalls": "Omitting duplicate $x$-values such as $(6, 95)$ and $(6, 90)$."
+        "common_pitfalls": "Multiplying by $0.2$ instead of $1.2$ for a 20% increase."
       }
     },
     {
       "subpart": "b",
-      "stem": "Find the measure of $\\mathrm{D}\\hat{\\mathrm{E}}\\mathrm{F}$.",
-      "final_answer": "$r \\approx 0.980$",
+      "stem": "the measure of $\\mathrm{D}\\widehat{\\mathrm{E}}\\mathrm{F}$",
+      "final_answer": "$80.4^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Computing linear regression using technology"
+          "desc": "Cosine rule rearranged for cos DEF"
         },
         {
           "code": "A1",
-          "desc": "Correct value of correlation coefficient $r$"
+          "desc": "Evaluation of angle DEF"
         }
       ],
-      "solution": "Using technology:\n$a = 19.1171662$\n$b = -17.86376$\n$r = 0.98019806$\n$r^2 = 0.96078823$\n$\\text{MSe} = 228.081743$\n\nSo, $r \\approx 0.980$.",
+      "solution": "By the cosine rule in $\\Delta \\text{DEF}$:\n$$\\cos \\text{D}\\hat{\\text{E}}\\text{F} = \\frac{3.7^2 + 7.96^2 - 8.2^2}{2 \\times 3.7 \\times 7.96}$$\n$$\\therefore \\text{D}\\hat{\\text{E}}\\text{F} \\approx \\cos^{-1}\\left(\\frac{3.7^2 + 7.96^2 - 8.2^2}{2 \\times 3.7 \\times 7.96}\\right)$$\n$$\\therefore \\text{D}\\hat{\\text{E}}\\text{F} \\approx 80.4^\\circ$$",
       "ai_explanation": {
-        "concept_rule": "Calculate Pearson's correlation coefficient $r$ with technology using all 12 data pairs.",
+        "concept_rule": "Cosine rule for angles: $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$.",
         "step_by_step": [
-          "Enter all data into lists.",
-          "Run linear regression.",
-          "Read $r = 0.980198... \\approx 0.980$."
+          "In $\\Delta \\text{DEF}$, sides adjacent to $\\hat{E}$ are $DE = 3.7\\text{ km}$ and $EF \\approx 7.96\\text{ km}$, with opposite side $DF = 8.2\\text{ km}$.",
+          "Apply the formula: $\\cos \\hat{E} = \\frac{3.7^2 + 7.96^2 - 8.2^2}{2(3.7)(7.96)}$.",
+          "Evaluate numerator: $13.69 + 63.3616 - 67.24 = 9.8116$.",
+          "Evaluate denominator: $2 \\times 3.7 \\times 7.96 = 58.904$.",
+          "Take inverse cosine: $\\hat{E} = \\cos^{-1}(0.16657) \\approx 80.4^\\circ$."
         ],
-        "common_pitfalls": "Excluding the potential outlier prematurely in part b."
+        "common_pitfalls": "Subtracting the wrong squared side in the numerator; the side opposite the angle must be subtracted."
       }
     },
     {
       "subpart": "c",
-      "stem": "Find the total area covered by course 2.",
-      "final_answer": "$Strong, positive correlation$",
+      "stem": "the total area covered by course 2",
+      "final_answer": "$14.5\\text{ km}^2$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Application of triangle area formula (1/2 ab sin C)"
+        },
+        {
           "code": "A1",
-          "desc": "Correct description of the relationship"
+          "desc": "Correct calculation of area to 3 s.f."
         }
       ],
-      "solution": "There appears to be a strong, positive correlation between the volume of a sample of silver and its mass.",
+      "solution": "$$\\text{Area of course 2} \\approx \\frac{1}{2} \\times 3.7 \\times 7.96 \\times \\sin 80.4^\\circ \\approx 14.5\\text{ km}^2$$",
       "ai_explanation": {
-        "concept_rule": "An $r$ value close to 1 indicates a strong positive linear relationship.",
+        "concept_rule": "The area of a triangle is $\\text{Area} = \\frac{1}{2}ab\\sin C$.",
         "step_by_step": [
-          "Since $r \\approx 0.980$, state that the correlation is strong and positive."
+          "Identify the two sides enclosing the angle: $3.7\\text{ km}$ and $7.96\\text{ km}$, with included angle $80.4^\\circ$.",
+          "Apply the area formula: $\\text{Area} = \\frac{1}{2}(3.7)(7.96)\\sin(80.4^\\circ)$.",
+          "Compute: $0.5 \\times 3.7 \\times 7.96 \\times 0.9860 \\approx 14.52\\text{ km}^2$.",
+          "Round to 3 s.f.: $14.5\\text{ km}^2$."
         ],
-        "common_pitfalls": "Failing to state the direction of the correlation."
+        "common_pitfalls": "Using an angle that is not the included angle between the two given sides."
       }
     },
     {
       "subpart": "d",
-      "stem": "Find the total length of course 1.",
-      "final_answer": "$The data point $(7, 160)$ is an outlier, agreeing with the jeweller that sample D is fake.$",
+      "stem": "the total length of course 1.",
+      "final_answer": "$17.4\\text{ km}$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Deduction that triangle ABC is isosceles"
+        },
+        {
+          "code": "M1",
+          "desc": "Summing the perimeter sides (2 * AC + AB)"
+        },
+        {
           "code": "A1",
-          "desc": "Identification of sample D as an outlier and agreement with the jeweller"
+          "desc": "Correct total perimeter"
         }
       ],
-      "solution": "The data point $(7, 160)$ which corresponds to sample D appears to be an outlier. We therefore agree with the jeweller that there is a fake sample.",
+      "solution": "From **a**, $\\text{AC} = \\frac{4.1\\sin 72^\\circ}{\\sin 36^\\circ} \\approx 6.63\\text{ km}$.\n$$\\text{B}\\hat{\\text{A}}\\text{C} = 180^\\circ - 72^\\circ - 36^\\circ = 72^\\circ \\quad \\{\\text{angles in a triangle}\\}$$\n$$= \\text{A}\\hat{\\text{B}}\\text{C}$$\n$$\\therefore \\Delta \\text{ABC} \\text{ is an isosceles triangle. } \\therefore \\text{BC} = \\text{AC}$$\n$$\\therefore \\text{total length of course 1} \\approx 2 \\times 6.63 + 4.1 \\approx 17.4\\text{ km}$$",
       "ai_explanation": {
-        "concept_rule": "An outlier deviates substantially from the trend line formed by other observations.",
+        "concept_rule": "Perimeter is the sum of all sides. In an isosceles triangle, sides opposite equal angles are equal.",
         "step_by_step": [
-          "Examine the scatter plot to find which point lies furthest away from the linear trend.",
-          "Identify $(7, 160)$ corresponding to sample D.",
-          "Conclude that this supports the claim of a fake sample."
+          "Find angle $\\hat{A} = 180^\\circ - 72^\\circ - 36^\\circ = 72^\\circ$.",
+          "Since $\\hat{A} = \\hat{B} = 72^\\circ$, $\\Delta ABC$ is isosceles with $BC = AC \\approx 6.63\\text{ km}$.",
+          "Perimeter $= AB + BC + AC = 4.1 + 6.634 + 6.634 \\approx 17.37\\text{ km}$.",
+          "Round to 3 s.f.: $17.4\\text{ km}$."
         ],
-        "common_pitfalls": "Confusing sample D with sample E, which has a larger value but fits the trend."
+        "common_pitfalls": "Recalculating $BC$ using trigonometry rather than recognizing the isosceles property, which can cause accumulation of rounding errors."
       }
     }
   ]

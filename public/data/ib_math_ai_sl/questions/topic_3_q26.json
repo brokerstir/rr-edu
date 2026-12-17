@@ -3,81 +3,81 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 26,
-  "question_text": "Triangle ABC has $AB = 8\\text{ cm}$, $BC = 10\\text{ cm}$, and $AC = 12\\text{ cm}$.",
+  "question_text": "Triangle ABC has $\\mathrm{AB} = 8\\text{ cm}$, $\\mathrm{BC} = 10\\text{ cm}$, and $\\mathrm{AC} = 12\\text{ cm}$.",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Draw a diagram clearly showing this information.",
-      "final_answer": "$Old: $\\text{min}=6, Q_1=7, \\text{med}=7.75, Q_3=8, \\text{max}=9$; New: $\\text{min}=4, Q_1=6.25, \\text{med}=7.25, Q_3=8, \\text{max}=9$$",
+      "final_answer": "$Triangle with side lengths $8\\text{ cm}$, $10\\text{ cm}$, and $12\\text{ cm}$$",
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "Correct five-number summary for old recipe"
-        },
-        {
-          "code": "A1",
-          "desc": "Correct five-number summary for new recipe"
+          "desc": "Correctly sketched triangle ABC with labelled sides AB = 8 cm, BC = 10 cm, AC = 12 cm"
         }
       ],
-      "solution": "The five number summaries are:\nOld recipe: $\\text{minimum} = 6$, $Q_1 = 7$, $\\text{median} = 7.75$, $Q_3 = 8$, $\\text{maximum} = 9$\nNew recipe: $\\text{minimum} = 4$, $Q_1 = 6.25$, $\\text{median} = 7.25$, $Q_3 = 8$, $\\text{maximum} = 9$",
+      "solution": "A triangle $ABC$ is drawn with sides labeled $AB = 8\\text{ cm}$, $BC = 10\\text{ cm}$, and $AC = 12\\text{ cm}$.",
       "ai_explanation": {
-        "concept_rule": "Read the values directly from the calculator screen outputs (minX, Q1, Med, Q3, maxX).",
+        "concept_rule": "Represent the given geometric information in a labeled triangle diagram.",
         "step_by_step": [
-          "For Old recipe: read $\\text{minX}=6$, $Q_1=7$, $\\text{Med}=7.75$, $Q_3=8$, $\\text{maxX}=9$.",
-          "For New recipe: read $\\text{minX}=4$, $Q_1=6.25$, $\\text{Med}=7.25$, $Q_3=8$, $\\text{maxX}=9$."
+          "Draw a triangle with vertices $A$, $B$, and $C$.",
+          "Label side lengths: $AB = 8\\text{ cm}$, $BC = 10\\text{ cm}$, and $AC = 12\\text{ cm}$."
         ],
-        "common_pitfalls": "Mixing up the values between the two recipes."
+        "common_pitfalls": "Mislabelling vertices or side lengths relative to their opposing angles."
       }
     },
     {
       "subpart": "b",
       "stem": "Find the smallest angle in triangle ABC.",
-      "final_answer": "$Parallel boxplots drawn on the same scale from 3 to 10$",
+      "final_answer": "$41.4^\\circ$",
       "mark_breakdown": [
         {
+          "code": "R1",
+          "desc": "Stating that the smallest angle is opposite the shortest side (8 cm)"
+        },
+        {
           "code": "M1",
-          "desc": "Appropriate common scale drawn"
+          "desc": "Correct substitution into the cosine rule for the angle"
         },
         {
           "code": "A1",
-          "desc": "Both boxplots accurately plotted"
+          "desc": "Correct angle obtained to 3 significant figures"
         }
       ],
-      "solution": "Draw parallel boxplots on the same horizontal axis from 3 to 10. The old recipe boxplot has whiskers from 6 to 9 with box from 7 to 8 and median line at 7.75. The new recipe boxplot has whiskers from 4 to 9 with box from 6.25 to 8 and median line at 7.25.",
+      "solution": "The smallest angle in triangle ABC is opposite the shortest side.\\n$\\therefore \\text{B}\\widehat{\\text{C}}\\text{A}$ is the smallest angle.\\nBy the cosine rule:\\n$\\cos \\text{B}\\widehat{\\text{C}}\\text{A} = \\frac{12^2 + 10^2 - 8^2}{2 \\times 12 \\times 10}$\\n$\\therefore \\cos \\text{B}\\widehat{\\text{C}}\\text{A} = \\frac{180}{240} = \\frac{3}{4}$\\n$\\therefore \\text{B}\\widehat{\\text{C}}\\text{A} = \\cos^{-1}\\left(\\frac{3}{4}\\right) \\approx 41.4^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Parallel boxplots use the same scale to allow direct visual comparison between two data sets.",
+        "concept_rule": "In any triangle, the smallest interior angle lies directly opposite the shortest side. The cosine rule is $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$.",
         "step_by_step": [
-          "Draw a single horizontal axis from 3 to 10.",
-          "Plot the five-number summary of the old recipe above the axis.",
-          "Plot the five-number summary of the new recipe below or parallel to the first."
+          "Identify that side $AB = 8\\text{ cm}$ is the shortest, so $\\widehat{C}$ (or $\\text{B}\\widehat{\\text{C}}\\text{A}$) is the smallest angle.",
+          "Apply the cosine rule: $\\cos C = \\frac{12^2 + 10^2 - 8^2}{2(12)(10)} = \\frac{144 + 100 - 64}{240} = \\frac{180}{240} = \\frac{3}{4}$.",
+          "Calculate $C = \\cos^{-1}(0.75) \\approx 41.4^\\circ$."
         ],
-        "common_pitfalls": "Using different scales for the two boxplots, which prevents valid comparison."
+        "common_pitfalls": "Subtracting the wrong side in the cosine rule numerator."
       }
     },
     {
       "subpart": "c",
       "stem": "Find the area of triangle ABC.",
-      "final_answer": "$The distributor should not adopt the new recipe$",
+      "final_answer": "$39.7\\text{ cm}^2$",
       "mark_breakdown": [
         {
-          "code": "R1",
-          "desc": "Comparison of summary statistics (minimum, Q1, median higher for old recipe)"
+          "code": "M1",
+          "desc": "Substitution of adjacent sides and calculated angle C into the sine area formula"
         },
         {
-          "code": "R1",
-          "desc": "Valid conclusion/recommendation based on data"
+          "code": "A1",
+          "desc": "Correct triangle area rounded to 3 significant figures"
         }
       ],
-      "solution": "The minimum, $Q_1$, and the median are higher for the old recipe, and $Q_3$ and the maximum are the same for both recipes.\nThe group generally preferred the old recipe over the new recipe, so the distributor should not adopt this new recipe for their drink.",
+      "solution": "$\\text{Area} = \\frac{1}{2}ab\\sin C\\n\\approx \\frac{1}{2} \\times 10 \\times 12 \\times \\sin 41.4^\\circ\\n\\approx 39.7\\text{ cm}^2$",
       "ai_explanation": {
-        "concept_rule": "Comparing distributions requires comparing measures of center (median) and spread (IQR/range), as well as corresponding quartiles.",
+        "concept_rule": "Area of a triangle is given by $\\text{Area} = \\frac{1}{2}ab\\sin C$.",
         "step_by_step": [
-          "Compare medians: $7.75 > 7.25$, meaning the middle score is higher for the old recipe.",
-          "Compare lower quartiles and minimums: both are higher for the old recipe.",
-          "Conclude that overall satisfaction is higher with the old recipe, so the new recipe should not be adopted."
+          "Use the two sides adjacent to angle $C$: $a = 10\\text{ cm}$ and $b = 12\\text{ cm}$.",
+          "Use $\\sin C = \\sin(41.4^\\circ)$ or $\\sin(\\cos^{-1}(3/4)) = \\frac{\\sqrt{7}}{4}$.",
+          "Compute $\\frac{1}{2} \\times 10 \\times 12 \\times \\sin 41.4^\\circ \\approx 39.7\\text{ cm}^2$."
         ],
-        "common_pitfalls": "Failing to connect the statistical comparison to the practical decision requested."
+        "common_pitfalls": "Using rounded intermediate angle values prematurely, leading to slight rounding inaccuracies."
       }
     }
   ]

@@ -9,81 +9,65 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$\\approx €139$",
-      "mark_breakdown": [
-        {
-          "code": "M1",
-          "desc": "Find midpoints and compute $\\sum xf = 12370$"
-        },
-        {
-          "code": "A1",
-          "desc": "Divide by total frequency $\\sum f = 89$ to get $\\approx €139$"
-        }
-      ],
-      "solution": "$$\\bar{x} = \\frac{\\sum x f}{\\sum f} = \\frac{12370}{89} \\approx 139$$\n$\\therefore$ the mean weekly rent was about €$139$.",
-      "ai_explanation": {
-        "concept_rule": "For grouped data, the mean is estimated using the class midpoint $x$ as representative of each interval: $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
-        "step_by_step": [
-          "Determine midpoints $x$: $90, 110, 130, 150, 170, 190$.",
-          "Compute products $xf$ and sum: $270 + 1650 + 3380 + 4500 + 2380 + 190 = 12370$.",
-          "Sum the frequencies: $3 + 15 + 26 + 30 + 14 + 1 = 89$.",
-          "Calculate mean: $\\frac{12370}{89} \\approx 138.99 \\approx 139$."
-        ],
-        "common_pitfalls": "Using the interval limits instead of midpoints."
-      }
+      "final_answer": "",
+      "mark_breakdown": [],
+      "solution": "",
+      "ai_explanation": null
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$\\approx 0.506$",
+      "final_answer": "$\\theta \\approx 19.2^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Sum frequencies for intervals where $r \\ge 140$"
+          "desc": "Using the sine ratio in the shaded half-triangle: $\\sin\\frac{\\theta}{2} = \\frac{1}{6}$"
         },
         {
           "code": "A1",
-          "desc": "Divide by total frequency: $\\frac{30 + 14 + 1}{89} \\approx 0.506$"
+          "desc": "Solving for $\\theta = 2\\sin^{-1}\\left(\\frac{1}{6}\\right) \\approx 19.2^\\circ$"
         }
       ],
-      "solution": "$$\\text{P}(r \\ge 140) = \\frac{30 + 14 + 1}{89} \\approx 0.506$$",
+      "solution": "In the shaded right angled triangle, $\\sin\\frac{\\theta}{2} = \\frac{1}{6}$\n$\\therefore \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{1}{6}\\right)$\n$\\therefore \\theta = 2\\sin^{-1}\\left(\\frac{1}{6}\\right) \\approx 19.2^\\circ$",
       "ai_explanation": {
-        "concept_rule": "The probability of an event from a frequency distribution is the sum of favorable frequencies divided by the total frequency.",
+        "concept_rule": "In an isosceles triangle, an altitude bisects the vertex angle and the opposite side, splitting it into two congruent right-angled triangles where standard trigonometric ratios apply.",
         "step_by_step": [
-          "Identify intervals with $r \\ge 140$: $140 \\le r < 160$, $160 \\le r < 180$, and $180 \\le r < 200$.",
-          "Add their frequencies: $30 + 14 + 1 = 45$.",
-          "Divide by the total frequency $89$: $\\frac{45}{89} \\approx 0.506$."
+          "Identify that the shaded right-angled triangle has an angle of $\\frac{\\theta}{2}$, an opposite side of $1\\text{ cm}$, and a hypotenuse of $6\\text{ cm}$.",
+          "Set up the sine ratio: $\\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{\\text{opposite}}{\\text{hypotenuse}} = \\frac{1}{6}$.",
+          "Take the inverse sine: $\\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{1}{6}\\right)$.",
+          "Multiply by $2$ to obtain $\\theta \\approx 19.2^\\circ$."
         ],
-        "common_pitfalls": "Leaving out the last class interval or miscounting the classes included."
+        "common_pitfalls": "Forgetting to multiply by $2$ at the end, giving the half-angle $\\frac{\\theta}{2} \\approx 9.59^\\circ$ instead of $\\theta$."
       }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "$63.8^\\circ$",
+      "final_answer": "$\\theta \\approx 63.8^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Find shared vertical height x using sine in the right triangle"
+          "desc": "Finding the shared length $x$ using the right-angled triangle with hypotenuse $10$: $x = 10\\sin 25^\\circ$"
         },
         {
           "code": "M1",
-          "desc": "Use x to set up sine equation for theta/2"
+          "desc": "Setting up the sine ratio in the triangle involving $\\theta$: $\\sin\\frac{\\theta}{2} = \\frac{x}{8}$"
         },
         {
           "code": "A1",
-          "desc": "Solve for theta"
+          "desc": "Calculating $\\theta = 2\\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right) \\approx 63.8^\\circ$"
         }
       ],
-      "solution": "In the blue right angled triangle, $\\sin 25^\\circ = \\frac{x}{10} \\implies x = 10\\sin 25^\\circ$. In the pink right angled triangle, $\\sin\\frac{\\theta}{2} = \\frac{x}{8} \\implies \\sin\\frac{\\theta}{2} = \\frac{10\\sin 25^\\circ}{8} \\implies \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right) \\implies \\theta = 2\\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right) \\approx 63.8^\\circ$.",
+      "solution": "In the blue right angled triangle, $\\sin 25^\\circ = \\frac{x}{10}$\n$\\therefore x = 10\\sin 25^\\circ$\nIn the pink right angled triangle, $\\sin\\frac{\\theta}{2} = \\frac{x}{8}$\n$\\therefore \\sin\\frac{\\theta}{2} = \\frac{10\\sin 25^\\circ}{8}$\n$\\therefore \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right)$\n$\\therefore \\theta = 2\\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right) \\approx 63.8^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Using a common perpendicular segment between two triangles to relate their angle measures.",
+        "concept_rule": "Trigonometric ratios can link two connected right triangles sharing a common side length.",
         "step_by_step": [
-          "Solve for the common side $x = 10\\sin 25^\\circ$.",
-          "Substitute $x$ into $\\sin\\frac{\\theta}{2} = \\frac{x}{8}$.",
-          "Calculate $\\frac{\\theta}{2}$ and double it to find $\\theta \\approx 63.8^\\circ$."
+          "Use the blue right-angled triangle where the hypotenuse is $10\\text{ cm}$ and angle is $25^\\circ$ to find the common side $x = 10\\sin 25^\\circ$.",
+          "Use the pink right-angled triangle where half-angle $\\frac{\\theta}{2}$ is opposite to $x$ and the hypotenuse is $8\\text{ cm}$.",
+          "Set up $\\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{x}{8} = \\frac{10\\sin 25^\\circ}{8}$.",
+          "Evaluate $\\theta = 2\\sin^{-1}\\left(\\frac{10\\sin 25^\\circ}{8}\\right) \\approx 63.8^\\circ$."
         ],
-        "common_pitfalls": "Using an incorrect hypotenuse ($10$ instead of $8$) for the pink triangle."
+        "common_pitfalls": "Prematurely rounding $x$ before calculating $\\theta$, leading to slight inaccuracy in the final degree value."
       }
     }
   ]

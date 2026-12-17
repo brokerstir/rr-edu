@@ -9,44 +9,55 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$\\text{minimum} = 15,\\ Q_1 = 30,\\ \\text{median} = 50,\\ Q_3 = 60,\\ \\text{maximum} = 70$",
+      "final_answer": "$2.97\\text{ m}^2$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Substitution into the sine area formula Area = (1/2)ab sin C"
+        },
+        {
           "code": "A1",
-          "desc": "Correct five-number summary read from site 1 boxplot"
+          "desc": "Correct area rounded to 3 significant figures"
         }
       ],
-      "solution": "The five-number summary for site 1 is:\n$\\text{minimum} = 15$, $Q_1 = 30$, $\\text{median} = 50$, $Q_3 = 60$, $\\text{maximum} = 70$",
+      "solution": "$\\text{Area} = \\frac{1}{2}bc\\sin A = \\frac{1}{2} \\times 2 \\times 3 \\times \\sin 82^\\circ \\approx 2.97\\text{ m}^2$",
       "ai_explanation": {
-        "concept_rule": "Read the five key values (whisker ends, box edges, and central line) from the boxplot for site 1.",
+        "concept_rule": "The area of a triangle given two sides and the included angle is $\\text{Area} = \\frac{1}{2}ab\\sin C$.",
         "step_by_step": [
-          "Lower whisker ends at 15.",
-          "Lower box edge is at 30.",
-          "Middle line is at 50.",
-          "Upper box edge is at 60.",
-          "Upper whisker ends at 70."
+          "Identify the given side lengths $b = 2$, $c = 3$, and the included angle $A = 82^\\circ$.",
+          "Substitute into $\\text{Area} = \\frac{1}{2}bc\\sin A$.",
+          "Calculate $\\frac{1}{2} \\times 2 \\times 3 \\times \\sin 82^\\circ \\approx 2.97\\text{ m}^2$."
         ],
-        "common_pitfalls": "Misreading the scale on the vertical axis."
+        "common_pitfalls": "Calculator set in radian mode instead of degree mode."
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$Site 3$",
+      "final_answer": "$17.2\\text{ cm}^2$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Finding the third angle of the triangle"
+        },
+        {
+          "code": "M1",
+          "desc": "Substituting the two known side lengths and the calculated included angle into the area formula"
+        },
+        {
           "code": "A1",
-          "desc": "Correct site identified"
+          "desc": "Correct area rounded to 3 significant figures"
         }
       ],
-      "solution": "Site 3 has the greatest range of weights.",
+      "solution": "$\\text{A}\\widehat{\\text{B}}\\text{C} = 180^\\circ - 62^\\circ - 39^\\circ \\quad \\{\\text{angles in a triangle}\\} = 79^\\circ$\\n$\\therefore \\text{area} = \\frac{1}{2}ac\\sin B = \\frac{1}{2} \\times 7 \\times 5 \\times \\sin 79^\\circ \\approx 17.2\\text{ cm}^2$",
       "ai_explanation": {
-        "concept_rule": "Range is the overall length from the end of the lower whisker to the end of the upper whisker.",
+        "concept_rule": "To use the sine area formula $\\frac{1}{2}ac\\sin B$, the angle used must be the included angle between the two known sides.",
         "step_by_step": [
-          "Observe overall spread for each site: Site 1 runs from 15 to 70 (range = 55). Site 2 runs from about 10 to 55 (range = 45). Site 3 runs from about 5 to 75 (range = 70).",
-          "Site 3 has the largest overall whisker-to-whisker span."
+          "Sum of angles in a triangle is $180^\\circ$, so $B = 180^\\circ - 62^\\circ - 39^\\circ = 79^\\circ$.",
+          "Use sides $a = 7\\text{ cm}$ and $c = 5\\text{ cm}$ with included angle $B = 79^\\circ$.",
+          "Compute $\\frac{1}{2} \\times 7 \\times 5 \\times \\sin 79^\\circ \\approx 17.2\\text{ cm}^2$."
         ],
-        "common_pitfalls": "Looking only at the length of the box (IQR) instead of total range."
+        "common_pitfalls": "Using one of the given non-included angles ($62^\\circ$ or $39^\\circ$) directly in the area formula."
       }
     }
   ]

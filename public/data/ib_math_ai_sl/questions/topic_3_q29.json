@@ -9,45 +9,51 @@
     {
       "subpart": "a",
       "stem": "the area of the triangle",
-      "final_answer": "$Anthony: $\\mu = 3.8\\text{ h}, \\sigma \\approx 1.50\\text{ h}$; Katherine: $\\mu = 3.65\\text{ h}, \\sigma \\approx 0.502\\text{ h}$$",
+      "final_answer": "$17.3\\text{ cm}^2$",
       "mark_breakdown": [
         {
-          "code": "A1",
-          "desc": "Correct mean and standard deviation for Anthony"
+          "code": "M1",
+          "desc": "Applying the area formula with sides 5.4, 7.8 and included angle 125 degrees"
         },
         {
           "code": "A1",
-          "desc": "Correct mean and standard deviation for Katherine"
+          "desc": "Correct area rounded to 3 significant figures"
         }
       ],
-      "solution": "Using technology:\nAnthony:\nThe mean $\\mu = 3.8\\text{ hours}$ and the standard deviation $\\sigma \\approx 1.50\\text{ hours}$.\nKatherine:\nThe mean $\\mu = 3.65\\text{ hours}$ and the standard deviation $\\sigma \\approx 0.502\\text{ hours}$.",
+      "solution": "$\\text{Area} = \\frac{1}{2} \\times 5.4 \\times 7.8 \\times \\sin 125^\\circ\\n\\approx 17.3\\text{ cm}^2$",
       "ai_explanation": {
-        "concept_rule": "Calculate population mean $\\mu = \\frac{\\sum x}{n}$ and population standard deviation $\\sigma = \\sqrt{\\frac{\\sum (x-\\mu)^2}{n}}$.",
+        "concept_rule": "The area of a triangle with two known sides and the included angle is $\\frac{1}{2}ab\\sin C$.",
         "step_by_step": [
-          "Enter Anthony's 10 values into the calculator: $\\bar{x} = 3.8$, $\\sigma_x \\approx 1.5033 \\approx 1.50$.",
-          "Enter Katherine's 10 values: $\\bar{x} = 3.65$, $\\sigma_x \\approx 0.5025 \\approx 0.502$."
+          "Substitute $a = 5.4$, $b = 7.8$, and $C = 125^\\circ$ into $\\frac{1}{2}ab\\sin C$.",
+          "Compute $\\frac{1}{2} \\times 5.4 \\times 7.8 \\times \\sin 125^\\circ \\approx 17.251$.",
+          "Round to 3 significant figures to get $17.3\\text{ cm}^2$."
         ],
-        "common_pitfalls": "Using sample standard deviation ($s_x$) instead of population standard deviation ($\\sigma_x$) when specified."
+        "common_pitfalls": "Incorrect rounding to 2 significant figures instead of 3."
       }
     },
     {
       "subpart": "b",
       "stem": "the length of [AC].",
-      "final_answer": "$Anthony generally practised for longer$",
+      "final_answer": "$11.8\\text{ cm}$",
       "mark_breakdown": [
         {
-          "code": "R1",
-          "desc": "Valid comparison of means"
+          "code": "M1",
+          "desc": "Substitution into the cosine rule for side AC"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct length of AC rounded to 3 significant figures"
         }
       ],
-      "solution": "Anthony's mean is higher than Katherine's, so Anthony generally practised for longer.",
+      "solution": "Using the cosine rule,\\n$\\text{AC}^2 = 5.4^2 + 7.8^2 - 2 \\times 5.4 \\times 7.8 \\times \\cos 125^\\circ$\\n$\\therefore \\text{AC} = \\sqrt{5.4^2 + 7.8^2 - 2 \\times 5.4 \\times 7.8 \\times \\cos 125^\\circ}$\\n$\\therefore \\text{AC} \\approx 11.8\\text{ cm}$",
       "ai_explanation": {
-        "concept_rule": "The mean is a measure of central tendency; a higher mean indicates a higher typical value.",
+        "concept_rule": "The cosine rule for an unknown side opposite an obtuse angle is $c^2 = a^2 + b^2 - 2ab\\cos C$.",
         "step_by_step": [
-          "Compare the means: Anthony's mean is $3.8\\text{ h}$, Katherine's mean is $3.65\\text{ h}$.",
-          "Conclude that Anthony spent more time on average practising."
+          "Set up the cosine rule equation: $\\text{AC}^2 = 5.4^2 + 7.8^2 - 2(5.4)(7.8)\\cos 125^\\circ$.",
+          "Calculate the right-hand side: $29.16 + 60.84 - 84.24(-0.5736) \\approx 138.32$.",
+          "Take the square root: $\\text{AC} \\approx \\sqrt{138.32} \\approx 11.8\\text{ cm}$."
         ],
-        "common_pitfalls": "Comparing standard deviations instead of means to evaluate who practised longer."
+        "common_pitfalls": "Forgetting that $\\cos 125^\\circ$ is negative, which increases the value of $\\text{AC}^2$ beyond $a^2 + b^2$."
       }
     }
   ]

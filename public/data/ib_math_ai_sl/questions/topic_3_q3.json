@@ -9,10 +9,27 @@
     {
       "subpart": "",
       "stem": "The surface area of a beach ball is $2800\\text{ cm}^2$. Find the radius of the beach ball.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$14.9\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Equating the formula for the surface area of a sphere $4\\pi r^2$ to 2800."
+        },
+        {
+          "code": "A1",
+          "desc": "Solving for $r$ and finding $r \\approx 14.9\\text{ cm}$."
+        }
+      ],
+      "solution": "Let the beach ball have radius $r\\text{ cm}$.\n$\\text{Surface area} = 2800\\text{ cm}^2$\n$\\therefore 4\\pi r^2 = 2800$\n$\\therefore r^2 = \\frac{700}{\\pi}$\n$\\therefore r = \\sqrt{\\frac{700}{\\pi}} \\quad \\{r > 0\\}$\n$\\therefore r \\approx 14.9$\n$\\therefore$ the radius of the beach ball is approximately $14.9\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The surface area of a sphere of radius $r$ is given by $A = 4\\pi r^2$. Rearranging gives $r = \\sqrt{\\frac{A}{4\\pi}}$.",
+        "step_by_step": [
+          "Set up the equation $4\\pi r^2 = 2800$.",
+          "Divide both sides by $4\\pi$: $r^2 = \\frac{2800}{4\\pi} = \\frac{700}{\\pi}$.",
+          "Take the positive square root: $r = \\sqrt{\\frac{700}{\\pi}} \\approx 14.9\\text{ cm}$."
+        ],
+        "common_pitfalls": "Dividing 2800 only by $\\pi$ or only by 4, or forgetting to take the square root at the end."
+      }
     }
   ]
 }

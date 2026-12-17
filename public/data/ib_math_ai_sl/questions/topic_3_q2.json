@@ -9,26 +9,89 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$512\\text{ cm}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Using Pythagoras' theorem to find the slant height of the triangular faces."
+        },
+        {
+          "code": "M1",
+          "desc": "Summing the area of the square base and the 4 triangular faces."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluating to obtain the final surface area of $\\approx 512\\text{ cm}^2$."
+        }
+      ],
+      "solution": "Let the height of the triangles be $h\\text{ cm}$.\nNow $h^2 = 20^2 + 5^2$\n$\\therefore h = \\sqrt{20^2 + 5^2} = 5\\sqrt{17}$\n$\\text{Surface area} = \\text{area of square} + 4 \\times \\text{area of triangle}$\n$= 10^2 + 4\\left(\\frac{1}{2} \\times 10 \\times 5\\sqrt{17}\\right)$\n$= 100 + 4(25\\sqrt{17})$\n$= 100 + 100\\sqrt{17}\\text{ cm}^2$\n$\\approx 512\\text{ cm}^2$",
+      "ai_explanation": {
+        "concept_rule": "The total surface area of a square-based pyramid is the area of the square base plus the sum of the areas of the four congruent isosceles triangular faces.",
+        "step_by_step": [
+          "Find the slant height of each triangular face using Pythagoras' theorem: $h = \\sqrt{20^2 + 5^2} = \\sqrt{425} = 5\\sqrt{17}\\text{ cm}$.",
+          "Calculate the base area: $10 \\times 10 = 100\\text{ cm}^2$.",
+          "Calculate the area of four triangular faces: $4 \\times \\left(\\frac{1}{2} \\times 10 \\times 5\\sqrt{17}\\right) = 100\\sqrt{17}\\text{ cm}^2$.",
+          "Sum base and lateral areas: $100 + 100\\sqrt{17} \\approx 512\\text{ cm}^2$."
+        ],
+        "common_pitfalls": "Using the side length of the base ($10\\text{ cm}$) directly in Pythagoras' theorem instead of half the base ($5\\text{ cm}$)."
+      }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$281\\text{ cm}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculating the arc length $l$ of the sector."
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up the total surface area formula for the sector prism."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining the correct total surface area $\\approx 281\\text{ cm}^2$."
+        }
+      ],
+      "solution": "$l = 2\\pi r \\times \\frac{230}{360} = 2\\pi(5) \\times \\frac{23}{36} = \\frac{115\\pi}{18}$\n$\\text{Surface area} = 2 \\times \\text{area of sector} + \\text{area of curved surface} + 2 \\times \\text{area of rectangle}$\n$= 2 \\times \\frac{230}{360} \\times \\pi(5)^2 + \\frac{115\\pi}{18} \\times 6 + 2 \\times 6 \\times 5$\n$= \\frac{575\\pi}{18} + \\frac{115\\pi}{3} + 60$\n$\\approx 281\\text{ cm}^2$",
+      "ai_explanation": {
+        "concept_rule": "The surface area of a prism with a sector cross-section consists of two identical sector bases, one curved rectangular face (arc length $\\times$ prism height), and two flat rectangular side faces (radius $\\times$ prism height).",
+        "step_by_step": [
+          "Calculate the arc length of the base sector: $l = 2\\pi(5) \\times \\frac{230}{360} = \\frac{115\\pi}{18}\\text{ cm}$.",
+          "Calculate the area of the two sector bases: $2 \\times \\left(\\frac{230}{360} \\pi (5)^2\\right) = \\frac{575\\pi}{18}$.",
+          "Calculate the area of the curved surface: $l \\times h = \\frac{115\\pi}{18} \\times 6 = \\frac{115\\pi}{3}$.",
+          "Calculate the area of the two flat rectangular sides: $2 \\times (5 \\times 6) = 60$.",
+          "Sum all areas together to get $\\approx 281\\text{ cm}^2$."
+        ],
+        "common_pitfalls": "Forgetting the two rectangular side faces of the prism, accounting only for the curved face and the sector ends."
+      }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$188\\text{ cm}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Stating formula combining hemisphere curved surface area and cone curved surface area."
+        },
+        {
+          "code": "A1",
+          "desc": "Simplifying in terms of $\\pi$ to $60\\pi\\text{ cm}^2$ and rounding to $188\\text{ cm}^2$."
+        }
+      ],
+      "solution": "$\\text{Surface area} = \\frac{1}{2} 4\\pi r^2 + \\pi r s$\n$= \\frac{1}{2} \\times 4\\pi (4)^2 + \\pi (4)(7)$\n$= 32\\pi + 28\\pi$\n$= 60\\pi\\text{ cm}^2$\n$\\approx 188\\text{ cm}^2$",
+      "ai_explanation": {
+        "concept_rule": "The total surface area of a composite solid consisting of a cone atop a hemisphere (without their shared base) is the curved surface area of the hemisphere plus the curved surface area of the cone: $A = 2\\pi r^2 + \\pi r s$.",
+        "step_by_step": [
+          "Identify the radius $r = 4\\text{ cm}$ and slant height $s = 7\\text{ cm}$.",
+          "Curved surface area of the hemisphere: $2\\pi r^2 = 2\\pi(4^2) = 32\\pi$.",
+          "Curved surface area of the cone: $\\pi r s = \\pi(4)(7) = 28\\pi$.",
+          "Add the two curved surface areas: $32\\pi + 28\\pi = 60\\pi \\approx 188\\text{ cm}^2$."
+        ],
+        "common_pitfalls": "Accidentally adding the circular base area $\\pi r^2$, which is inside the composite solid and not part of the exterior surface."
+      }
     }
   ]
 }

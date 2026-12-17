@@ -9,47 +9,53 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$Scatter plot of Mathematics scores vs Language scores$",
+      "final_answer": "$46.5$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Setting up the sine rule to solve for sin(x)"
+        },
+        {
           "code": "A1",
-          "desc": "Correctly drawn scatter plot with points plotted accurately"
+          "desc": "Correctly evaluating x to 3 significant figures"
         }
       ],
-      "solution": "Plot the points $(x, y)$ representing Language ($x$) and Mathematics ($y$): $(12.5, 32)$, $(15.0, 45)$, $(10.5, 27)$, $(12.0, 38)$, $(9.5, 18)$, $(10.5, 25)$, $(15.5, 35)$, $(10.0, 22)$, $(14.0, 40)$, $(12.0, 40)$.",
+      "solution": "By the sine rule:\\n$\\frac{\\sin x^\\circ}{8} = \\frac{\\sin 65^\\circ}{10}$\\n$\\therefore \\sin x^\\circ = \\frac{8\\sin 65^\\circ}{10}$\\n$\\therefore x = \\sin^{-1}\\left(\\frac{8\\sin 65^\\circ}{10}\\right)$\\n$\\therefore x \\approx 46.5$",
       "ai_explanation": {
-        "concept_rule": "Scatter plots display pairs of numerical values to identify relationships between two quantitative variables.",
+        "concept_rule": "To find an unknown angle using the sine rule, use $\\frac{\\sin A}{a} = \\frac{\\sin B}{b}$.",
         "step_by_step": [
-          "Place Language ($x$) on the horizontal axis and Mathematics ($y$) on the vertical axis.",
-          "Mark the axes suitably (e.g., $x$ from 8 to 18, $y$ from 15 to 55).",
-          "Plot each of the 10 data points precisely."
+          "Pair angle $x^\\circ$ with opposite side $8$, and angle $65^\\circ$ with opposite side $10$.",
+          "Set up the ratio: $\\frac{\\sin x^\\circ}{8} = \\frac{\\sin 65^\\circ}{10}$.",
+          "Multiply by $8$: $\\sin x^\\circ = \\frac{8\\sin 65^\\circ}{10} \\approx 0.7250$.",
+          "Take the inverse sine: $x = \\sin^{-1}(0.7250) \\approx 46.5$."
         ],
-        "common_pitfalls": "Plotting repeated values only once instead of plotting all observations."
+        "common_pitfalls": "Failing to take the inverse sine, or forgetting degrees mode."
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$r \\approx 0.819$",
+      "final_answer": "$27.3$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Use of technology to find linear regression statistics"
+          "desc": "Setting up the sine rule ratio for angle x"
         },
         {
           "code": "A1",
-          "desc": "Correct value of Pearson's correlation coefficient rounded to 3 decimal places"
+          "desc": "Evaluating the inverse sine to find x to 3 significant figures"
         }
       ],
-      "solution": "Using technology:\n$a = 3.45284197$\n$b = -9.7520299$\n$r = 0.8188878$\n$r^2 = 0.67057723$\n$\\text{MSe} = 29.3021549$\n\nSo, $r \\approx 0.819$.",
+      "solution": "By the sine rule:\\n$\\frac{\\sin x^\\circ}{20} = \\frac{\\sin 35^\\circ}{25}$\\n$\\therefore \\sin x^\\circ = \\frac{20\\sin 35^\\circ}{25}$\\n$\\therefore x = \\sin^{-1}\\left(\\frac{20\\sin 35^\\circ}{25}\\right)$\\n$\\therefore x \\approx 27.3$",
       "ai_explanation": {
-        "concept_rule": "Pearson's correlation coefficient $r$ measures the strength and direction of a linear relationship between two variables.",
+        "concept_rule": "Use the sine rule $\\frac{\\sin A}{a} = \\frac{\\sin B}{b}$ when given two sides and a non-included angle.",
         "step_by_step": [
-          "Enter the data pairs into a statistical calculator or software.",
-          "Perform a linear regression analysis of form $y = ax + b$.",
-          "Read the value of $r = 0.8188878...$ and round to three decimal places."
+          "Identify opposite pairs: $x^\\circ$ opposite $20\\text{ km}$, and $35^\\circ$ opposite $25\\text{ km}$.",
+          "Set up the equation: $\\frac{\\sin x^\\circ}{20} = \\frac{\\sin 35^\\circ}{25}$.",
+          "Solve for $\\sin x^\\circ = \\frac{20\\sin 35^\\circ}{25} \\approx 0.4589$.",
+          "Calculate $x = \\sin^{-1}(0.4589) \\approx 27.3$."
         ],
-        "common_pitfalls": "Confusing the coefficient of determination $r^2$ with the correlation coefficient $r$."
+        "common_pitfalls": "Inverting the ratios incorrectly (e.g. dividing sides by sines inconsistently)."
       }
     }
   ]
