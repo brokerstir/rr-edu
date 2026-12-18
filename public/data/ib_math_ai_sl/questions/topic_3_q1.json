@@ -31,6 +31,134 @@
           "Add all components together to obtain the total perimeter $\\approx 219\\text{ cm}$."
         ],
         "common_pitfalls": "Forgetting to add the two straight radial segments connecting the arcs, or using $14\\text{ cm}$ as the outer radius instead of $28\\text{ cm}$."
+      },
+      "answerDiagramSpec": {
+        "title": "Perimeter Components",
+        "caption": "Perimeter = 2(14) + inner arc (r = 14 cm) + outer arc (R = 28 cm)",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "O",
+            "labelOffset": [
+              0,
+              -14
+            ],
+            "dot": true
+          },
+          {
+            "id": "I1",
+            "x": 10.725,
+            "y": -8.999,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "I2",
+            "x": -10.725,
+            "y": -8.999,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "E1",
+            "x": 21.449,
+            "y": -17.998,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "E2",
+            "x": -21.449,
+            "y": -17.998,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "AngLabel",
+            "x": 0,
+            "y": 7.4,
+            "label": "260°",
+            "dot": false,
+            "labelOffset": [
+              0,
+              0
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": "I1",
+            "to": "E1",
+            "label": "14 cm",
+            "labelOffset": [
+              20,
+              8
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 2.2
+          },
+          {
+            "from": "I2",
+            "to": "E2",
+            "label": "14 cm",
+            "labelOffset": [
+              -20,
+              8
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 2.2
+          },
+          {
+            "from": "O",
+            "to": "I1",
+            "label": "r = 14",
+            "labelOffset": [
+              12,
+              -10
+            ],
+            "dashed": true,
+            "color": "#94a3b8",
+            "strokeWidth": 1.4
+          },
+          {
+            "from": "O",
+            "to": "I2",
+            "dashed": true,
+            "color": "#64748b",
+            "strokeWidth": 1.2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 14,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#818cf8",
+            "strokeWidth": 2.2
+          },
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#f8fafc",
+            "strokeWidth": 2.2
+          },
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 4.5,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#818cf8",
+            "strokeWidth": 1.5
+          }
+        ]
       }
     },
     {
@@ -57,7 +185,257 @@
           "Subtract the inner sector area from the outer sector area to find the remaining area $\\approx 1330\\text{ cm}^2$."
         ],
         "common_pitfalls": "Subtracting radii before squaring (i.e. computing $(28-14)^2$) instead of subtracting the squares ($28^2 - 14^2$)."
+      },
+      "answerDiagramSpec": {
+        "title": "Outer Sector Minus Inner Sector",
+        "caption": "Outer radius R = 14 + 14 = 28 cm; inner radius r = 14 cm",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "O",
+            "labelOffset": [
+              0,
+              -14
+            ],
+            "dot": true
+          },
+          {
+            "id": "I1",
+            "x": 10.725,
+            "y": -8.999,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "I2",
+            "x": -10.725,
+            "y": -8.999,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "E1",
+            "x": 21.449,
+            "y": -17.998,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "E2",
+            "x": -21.449,
+            "y": -17.998,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "AngLabel",
+            "x": 0,
+            "y": 7.4,
+            "label": "260°",
+            "dot": false,
+            "labelOffset": [
+              0,
+              0
+            ]
+          }
+        ],
+        "segments": [
+          {
+            "from": "O",
+            "to": "I1",
+            "label": "r = 14 cm",
+            "labelOffset": [
+              16,
+              -8
+            ],
+            "dashed": true,
+            "color": "#38bdf8",
+            "strokeWidth": 1.6
+          },
+          {
+            "from": "I1",
+            "to": "E1",
+            "label": "14 cm",
+            "labelOffset": [
+              20,
+              8
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "O",
+            "to": "E2",
+            "label": "R = 28 cm",
+            "labelOffset": [
+              -22,
+              -8
+            ],
+            "dashed": true,
+            "color": "#818cf8",
+            "strokeWidth": 1.6
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 14,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#818cf8",
+            "strokeWidth": 2
+          },
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 4.5,
+            "startAngle": 320,
+            "endAngle": 220,
+            "color": "#818cf8",
+            "strokeWidth": 1.5
+          }
+        ]
       }
     }
-  ]
+  ],
+  "diagramSpec": {
+    "title": "Annular Sector",
+    "caption": "Diagram not to scale",
+    "points": [
+      {
+        "id": "O",
+        "x": 0,
+        "y": 0,
+        "label": "O",
+        "labelOffset": [
+          0,
+          -14
+        ],
+        "dot": true
+      },
+      {
+        "id": "I1",
+        "x": 10.725,
+        "y": -8.999,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "I2",
+        "x": -10.725,
+        "y": -8.999,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "E1",
+        "x": 21.449,
+        "y": -17.998,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "E2",
+        "x": -21.449,
+        "y": -17.998,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "AngLabel",
+        "x": 0,
+        "y": 7.4,
+        "label": "260°",
+        "dot": false,
+        "labelOffset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "from": "I1",
+        "to": "E1",
+        "label": "14 cm",
+        "labelOffset": [
+          20,
+          8
+        ],
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "from": "I2",
+        "to": "E2",
+        "label": "14 cm",
+        "labelOffset": [
+          -20,
+          8
+        ],
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "from": "O",
+        "to": "I1",
+        "label": "14 cm",
+        "labelOffset": [
+          12,
+          -10
+        ],
+        "dashed": true,
+        "color": "#38bdf8",
+        "strokeWidth": 1.5
+      },
+      {
+        "from": "O",
+        "to": "I2",
+        "dashed": true,
+        "color": "#64748b",
+        "strokeWidth": 1.4
+      }
+    ],
+    "circles": [
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 14,
+        "startAngle": 320,
+        "endAngle": 220,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 28,
+        "startAngle": 320,
+        "endAngle": 220,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 4.5,
+        "startAngle": 320,
+        "endAngle": 220,
+        "color": "#818cf8",
+        "strokeWidth": 1.6
+      }
+    ]
+  }
 }

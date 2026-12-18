@@ -26,112 +26,255 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 
 // Registry of diagram specifications by question ID
 export const DIAGRAM_SPECS = {
-  // Topic 3, Question 1: Surface area of 3D solids
+  // Topic 3, Question 1: Annular sector (r = 14 cm, R = 28 cm, reflex angle 260°)
   topic_3_q1: {
+    topLevel: {
+      title: 'Annular Sector',
+      caption: 'Diagram not to scale',
+      points: [
+        { id: 'O', x: 0, y: 0, label: 'O', labelOffset: [0, -14], dot: true },
+        { id: 'I1', x: 10.725, y: -8.999, label: '', dot: false },
+        { id: 'I2', x: -10.725, y: -8.999, label: '', dot: false },
+        { id: 'E1', x: 21.449, y: -17.998, label: '', dot: false },
+        { id: 'E2', x: -21.449, y: -17.998, label: '', dot: false },
+        { id: 'AngLabel', x: 0, y: 7.4, label: '260°', dot: false, labelOffset: [0, 0] },
+      ],
+      segments: [
+        // Two straight radial boundary edges (each 14 cm)
+        { from: 'I1', to: 'E1', label: '14 cm', labelOffset: [20, 8], color: '#f8fafc', strokeWidth: 2 },
+        { from: 'I2', to: 'E2', label: '14 cm', labelOffset: [-20, 8], color: '#f8fafc', strokeWidth: 2 },
+        // Dashed inner radii from center O
+        { from: 'O', to: 'I1', label: '14 cm', labelOffset: [12, -10], dashed: true, color: '#38bdf8', strokeWidth: 1.5 },
+        { from: 'O', to: 'I2', dashed: true, color: '#64748b', strokeWidth: 1.4 },
+      ],
+      circles: [
+        // Inner and outer 260° circular arcs (320° CCW to 220°)
+        { cx: 0, cy: 0, r: 14, startAngle: 320, endAngle: 220, color: '#f8fafc', strokeWidth: 2 },
+        { cx: 0, cy: 0, r: 28, startAngle: 320, endAngle: 220, color: '#f8fafc', strokeWidth: 2 },
+        // Reflex 260° central angle arc
+        { cx: 0, cy: 0, r: 4.5, startAngle: 320, endAngle: 220, color: '#818cf8', strokeWidth: 1.6 },
+      ],
+    },
+    subparts: {
+      a: {
+        answerDiagramSpec: {
+          title: 'Perimeter Components',
+          caption: 'Perimeter = 2(14) + inner arc (r = 14 cm) + outer arc (R = 28 cm)',
+          points: [
+            { id: 'O', x: 0, y: 0, label: 'O', labelOffset: [0, -14], dot: true },
+            { id: 'I1', x: 10.725, y: -8.999, label: '', dot: false },
+            { id: 'I2', x: -10.725, y: -8.999, label: '', dot: false },
+            { id: 'E1', x: 21.449, y: -17.998, label: '', dot: false },
+            { id: 'E2', x: -21.449, y: -17.998, label: '', dot: false },
+            { id: 'AngLabel', x: 0, y: 7.4, label: '260°', dot: false, labelOffset: [0, 0] },
+          ],
+          segments: [
+            { from: 'I1', to: 'E1', label: '14 cm', labelOffset: [20, 8], color: '#38bdf8', strokeWidth: 2.2 },
+            { from: 'I2', to: 'E2', label: '14 cm', labelOffset: [-20, 8], color: '#38bdf8', strokeWidth: 2.2 },
+            { from: 'O', to: 'I1', label: 'r = 14', labelOffset: [12, -10], dashed: true, color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'O', to: 'I2', dashed: true, color: '#64748b', strokeWidth: 1.2 },
+          ],
+          circles: [
+            { cx: 0, cy: 0, r: 14, startAngle: 320, endAngle: 220, color: '#818cf8', strokeWidth: 2.2 },
+            { cx: 0, cy: 0, r: 28, startAngle: 320, endAngle: 220, color: '#f8fafc', strokeWidth: 2.2 },
+            { cx: 0, cy: 0, r: 4.5, startAngle: 320, endAngle: 220, color: '#818cf8', strokeWidth: 1.5 },
+          ],
+        },
+      },
+      b: {
+        answerDiagramSpec: {
+          title: 'Outer Sector Minus Inner Sector',
+          caption: 'Outer radius R = 14 + 14 = 28 cm; inner radius r = 14 cm',
+          points: [
+            { id: 'O', x: 0, y: 0, label: 'O', labelOffset: [0, -14], dot: true },
+            { id: 'I1', x: 10.725, y: -8.999, label: '', dot: false },
+            { id: 'I2', x: -10.725, y: -8.999, label: '', dot: false },
+            { id: 'E1', x: 21.449, y: -17.998, label: '', dot: false },
+            { id: 'E2', x: -21.449, y: -17.998, label: '', dot: false },
+            { id: 'AngLabel', x: 0, y: 7.4, label: '260°', dot: false, labelOffset: [0, 0] },
+          ],
+          segments: [
+            { from: 'O', to: 'I1', label: 'r = 14 cm', labelOffset: [16, -8], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
+            { from: 'I1', to: 'E1', label: '14 cm', labelOffset: [20, 8], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'O', to: 'E2', label: 'R = 28 cm', labelOffset: [-22, -8], dashed: true, color: '#818cf8', strokeWidth: 1.6 },
+          ],
+          circles: [
+            { cx: 0, cy: 0, r: 14, startAngle: 320, endAngle: 220, color: '#38bdf8', strokeWidth: 2 },
+            { cx: 0, cy: 0, r: 28, startAngle: 320, endAngle: 220, color: '#818cf8', strokeWidth: 2 },
+            { cx: 0, cy: 0, r: 4.5, startAngle: 320, endAngle: 220, color: '#818cf8', strokeWidth: 1.5 },
+          ],
+        },
+      },
+    },
+  },
+
+  // Topic 3, Question 2: Surface area of 3D solids
+  topic_3_q2: {
     subparts: {
       // Subpart (a): Right Square-Based Pyramid (base 10 cm, vertical height 20 cm)
       a: {
-        title: 'Right Square-Based Pyramid',
-        caption: 'Diagram not to scale',
-        points: [
-          { id: 'Apex', x: 0, y: 15, label: '', dot: false },
-          { id: 'FL', x: -5, y: -3, label: '', dot: false },
-          { id: 'FR', x: 3, y: -3, label: '', dot: false },
-          { id: 'BR', x: 5, y: 1, label: '', dot: false },
-          { id: 'BL', x: -3, y: 1, label: '', dot: false },
-          { id: 'Center', x: 0, y: -1, label: '', dot: false },
-          { id: 'RightArm', x: 1, y: -1, label: '', dot: false },
-        ],
-        segments: [
-          // Base visible front/right edges
-          { from: 'FL', to: 'FR', label: '10 cm', labelOffset: [0, 14], color: '#f8fafc', strokeWidth: 2 },
-          { from: 'FR', to: 'BR', label: '10 cm', labelOffset: [16, 4], color: '#f8fafc', strokeWidth: 2 },
-          // Base hidden back/left edges (dashed)
-          { from: 'BR', to: 'BL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
-          { from: 'BL', to: 'FL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
-          // Slant edges from Apex
-          { from: 'Apex', to: 'FL', color: '#f8fafc', strokeWidth: 2 },
-          { from: 'Apex', to: 'FR', color: '#f8fafc', strokeWidth: 2 },
-          { from: 'Apex', to: 'BR', color: '#f8fafc', strokeWidth: 2 },
-          { from: 'Apex', to: 'BL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
-          // Vertical altitude from Apex to base center (dashed)
-          { from: 'Apex', to: 'Center', label: '20 cm', labelOffset: [-18, 0], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
-          // Guide segment on base to support right angle marker
-          { from: 'Center', to: 'RightArm', dashed: true, color: '#38bdf8', strokeWidth: 1.2 },
-        ],
-        rightAngles: [
-          { vertex: 'Center', arm1: 'RightArm', arm2: 'Apex', size: 10, color: '#38bdf8' },
-        ],
+        diagramSpec: {
+          title: 'Right Square-Based Pyramid',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'Apex', x: 0, y: 15, label: '', dot: false },
+            { id: 'FL', x: -5, y: -3, label: '', dot: false },
+            { id: 'FR', x: 3, y: -3, label: '', dot: false },
+            { id: 'BR', x: 5, y: 1, label: '', dot: false },
+            { id: 'BL', x: -3, y: 1, label: '', dot: false },
+            { id: 'Center', x: 0, y: -1, label: '', dot: false },
+            { id: 'RightArm', x: 1, y: -1, label: '', dot: false },
+          ],
+          segments: [
+            // Base visible front/right edges
+            { from: 'FL', to: 'FR', label: '10 cm', labelOffset: [0, 14], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'FR', to: 'BR', label: '10 cm', labelOffset: [18, 4], color: '#f8fafc', strokeWidth: 2 },
+            // Base hidden back/left edges (dashed)
+            { from: 'BR', to: 'BL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
+            { from: 'BL', to: 'FL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
+            // Slant edges from Apex
+            { from: 'Apex', to: 'FL', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'Apex', to: 'FR', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'Apex', to: 'BR', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'Apex', to: 'BL', dashed: true, color: '#64748b', strokeWidth: 1.5 },
+            // Vertical altitude from Apex to base center (dashed)
+            { from: 'Apex', to: 'Center', label: '20 cm', labelOffset: [-20, 0], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
+            // Guide segment on base to support right angle marker
+            { from: 'Center', to: 'RightArm', dashed: true, color: '#38bdf8', strokeWidth: 1.2 },
+          ],
+          rightAngles: [
+            { vertex: 'Center', arm1: 'RightArm', arm2: 'Apex', size: 10, color: '#38bdf8' },
+          ],
+        },
+        answerDiagramSpec: {
+          title: 'Slant Height Right Triangle',
+          caption: 'Right triangle inside pyramid: h² = 20² + 5² ⇒ h = 5√17 cm',
+          points: [
+            { id: 'Apex', x: 0, y: 15, label: '', dot: false },
+            { id: 'FL', x: -5, y: -3, label: '', dot: false },
+            { id: 'FR', x: 3, y: -3, label: '', dot: false },
+            { id: 'BR', x: 5, y: 1, label: '', dot: false },
+            { id: 'BL', x: -3, y: 1, label: '', dot: false },
+            { id: 'Center', x: 0, y: -1, label: '', dot: true },
+            { id: 'Mid', x: 4, y: -1, label: '', dot: true },
+          ],
+          segments: [
+            { from: 'FL', to: 'FR', color: '#64748b', strokeWidth: 1.4 },
+            { from: 'FR', to: 'BR', color: '#64748b', strokeWidth: 1.4 },
+            { from: 'BR', to: 'BL', dashed: true, color: '#475569', strokeWidth: 1.2 },
+            { from: 'BL', to: 'FL', dashed: true, color: '#475569', strokeWidth: 1.2 },
+            { from: 'Apex', to: 'FL', color: '#64748b', strokeWidth: 1.4 },
+            { from: 'Apex', to: 'FR', color: '#64748b', strokeWidth: 1.4 },
+            { from: 'Apex', to: 'BR', color: '#64748b', strokeWidth: 1.4 },
+            { from: 'Apex', to: 'BL', dashed: true, color: '#475569', strokeWidth: 1.2 },
+            // Highlighted internal right triangle
+            { from: 'Apex', to: 'Center', label: '20 cm', labelOffset: [-20, 0], dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'Center', to: 'Mid', label: '5 cm', labelOffset: [0, 12], dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'Apex', to: 'Mid', label: 'h = 5√17', labelOffset: [22, -4], color: '#818cf8', strokeWidth: 2.2 },
+          ],
+          rightAngles: [
+            { vertex: 'Center', arm1: 'Mid', arm2: 'Apex', size: 10, color: '#38bdf8' },
+          ],
+        },
       },
 
       // Subpart (b): Prism with a 230° Major-Sector Cross-Section (r = 5 cm, length = 6 cm)
       b: {
-        title: 'Sector Prism',
-        caption: 'Diagram not to scale',
-        points: [
-          // Front sector center and radial endpoints
-          { id: 'O1', x: -2, y: 0, label: '', dot: true },
-          { id: 'A1', x: -6.53, y: 2.11, label: '', dot: false }, // 5*cos(155°), 5*sin(155°) relative to O1
-          { id: 'B1', x: 2.53, y: 2.11, label: '', dot: false },  // 5*cos(25°), 5*sin(25°) relative to O1
-          // Back sector center and radial endpoints (offset by dx = 4, dy = 3)
-          { id: 'O2', x: 2, y: 3, label: '', dot: false },
-          { id: 'A2', x: -2.53, y: 5.11, label: '', dot: false },
-          { id: 'B2', x: 6.53, y: 5.11, label: '', dot: false },
-          // Reference point for angle arc orientation
-          { id: 'ArcRef', x: -2, y: -5, label: '', dot: false },
-        ],
-        segments: [
-          // Front flat face radius arms
-          { from: 'O1', to: 'A1', label: '5 cm', labelOffset: [-12, -10], color: '#f8fafc', strokeWidth: 2 },
-          { from: 'O1', to: 'B1', label: '', color: '#f8fafc', strokeWidth: 2 },
-          // Back flat face radius arms
-          { from: 'O2', to: 'A2', color: '#f8fafc', strokeWidth: 1.8 },
-          { from: 'O2', to: 'B2', color: '#f8fafc', strokeWidth: 1.8 },
-          // Longitudinal straight edges (depth = 6 cm)
-          { from: 'O1', to: 'O2', label: '6 cm', labelOffset: [12, -10], color: '#f8fafc', strokeWidth: 1.8 },
-          { from: 'A1', to: 'A2', color: '#f8fafc', strokeWidth: 2 },
-          { from: 'B1', to: 'B2', color: '#f8fafc', strokeWidth: 2 },
-          // Bottom silhouette connector edge
-          { from: 'ArcRef', to: 'O2', dashed: true, color: '#64748b', strokeWidth: 1.2 },
-        ],
-        circles: [
-          // Front major sector arc (230° reflex arc from 155° around bottom to 25°)
-          { cx: -2, cy: 0, r: 5, startAngle: 155, endAngle: 385, color: '#f8fafc', strokeWidth: 2 },
-          // Back major sector arc
-          { cx: 2, cy: 3, r: 5, startAngle: 155, endAngle: 385, color: '#94a3b8', strokeWidth: 1.8 },
-        ],
-        angles: [
-          // Reflex central angle arc (230°)
-          { vertex: 'O1', from: 'B1', to: 'A1', label: '230°', radius: 24, color: '#818cf8' },
-        ],
+        diagramSpec: {
+          title: 'Sector Prism',
+          caption: 'Diagram not to scale',
+          points: [
+            // Front sector center and radial endpoints
+            { id: 'O1', x: -2, y: 0, label: '', dot: true },
+            { id: 'A1', x: -6.532, y: 2.113, label: '', dot: false }, // 5*cos(155°), 5*sin(155°) relative to O1
+            { id: 'B1', x: 2.532, y: 2.113, label: '', dot: false },  // 5*cos(25°), 5*sin(25°) relative to O1
+            // Back sector center and radial endpoints (extrusion vector dx = 4, dy = 3)
+            { id: 'O2', x: 2, y: 3, label: '', dot: false },
+            { id: 'A2', x: -2.532, y: 5.113, label: '', dot: false },
+            { id: 'B2', x: 6.532, y: 5.113, label: '', dot: false },
+            // Bottom-right outer silhouette tangent points along extrusion angle atan2(3,4) - 90° = -53.13°
+            { id: 'T1', x: 1.0, y: -4.0, label: '', dot: false },
+            { id: 'T2', x: 5.0, y: -1.0, label: '', dot: false },
+            // Label point inside the 230° reflex arc
+            { id: 'Ang230', x: -2, y: -2.4, label: '230°', dot: false, labelOffset: [0, 0] },
+          ],
+          segments: [
+            // Front flat face radius arms
+            { from: 'O1', to: 'A1', label: '5 cm', labelOffset: [-14, -10], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'O1', to: 'B1', color: '#f8fafc', strokeWidth: 2 },
+            // Back flat face radius arms
+            { from: 'O2', to: 'A2', color: '#94a3b8', strokeWidth: 1.8 },
+            { from: 'O2', to: 'B2', color: '#94a3b8', strokeWidth: 1.8 },
+            // Longitudinal straight edges (depth = 6 cm)
+            { from: 'O1', to: 'O2', label: '6 cm', labelOffset: [12, -10], color: '#f8fafc', strokeWidth: 1.8 },
+            { from: 'A1', to: 'A2', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B1', to: 'B2', color: '#f8fafc', strokeWidth: 2 },
+            // Bottom-right outer silhouette tangent edge
+            { from: 'T1', to: 'T2', color: '#f8fafc', strokeWidth: 2 },
+          ],
+          circles: [
+            // Front major sector arc (230° reflex arc from 155° CCW to 385°)
+            { cx: -2, cy: 0, r: 5, startAngle: 155, endAngle: 385, color: '#f8fafc', strokeWidth: 2 },
+            // Back major sector arc (visible portion)
+            { cx: 2, cy: 3, r: 5, startAngle: 306.87, endAngle: 385, color: '#94a3b8', strokeWidth: 1.8 },
+            { cx: 2, cy: 3, r: 5, startAngle: 155, endAngle: 306.87, dashed: true, color: '#64748b', strokeWidth: 1.4 },
+            // Reflex central angle indicator arc (230°)
+            { cx: -2, cy: 0, r: 1.5, startAngle: 155, endAngle: 385, color: '#818cf8', strokeWidth: 1.6 },
+          ],
+        },
       },
 
-      // Subpart (c): Composite Solid (Cone on Top of a Hemisphere)
+      // Subpart (c): Composite Solid (Cone on Top of a Hemisphere, r = 4 cm, slant height s = 7 cm)
       c: {
-        title: 'Composite Solid (Cone on Hemisphere)',
-        caption: 'Diagram not to scale',
-        points: [
-          { id: 'Apex', x: 0, y: 6, label: '', dot: false },
-          { id: 'O', x: 0, y: 0, label: '', dot: true },
-          { id: 'RightEdge', x: 4, y: 0, label: '', dot: false },
-          { id: 'LeftEdge', x: -4, y: 0, label: '', dot: false },
-        ],
-        segments: [
-          // Cone outer slant edges
-          { from: 'Apex', to: 'LeftEdge', label: '7 cm', labelOffset: [-14, -6], color: '#f8fafc', strokeWidth: 2 },
-          { from: 'Apex', to: 'RightEdge', color: '#f8fafc', strokeWidth: 2 },
-          // Dashed base radius from center O to RightEdge
-          { from: 'O', to: 'RightEdge', label: '4 cm', labelOffset: [0, -12], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
-        ],
-        ellipses: [
-          // Shared circular interface: solid front half-ellipse, dashed back half-ellipse
-          { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 1.8 },
-          { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.5 },
-        ],
-        circles: [
-          // Hemisphere bottom curved outline
-          { cx: 0, cy: 0, r: 4, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 2 },
-        ],
+        diagramSpec: {
+          title: 'Composite Solid (Cone on Hemisphere)',
+          caption: 'Diagram not to scale',
+          points: [
+            // True-to-scale cone height: sqrt(7^2 - 4^2) = sqrt(33) ≈ 5.745
+            { id: 'Apex', x: 0, y: 5.745, label: '', dot: false },
+            { id: 'O', x: 0, y: 0, label: '', dot: true },
+            { id: 'RightEdge', x: 4, y: 0, label: '', dot: false },
+            { id: 'LeftEdge', x: -4, y: 0, label: '', dot: false },
+          ],
+          segments: [
+            // Cone outer slant edges
+            { from: 'Apex', to: 'LeftEdge', label: '7 cm', labelOffset: [-16, -6], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'Apex', to: 'RightEdge', color: '#f8fafc', strokeWidth: 2 },
+            // Dashed base radius from center O to RightEdge
+            { from: 'O', to: 'RightEdge', label: '4 cm', labelOffset: [0, -12], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
+          ],
+          ellipses: [
+            // Shared circular interface: solid front half-ellipse, dashed back half-ellipse
+            { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 1.8 },
+            { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.5 },
+          ],
+          circles: [
+            // Hemisphere bottom curved outline
+            { cx: 0, cy: 0, r: 4, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 2 },
+          ],
+        },
+        answerDiagramSpec: {
+          title: 'Exterior Surfaces: Hemisphere + Cone',
+          caption: 'Exterior SA = 2πr² (hemisphere) + πrs (cone); internal circular base is excluded',
+          points: [
+            { id: 'Apex', x: 0, y: 5.745, label: '', dot: false },
+            { id: 'O', x: 0, y: 0, label: '', dot: true },
+            { id: 'RightEdge', x: 4, y: 0, label: '', dot: false },
+            { id: 'LeftEdge', x: -4, y: 0, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'Apex', to: 'LeftEdge', label: 's = 7 cm', labelOffset: [-18, -6], color: '#818cf8', strokeWidth: 2.2 },
+            { from: 'Apex', to: 'RightEdge', color: '#818cf8', strokeWidth: 2.2 },
+            { from: 'O', to: 'RightEdge', label: 'r = 4 cm', labelOffset: [0, -12], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
+          ],
+          ellipses: [
+            { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 180, endAngle: 360, dashed: true, color: '#64748b', strokeWidth: 1.4 },
+            { cx: 0, cy: 0, rx: 4, ry: 1.3, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.4 },
+          ],
+          circles: [
+            { cx: 0, cy: 0, r: 4, startAngle: 180, endAngle: 360, color: '#38bdf8', strokeWidth: 2.2 },
+          ],
+        },
       },
     },
   },

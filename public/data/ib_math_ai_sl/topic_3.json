@@ -32,6 +32,134 @@
             "Add all components together to obtain the total perimeter $\\approx 219\\text{ cm}$."
           ],
           "common_pitfalls": "Forgetting to add the two straight radial segments connecting the arcs, or using $14\\text{ cm}$ as the outer radius instead of $28\\text{ cm}$."
+        },
+        "answerDiagramSpec": {
+          "title": "Perimeter Components",
+          "caption": "Perimeter = 2(14) + inner arc (r = 14 cm) + outer arc (R = 28 cm)",
+          "points": [
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "O",
+              "labelOffset": [
+                0,
+                -14
+              ],
+              "dot": true
+            },
+            {
+              "id": "I1",
+              "x": 10.725,
+              "y": -8.999,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "I2",
+              "x": -10.725,
+              "y": -8.999,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "E1",
+              "x": 21.449,
+              "y": -17.998,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "E2",
+              "x": -21.449,
+              "y": -17.998,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "AngLabel",
+              "x": 0,
+              "y": 7.4,
+              "label": "260°",
+              "dot": false,
+              "labelOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "from": "I1",
+              "to": "E1",
+              "label": "14 cm",
+              "labelOffset": [
+                20,
+                8
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 2.2
+            },
+            {
+              "from": "I2",
+              "to": "E2",
+              "label": "14 cm",
+              "labelOffset": [
+                -20,
+                8
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 2.2
+            },
+            {
+              "from": "O",
+              "to": "I1",
+              "label": "r = 14",
+              "labelOffset": [
+                12,
+                -10
+              ],
+              "dashed": true,
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "O",
+              "to": "I2",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.2
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 14,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#818cf8",
+              "strokeWidth": 2.2
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 28,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#f8fafc",
+              "strokeWidth": 2.2
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 4.5,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#818cf8",
+              "strokeWidth": 1.5
+            }
+          ]
         }
       },
       {
@@ -58,9 +186,259 @@
             "Subtract the inner sector area from the outer sector area to find the remaining area $\\approx 1330\\text{ cm}^2$."
           ],
           "common_pitfalls": "Subtracting radii before squaring (i.e. computing $(28-14)^2$) instead of subtracting the squares ($28^2 - 14^2$)."
+        },
+        "answerDiagramSpec": {
+          "title": "Outer Sector Minus Inner Sector",
+          "caption": "Outer radius R = 14 + 14 = 28 cm; inner radius r = 14 cm",
+          "points": [
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "O",
+              "labelOffset": [
+                0,
+                -14
+              ],
+              "dot": true
+            },
+            {
+              "id": "I1",
+              "x": 10.725,
+              "y": -8.999,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "I2",
+              "x": -10.725,
+              "y": -8.999,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "E1",
+              "x": 21.449,
+              "y": -17.998,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "E2",
+              "x": -21.449,
+              "y": -17.998,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "AngLabel",
+              "x": 0,
+              "y": 7.4,
+              "label": "260°",
+              "dot": false,
+              "labelOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "from": "O",
+              "to": "I1",
+              "label": "r = 14 cm",
+              "labelOffset": [
+                16,
+                -8
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "I1",
+              "to": "E1",
+              "label": "14 cm",
+              "labelOffset": [
+                20,
+                8
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O",
+              "to": "E2",
+              "label": "R = 28 cm",
+              "labelOffset": [
+                -22,
+                -8
+              ],
+              "dashed": true,
+              "color": "#818cf8",
+              "strokeWidth": 1.6
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 14,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 28,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#818cf8",
+              "strokeWidth": 2
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 4.5,
+              "startAngle": 320,
+              "endAngle": 220,
+              "color": "#818cf8",
+              "strokeWidth": 1.5
+            }
+          ]
         }
       }
-    ]
+    ],
+    "diagramSpec": {
+      "title": "Annular Sector",
+      "caption": "Diagram not to scale",
+      "points": [
+        {
+          "id": "O",
+          "x": 0,
+          "y": 0,
+          "label": "O",
+          "labelOffset": [
+            0,
+            -14
+          ],
+          "dot": true
+        },
+        {
+          "id": "I1",
+          "x": 10.725,
+          "y": -8.999,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "I2",
+          "x": -10.725,
+          "y": -8.999,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "E1",
+          "x": 21.449,
+          "y": -17.998,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "E2",
+          "x": -21.449,
+          "y": -17.998,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "AngLabel",
+          "x": 0,
+          "y": 7.4,
+          "label": "260°",
+          "dot": false,
+          "labelOffset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "from": "I1",
+          "to": "E1",
+          "label": "14 cm",
+          "labelOffset": [
+            20,
+            8
+          ],
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "from": "I2",
+          "to": "E2",
+          "label": "14 cm",
+          "labelOffset": [
+            -20,
+            8
+          ],
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "from": "O",
+          "to": "I1",
+          "label": "14 cm",
+          "labelOffset": [
+            12,
+            -10
+          ],
+          "dashed": true,
+          "color": "#38bdf8",
+          "strokeWidth": 1.5
+        },
+        {
+          "from": "O",
+          "to": "I2",
+          "dashed": true,
+          "color": "#64748b",
+          "strokeWidth": 1.4
+        }
+      ],
+      "circles": [
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 14,
+          "startAngle": 320,
+          "endAngle": 220,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 28,
+          "startAngle": 320,
+          "endAngle": 220,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 4.5,
+          "startAngle": 320,
+          "endAngle": 220,
+          "color": "#818cf8",
+          "strokeWidth": 1.6
+        }
+      ]
+    }
   },
   {
     "id": "topic_3_q2",
@@ -98,6 +476,304 @@
             "Sum base and lateral areas: $100 + 100\\sqrt{17} \\approx 512\\text{ cm}^2$."
           ],
           "common_pitfalls": "Using the side length of the base ($10\\text{ cm}$) directly in Pythagoras' theorem instead of half the base ($5\\text{ cm}$)."
+        },
+        "diagramSpec": {
+          "title": "Right Square-Based Pyramid",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 15,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FL",
+              "x": -5,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FR",
+              "x": 3,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BR",
+              "x": 5,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BL",
+              "x": -3,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Center",
+              "x": 0,
+              "y": -1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "RightArm",
+              "x": 1,
+              "y": -1,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "FL",
+              "to": "FR",
+              "label": "10 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FR",
+              "to": "BR",
+              "label": "10 cm",
+              "labelOffset": [
+                18,
+                4
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "BR",
+              "to": "BL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "BL",
+              "to": "FL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "Apex",
+              "to": "FL",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "FR",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "BR",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "BL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "Apex",
+              "to": "Center",
+              "label": "20 cm",
+              "labelOffset": [
+                -20,
+                0
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "Center",
+              "to": "RightArm",
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.2
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "Center",
+              "arm1": "RightArm",
+              "arm2": "Apex",
+              "size": 10,
+              "color": "#38bdf8"
+            }
+          ]
+        },
+        "answerDiagramSpec": {
+          "title": "Slant Height Right Triangle",
+          "caption": "Right triangle inside pyramid: h² = 20² + 5² ⇒ h = 5√17 cm",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 15,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FL",
+              "x": -5,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FR",
+              "x": 3,
+              "y": -3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BR",
+              "x": 5,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BL",
+              "x": -3,
+              "y": 1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Center",
+              "x": 0,
+              "y": -1,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "Mid",
+              "x": 4,
+              "y": -1,
+              "label": "",
+              "dot": true
+            }
+          ],
+          "segments": [
+            {
+              "from": "FL",
+              "to": "FR",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "FR",
+              "to": "BR",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "BR",
+              "to": "BL",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1.2
+            },
+            {
+              "from": "BL",
+              "to": "FL",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1.2
+            },
+            {
+              "from": "Apex",
+              "to": "FL",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "Apex",
+              "to": "FR",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "Apex",
+              "to": "BR",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "Apex",
+              "to": "BL",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1.2
+            },
+            {
+              "from": "Apex",
+              "to": "Center",
+              "label": "20 cm",
+              "labelOffset": [
+                -20,
+                0
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Center",
+              "to": "Mid",
+              "label": "5 cm",
+              "labelOffset": [
+                0,
+                12
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "Mid",
+              "label": "h = 5√17",
+              "labelOffset": [
+                22,
+                -4
+              ],
+              "color": "#818cf8",
+              "strokeWidth": 2.2
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "Center",
+              "arm1": "Mid",
+              "arm2": "Apex",
+              "size": 10,
+              "color": "#38bdf8"
+            }
+          ]
         }
       },
       {
@@ -129,6 +805,178 @@
             "Sum all areas together to get $\\approx 281\\text{ cm}^2$."
           ],
           "common_pitfalls": "Forgetting the two rectangular side faces of the prism, accounting only for the curved face and the sector ends."
+        },
+        "diagramSpec": {
+          "title": "Sector Prism",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "O1",
+              "x": -2,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "A1",
+              "x": -6.532,
+              "y": 2.113,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B1",
+              "x": 2.532,
+              "y": 2.113,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "O2",
+              "x": 2,
+              "y": 3,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "A2",
+              "x": -2.532,
+              "y": 5.113,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B2",
+              "x": 6.532,
+              "y": 5.113,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T1",
+              "x": 1,
+              "y": -4,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T2",
+              "x": 5,
+              "y": -1,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Ang230",
+              "x": -2,
+              "y": -2.4,
+              "label": "230°",
+              "dot": false,
+              "labelOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "from": "O1",
+              "to": "A1",
+              "label": "5 cm",
+              "labelOffset": [
+                -14,
+                -10
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O1",
+              "to": "B1",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O2",
+              "to": "A2",
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "O2",
+              "to": "B2",
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "O1",
+              "to": "O2",
+              "label": "6 cm",
+              "labelOffset": [
+                12,
+                -10
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "A1",
+              "to": "A2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B1",
+              "to": "B2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ],
+          "circles": [
+            {
+              "cx": -2,
+              "cy": 0,
+              "r": 5,
+              "startAngle": 155,
+              "endAngle": 385,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "cx": 2,
+              "cy": 3,
+              "r": 5,
+              "startAngle": 306.87,
+              "endAngle": 385,
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            },
+            {
+              "cx": 2,
+              "cy": 3,
+              "r": 5,
+              "startAngle": 155,
+              "endAngle": 306.87,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "cx": -2,
+              "cy": 0,
+              "r": 1.5,
+              "startAngle": 155,
+              "endAngle": 385,
+              "color": "#818cf8",
+              "strokeWidth": 1.6
+            }
+          ]
         }
       },
       {
@@ -155,6 +1003,205 @@
             "Add the two curved surface areas: $32\\pi + 28\\pi = 60\\pi \\approx 188\\text{ cm}^2$."
           ],
           "common_pitfalls": "Accidentally adding the circular base area $\\pi r^2$, which is inside the composite solid and not part of the exterior surface."
+        },
+        "diagramSpec": {
+          "title": "Composite Solid (Cone on Hemisphere)",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 5.745,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "RightEdge",
+              "x": 4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "LeftEdge",
+              "x": -4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "Apex",
+              "to": "LeftEdge",
+              "label": "7 cm",
+              "labelOffset": [
+                -16,
+                -6
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Apex",
+              "to": "RightEdge",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O",
+              "to": "RightEdge",
+              "label": "4 cm",
+              "labelOffset": [
+                0,
+                -12
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            }
+          ],
+          "ellipses": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.5
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 4,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ]
+        },
+        "answerDiagramSpec": {
+          "title": "Exterior Surfaces: Hemisphere + Cone",
+          "caption": "Exterior SA = 2πr² (hemisphere) + πrs (cone); internal circular base is excluded",
+          "points": [
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": 5.745,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "RightEdge",
+              "x": 4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "LeftEdge",
+              "x": -4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "Apex",
+              "to": "LeftEdge",
+              "label": "s = 7 cm",
+              "labelOffset": [
+                -18,
+                -6
+              ],
+              "color": "#818cf8",
+              "strokeWidth": 2.2
+            },
+            {
+              "from": "Apex",
+              "to": "RightEdge",
+              "color": "#818cf8",
+              "strokeWidth": 2.2
+            },
+            {
+              "from": "O",
+              "to": "RightEdge",
+              "label": "r = 4 cm",
+              "labelOffset": [
+                0,
+                -12
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            }
+          ],
+          "ellipses": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 180,
+              "endAngle": 360,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 1.3,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 4,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#38bdf8",
+              "strokeWidth": 2.2
+            }
+          ]
         }
       }
     ]
@@ -807,6 +1854,154 @@
             "Use $\\cos 40^\\circ = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{20}{y}$ to find $y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$."
           ],
           "common_pitfalls": "Writing $y = 20\\cos 40^\\circ$ instead of dividing by $\\cos 40^\\circ$ since $y$ is the hypotenuse."
+        },
+        "answerDiagramSpec": {
+          "title": "Rhombus with Perpendicular Diagonals",
+          "caption": "Diagonals intersect perpendicularly at center O and bisect each other into 4 cm and 2.5 cm legs.",
+          "points": [
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "O",
+              "labelOffset": [
+                -10,
+                -10
+              ],
+              "dot": true
+            },
+            {
+              "id": "Left",
+              "x": -4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Right",
+              "x": 4,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Top",
+              "x": 0,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Bottom",
+              "x": 0,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "Left",
+              "to": "Top",
+              "label": "x cm",
+              "labelOffset": [
+                -14,
+                -8
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Top",
+              "to": "Right",
+              "label": "x cm",
+              "labelOffset": [
+                14,
+                -8
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Right",
+              "to": "Bottom",
+              "label": "x cm",
+              "labelOffset": [
+                14,
+                8
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Bottom",
+              "to": "Left",
+              "label": "x cm",
+              "labelOffset": [
+                -14,
+                8
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "Left",
+              "to": "O",
+              "label": "4 cm",
+              "labelOffset": [
+                0,
+                12
+              ],
+              "dashed": true,
+              "color": "#94a3b8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "O",
+              "to": "Right",
+              "label": "4 cm",
+              "labelOffset": [
+                0,
+                12
+              ],
+              "dashed": true,
+              "color": "#94a3b8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "Bottom",
+              "to": "O",
+              "label": "2.5 cm",
+              "labelOffset": [
+                18,
+                0
+              ],
+              "dashed": true,
+              "color": "#94a3b8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "O",
+              "to": "Top",
+              "label": "2.5 cm",
+              "labelOffset": [
+                18,
+                0
+              ],
+              "dashed": true,
+              "color": "#94a3b8",
+              "strokeWidth": 1.5
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "O",
+              "arm1": "Right",
+              "arm2": "Top",
+              "size": 14,
+              "color": "#cbd5e1"
+            }
+          ]
         }
       },
       {
@@ -1442,6 +2637,82 @@
             "Solve for $h$: $h = 19\\,800\\tan 15^\\circ \\approx 5310\\text{ m}$ ($5.31\\text{ km}$)."
           ],
           "common_pitfalls": "Forgetting to convert minutes to seconds before multiplying by the speed in m/s."
+        },
+        "diagramSpec": {
+          "title": "Triangle ABC",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "A",
+              "x": 0,
+              "y": 0,
+              "label": "A",
+              "labelOffset": [
+                -12,
+                12
+              ]
+            },
+            {
+              "id": "B",
+              "x": 3,
+              "y": 0,
+              "label": "B",
+              "labelOffset": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "C",
+              "x": 0.2783,
+              "y": 1.9805,
+              "label": "C",
+              "labelOffset": [
+                0,
+                -14
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "from": "A",
+              "to": "B",
+              "label": "3 m",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "A",
+              "to": "C",
+              "label": "2 m",
+              "labelOffset": [
+                -18,
+                0
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B",
+              "to": "C",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ],
+          "angles": [
+            {
+              "vertex": "A",
+              "from": "B",
+              "to": "C",
+              "label": "82°",
+              "radius": 0.55,
+              "color": "#818cf8"
+            }
+          ]
         }
       },
       {
@@ -1472,6 +2743,90 @@
             "Find the angle: $\\theta = \\tan^{-1}\\left(\\frac{5305.39}{46\\,200}\\right) \\approx 6.55^\\circ$."
           ],
           "common_pitfalls": "Using the 4-minute interval instead of the cumulative 7 minutes from the starting position."
+        },
+        "diagramSpec": {
+          "title": "Triangle ABC",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "A",
+              "x": -2.546,
+              "y": 4.908,
+              "label": "A",
+              "labelOffset": [
+                0,
+                -16
+              ]
+            },
+            {
+              "id": "B",
+              "x": -3.5,
+              "y": 0,
+              "label": "B",
+              "labelOffset": [
+                -14,
+                8
+              ]
+            },
+            {
+              "id": "C",
+              "x": 3.5,
+              "y": 0,
+              "label": "C",
+              "labelOffset": [
+                12,
+                8
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "from": "B",
+              "to": "C",
+              "label": "7 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "A",
+              "to": "B",
+              "label": "5 cm",
+              "labelOffset": [
+                -20,
+                0
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "A",
+              "to": "C",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ],
+          "angles": [
+            {
+              "vertex": "A",
+              "from": "B",
+              "to": "C",
+              "label": "62°",
+              "radius": 0.9,
+              "color": "#818cf8"
+            },
+            {
+              "vertex": "C",
+              "from": "A",
+              "to": "B",
+              "label": "39°",
+              "radius": 0.9,
+              "color": "#818cf8"
+            }
+          ]
         }
       }
     ]
