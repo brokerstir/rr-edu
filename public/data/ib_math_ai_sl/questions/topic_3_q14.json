@@ -5,6 +5,7 @@
   "question_number": 14,
   "question_text": "Find all unknown angles:",
   "has_diagram": true,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
@@ -34,6 +35,90 @@
           "Calculate $\\phi = \\arcsin(5/8) \\approx 38.7^\\circ$."
         ],
         "common_pitfalls": "Calculator in radian mode instead of degree mode."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "A",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "C",
+            "x": 4.755,
+            "y": -1.545,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 6.685,
+            "y": 4.394,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "label": "8 cm",
+            "labelOffset": [
+              -14,
+              -14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "5 cm",
+            "labelOffset": [
+              -10,
+              16
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "B",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "A",
+            "arm2": "B",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 30,
+            "color": "#38bdf8"
+          }
+        ]
       }
     },
     {
@@ -64,6 +149,90 @@
           "Solve for $\\phi = \\arccos(15/19) \\approx 37.9^\\circ$."
         ],
         "common_pitfalls": "Swapping the trigonometric functions for $\\theta$ and $\\phi$."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "C",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 15,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "A",
+            "x": 0,
+            "y": 11.662,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "C",
+            "to": "B",
+            "label": "15 m",
+            "labelOffset": [
+              0,
+              15
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "label": "19 m",
+            "labelOffset": [
+              16,
+              -12
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "A",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "B",
+            "arm2": "A",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 34,
+            "color": "#38bdf8"
+          }
+        ]
       }
     },
     {
@@ -94,6 +263,90 @@
           "Evaluate $\\phi = \\arctan(7/11) \\approx 32.5^\\circ$."
         ],
         "common_pitfalls": "Inverting the ratio $\\frac{\\text{opp}}{\\text{adj}}$."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "C",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 10.049,
+            "y": -4.474,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "A",
+            "x": 2.847,
+            "y": 6.395,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "C",
+            "to": "A",
+            "label": "7 cm",
+            "labelOffset": [
+              -22,
+              -6
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "B",
+            "label": "11 cm",
+            "labelOffset": [
+              -12,
+              18
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "B",
+            "arm2": "A",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 36,
+            "color": "#38bdf8"
+          }
+        ]
       }
     }
   ]

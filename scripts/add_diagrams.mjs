@@ -722,6 +722,163 @@ export const DIAGRAM_SPECS = {
   },
 };
 
+// Course-specific diagram overrides / additions (takes precedence over DIAGRAM_SPECS for that courseId)
+export const COURSE_DIAGRAM_SPECS = {
+  ib_math_ai_sl: {
+    // Topic 3, Question 13: Find all unknown sides (right-angled trigonometry)
+    topic_3_q13: {
+      subparts: {
+        // Subpart (a): Right angle at bottom vertex C, top horizontal hypotenuse y m, angle 40° at top-right B, BC = 20 m, AC = x m
+        a: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'A', x: 0, y: 0, label: '', dot: false },
+            { id: 'B', x: 26.108, y: 0, label: '', dot: false },
+            { id: 'C', x: 10.787, y: -12.856, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'A', to: 'B', label: 'y m', labelOffset: [0, -14], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'A', to: 'C', label: 'x m', labelOffset: [-18, 10], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B', to: 'C', label: '20 m', labelOffset: [20, 10], color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'A', arm2: 'B', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'B', from: 'A', to: 'C', label: '40°', radius: 36, color: '#818cf8' },
+          ],
+        },
+
+        // Subpart (b): Right angle at bottom-right C, vertical leg AC = 3 cm, horizontal leg BC = y cm, hypotenuse AB = x cm, angle B = 58°
+        b: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'B', x: 0, y: 0, label: '', dot: false },
+            { id: 'C', x: 1.875, y: 0, label: '', dot: false },
+            { id: 'A', x: 1.875, y: 3.0, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'C', to: 'A', label: '3 cm', labelOffset: [22, 0], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B', to: 'C', label: 'y cm', labelOffset: [0, 16], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B', to: 'A', label: 'x cm', labelOffset: [-22, -6], color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'B', arm2: 'A', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'B', from: 'C', to: 'A', label: '58°', radius: 30, color: '#818cf8' },
+          ],
+        },
+
+        // Subpart (c): Right angle at top-left C, horizontal top leg CB = x cm, vertical left leg CA = y cm, hypotenuse AB = 11 cm, angle B = 33°
+        c: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'A', x: 0, y: 0, label: '', dot: false },
+            { id: 'C', x: 0, y: 5.991, label: '', dot: false },
+            { id: 'B', x: 9.225, y: 5.991, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'C', to: 'B', label: 'x cm', labelOffset: [0, -14], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'C', to: 'A', label: 'y cm', labelOffset: [-22, 0], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'A', to: 'B', label: '11 cm', labelOffset: [20, 12], color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'A', arm2: 'B', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'B', from: 'C', to: 'A', label: '33°', radius: 40, color: '#818cf8' },
+          ],
+        },
+      },
+    },
+
+    // Topic 3, Question 14: Find all unknown angles (inverse right-angled trigonometry)
+    topic_3_q14: {
+      subparts: {
+        // Subpart (a): Tilted right triangle, right angle at C, hypotenuse AB = 8 cm, leg AC = 5 cm, θ at A, φ at B
+        a: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'A', x: 0, y: 0, label: '', dot: false },
+            { id: 'C', x: 4.755, y: -1.545, label: '', dot: false },
+            { id: 'B', x: 6.685, y: 4.394, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'A', to: 'B', label: '8 cm', labelOffset: [-14, -14], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'A', to: 'C', label: '5 cm', labelOffset: [-10, 16], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'C', to: 'B', color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'A', arm2: 'B', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'A', from: 'C', to: 'B', label: 'θ', radius: 28, color: '#818cf8' },
+            { vertex: 'B', from: 'A', to: 'C', label: 'φ', radius: 30, color: '#38bdf8' },
+          ],
+        },
+
+        // Subpart (b): Right angle at bottom-left C, horizontal base CB = 15 m, hypotenuse AB = 19 m, θ at top-left A, φ at bottom-right B
+        b: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'C', x: 0, y: 0, label: '', dot: false },
+            { id: 'B', x: 15, y: 0, label: '', dot: false },
+            { id: 'A', x: 0, y: 11.662, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'C', to: 'B', label: '15 m', labelOffset: [0, 15], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'A', to: 'B', label: '19 m', labelOffset: [16, -12], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'C', to: 'A', color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'B', arm2: 'A', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'A', from: 'C', to: 'B', label: 'θ', radius: 28, color: '#818cf8' },
+            { vertex: 'B', from: 'A', to: 'C', label: 'φ', radius: 34, color: '#38bdf8' },
+          ],
+        },
+
+        // Subpart (c): Tilted right triangle, right angle at C, leg CA = 7 cm, leg CB = 11 cm, θ at A, φ at B
+        c: {
+          title: 'Right-Angled Triangle',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'C', x: 0, y: 0, label: '', dot: false },
+            { id: 'B', x: 10.049, y: -4.474, label: '', dot: false },
+            { id: 'A', x: 2.847, y: 6.395, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'C', to: 'A', label: '7 cm', labelOffset: [-22, -6], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'C', to: 'B', label: '11 cm', labelOffset: [-12, 18], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'A', to: 'B', color: '#f8fafc', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'C', arm1: 'B', arm2: 'A', size: 12, color: '#cbd5e1' },
+          ],
+          angles: [
+            { vertex: 'A', from: 'C', to: 'B', label: 'θ', radius: 28, color: '#818cf8' },
+            { vertex: 'B', from: 'A', to: 'C', label: 'φ', radius: 36, color: '#38bdf8' },
+          ],
+        },
+      },
+    },
+  },
+};
+
+function getSpecsForCourse(courseId) {
+  return {
+    ...DIAGRAM_SPECS,
+    ...(COURSE_DIAGRAM_SPECS[courseId] || {}),
+  };
+}
+
 function main() {
   const args = process.argv.slice(2);
   if (args.length === 0) {
@@ -731,7 +888,9 @@ function main() {
   }
 
   const courseId = args[0];
-  const targetQuestionIds = args.length > 1 ? args.slice(1) : Object.keys(DIAGRAM_SPECS);
+  const courseSpecs = getSpecsForCourse(courseId);
+  const targetQuestionIds = args.length > 1 ? args.slice(1) : Object.keys(courseSpecs);
+  const targetSet = new Set(targetQuestionIds);
 
   const courseDir = path.join(REPO_ROOT, 'public', 'data', courseId);
   const questionsDir = path.join(courseDir, 'questions');
@@ -745,7 +904,7 @@ function main() {
   let updatedCount = 0;
 
   for (const qId of targetQuestionIds) {
-    const qSpecConfig = DIAGRAM_SPECS[qId];
+    const qSpecConfig = courseSpecs[qId];
     if (!qSpecConfig) {
       console.warn(`No diagramSpec defined in registry for question ID: "${qId}". Skipping.`);
       continue;
@@ -816,7 +975,8 @@ function main() {
     if (Array.isArray(bundleData)) {
       for (let i = 0; i < bundleData.length; i++) {
         const item = bundleData[i];
-        const qSpecConfig = DIAGRAM_SPECS[item.id];
+        if (!targetSet.has(item.id)) continue;
+        const qSpecConfig = courseSpecs[item.id];
         if (qSpecConfig) {
           if (qSpecConfig.topLevel) {
             item.diagramSpec = qSpecConfig.topLevel;
