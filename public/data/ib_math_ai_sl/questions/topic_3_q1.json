@@ -5,6 +5,7 @@
   "question_number": 1,
   "question_text": "For the given figure, find to 3 significant figures:",
   "has_diagram": true,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

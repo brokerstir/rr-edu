@@ -7,7 +7,7 @@ Usage:
   .venv/bin/python3 scripts/sync_verified_to_files.py <course_id>
 
 Example:
-  .venv/bin/python3 scripts/sync_verified_to_files.py ib_math_aa_sl
+  .venv/bin/python3 scripts/sync_verified_to_files.py ib_math_ai_sl
 """
 
 import argparse

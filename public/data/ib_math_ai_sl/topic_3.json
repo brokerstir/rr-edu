@@ -6,6 +6,7 @@
     "question_number": 1,
     "question_text": "For the given figure, find to 3 significant figures:",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -447,6 +448,7 @@
     "question_number": 2,
     "question_text": "Find the surface area of each solid:",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1854,154 +1856,6 @@
             "Use $\\cos 40^\\circ = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{20}{y}$ to find $y = \\frac{20}{\\cos 40^\\circ} \\approx 26.1$."
           ],
           "common_pitfalls": "Writing $y = 20\\cos 40^\\circ$ instead of dividing by $\\cos 40^\\circ$ since $y$ is the hypotenuse."
-        },
-        "answerDiagramSpec": {
-          "title": "Rhombus with Perpendicular Diagonals",
-          "caption": "Diagonals intersect perpendicularly at center O and bisect each other into 4 cm and 2.5 cm legs.",
-          "points": [
-            {
-              "id": "O",
-              "x": 0,
-              "y": 0,
-              "label": "O",
-              "labelOffset": [
-                -10,
-                -10
-              ],
-              "dot": true
-            },
-            {
-              "id": "Left",
-              "x": -4,
-              "y": 0,
-              "label": "",
-              "dot": false
-            },
-            {
-              "id": "Right",
-              "x": 4,
-              "y": 0,
-              "label": "",
-              "dot": false
-            },
-            {
-              "id": "Top",
-              "x": 0,
-              "y": 2.5,
-              "label": "",
-              "dot": false
-            },
-            {
-              "id": "Bottom",
-              "x": 0,
-              "y": -2.5,
-              "label": "",
-              "dot": false
-            }
-          ],
-          "segments": [
-            {
-              "from": "Left",
-              "to": "Top",
-              "label": "x cm",
-              "labelOffset": [
-                -14,
-                -8
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "Top",
-              "to": "Right",
-              "label": "x cm",
-              "labelOffset": [
-                14,
-                -8
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "Right",
-              "to": "Bottom",
-              "label": "x cm",
-              "labelOffset": [
-                14,
-                8
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "Bottom",
-              "to": "Left",
-              "label": "x cm",
-              "labelOffset": [
-                -14,
-                8
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "Left",
-              "to": "O",
-              "label": "4 cm",
-              "labelOffset": [
-                0,
-                12
-              ],
-              "dashed": true,
-              "color": "#94a3b8",
-              "strokeWidth": 1.5
-            },
-            {
-              "from": "O",
-              "to": "Right",
-              "label": "4 cm",
-              "labelOffset": [
-                0,
-                12
-              ],
-              "dashed": true,
-              "color": "#94a3b8",
-              "strokeWidth": 1.5
-            },
-            {
-              "from": "Bottom",
-              "to": "O",
-              "label": "2.5 cm",
-              "labelOffset": [
-                18,
-                0
-              ],
-              "dashed": true,
-              "color": "#94a3b8",
-              "strokeWidth": 1.5
-            },
-            {
-              "from": "O",
-              "to": "Top",
-              "label": "2.5 cm",
-              "labelOffset": [
-                18,
-                0
-              ],
-              "dashed": true,
-              "color": "#94a3b8",
-              "strokeWidth": 1.5
-            }
-          ],
-          "rightAngles": [
-            {
-              "vertex": "O",
-              "arm1": "Right",
-              "arm2": "Top",
-              "size": 14,
-              "color": "#cbd5e1"
-            }
-          ]
         }
       },
       {
@@ -2637,82 +2491,6 @@
             "Solve for $h$: $h = 19\\,800\\tan 15^\\circ \\approx 5310\\text{ m}$ ($5.31\\text{ km}$)."
           ],
           "common_pitfalls": "Forgetting to convert minutes to seconds before multiplying by the speed in m/s."
-        },
-        "diagramSpec": {
-          "title": "Triangle ABC",
-          "caption": "Diagram not to scale",
-          "points": [
-            {
-              "id": "A",
-              "x": 0,
-              "y": 0,
-              "label": "A",
-              "labelOffset": [
-                -12,
-                12
-              ]
-            },
-            {
-              "id": "B",
-              "x": 3,
-              "y": 0,
-              "label": "B",
-              "labelOffset": [
-                10,
-                12
-              ]
-            },
-            {
-              "id": "C",
-              "x": 0.2783,
-              "y": 1.9805,
-              "label": "C",
-              "labelOffset": [
-                0,
-                -14
-              ]
-            }
-          ],
-          "segments": [
-            {
-              "from": "A",
-              "to": "B",
-              "label": "3 m",
-              "labelOffset": [
-                0,
-                14
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "A",
-              "to": "C",
-              "label": "2 m",
-              "labelOffset": [
-                -18,
-                0
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "B",
-              "to": "C",
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            }
-          ],
-          "angles": [
-            {
-              "vertex": "A",
-              "from": "B",
-              "to": "C",
-              "label": "82°",
-              "radius": 0.55,
-              "color": "#818cf8"
-            }
-          ]
         }
       },
       {
@@ -2743,90 +2521,6 @@
             "Find the angle: $\\theta = \\tan^{-1}\\left(\\frac{5305.39}{46\\,200}\\right) \\approx 6.55^\\circ$."
           ],
           "common_pitfalls": "Using the 4-minute interval instead of the cumulative 7 minutes from the starting position."
-        },
-        "diagramSpec": {
-          "title": "Triangle ABC",
-          "caption": "Diagram not to scale",
-          "points": [
-            {
-              "id": "A",
-              "x": -2.546,
-              "y": 4.908,
-              "label": "A",
-              "labelOffset": [
-                0,
-                -16
-              ]
-            },
-            {
-              "id": "B",
-              "x": -3.5,
-              "y": 0,
-              "label": "B",
-              "labelOffset": [
-                -14,
-                8
-              ]
-            },
-            {
-              "id": "C",
-              "x": 3.5,
-              "y": 0,
-              "label": "C",
-              "labelOffset": [
-                12,
-                8
-              ]
-            }
-          ],
-          "segments": [
-            {
-              "from": "B",
-              "to": "C",
-              "label": "7 cm",
-              "labelOffset": [
-                0,
-                14
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "A",
-              "to": "B",
-              "label": "5 cm",
-              "labelOffset": [
-                -20,
-                0
-              ],
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            },
-            {
-              "from": "A",
-              "to": "C",
-              "color": "#f8fafc",
-              "strokeWidth": 2
-            }
-          ],
-          "angles": [
-            {
-              "vertex": "A",
-              "from": "B",
-              "to": "C",
-              "label": "62°",
-              "radius": 0.9,
-              "color": "#818cf8"
-            },
-            {
-              "vertex": "C",
-              "from": "A",
-              "to": "B",
-              "label": "39°",
-              "radius": 0.9,
-              "color": "#818cf8"
-            }
-          ]
         }
       }
     ]
