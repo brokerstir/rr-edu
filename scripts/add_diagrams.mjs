@@ -405,6 +405,321 @@ export const DIAGRAM_SPECS = {
       },
     },
   },
+
+  // Topic 3, Question 6: Artificial ice cream (hemisphere on top of inverted cone, total height 7 m, cone height 4 m)
+  topic_3_q6: {
+    topLevel: {
+      title: 'Hemisphere on Inverted Cone',
+      caption: 'Diagram not to scale',
+      points: [
+        { id: 'O', x: 0, y: 0, label: '', dot: false },
+        { id: 'LeftEdge', x: -3, y: 0, label: '', dot: false },
+        { id: 'RightEdge', x: 3, y: 0, label: '', dot: false },
+        { id: 'Top', x: 0, y: 3, label: '', dot: false },
+        { id: 'Apex', x: 0, y: -4, label: '', dot: false },
+        { id: 'RightGuide', x: 0.75, y: 0, label: '', dot: false },
+        // Left-side total height dimension bracket (7 m)
+        { id: 'DimTop', x: -4.2, y: 3, label: '', dot: false },
+        { id: 'DimBot', x: -4.2, y: -4, label: '', dot: false },
+        { id: 'TickTopL', x: -4.5, y: 3, label: '', dot: false },
+        { id: 'TickTopR', x: -3.9, y: 3, label: '', dot: false },
+        { id: 'TickBotL', x: -4.5, y: -4, label: '', dot: false },
+        { id: 'TickBotR', x: -3.9, y: -4, label: '', dot: false },
+      ],
+      segments: [
+        // Inverted cone outer slant edges
+        { from: 'LeftEdge', to: 'Apex', color: '#f8fafc', strokeWidth: 2 },
+        { from: 'RightEdge', to: 'Apex', color: '#f8fafc', strokeWidth: 2 },
+        // Cone vertical altitude (4 m) and right-angle guide
+        { from: 'O', to: 'Apex', label: '4 m', labelOffset: [-16, 2], dashed: true, color: '#38bdf8', strokeWidth: 1.6 },
+        { from: 'O', to: 'RightGuide', dashed: true, color: '#38bdf8', strokeWidth: 1.2 },
+        // Total height bracket (7 m) and subtle extension guides
+        { from: 'DimTop', to: 'DimBot', label: '7 m', labelOffset: [-18, 0], color: '#94a3b8', strokeWidth: 1.4 },
+        { from: 'TickTopL', to: 'TickTopR', color: '#94a3b8', strokeWidth: 1.4 },
+        { from: 'TickBotL', to: 'TickBotR', color: '#94a3b8', strokeWidth: 1.4 },
+        { from: 'DimTop', to: 'Top', dashed: true, color: '#475569', strokeWidth: 1 },
+        { from: 'DimBot', to: 'Apex', dashed: true, color: '#475569', strokeWidth: 1 },
+      ],
+      ellipses: [
+        // Shared circular base: solid front half-ellipse, dashed back half-ellipse
+        { cx: 0, cy: 0, rx: 3, ry: 0.85, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 1.8 },
+        { cx: 0, cy: 0, rx: 3, ry: 0.85, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.4 },
+      ],
+      circles: [
+        // Upper hemisphere curved outline
+        { cx: 0, cy: 0, r: 3, startAngle: 0, endAngle: 180, color: '#f8fafc', strokeWidth: 2 },
+      ],
+      rightAngles: [
+        { vertex: 'O', arm1: 'RightGuide', arm2: 'Apex', size: 10, color: '#38bdf8' },
+      ],
+    },
+    subparts: {
+      c: {
+        answerDiagramSpec: {
+          title: 'Cone Slant Height Right Triangle',
+          caption: 'Right triangle inside cone: s² = 3² + 4² ⇒ s = 5 m',
+          points: [
+            { id: 'O', x: 0, y: 0, label: '', dot: true },
+            { id: 'LeftEdge', x: -3, y: 0, label: '', dot: false },
+            { id: 'RightEdge', x: 3, y: 0, label: '', dot: true },
+            { id: 'Apex', x: 0, y: -4, label: '', dot: true },
+          ],
+          segments: [
+            { from: 'LeftEdge', to: 'Apex', color: '#64748b', strokeWidth: 1.4 },
+            // Highlighted 3-4-5 right triangle
+            { from: 'O', to: 'RightEdge', label: 'r = 3 m', labelOffset: [4, -12], dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'O', to: 'Apex', label: 'h = 4 m', labelOffset: [-24, 0], dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'RightEdge', to: 'Apex', label: 's = 5 m', labelOffset: [22, 8], color: '#818cf8', strokeWidth: 2.2 },
+          ],
+          ellipses: [
+            { cx: 0, cy: 0, rx: 3, ry: 0.85, startAngle: 180, endAngle: 360, color: '#64748b', strokeWidth: 1.4 },
+            { cx: 0, cy: 0, rx: 3, ry: 0.85, startAngle: 0, endAngle: 180, dashed: true, color: '#475569', strokeWidth: 1.2 },
+          ],
+          circles: [
+            { cx: 0, cy: 0, r: 3, startAngle: 0, endAngle: 180, color: '#64748b', strokeWidth: 1.4 },
+          ],
+          rightAngles: [
+            { vertex: 'O', arm1: 'RightEdge', arm2: 'Apex', size: 10, color: '#38bdf8' },
+          ],
+        },
+      },
+    },
+  },
+
+  // Topic 3, Question 7: Volume of 3D solids
+  topic_3_q7: {
+    subparts: {
+      // Subpart (a): Isometric U-shaped solid (back width 16 m, outer length 20 m, inner leg length 15 m, leg width 4 m, height 5 m)
+      a: {
+        diagramSpec: {
+          title: 'U-Shaped Prism',
+          caption: 'Diagram not to scale',
+          points: [
+            // Top face vertices (z = 5)
+            { id: 'T0', x: 0.0, y: 5.0, label: '', dot: false },
+            { id: 'T1', x: 13.6, y: -1.08, label: '', dot: false },
+            { id: 'T2', x: -2.8, y: -9.88, label: '', dot: false },
+            { id: 'T3', x: -6.2, y: -8.36, label: '', dot: false },
+            { id: 'T4', x: 6.1, y: -1.76, label: '', dot: false },
+            { id: 'T5', x: -0.7, y: 1.28, label: '', dot: false },
+            { id: 'T6', x: -13.0, y: -5.32, label: '', dot: false },
+            { id: 'T7', x: -16.4, y: -3.8, label: '', dot: false },
+            // Visible bottom face vertices (z = 0) and exact 3D occlusion point on T3-T4
+            { id: 'B1', x: 13.6, y: -6.08, label: '', dot: false },
+            { id: 'B2', x: -2.8, y: -14.88, label: '', dot: false },
+            { id: 'B3', x: -6.2, y: -13.36, label: '', dot: false },
+            { id: 'B5', x: -0.7, y: -3.72, label: '', dot: false },
+            { id: 'B6', x: -13.0, y: -10.32, label: '', dot: false },
+            { id: 'B7', x: -16.4, y: -8.8, label: '', dot: false },
+            { id: 'Occ', x: 1.017, y: -4.488, label: '', dot: false },
+            // Equal-width tick marks on both 4 m front bottom edges
+            { id: 'TkL1', x: -14.92, y: -10.06, label: '', dot: false },
+            { id: 'TkL2', x: -14.48, y: -9.06, label: '', dot: false },
+            { id: 'TkR1', x: -4.72, y: -14.62, label: '', dot: false },
+            { id: 'TkR2', x: -4.28, y: -13.62, label: '', dot: false },
+          ],
+          segments: [
+            // Top U-shaped face
+            { from: 'T0', to: 'T1', label: '16 m', labelOffset: [10, -12], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T1', to: 'T2', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T2', to: 'T3', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T3', to: 'T4', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T4', to: 'T5', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T5', to: 'T6', label: '15 m', labelOffset: [-12, -10], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T6', to: 'T7', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T7', to: 'T0', color: '#f8fafc', strokeWidth: 2 },
+            // Visible vertical edges
+            { from: 'T1', to: 'B1', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T2', to: 'B2', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T3', to: 'B3', label: '5 m', labelOffset: [-16, 2], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T5', to: 'B5', color: '#f8fafc', strokeWidth: 1.8 },
+            { from: 'T6', to: 'B6', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'T7', to: 'B7', color: '#f8fafc', strokeWidth: 2 },
+            // Visible bottom edges
+            { from: 'B1', to: 'B2', label: '20 m', labelOffset: [16, 12], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B2', to: 'B3', label: '4 m', labelOffset: [-8, 16], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B6', to: 'B7', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'B5', to: 'B6', color: '#f8fafc', strokeWidth: 1.8 },
+            { from: 'B5', to: 'Occ', color: '#f8fafc', strokeWidth: 1.8 },
+            // Equal-width tick marks on B6-B7 and B2-B3
+            { from: 'TkL1', to: 'TkL2', color: '#38bdf8', strokeWidth: 1.6 },
+            { from: 'TkR1', to: 'TkR2', color: '#38bdf8', strokeWidth: 1.6 },
+          ],
+        },
+        answerDiagramSpec: {
+          title: 'Decomposition into 3 Rectangular Prisms',
+          caption: 'Two legs (15 × 4 × 5 m) + back block (16 × 5 × 5 m); back depth = 20 − 15 = 5 m',
+          points: [
+            { id: 'T0', x: 0.0, y: 5.0, label: '', dot: false },
+            { id: 'T1', x: 13.6, y: -1.08, label: '', dot: false },
+            { id: 'T2', x: -2.8, y: -9.88, label: '', dot: false },
+            { id: 'T3', x: -6.2, y: -8.36, label: '', dot: false },
+            { id: 'T4', x: 6.1, y: -1.76, label: '', dot: false },
+            { id: 'T5', x: -0.7, y: 1.28, label: '', dot: false },
+            { id: 'T6', x: -13.0, y: -5.32, label: '', dot: false },
+            { id: 'T7', x: -16.4, y: -3.8, label: '', dot: false },
+            { id: 'B1', x: 13.6, y: -6.08, label: '', dot: false },
+            { id: 'B2', x: -2.8, y: -14.88, label: '', dot: false },
+            { id: 'B3', x: -6.2, y: -13.36, label: '', dot: false },
+            { id: 'B5', x: -0.7, y: -3.72, label: '', dot: false },
+            { id: 'B6', x: -13.0, y: -10.32, label: '', dot: false },
+            { id: 'B7', x: -16.4, y: -8.8, label: '', dot: false },
+            { id: 'Occ', x: 1.017, y: -4.488, label: '', dot: false },
+            // Cut points separating back 16x5x5 block from two 15x4x5 legs
+            { id: 'CutL', x: -4.1, y: 2.8, label: '', dot: false },
+            { id: 'CutR', x: 9.5, y: -3.28, label: '', dot: false },
+            { id: 'CutRB', x: 9.5, y: -8.28, label: '', dot: false },
+          ],
+          segments: [
+            { from: 'T0', to: 'T1', label: '16 m', labelOffset: [10, -12], color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T1', to: 'CutR', label: '5 m', labelOffset: [16, -6], color: '#818cf8', strokeWidth: 2 },
+            { from: 'CutR', to: 'T2', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T2', to: 'T3', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T3', to: 'T4', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T4', to: 'T5', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T5', to: 'T6', label: '15 m', labelOffset: [-12, -10], color: '#38bdf8', strokeWidth: 1.8 },
+            { from: 'T6', to: 'T7', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T7', to: 'T0', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T1', to: 'B1', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T2', to: 'B2', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T3', to: 'B3', label: '5 m', labelOffset: [-16, 2], color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T5', to: 'B5', color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'T6', to: 'B6', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'T7', to: 'B7', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'B1', to: 'B2', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'B2', to: 'B3', label: '4 m', labelOffset: [-8, 16], color: '#38bdf8', strokeWidth: 1.8 },
+            { from: 'B6', to: 'B7', color: '#94a3b8', strokeWidth: 1.6 },
+            { from: 'B5', to: 'B6', color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'B5', to: 'Occ', color: '#94a3b8', strokeWidth: 1.4 },
+            // Dashed decomposition cuts
+            { from: 'CutL', to: 'T5', dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'T4', to: 'CutR', dashed: true, color: '#38bdf8', strokeWidth: 2 },
+            { from: 'CutR', to: 'CutRB', dashed: true, color: '#38bdf8', strokeWidth: 2 },
+          ],
+        },
+      },
+
+      // Subpart (b): Vertical Capsule (Cylinder h = 5 cm, r = 2 cm with two hemispherical ends)
+      b: {
+        diagramSpec: {
+          title: 'Cylinder with Hemispherical Ends',
+          caption: 'Diagram not to scale',
+          points: [
+            { id: 'TL', x: -2, y: 2.5, label: '', dot: false },
+            { id: 'TR', x: 2, y: 2.5, label: '', dot: false },
+            { id: 'BL', x: -2, y: -2.5, label: '', dot: false },
+            { id: 'BR', x: 2, y: -2.5, label: '', dot: false },
+            { id: 'TopPeak', x: 0, y: 4.5, label: '', dot: false },
+            { id: 'BotPeak', x: 0, y: -4.5, label: '', dot: false },
+            // Right-side dimension line points (2 cm, 5 cm, 2 cm)
+            { id: 'D0', x: 3.0, y: 4.5, label: '', dot: false },
+            { id: 'D1', x: 3.0, y: 2.5, label: '', dot: false },
+            { id: 'D2', x: 3.0, y: -2.5, label: '', dot: false },
+            { id: 'D3', x: 3.0, y: -4.5, label: '', dot: false },
+            { id: 'T0L', x: 2.75, y: 4.5, label: '', dot: false },
+            { id: 'T0R', x: 3.25, y: 4.5, label: '', dot: false },
+            { id: 'T1L', x: 2.75, y: 2.5, label: '', dot: false },
+            { id: 'T1R', x: 3.25, y: 2.5, label: '', dot: false },
+            { id: 'T2L', x: 2.75, y: -2.5, label: '', dot: false },
+            { id: 'T2R', x: 3.25, y: -2.5, label: '', dot: false },
+            { id: 'T3L', x: 2.75, y: -4.5, label: '', dot: false },
+            { id: 'T3R', x: 3.25, y: -4.5, label: '', dot: false },
+          ],
+          segments: [
+            // Cylinder vertical sides
+            { from: 'TL', to: 'BL', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'TR', to: 'BR', color: '#f8fafc', strokeWidth: 2 },
+            // Right-side vertical dimension segments
+            { from: 'D0', to: 'D1', label: '2 cm', labelOffset: [22, 0], color: '#38bdf8', strokeWidth: 1.5 },
+            { from: 'D1', to: 'D2', label: '5 cm', labelOffset: [22, 0], color: '#94a3b8', strokeWidth: 1.5 },
+            { from: 'D2', to: 'D3', label: '2 cm', labelOffset: [22, 0], color: '#38bdf8', strokeWidth: 1.5 },
+            // Extension guides and horizontal tick caps
+            { from: 'TopPeak', to: 'D0', dashed: true, color: '#475569', strokeWidth: 1 },
+            { from: 'TR', to: 'D1', dashed: true, color: '#475569', strokeWidth: 1 },
+            { from: 'BR', to: 'D2', dashed: true, color: '#475569', strokeWidth: 1 },
+            { from: 'BotPeak', to: 'D3', dashed: true, color: '#475569', strokeWidth: 1 },
+            { from: 'T0L', to: 'T0R', color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'T1L', to: 'T1R', color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'T2L', to: 'T2R', color: '#94a3b8', strokeWidth: 1.4 },
+            { from: 'T3L', to: 'T3R', color: '#94a3b8', strokeWidth: 1.4 },
+          ],
+          ellipses: [
+            // Top circular seam
+            { cx: 0, cy: 2.5, rx: 2, ry: 0.6, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 1.6 },
+            { cx: 0, cy: 2.5, rx: 2, ry: 0.6, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.3 },
+            // Bottom circular seam
+            { cx: 0, cy: -2.5, rx: 2, ry: 0.6, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 1.6 },
+            { cx: 0, cy: -2.5, rx: 2, ry: 0.6, startAngle: 0, endAngle: 180, dashed: true, color: '#64748b', strokeWidth: 1.3 },
+          ],
+          circles: [
+            // Top and bottom hemispherical ends (r = 2 cm)
+            { cx: 0, cy: 2.5, r: 2, startAngle: 0, endAngle: 180, color: '#f8fafc', strokeWidth: 2 },
+            { cx: 0, cy: -2.5, r: 2, startAngle: 180, endAngle: 360, color: '#f8fafc', strokeWidth: 2 },
+          ],
+        },
+      },
+
+      // Subpart (c): Isosceles Triangular Prism (base 15 cm, slant sides 20 cm, length 18 cm)
+      c: {
+        diagramSpec: {
+          title: 'Triangular Prism',
+          caption: 'Diagram not to scale',
+          points: [
+            // Front isosceles triangle (base = 15, slant = 20, exact height = sqrt(1375)/2 ≈ 18.54)
+            { id: 'FL', x: -7.5, y: 0, label: '', dot: false },
+            { id: 'FR', x: 7.5, y: 0, label: '', dot: false },
+            { id: 'FT', x: 0, y: 18.54, label: '', dot: false },
+            // Back isosceles triangle (oblique extrusion dx = 13.5, dy = 9.5)
+            { id: 'BL', x: 6.0, y: 9.5, label: '', dot: false },
+            { id: 'BR', x: 21.0, y: 9.5, label: '', dot: false },
+            { id: 'BT', x: 13.5, y: 28.04, label: '', dot: false },
+            // Equal-side tick marks on FL-FT and FR-FT
+            { id: 'TkL1', x: -4.40, y: 9.53, label: '', dot: false },
+            { id: 'TkL2', x: -3.10, y: 9.01, label: '', dot: false },
+            { id: 'TkR1', x: 3.10, y: 9.01, label: '', dot: false },
+            { id: 'TkR2', x: 4.40, y: 9.53, label: '', dot: false },
+          ],
+          segments: [
+            // Front triangular face
+            { from: 'FL', to: 'FR', label: '15 cm', labelOffset: [0, 14], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'FL', to: 'FT', label: '20 cm', labelOffset: [-24, -4], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'FR', to: 'FT', color: '#f8fafc', strokeWidth: 2 },
+            // Visible extruded and back edges
+            { from: 'FR', to: 'BR', label: '18 cm', labelOffset: [18, 12], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'FT', to: 'BT', color: '#f8fafc', strokeWidth: 2 },
+            { from: 'BR', to: 'BT', color: '#f8fafc', strokeWidth: 2 },
+            // Hidden back edges (dashed)
+            { from: 'FL', to: 'BL', dashed: true, color: '#64748b', strokeWidth: 1.4 },
+            { from: 'BL', to: 'BR', dashed: true, color: '#64748b', strokeWidth: 1.4 },
+            { from: 'BL', to: 'BT', dashed: true, color: '#64748b', strokeWidth: 1.4 },
+            // Equal-side tick marks
+            { from: 'TkL1', to: 'TkL2', color: '#38bdf8', strokeWidth: 1.6 },
+            { from: 'TkR1', to: 'TkR2', color: '#38bdf8', strokeWidth: 1.6 },
+          ],
+        },
+        answerDiagramSpec: {
+          title: 'Cross-Section Height via Pythagoras',
+          caption: 'h² + 7.5² = 20² ⇒ h = √1375 / 2 ≈ 18.54 cm',
+          points: [
+            { id: 'FL', x: -7.5, y: 0, label: '', dot: false },
+            { id: 'FR', x: 7.5, y: 0, label: '', dot: false },
+            { id: 'FT', x: 0, y: 18.54, label: '', dot: false },
+            { id: 'M', x: 0, y: 0, label: '', dot: true },
+          ],
+          segments: [
+            { from: 'FL', to: 'FT', label: '20 cm', labelOffset: [-24, -4], color: '#f8fafc', strokeWidth: 2 },
+            { from: 'FR', to: 'FT', label: '20 cm', labelOffset: [24, -4], color: '#94a3b8', strokeWidth: 1.8 },
+            { from: 'FL', to: 'M', label: '7.5 cm', labelOffset: [0, 14], color: '#38bdf8', strokeWidth: 2 },
+            { from: 'M', to: 'FR', label: '7.5 cm', labelOffset: [0, 14], color: '#94a3b8', strokeWidth: 1.8 },
+            { from: 'FT', to: 'M', label: 'h', labelOffset: [12, 0], dashed: true, color: '#818cf8', strokeWidth: 2 },
+          ],
+          rightAngles: [
+            { vertex: 'M', arm1: 'FL', arm2: 'FT', size: 12, color: '#38bdf8' },
+          ],
+        },
+      },
+    },
+  },
 };
 
 function main() {

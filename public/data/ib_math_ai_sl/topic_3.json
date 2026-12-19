@@ -1215,6 +1215,7 @@
     "question_number": 3,
     "question_text": "The surface area of a beach ball is $2800\\text{ cm}^2$. Find the radius of the beach ball.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -1286,6 +1287,7 @@
     "question_number": 5,
     "question_text": "A sector of a circle of radius $10\\text{ cm}$ has perimeter $40\\text{ cm}$. Find:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1345,6 +1347,7 @@
     "question_number": 6,
     "question_text": "A large artificial ice cream for a shop front display is to be made with a hemisphere on top of an inverted cone.\n\nThe total height of the structure is $7\\text{ m}$, and the cone is $4\\text{ m}$ high.",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1419,6 +1422,126 @@
             "Take the square root to get $s = 5\\text{ m}$."
           ],
           "common_pitfalls": "Confusing the vertical height of the cone ($4\\text{ m}$) with its slant height."
+        },
+        "answerDiagramSpec": {
+          "title": "Cone Slant Height Right Triangle",
+          "caption": "Right triangle inside cone: s² = 3² + 4² ⇒ s = 5 m",
+          "points": [
+            {
+              "id": "O",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "LeftEdge",
+              "x": -3,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "RightEdge",
+              "x": 3,
+              "y": 0,
+              "label": "",
+              "dot": true
+            },
+            {
+              "id": "Apex",
+              "x": 0,
+              "y": -4,
+              "label": "",
+              "dot": true
+            }
+          ],
+          "segments": [
+            {
+              "from": "LeftEdge",
+              "to": "Apex",
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "O",
+              "to": "RightEdge",
+              "label": "r = 3 m",
+              "labelOffset": [
+                4,
+                -12
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "O",
+              "to": "Apex",
+              "label": "h = 4 m",
+              "labelOffset": [
+                -24,
+                0
+              ],
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "RightEdge",
+              "to": "Apex",
+              "label": "s = 5 m",
+              "labelOffset": [
+                22,
+                8
+              ],
+              "color": "#818cf8",
+              "strokeWidth": 2.2
+            }
+          ],
+          "ellipses": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 3,
+              "ry": 0.85,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "cx": 0,
+              "cy": 0,
+              "rx": 3,
+              "ry": 0.85,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1.2
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 0,
+              "r": 3,
+              "startAngle": 0,
+              "endAngle": 180,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "O",
+              "arm1": "RightEdge",
+              "arm2": "Apex",
+              "size": 10,
+              "color": "#38bdf8"
+            }
+          ]
         }
       },
       {
@@ -1471,7 +1594,210 @@
           "common_pitfalls": "Using the rounded surface area ($104$) which could introduce rounding error instead of using $33\\pi$."
         }
       }
-    ]
+    ],
+    "diagramSpec": {
+      "title": "Hemisphere on Inverted Cone",
+      "caption": "Diagram not to scale",
+      "points": [
+        {
+          "id": "O",
+          "x": 0,
+          "y": 0,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "LeftEdge",
+          "x": -3,
+          "y": 0,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "RightEdge",
+          "x": 3,
+          "y": 0,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "Top",
+          "x": 0,
+          "y": 3,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "Apex",
+          "x": 0,
+          "y": -4,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "RightGuide",
+          "x": 0.75,
+          "y": 0,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "DimTop",
+          "x": -4.2,
+          "y": 3,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "DimBot",
+          "x": -4.2,
+          "y": -4,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "TickTopL",
+          "x": -4.5,
+          "y": 3,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "TickTopR",
+          "x": -3.9,
+          "y": 3,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "TickBotL",
+          "x": -4.5,
+          "y": -4,
+          "label": "",
+          "dot": false
+        },
+        {
+          "id": "TickBotR",
+          "x": -3.9,
+          "y": -4,
+          "label": "",
+          "dot": false
+        }
+      ],
+      "segments": [
+        {
+          "from": "LeftEdge",
+          "to": "Apex",
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "from": "RightEdge",
+          "to": "Apex",
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        },
+        {
+          "from": "O",
+          "to": "Apex",
+          "label": "4 m",
+          "labelOffset": [
+            -16,
+            2
+          ],
+          "dashed": true,
+          "color": "#38bdf8",
+          "strokeWidth": 1.6
+        },
+        {
+          "from": "O",
+          "to": "RightGuide",
+          "dashed": true,
+          "color": "#38bdf8",
+          "strokeWidth": 1.2
+        },
+        {
+          "from": "DimTop",
+          "to": "DimBot",
+          "label": "7 m",
+          "labelOffset": [
+            -18,
+            0
+          ],
+          "color": "#94a3b8",
+          "strokeWidth": 1.4
+        },
+        {
+          "from": "TickTopL",
+          "to": "TickTopR",
+          "color": "#94a3b8",
+          "strokeWidth": 1.4
+        },
+        {
+          "from": "TickBotL",
+          "to": "TickBotR",
+          "color": "#94a3b8",
+          "strokeWidth": 1.4
+        },
+        {
+          "from": "DimTop",
+          "to": "Top",
+          "dashed": true,
+          "color": "#475569",
+          "strokeWidth": 1
+        },
+        {
+          "from": "DimBot",
+          "to": "Apex",
+          "dashed": true,
+          "color": "#475569",
+          "strokeWidth": 1
+        }
+      ],
+      "ellipses": [
+        {
+          "cx": 0,
+          "cy": 0,
+          "rx": 3,
+          "ry": 0.85,
+          "startAngle": 180,
+          "endAngle": 360,
+          "color": "#f8fafc",
+          "strokeWidth": 1.8
+        },
+        {
+          "cx": 0,
+          "cy": 0,
+          "rx": 3,
+          "ry": 0.85,
+          "startAngle": 0,
+          "endAngle": 180,
+          "dashed": true,
+          "color": "#64748b",
+          "strokeWidth": 1.4
+        }
+      ],
+      "circles": [
+        {
+          "cx": 0,
+          "cy": 0,
+          "r": 3,
+          "startAngle": 0,
+          "endAngle": 180,
+          "color": "#f8fafc",
+          "strokeWidth": 2
+        }
+      ],
+      "rightAngles": [
+        {
+          "vertex": "O",
+          "arm1": "RightGuide",
+          "arm2": "Apex",
+          "size": 10,
+          "color": "#38bdf8"
+        }
+      ]
+    }
   },
   {
     "id": "topic_3_q7",
@@ -1480,6 +1806,7 @@
     "question_number": 7,
     "question_text": "Find the volume of:",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1504,6 +1831,598 @@
             "Add the volumes: $600 + 400 = 1000\\text{ m}^3$."
           ],
           "common_pitfalls": "Double counting overlapping regions when decomposing the 3D block."
+        },
+        "diagramSpec": {
+          "title": "U-Shaped Prism",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "T0",
+              "x": 0,
+              "y": 5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T1",
+              "x": 13.6,
+              "y": -1.08,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T2",
+              "x": -2.8,
+              "y": -9.88,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T3",
+              "x": -6.2,
+              "y": -8.36,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T4",
+              "x": 6.1,
+              "y": -1.76,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T5",
+              "x": -0.7,
+              "y": 1.28,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T6",
+              "x": -13,
+              "y": -5.32,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T7",
+              "x": -16.4,
+              "y": -3.8,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B1",
+              "x": 13.6,
+              "y": -6.08,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B2",
+              "x": -2.8,
+              "y": -14.88,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B3",
+              "x": -6.2,
+              "y": -13.36,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B5",
+              "x": -0.7,
+              "y": -3.72,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B6",
+              "x": -13,
+              "y": -10.32,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B7",
+              "x": -16.4,
+              "y": -8.8,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Occ",
+              "x": 1.017,
+              "y": -4.488,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkL1",
+              "x": -14.92,
+              "y": -10.06,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkL2",
+              "x": -14.48,
+              "y": -9.06,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkR1",
+              "x": -4.72,
+              "y": -14.62,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkR2",
+              "x": -4.28,
+              "y": -13.62,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "T0",
+              "to": "T1",
+              "label": "16 m",
+              "labelOffset": [
+                10,
+                -12
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T1",
+              "to": "T2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T4",
+              "to": "T5",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T5",
+              "to": "T6",
+              "label": "15 m",
+              "labelOffset": [
+                -12,
+                -10
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T6",
+              "to": "T7",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T7",
+              "to": "T0",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T1",
+              "to": "B1",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T2",
+              "to": "B2",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T3",
+              "to": "B3",
+              "label": "5 m",
+              "labelOffset": [
+                -16,
+                2
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T5",
+              "to": "B5",
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "T6",
+              "to": "B6",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T7",
+              "to": "B7",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B1",
+              "to": "B2",
+              "label": "20 m",
+              "labelOffset": [
+                16,
+                12
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B2",
+              "to": "B3",
+              "label": "4 m",
+              "labelOffset": [
+                -8,
+                16
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B6",
+              "to": "B7",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "B5",
+              "to": "B6",
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "B5",
+              "to": "Occ",
+              "color": "#f8fafc",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "TkL1",
+              "to": "TkL2",
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "TkR1",
+              "to": "TkR2",
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            }
+          ]
+        },
+        "answerDiagramSpec": {
+          "title": "Decomposition into 3 Rectangular Prisms",
+          "caption": "Two legs (15 × 4 × 5 m) + back block (16 × 5 × 5 m); back depth = 20 − 15 = 5 m",
+          "points": [
+            {
+              "id": "T0",
+              "x": 0,
+              "y": 5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T1",
+              "x": 13.6,
+              "y": -1.08,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T2",
+              "x": -2.8,
+              "y": -9.88,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T3",
+              "x": -6.2,
+              "y": -8.36,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T4",
+              "x": 6.1,
+              "y": -1.76,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T5",
+              "x": -0.7,
+              "y": 1.28,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T6",
+              "x": -13,
+              "y": -5.32,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T7",
+              "x": -16.4,
+              "y": -3.8,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B1",
+              "x": 13.6,
+              "y": -6.08,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B2",
+              "x": -2.8,
+              "y": -14.88,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B3",
+              "x": -6.2,
+              "y": -13.36,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B5",
+              "x": -0.7,
+              "y": -3.72,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B6",
+              "x": -13,
+              "y": -10.32,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "B7",
+              "x": -16.4,
+              "y": -8.8,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "Occ",
+              "x": 1.017,
+              "y": -4.488,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "CutL",
+              "x": -4.1,
+              "y": 2.8,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "CutR",
+              "x": 9.5,
+              "y": -3.28,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "CutRB",
+              "x": 9.5,
+              "y": -8.28,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "T0",
+              "to": "T1",
+              "label": "16 m",
+              "labelOffset": [
+                10,
+                -12
+              ],
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T1",
+              "to": "CutR",
+              "label": "5 m",
+              "labelOffset": [
+                16,
+                -6
+              ],
+              "color": "#818cf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "CutR",
+              "to": "T2",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T2",
+              "to": "T3",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T3",
+              "to": "T4",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T4",
+              "to": "T5",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T5",
+              "to": "T6",
+              "label": "15 m",
+              "labelOffset": [
+                -12,
+                -10
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "T6",
+              "to": "T7",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T7",
+              "to": "T0",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T1",
+              "to": "B1",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T2",
+              "to": "B2",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T3",
+              "to": "B3",
+              "label": "5 m",
+              "labelOffset": [
+                -16,
+                2
+              ],
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T5",
+              "to": "B5",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "T6",
+              "to": "B6",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "T7",
+              "to": "B7",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "B1",
+              "to": "B2",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "B2",
+              "to": "B3",
+              "label": "4 m",
+              "labelOffset": [
+                -8,
+                16
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "B6",
+              "to": "B7",
+              "color": "#94a3b8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "B5",
+              "to": "B6",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "B5",
+              "to": "Occ",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "CutL",
+              "to": "T5",
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "T4",
+              "to": "CutR",
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "CutR",
+              "to": "CutRB",
+              "dashed": true,
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            }
+          ]
         }
       },
       {
@@ -1529,6 +2448,301 @@
             "Total volume: $\\frac{32\\pi}{3} + 20\\pi = \\frac{92\\pi}{3} \\approx 96.3\\text{ cm}^3$."
           ],
           "common_pitfalls": "Adding the diameter instead of radius into the sphere volume formula."
+        },
+        "diagramSpec": {
+          "title": "Cylinder with Hemispherical Ends",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "TL",
+              "x": -2,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TR",
+              "x": 2,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BL",
+              "x": -2,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BR",
+              "x": 2,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TopPeak",
+              "x": 0,
+              "y": 4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BotPeak",
+              "x": 0,
+              "y": -4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "D0",
+              "x": 3,
+              "y": 4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "D1",
+              "x": 3,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "D2",
+              "x": 3,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "D3",
+              "x": 3,
+              "y": -4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T0L",
+              "x": 2.75,
+              "y": 4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T0R",
+              "x": 3.25,
+              "y": 4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T1L",
+              "x": 2.75,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T1R",
+              "x": 3.25,
+              "y": 2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T2L",
+              "x": 2.75,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T2R",
+              "x": 3.25,
+              "y": -2.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T3L",
+              "x": 2.75,
+              "y": -4.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "T3R",
+              "x": 3.25,
+              "y": -4.5,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "TL",
+              "to": "BL",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "TR",
+              "to": "BR",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "D0",
+              "to": "D1",
+              "label": "2 cm",
+              "labelOffset": [
+                22,
+                0
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "D1",
+              "to": "D2",
+              "label": "5 cm",
+              "labelOffset": [
+                22,
+                0
+              ],
+              "color": "#94a3b8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "D2",
+              "to": "D3",
+              "label": "2 cm",
+              "labelOffset": [
+                22,
+                0
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5
+            },
+            {
+              "from": "TopPeak",
+              "to": "D0",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1
+            },
+            {
+              "from": "TR",
+              "to": "D1",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1
+            },
+            {
+              "from": "BR",
+              "to": "D2",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1
+            },
+            {
+              "from": "BotPeak",
+              "to": "D3",
+              "dashed": true,
+              "color": "#475569",
+              "strokeWidth": 1
+            },
+            {
+              "from": "T0L",
+              "to": "T0R",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "T1L",
+              "to": "T1R",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "T2L",
+              "to": "T2R",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "T3L",
+              "to": "T3R",
+              "color": "#94a3b8",
+              "strokeWidth": 1.4
+            }
+          ],
+          "ellipses": [
+            {
+              "cx": 0,
+              "cy": 2.5,
+              "rx": 2,
+              "ry": 0.6,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 1.6
+            },
+            {
+              "cx": 0,
+              "cy": 2.5,
+              "rx": 2,
+              "ry": 0.6,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.3
+            },
+            {
+              "cx": 0,
+              "cy": -2.5,
+              "rx": 2,
+              "ry": 0.6,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 1.6
+            },
+            {
+              "cx": 0,
+              "cy": -2.5,
+              "rx": 2,
+              "ry": 0.6,
+              "startAngle": 0,
+              "endAngle": 180,
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.3
+            }
+          ],
+          "circles": [
+            {
+              "cx": 0,
+              "cy": 2.5,
+              "r": 2,
+              "startAngle": 0,
+              "endAngle": 180,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "cx": 0,
+              "cy": -2.5,
+              "r": 2,
+              "startAngle": 180,
+              "endAngle": 360,
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            }
+          ]
         }
       },
       {
@@ -1558,6 +2772,269 @@
             "Multiply by the length of the prism ($18\\text{ cm}$) to find the volume: $\\approx 2500\\text{ cm}^3$."
           ],
           "common_pitfalls": "Using the side length 20 directly as the height of the triangle rather than calculating the perpendicular height."
+        },
+        "diagramSpec": {
+          "title": "Triangular Prism",
+          "caption": "Diagram not to scale",
+          "points": [
+            {
+              "id": "FL",
+              "x": -7.5,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FR",
+              "x": 7.5,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FT",
+              "x": 0,
+              "y": 18.54,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BL",
+              "x": 6,
+              "y": 9.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BR",
+              "x": 21,
+              "y": 9.5,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "BT",
+              "x": 13.5,
+              "y": 28.04,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkL1",
+              "x": -4.4,
+              "y": 9.53,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkL2",
+              "x": -3.1,
+              "y": 9.01,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkR1",
+              "x": 3.1,
+              "y": 9.01,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "TkR2",
+              "x": 4.4,
+              "y": 9.53,
+              "label": "",
+              "dot": false
+            }
+          ],
+          "segments": [
+            {
+              "from": "FL",
+              "to": "FR",
+              "label": "15 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FL",
+              "to": "FT",
+              "label": "20 cm",
+              "labelOffset": [
+                -24,
+                -4
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FR",
+              "to": "FT",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FR",
+              "to": "BR",
+              "label": "18 cm",
+              "labelOffset": [
+                18,
+                12
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FT",
+              "to": "BT",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "BR",
+              "to": "BT",
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FL",
+              "to": "BL",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "BL",
+              "to": "BR",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "BL",
+              "to": "BT",
+              "dashed": true,
+              "color": "#64748b",
+              "strokeWidth": 1.4
+            },
+            {
+              "from": "TkL1",
+              "to": "TkL2",
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            },
+            {
+              "from": "TkR1",
+              "to": "TkR2",
+              "color": "#38bdf8",
+              "strokeWidth": 1.6
+            }
+          ]
+        },
+        "answerDiagramSpec": {
+          "title": "Cross-Section Height via Pythagoras",
+          "caption": "h² + 7.5² = 20² ⇒ h = √1375 / 2 ≈ 18.54 cm",
+          "points": [
+            {
+              "id": "FL",
+              "x": -7.5,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FR",
+              "x": 7.5,
+              "y": 0,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "FT",
+              "x": 0,
+              "y": 18.54,
+              "label": "",
+              "dot": false
+            },
+            {
+              "id": "M",
+              "x": 0,
+              "y": 0,
+              "label": "",
+              "dot": true
+            }
+          ],
+          "segments": [
+            {
+              "from": "FL",
+              "to": "FT",
+              "label": "20 cm",
+              "labelOffset": [
+                -24,
+                -4
+              ],
+              "color": "#f8fafc",
+              "strokeWidth": 2
+            },
+            {
+              "from": "FR",
+              "to": "FT",
+              "label": "20 cm",
+              "labelOffset": [
+                24,
+                -4
+              ],
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "FL",
+              "to": "M",
+              "label": "7.5 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 2
+            },
+            {
+              "from": "M",
+              "to": "FR",
+              "label": "7.5 cm",
+              "labelOffset": [
+                0,
+                14
+              ],
+              "color": "#94a3b8",
+              "strokeWidth": 1.8
+            },
+            {
+              "from": "FT",
+              "to": "M",
+              "label": "h",
+              "labelOffset": [
+                12,
+                0
+              ],
+              "dashed": true,
+              "color": "#818cf8",
+              "strokeWidth": 2
+            }
+          ],
+          "rightAngles": [
+            {
+              "vertex": "M",
+              "arm1": "FL",
+              "arm2": "FT",
+              "size": 12,
+              "color": "#38bdf8"
+            }
+          ]
         }
       }
     ]

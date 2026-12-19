@@ -5,6 +5,7 @@
   "question_number": 6,
   "question_text": "A large artificial ice cream for a shop front display is to be made with a hemisphere on top of an inverted cone.\n\nThe total height of the structure is $7\\text{ m}$, and the cone is $4\\text{ m}$ high.",
   "has_diagram": true,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
@@ -79,6 +80,126 @@
           "Take the square root to get $s = 5\\text{ m}$."
         ],
         "common_pitfalls": "Confusing the vertical height of the cone ($4\\text{ m}$) with its slant height."
+      },
+      "answerDiagramSpec": {
+        "title": "Cone Slant Height Right Triangle",
+        "caption": "Right triangle inside cone: s² = 3² + 4² ⇒ s = 5 m",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "LeftEdge",
+            "x": -3,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "RightEdge",
+            "x": 3,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "Apex",
+            "x": 0,
+            "y": -4,
+            "label": "",
+            "dot": true
+          }
+        ],
+        "segments": [
+          {
+            "from": "LeftEdge",
+            "to": "Apex",
+            "color": "#64748b",
+            "strokeWidth": 1.4
+          },
+          {
+            "from": "O",
+            "to": "RightEdge",
+            "label": "r = 3 m",
+            "labelOffset": [
+              4,
+              -12
+            ],
+            "dashed": true,
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "from": "O",
+            "to": "Apex",
+            "label": "h = 4 m",
+            "labelOffset": [
+              -24,
+              0
+            ],
+            "dashed": true,
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "from": "RightEdge",
+            "to": "Apex",
+            "label": "s = 5 m",
+            "labelOffset": [
+              22,
+              8
+            ],
+            "color": "#818cf8",
+            "strokeWidth": 2.2
+          }
+        ],
+        "ellipses": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "rx": 3,
+            "ry": 0.85,
+            "startAngle": 180,
+            "endAngle": 360,
+            "color": "#64748b",
+            "strokeWidth": 1.4
+          },
+          {
+            "cx": 0,
+            "cy": 0,
+            "rx": 3,
+            "ry": 0.85,
+            "startAngle": 0,
+            "endAngle": 180,
+            "dashed": true,
+            "color": "#475569",
+            "strokeWidth": 1.2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 3,
+            "startAngle": 0,
+            "endAngle": 180,
+            "color": "#64748b",
+            "strokeWidth": 1.4
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "O",
+            "arm1": "RightEdge",
+            "arm2": "Apex",
+            "size": 10,
+            "color": "#38bdf8"
+          }
+        ]
       }
     },
     {
@@ -131,5 +252,208 @@
         "common_pitfalls": "Using the rounded surface area ($104$) which could introduce rounding error instead of using $33\\pi$."
       }
     }
-  ]
+  ],
+  "diagramSpec": {
+    "title": "Hemisphere on Inverted Cone",
+    "caption": "Diagram not to scale",
+    "points": [
+      {
+        "id": "O",
+        "x": 0,
+        "y": 0,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "LeftEdge",
+        "x": -3,
+        "y": 0,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "RightEdge",
+        "x": 3,
+        "y": 0,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "Top",
+        "x": 0,
+        "y": 3,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "Apex",
+        "x": 0,
+        "y": -4,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "RightGuide",
+        "x": 0.75,
+        "y": 0,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "DimTop",
+        "x": -4.2,
+        "y": 3,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "DimBot",
+        "x": -4.2,
+        "y": -4,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "TickTopL",
+        "x": -4.5,
+        "y": 3,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "TickTopR",
+        "x": -3.9,
+        "y": 3,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "TickBotL",
+        "x": -4.5,
+        "y": -4,
+        "label": "",
+        "dot": false
+      },
+      {
+        "id": "TickBotR",
+        "x": -3.9,
+        "y": -4,
+        "label": "",
+        "dot": false
+      }
+    ],
+    "segments": [
+      {
+        "from": "LeftEdge",
+        "to": "Apex",
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "from": "RightEdge",
+        "to": "Apex",
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      },
+      {
+        "from": "O",
+        "to": "Apex",
+        "label": "4 m",
+        "labelOffset": [
+          -16,
+          2
+        ],
+        "dashed": true,
+        "color": "#38bdf8",
+        "strokeWidth": 1.6
+      },
+      {
+        "from": "O",
+        "to": "RightGuide",
+        "dashed": true,
+        "color": "#38bdf8",
+        "strokeWidth": 1.2
+      },
+      {
+        "from": "DimTop",
+        "to": "DimBot",
+        "label": "7 m",
+        "labelOffset": [
+          -18,
+          0
+        ],
+        "color": "#94a3b8",
+        "strokeWidth": 1.4
+      },
+      {
+        "from": "TickTopL",
+        "to": "TickTopR",
+        "color": "#94a3b8",
+        "strokeWidth": 1.4
+      },
+      {
+        "from": "TickBotL",
+        "to": "TickBotR",
+        "color": "#94a3b8",
+        "strokeWidth": 1.4
+      },
+      {
+        "from": "DimTop",
+        "to": "Top",
+        "dashed": true,
+        "color": "#475569",
+        "strokeWidth": 1
+      },
+      {
+        "from": "DimBot",
+        "to": "Apex",
+        "dashed": true,
+        "color": "#475569",
+        "strokeWidth": 1
+      }
+    ],
+    "ellipses": [
+      {
+        "cx": 0,
+        "cy": 0,
+        "rx": 3,
+        "ry": 0.85,
+        "startAngle": 180,
+        "endAngle": 360,
+        "color": "#f8fafc",
+        "strokeWidth": 1.8
+      },
+      {
+        "cx": 0,
+        "cy": 0,
+        "rx": 3,
+        "ry": 0.85,
+        "startAngle": 0,
+        "endAngle": 180,
+        "dashed": true,
+        "color": "#64748b",
+        "strokeWidth": 1.4
+      }
+    ],
+    "circles": [
+      {
+        "cx": 0,
+        "cy": 0,
+        "r": 3,
+        "startAngle": 0,
+        "endAngle": 180,
+        "color": "#f8fafc",
+        "strokeWidth": 2
+      }
+    ],
+    "rightAngles": [
+      {
+        "vertex": "O",
+        "arm1": "RightGuide",
+        "arm2": "Apex",
+        "size": 10,
+        "color": "#38bdf8"
+      }
+    ]
+  }
 }
