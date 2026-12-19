@@ -5,6 +5,7 @@
   "question_number": 27,
   "question_text": "In triangle ABC, $\\mathrm{AB} = 72\\text{ cm}$, $\\mathrm{BC} = 61\\text{ cm}$, and $\\mathrm{A\\hat{B}C} = 43^\\circ$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

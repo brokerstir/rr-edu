@@ -869,6 +869,162 @@ export const COURSE_DIAGRAM_SPECS = {
         },
       },
     },
+
+    // Topic 3, Question 19: Circle geometry & right-angled trigonometry
+    topic_3_q19: {
+      subparts: {
+        // Subpart (a): Circle radius 5 cm, diameter AB through center O, chord AC = 7 cm, angle θ at A (no right-angle marker leaked on stem)
+        a: {
+          diagramSpec: {
+            title: 'Triangle Inscribed in a Circle',
+            caption: 'Diagram not to scale',
+            points: [
+              { id: 'O', x: 0, y: 0, label: '', dot: true },
+              { id: 'A', x: -4.415, y: -2.347, label: '', dot: false },
+              { id: 'B', x: 4.415, y: 2.347, label: '', dot: false },
+              { id: 'C', x: 2.259, y: -4.461, label: '', dot: false },
+            ],
+            segments: [
+              { from: 'A', to: 'O', color: '#f8fafc', strokeWidth: 2 },
+              { from: 'O', to: 'B', label: '5 cm', labelOffset: [-6, -14], color: '#f8fafc', strokeWidth: 2 },
+              { from: 'A', to: 'C', label: '7 cm', labelOffset: [-4, 14], color: '#f8fafc', strokeWidth: 2 },
+              { from: 'B', to: 'C', color: '#f8fafc', strokeWidth: 2 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 5, color: '#94a3b8', strokeWidth: 1.8 },
+            ],
+            angles: [
+              { vertex: 'A', from: 'C', to: 'B', label: 'θ', radius: 28, color: '#818cf8' },
+            ],
+          },
+          answerDiagramSpec: {
+            title: 'Angle in a Semicircle (Thales’s Theorem)',
+            caption: '∠ACB = 90° and diameter AB = 2 × 5 = 10 cm ⇒ cos θ = 7 / 10',
+            points: [
+              { id: 'O', x: 0, y: 0, label: '', dot: true },
+              { id: 'A', x: -4.415, y: -2.347, label: 'A', labelOffset: [-14, 6], dot: false },
+              { id: 'B', x: 4.415, y: 2.347, label: 'B', labelOffset: [14, -6], dot: false },
+              { id: 'C', x: 2.259, y: -4.461, label: 'C', labelOffset: [10, 14], dot: false },
+            ],
+            segments: [
+              { from: 'A', to: 'B', label: '10 cm', labelOffset: [-10, -14], color: '#38bdf8', strokeWidth: 2 },
+              { from: 'A', to: 'C', label: '7 cm', labelOffset: [-4, 14], color: '#f8fafc', strokeWidth: 2 },
+              { from: 'B', to: 'C', color: '#f8fafc', strokeWidth: 2 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 5, color: '#64748b', strokeWidth: 1.5 },
+            ],
+            rightAngles: [
+              { vertex: 'C', arm1: 'B', arm2: 'A', size: 12, color: '#38bdf8' },
+            ],
+            angles: [
+              { vertex: 'A', from: 'C', to: 'B', label: 'θ', radius: 28, color: '#818cf8' },
+            ],
+          },
+        },
+
+        // Subpart (b): Two tangents from external point P to circle (r = 20 m), angle between tangents 36°, tangent length x m
+        b: {
+          diagramSpec: {
+            title: 'Tangents from an External Point',
+            caption: 'Diagram not to scale',
+            points: [
+              { id: 'O', x: 0, y: 0, label: '', dot: true },
+              { id: 'P', x: -64.721, y: 0, label: '', dot: false },
+              { id: 'T1', x: -6.18, y: 19.021, label: '', dot: false },
+              { id: 'T2', x: -6.18, y: -19.021, label: '', dot: false },
+              { id: 'R_end', x: 16.383, y: 11.472, label: '', dot: false },
+            ],
+            segments: [
+              { from: 'P', to: 'T1', color: '#f8fafc', strokeWidth: 2 },
+              { from: 'P', to: 'T2', label: 'x m', labelOffset: [-6, 16], color: '#f8fafc', strokeWidth: 2 },
+              { from: 'O', to: 'R_end', label: '20 m', labelOffset: [4, -14], color: '#38bdf8', strokeWidth: 1.8 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 20, color: '#f8fafc', strokeWidth: 1.8 },
+            ],
+            angles: [
+              { vertex: 'P', from: 'T2', to: 'T1', label: '36°', radius: 40, color: '#818cf8' },
+            ],
+          },
+          answerDiagramSpec: {
+            title: 'Constructed Right-Angled Triangle',
+            caption: 'Radius ⊥ tangent at point of contact and line to centre bisects 36° into 18°',
+            points: [
+              { id: 'O', x: 0, y: 0, label: 'O', labelOffset: [12, -10], dot: true },
+              { id: 'P', x: -64.721, y: 0, label: '', dot: false },
+              { id: 'T1', x: -6.18, y: 19.021, label: '', dot: false },
+              { id: 'T2', x: -6.18, y: -19.021, label: '', dot: true },
+            ],
+            segments: [
+              { from: 'P', to: 'T1', color: '#64748b', strokeWidth: 1.4 },
+              { from: 'P', to: 'O', dashed: true, color: '#38bdf8', strokeWidth: 1.8 },
+              { from: 'O', to: 'T2', label: '20 m', labelOffset: [20, 4], color: '#38bdf8', strokeWidth: 2 },
+              { from: 'P', to: 'T2', label: 'x m', labelOffset: [-6, 16], color: '#818cf8', strokeWidth: 2.2 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 20, color: '#64748b', strokeWidth: 1.5 },
+            ],
+            rightAngles: [
+              { vertex: 'T2', arm1: 'O', arm2: 'P', size: 11, color: '#38bdf8' },
+            ],
+            angles: [
+              { vertex: 'P', from: 'T2', to: 'O', label: '18°', radius: 52, color: '#818cf8' },
+            ],
+          },
+        },
+
+        // Subpart (c): Circle radius 4 m, chord 6 m, central angle θ (no altitude leaked on stem)
+        c: {
+          diagramSpec: {
+            title: 'Chord and Central Angle',
+            caption: 'Diagram not to scale',
+            points: [
+              { id: 'O', x: 0, y: 0, label: '', dot: true },
+              { id: 'A', x: -0.735, y: 3.932, label: '', dot: false },
+              { id: 'B', x: 3.993, y: 0.238, label: '', dot: false },
+            ],
+            segments: [
+              { from: 'O', to: 'A', color: '#f8fafc', strokeWidth: 2 },
+              { from: 'O', to: 'B', label: '4 m', labelOffset: [4, 14], color: '#f8fafc', strokeWidth: 2 },
+              { from: 'A', to: 'B', label: '6 m', labelOffset: [14, -12], color: '#f8fafc', strokeWidth: 2 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 4, color: '#94a3b8', strokeWidth: 1.8 },
+            ],
+            angles: [
+              { vertex: 'O', from: 'B', to: 'A', label: 'θ', radius: 24, color: '#818cf8' },
+            ],
+          },
+          answerDiagramSpec: {
+            title: 'Perpendicular Bisector of Chord',
+            caption: 'Altitude bisects chord into 3 m and central angle into θ/2 ⇒ sin(θ/2) = 3/4',
+            points: [
+              { id: 'O', x: 0, y: 0, label: '', dot: true },
+              { id: 'A', x: -0.735, y: 3.932, label: '', dot: false },
+              { id: 'B', x: 3.993, y: 0.238, label: '', dot: false },
+              { id: 'M', x: 1.629, y: 2.085, label: '', dot: true },
+            ],
+            segments: [
+              { from: 'O', to: 'A', color: '#64748b', strokeWidth: 1.5 },
+              { from: 'A', to: 'M', color: '#64748b', strokeWidth: 1.5 },
+              { from: 'O', to: 'M', dashed: true, color: '#38bdf8', strokeWidth: 2 },
+              { from: 'M', to: 'B', label: '3 m', labelOffset: [16, -8], color: '#38bdf8', strokeWidth: 2.2 },
+              { from: 'O', to: 'B', label: '4 m', labelOffset: [4, 14], color: '#818cf8', strokeWidth: 2.2 },
+            ],
+            circles: [
+              { cx: 0, cy: 0, r: 4, color: '#64748b', strokeWidth: 1.5 },
+            ],
+            rightAngles: [
+              { vertex: 'M', arm1: 'B', arm2: 'O', size: 11, color: '#38bdf8' },
+            ],
+            angles: [
+              { vertex: 'O', from: 'B', to: 'M', label: 'θ/2', radius: 34, color: '#818cf8' },
+            ],
+          },
+        },
+      },
+    },
   },
 };
 
