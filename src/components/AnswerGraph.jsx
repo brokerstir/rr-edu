@@ -84,20 +84,37 @@ export default function AnswerGraph({ spec }) {
   const height = 360;
   const padding = { top: 24, right: 30, bottom: 32, left: 38 };
 
-  const plotWidth = width - padding.left - padding.right;
-  const plotHeight = height - padding.top - padding.bottom;
+  const availWidth = width - padding.left - padding.right;
+  const availHeight = height - padding.top - padding.bottom;
+
+  // Optional 1:1 equal-aspect scaling (essential for Voronoi diagrams / geometric plots)
+  let plotLeft = padding.left;
+  let plotTop = padding.top;
+  let plotWidth = availWidth;
+  let plotHeight = availHeight;
+
+  if (spec.equalAspect) {
+    const uniformScale = Math.min(availWidth / xSpan, availHeight / ySpan);
+    plotWidth = xSpan * uniformScale;
+    plotHeight = ySpan * uniformScale;
+    plotLeft = padding.left + (availWidth - plotWidth) / 2;
+    plotTop = padding.top + (availHeight - plotHeight) / 2;
+  }
+
+  const plotRight = plotLeft + plotWidth;
+  const plotBottom = plotTop + plotHeight;
 
   // Coordinate transforms (math space -> SVG space)
-  const toSvgX = (x) => padding.left + ((x - xMin) / xSpan) * plotWidth;
-  const toSvgY = (y) => padding.top + ((yMax - y) / ySpan) * plotHeight;
+  const toSvgX = (x) => plotLeft + ((x - xMin) / xSpan) * plotWidth;
+  const toSvgY = (y) => plotTop + ((yMax - y) / ySpan) * plotHeight;
 
   // Axis positions in SVG coordinates
   const originX = toSvgX(0);
   const originY = toSvgY(0);
 
   // Clamped positions for axis lines if 0 is out of bounds
-  const xAxisY = Math.max(padding.top, Math.min(height - padding.bottom, originY));
-  const yAxisX = Math.max(padding.left, Math.min(width - padding.right, originX));
+  const xAxisY = Math.max(plotTop, Math.min(plotBottom, originY));
+  const yAxisX = Math.max(plotLeft, Math.min(plotRight, originX));
 
   // Determine tick steps
   const xStep = spec.xStep || (xSpan <= 10 ? 1 : Math.ceil(xSpan / 10));
@@ -197,8 +214,8 @@ export default function AnswerGraph({ spec }) {
           <defs>
             <clipPath id={clipId}>
               <rect
-                x={padding.left}
-                y={padding.top}
+                x={plotLeft}
+                y={plotTop}
                 width={plotWidth}
                 height={plotHeight}
               />
@@ -206,38 +223,55 @@ export default function AnswerGraph({ spec }) {
           </defs>
 
           {/* Background Gridlines */}
-          <g className="stroke-slate-900/90" strokeWidth="1">
+          <g
+            className={spec.gridColor ? undefined : 'stroke-slate-900/90'}
+            stroke={spec.gridColor || undefined}
+            strokeWidth="1"
+          >
             {xTicks.map((x) => {
               const sx = toSvgX(x);
-              return <line key={`gx-${x}`} x1={sx} y1={padding.top} x2={sx} y2={height - padding.bottom} />;
+              return <line key={`gx-${x}`} x1={sx} y1={plotTop} x2={sx} y2={plotBottom} />;
             })}
             {yTicks.map((y) => {
               const sy = toSvgY(y);
-              return <line key={`gy-${y}`} x1={padding.left} y1={sy} x2={width - padding.right} y2={sy} />;
+              return <line key={`gy-${y}`} x1={plotLeft} y1={sy} x2={plotRight} y2={sy} />;
             })}
           </g>
+
+          {/* Optional Plot Border */}
+          {spec.showBorder && (
+            <rect
+              x={plotLeft}
+              y={plotTop}
+              width={plotWidth}
+              height={plotHeight}
+              fill="none"
+              stroke={spec.gridColor || '#334155'}
+              strokeWidth="1.2"
+            />
+          )}
 
           {/* Coordinate Axes */}
           <g className="stroke-slate-600" strokeWidth="1.5">
             {/* X Axis */}
             <line
-              x1={padding.left}
+              x1={plotLeft}
               y1={xAxisY}
-              x2={width - padding.right}
+              x2={plotRight}
               y2={xAxisY}
             />
             {/* Y Axis */}
             <line
               x1={yAxisX}
-              y1={padding.top}
+              y1={plotTop}
               x2={yAxisX}
-              y2={height - padding.bottom}
+              y2={plotBottom}
             />
           </g>
 
           {/* Axis Arrowheads / Markers */}
           <text
-            x={width - padding.right + 6}
+            x={plotRight + 6}
             y={xAxisY + 3}
             fill="#94a3b8"
             fontSize="11"
@@ -248,7 +282,7 @@ export default function AnswerGraph({ spec }) {
           </text>
           <text
             x={yAxisX - 4}
-            y={padding.top - 6}
+            y={plotTop - 6}
             fill="#94a3b8"
             fontSize="11"
             fontFamily="sans-serif"
@@ -262,6 +296,7 @@ export default function AnswerGraph({ spec }) {
           <g fill="#64748b" fontSize="9" textAnchor="middle">
             {xTicks.map((x) => {
               if (x === 0) return null; // Avoid overlapping 0
+              if (spec.tickLabelStep && Math.abs(x) % spec.tickLabelStep !== 0) return null;
               const sx = toSvgX(x);
               return (
                 <text key={`tx-${x}`} x={sx} y={xAxisY + 12}>
@@ -271,6 +306,7 @@ export default function AnswerGraph({ spec }) {
             })}
             {yTicks.map((y) => {
               if (y === 0) return null;
+              if (spec.tickLabelStep && Math.abs(y) % spec.tickLabelStep !== 0) return null;
               const sy = toSvgY(y);
               return (
                 <text key={`ty-${y}`} x={yAxisX - 8} y={sy + 3} textAnchor="end">
@@ -293,10 +329,10 @@ export default function AnswerGraph({ spec }) {
               const isX = asymp.axis === 'x';
               const color = asymp.color || '#f43f5e'; // default rose-500
               const val = Number(asymp.value);
-              const sx1 = isX ? toSvgX(val) : padding.left;
-              const sy1 = isX ? padding.top : toSvgY(val);
-              const sx2 = isX ? toSvgX(val) : width - padding.right;
-              const sy2 = isX ? height - padding.bottom : toSvgY(val);
+              const sx1 = isX ? toSvgX(val) : plotLeft;
+              const sy1 = isX ? plotTop : toSvgY(val);
+              const sx2 = isX ? toSvgX(val) : plotRight;
+              const sy2 = isX ? plotBottom : toSvgY(val);
 
               return (
                 <g key={`asymp-${idx}`}>
@@ -314,7 +350,22 @@ export default function AnswerGraph({ spec }) {
               );
             })}
 
-            {/* Segments (arbitrary polylines or polygon shapes) */}
+            {/* Optional Filled Polygons (e.g. highlighted Voronoi cells or regions) */}
+            {(spec.polygons || []).map((poly, idx) => {
+              const pts = (poly.points || []).map((p) => `${toSvgX(p[0])},${toSvgY(p[1])}`).join(' ');
+              return (
+                <polygon
+                  key={`poly-${idx}`}
+                  points={pts}
+                  fill={poly.fill || '#38bdf8'}
+                  fillOpacity={poly.fillOpacity ?? 0.12}
+                  stroke={poly.stroke || 'none'}
+                  strokeWidth={poly.strokeWidth || 0}
+                />
+              );
+            })}
+
+            {/* Segments (arbitrary polylines, Voronoi edges, or polygon outlines) */}
             {(spec.segments || []).map((seg, idx) => {
               const pts = (seg.points || []).map((p) => `${toSvgX(p[0])},${toSvgY(p[1])}`).join(' ');
               return (
@@ -324,7 +375,10 @@ export default function AnswerGraph({ spec }) {
                   fill="none"
                   stroke={seg.color || '#818cf8'}
                   strokeWidth={seg.strokeWidth || 2}
+                  strokeOpacity={seg.opacity ?? 1}
                   strokeDasharray={seg.dashed ? '4 4' : undefined}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
               );
             })}
@@ -349,16 +403,17 @@ export default function AnswerGraph({ spec }) {
               const sy = toSvgY(pt.y);
               const isOpen = Boolean(pt.open);
               const pointColor = pt.color || '#818cf8'; // indigo-400
+              const radius = pt.r || 4;
 
               return (
                 <g key={`pt-${idx}`}>
                   <circle
                     cx={sx}
                     cy={sy}
-                    r={4}
+                    r={radius}
                     fill={isOpen ? '#020617' : pointColor}
-                    stroke={pointColor}
-                    strokeWidth="2"
+                    stroke={pt.stroke || pointColor}
+                    strokeWidth={pt.strokeWidth || 2}
                   />
                 </g>
               );
@@ -372,8 +427,8 @@ export default function AnswerGraph({ spec }) {
             const isX = asymp.axis === 'x';
             const color = asymp.color || '#f43f5e';
             const val = Number(asymp.value);
-            const lx = isX ? toSvgX(val) + 4 : width - padding.right - 4;
-            const ly = isX ? padding.top + 14 + (idx * 12) : toSvgY(val) - 4;
+            const lx = isX ? toSvgX(val) + 4 : plotRight - 4;
+            const ly = isX ? plotTop + 14 + (idx * 12) : toSvgY(val) - 4;
             const textAnchor = isX ? 'start' : 'end';
 
             return (
@@ -398,8 +453,8 @@ export default function AnswerGraph({ spec }) {
             return (
               <text
                 key={`fn-lbl-${idx}`}
-                x={width - padding.right - 6}
-                y={padding.top + 14 + idx * 14}
+                x={plotRight - 6}
+                y={plotTop + 14 + idx * 14}
                 fill={color}
                 fontSize="10"
                 fontWeight="bold"
@@ -415,7 +470,7 @@ export default function AnswerGraph({ spec }) {
             if (!pt.label) return null;
             const sx = toSvgX(pt.x);
             const sy = toSvgY(pt.y);
-            const pos = pt.labelPos || 'top'; // 'top' | 'bottom' | 'left' | 'right'
+            const pos = pt.labelPos || 'top'; // 'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
 
             let dx = 0;
             let dy = -8;
@@ -431,6 +486,22 @@ export default function AnswerGraph({ spec }) {
               dx = 8;
               dy = 3;
               anchor = 'start';
+            } else if (pos === 'top-left') {
+              dx = -7;
+              dy = -7;
+              anchor = 'end';
+            } else if (pos === 'top-right') {
+              dx = 7;
+              dy = -7;
+              anchor = 'start';
+            } else if (pos === 'bottom-left') {
+              dx = -7;
+              dy = 12;
+              anchor = 'end';
+            } else if (pos === 'bottom-right') {
+              dx = 7;
+              dy = 12;
+              anchor = 'start';
             }
 
             return (
@@ -438,8 +509,8 @@ export default function AnswerGraph({ spec }) {
                 key={`pt-lbl-${idx}`}
                 x={sx + dx}
                 y={sy + dy}
-                fill="#e2e8f0"
-                fontSize="9"
+                fill={pt.labelColor || '#e2e8f0'}
+                fontSize={pt.fontSize || 9}
                 fontWeight="600"
                 textAnchor={anchor}
                 className="drop-shadow"

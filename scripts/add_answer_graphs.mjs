@@ -25,6 +25,34 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..');
 
+const Q41_VORONOI_EDGES = [
+  { points: [[-6, 0], [-3.8333, 0]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-3.8333, 0], [-2.3462, 1.1154]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-3.8333, 0], [-1.5, -3.5]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-2.3462, 1.1154], [-1.125, 6]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-2.3462, 1.1154], [1.3462, -0.1154]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-2, -6], [-1.5, -3.5]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-1.5, -3.5], [0.9, -1.9]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[-1, 6], [2, 3]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[0.9, -1.9], [1.3462, -0.1154]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[0.9, -1.9], [5, -6]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[1.3462, -0.1154], [2, 0.375]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[2, 0.375], [2, 3]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[2, 0.375], [6, -0.625]], color: '#38bdf8', strokeWidth: 1.8 },
+  { points: [[2, 3], [6, 4.3333]], color: '#38bdf8', strokeWidth: 1.8 },
+];
+
+const Q41_VORONOI_SITES = [
+  { x: -4, y: 3, label: 'A', labelPos: 'top-left', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 3, y: 5, label: 'B', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 4, y: 2, label: 'C', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 3, y: -2, label: 'D', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 1, y: -4, label: 'E', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: -4, y: -3, label: 'F', labelPos: 'bottom-left', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 0, y: 2, label: 'G', labelPos: 'right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: -1, y: -1, label: 'H', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+];
+
 // Course-scoped registry of graph specifications by courseId -> questionId -> ('question' | subpart)
 export const GRAPH_SPECS = {
   ib_math_aa_sl: {
@@ -266,6 +294,78 @@ export const GRAPH_SPECS = {
           { x: -1, y: 7, label: '(-1, 7)', labelPos: 'right', color: '#818cf8' },
           { x: 0, y: 3, label: '(0, 3)', labelPos: 'right', color: '#818cf8' },
           { x: 2, y: 11 / 9, label: '(2, 11/9)', labelPos: 'top', color: '#818cf8' },
+        ],
+      },
+    },
+
+    // Topic 3, Question 41: Bus stops Voronoi diagram on [-6, 6] x [-6, 6]
+    topic_3_q41: {
+      question: {
+        domain: [-6, 6],
+        range: [-6, 6],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x (km)',
+        yLabel: 'y (km)',
+        title: 'Bus Stop Voronoi Diagram',
+        caption: 'Grid scale: 1 unit = 1 km. Sites A–H mark the bus stop locations.',
+        segments: Q41_VORONOI_EDGES,
+        points: Q41_VORONOI_SITES,
+      },
+      'b i': {
+        domain: [-6, 6],
+        range: [-6, 6],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x (km)',
+        yLabel: 'y (km)',
+        title: 'Vertex Equidistant from B, C, and G',
+        caption: 'Voronoi vertex (2, 3) is shared by cells B, C, and G and is equidistant from all three sites.',
+        segments: [
+          ...Q41_VORONOI_EDGES.map((e) => ({ ...e, opacity: 0.55, strokeWidth: 1.5 })),
+          { points: [[2, 3], [3, 5]], color: '#34d399', strokeWidth: 1.8, dashed: true },
+          { points: [[2, 3], [4, 2]], color: '#34d399', strokeWidth: 1.8, dashed: true },
+          { points: [[2, 3], [0, 2]], color: '#34d399', strokeWidth: 1.8, dashed: true },
+        ],
+        points: [
+          ...Q41_VORONOI_SITES.map((s) =>
+            ['B', 'C', 'G'].includes(s.label)
+              ? { ...s, color: '#34d399', labelColor: '#34d399' }
+              : { ...s, color: '#64748b', labelColor: '#94a3b8' }
+          ),
+          { x: 2, y: 3, label: '(2, 3)', labelPos: 'top-left', color: '#f59e0b', stroke: '#0f172a', labelColor: '#fbbf24', r: 4.5, fontSize: 10 },
+        ],
+      },
+      'b ii': {
+        domain: [-6, 6],
+        range: [-6, 6],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x (km)',
+        yLabel: 'y (km)',
+        title: 'Distance from (2, 3) to B (3, 5)',
+        caption: 'Right triangle legs Δx = 1 km and Δy = 2 km give d = √(1² + 2²) = √5 ≈ 2.24 km.',
+        segments: [
+          ...Q41_VORONOI_EDGES.map((e) => ({ ...e, opacity: 0.45, strokeWidth: 1.4 })),
+          { points: [[2, 3], [3, 3], [3, 5]], color: '#34d399', strokeWidth: 1.6, dashed: true },
+          { points: [[2, 3], [3, 5]], color: '#f59e0b', strokeWidth: 2.2 },
+        ],
+        points: [
+          ...Q41_VORONOI_SITES.map((s) =>
+            s.label === 'B'
+              ? { ...s, label: 'B (3, 5)', labelPos: 'right', color: '#34d399', labelColor: '#34d399', fontSize: 10 }
+              : { ...s, color: '#64748b', labelColor: '#94a3b8' }
+          ),
+          { x: 2, y: 3, label: '(2, 3)', labelPos: 'bottom-left', color: '#f59e0b', stroke: '#0f172a', labelColor: '#fbbf24', r: 4.5, fontSize: 10 },
         ],
       },
     },

@@ -6583,6 +6583,7 @@
     "question_number": 41,
     "question_text": "This Voronoi diagram shows the bus stops in a particular suburb.\nChildren living in the area walk to the nearest stop to catch the bus to school.",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a i",
@@ -6691,6 +6692,383 @@
             "Read the coordinates of this vertex from the diagram: $(2, 3)$."
           ],
           "common_pitfalls": "Choosing an edge midpoint instead of the intersection vertex."
+        },
+        "graphSpec": {
+          "domain": [
+            -6,
+            6
+          ],
+          "range": [
+            -6,
+            6
+          ],
+          "xStep": 1,
+          "yStep": 1,
+          "equalAspect": true,
+          "gridColor": "#1e293b",
+          "showBorder": true,
+          "xLabel": "x (km)",
+          "yLabel": "y (km)",
+          "title": "Vertex Equidistant from B, C, and G",
+          "caption": "Voronoi vertex (2, 3) is shared by cells B, C, and G and is equidistant from all three sites.",
+          "segments": [
+            {
+              "points": [
+                [
+                  -6,
+                  0
+                ],
+                [
+                  -3.8333,
+                  0
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -3.8333,
+                  0
+                ],
+                [
+                  -2.3462,
+                  1.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -3.8333,
+                  0
+                ],
+                [
+                  -1.5,
+                  -3.5
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -2.3462,
+                  1.1154
+                ],
+                [
+                  -1.125,
+                  6
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -2.3462,
+                  1.1154
+                ],
+                [
+                  1.3462,
+                  -0.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -2,
+                  -6
+                ],
+                [
+                  -1.5,
+                  -3.5
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -1.5,
+                  -3.5
+                ],
+                [
+                  0.9,
+                  -1.9
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  -1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  0.9,
+                  -1.9
+                ],
+                [
+                  1.3462,
+                  -0.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  0.9,
+                  -1.9
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  1.3462,
+                  -0.1154
+                ],
+                [
+                  2,
+                  0.375
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  2,
+                  0.375
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  2,
+                  0.375
+                ],
+                [
+                  6,
+                  -0.625
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4.3333
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.5,
+              "opacity": 0.55
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "color": "#34d399",
+              "strokeWidth": 1.8,
+              "dashed": true
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "color": "#34d399",
+              "strokeWidth": 1.8,
+              "dashed": true
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "color": "#34d399",
+              "strokeWidth": 1.8,
+              "dashed": true
+            }
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": 3,
+              "label": "A",
+              "labelPos": "top-left",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": "B",
+              "labelPos": "bottom-right",
+              "color": "#34d399",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#34d399"
+            },
+            {
+              "x": 4,
+              "y": 2,
+              "label": "C",
+              "labelPos": "bottom-right",
+              "color": "#34d399",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#34d399"
+            },
+            {
+              "x": 3,
+              "y": -2,
+              "label": "D",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 1,
+              "y": -4,
+              "label": "E",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": -4,
+              "y": -3,
+              "label": "F",
+              "labelPos": "bottom-left",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "label": "G",
+              "labelPos": "right",
+              "color": "#34d399",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#34d399"
+            },
+            {
+              "x": -1,
+              "y": -1,
+              "label": "H",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "label": "(2, 3)",
+              "labelPos": "top-left",
+              "color": "#f59e0b",
+              "stroke": "#0f172a",
+              "labelColor": "#fbbf24",
+              "r": 4.5,
+              "fontSize": 10
+            }
+          ]
         }
       },
       {
@@ -6716,9 +7094,673 @@
             "Convert to decimal: $\\sqrt{5} \\approx 2.24\\text{ km}$."
           ],
           "common_pitfalls": "Squaring negative numbers without brackets on calculators leading to wrong results."
+        },
+        "graphSpec": {
+          "domain": [
+            -6,
+            6
+          ],
+          "range": [
+            -6,
+            6
+          ],
+          "xStep": 1,
+          "yStep": 1,
+          "equalAspect": true,
+          "gridColor": "#1e293b",
+          "showBorder": true,
+          "xLabel": "x (km)",
+          "yLabel": "y (km)",
+          "title": "Distance from (2, 3) to B (3, 5)",
+          "caption": "Right triangle legs Δx = 1 km and Δy = 2 km give d = √(1² + 2²) = √5 ≈ 2.24 km.",
+          "segments": [
+            {
+              "points": [
+                [
+                  -6,
+                  0
+                ],
+                [
+                  -3.8333,
+                  0
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -3.8333,
+                  0
+                ],
+                [
+                  -2.3462,
+                  1.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -3.8333,
+                  0
+                ],
+                [
+                  -1.5,
+                  -3.5
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -2.3462,
+                  1.1154
+                ],
+                [
+                  -1.125,
+                  6
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -2.3462,
+                  1.1154
+                ],
+                [
+                  1.3462,
+                  -0.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -2,
+                  -6
+                ],
+                [
+                  -1.5,
+                  -3.5
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -1.5,
+                  -3.5
+                ],
+                [
+                  0.9,
+                  -1.9
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  -1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  0.9,
+                  -1.9
+                ],
+                [
+                  1.3462,
+                  -0.1154
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  0.9,
+                  -1.9
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  1.3462,
+                  -0.1154
+                ],
+                [
+                  2,
+                  0.375
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  2,
+                  0.375
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  2,
+                  0.375
+                ],
+                [
+                  6,
+                  -0.625
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4.3333
+                ]
+              ],
+              "color": "#38bdf8",
+              "strokeWidth": 1.4,
+              "opacity": 0.45
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "color": "#34d399",
+              "strokeWidth": 1.6,
+              "dashed": true
+            },
+            {
+              "points": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "color": "#f59e0b",
+              "strokeWidth": 2.2
+            }
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": 3,
+              "label": "A",
+              "labelPos": "top-left",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": "B (3, 5)",
+              "labelPos": "right",
+              "color": "#34d399",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 10,
+              "labelColor": "#34d399"
+            },
+            {
+              "x": 4,
+              "y": 2,
+              "label": "C",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 3,
+              "y": -2,
+              "label": "D",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 1,
+              "y": -4,
+              "label": "E",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": -4,
+              "y": -3,
+              "label": "F",
+              "labelPos": "bottom-left",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "label": "G",
+              "labelPos": "right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": -1,
+              "y": -1,
+              "label": "H",
+              "labelPos": "bottom-right",
+              "color": "#64748b",
+              "stroke": "#0f172a",
+              "r": 3.5,
+              "fontSize": 11,
+              "labelColor": "#94a3b8"
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "label": "(2, 3)",
+              "labelPos": "bottom-left",
+              "color": "#f59e0b",
+              "stroke": "#0f172a",
+              "labelColor": "#fbbf24",
+              "r": 4.5,
+              "fontSize": 10
+            }
+          ]
         }
       }
-    ]
+    ],
+    "graphSpec": {
+      "domain": [
+        -6,
+        6
+      ],
+      "range": [
+        -6,
+        6
+      ],
+      "xStep": 1,
+      "yStep": 1,
+      "equalAspect": true,
+      "gridColor": "#1e293b",
+      "showBorder": true,
+      "xLabel": "x (km)",
+      "yLabel": "y (km)",
+      "title": "Bus Stop Voronoi Diagram",
+      "caption": "Grid scale: 1 unit = 1 km. Sites A–H mark the bus stop locations.",
+      "segments": [
+        {
+          "points": [
+            [
+              -6,
+              0
+            ],
+            [
+              -3.8333,
+              0
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -3.8333,
+              0
+            ],
+            [
+              -2.3462,
+              1.1154
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -3.8333,
+              0
+            ],
+            [
+              -1.5,
+              -3.5
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -2.3462,
+              1.1154
+            ],
+            [
+              -1.125,
+              6
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -2.3462,
+              1.1154
+            ],
+            [
+              1.3462,
+              -0.1154
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -2,
+              -6
+            ],
+            [
+              -1.5,
+              -3.5
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -1.5,
+              -3.5
+            ],
+            [
+              0.9,
+              -1.9
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              -1,
+              6
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              0.9,
+              -1.9
+            ],
+            [
+              1.3462,
+              -0.1154
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              0.9,
+              -1.9
+            ],
+            [
+              5,
+              -6
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              1.3462,
+              -0.1154
+            ],
+            [
+              2,
+              0.375
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              2,
+              0.375
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              2,
+              0.375
+            ],
+            [
+              6,
+              -0.625
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        },
+        {
+          "points": [
+            [
+              2,
+              3
+            ],
+            [
+              6,
+              4.3333
+            ]
+          ],
+          "color": "#38bdf8",
+          "strokeWidth": 1.8
+        }
+      ],
+      "points": [
+        {
+          "x": -4,
+          "y": 3,
+          "label": "A",
+          "labelPos": "top-left",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "label": "B",
+          "labelPos": "bottom-right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "label": "C",
+          "labelPos": "bottom-right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": 3,
+          "y": -2,
+          "label": "D",
+          "labelPos": "bottom-right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": 1,
+          "y": -4,
+          "label": "E",
+          "labelPos": "bottom-right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": -4,
+          "y": -3,
+          "label": "F",
+          "labelPos": "bottom-left",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "label": "G",
+          "labelPos": "right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        },
+        {
+          "x": -1,
+          "y": -1,
+          "label": "H",
+          "labelPos": "bottom-right",
+          "color": "#38bdf8",
+          "stroke": "#0f172a",
+          "r": 3.5,
+          "fontSize": 11
+        }
+      ]
+    }
   },
   {
     "id": "topic_3_q42",
