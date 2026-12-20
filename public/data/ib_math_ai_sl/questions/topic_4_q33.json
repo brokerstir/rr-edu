@@ -1,0 +1,85 @@
+{
+  "id": "topic_4_q33",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 33,
+  "question_text": "Ten students were given aptitude tests on language skills and mathematics. The table below shows the results: Language ($x$): 12.5, 15.0, 10.5, 12.0, 9.5, 10.5, 15.5, 10.0, 14.0, 12.0; Mathematics ($y$): 32, 45, 27, 38, 18, 25, 35, 22, 40, 40.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Plot the data on a scatter diagram.",
+      "final_answer": "$Scatter diagram plotting the $10$ pairs of Language ($x$) and Mathematics ($y$) scores.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Appropriately scaled and labelled axes ($x$ from $8$ to $18$, $y$ from $15$ to $55$)."
+        },
+        {
+          "code": "A1",
+          "desc": "All $10$ data points accurately plotted."
+        }
+      ],
+      "solution": "Enter Language ($x$) scores into List 1 and Mathematics ($y$) scores into List 2 using technology. Plot the ordered pairs $(12.5, 32)$, $(15.0, 45)$, $(10.5, 27)$, $(12.0, 38)$, $(9.5, 18)$, $(10.5, 25)$, $(15.5, 35)$, $(10.0, 22)$, $(14.0, 40)$, and $(12.0, 40)$ on labelled axes.",
+      "ai_explanation": {
+        "concept_rule": "Plotting $(x, y)$ pairs visually reveals the direction, strength, and linearity of any relationship between two variables.",
+        "step_by_step": [
+          "Enter the $x$-values in List 1 and corresponding $y$-values in List 2.",
+          "Set up axes covering $x \\in [8, 18]$ and $y \\in [15, 55]$ with appropriate axis breaks.",
+          "Plot each of the $10$ points accurately on the coordinate grid."
+        ],
+        "common_pitfalls": "Ensure duplicate $x$-values like $10.5$ and $12.0$ are each plotted with their respective $y$-values ($27, 25$ and $38, 40$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the correlation coefficient $r$.",
+      "final_answer": "$r \\approx 0.819$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Performing linear regression on a calculator with the given data."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining Pearson's correlation coefficient $r \\approx 0.819$ (from $0.8188878$)."
+        }
+      ],
+      "solution": "Using technology (LinearReg $ax + b$): $a = 3.45284197$, $b = -9.7520299$, $r = 0.8188878$, $r^2 = 0.67057723$, $MSe = 29.3021549$. So, $r \\approx 0.819$.",
+      "ai_explanation": {
+        "concept_rule": "Pearson's product-moment correlation coefficient $r$ measures the strength and direction of a linear relationship between two variables, with $-1 \\le r \\le 1$.",
+        "step_by_step": [
+          "With Language scores in List 1 and Mathematics scores in List 2, run LinearReg($ax + b$).",
+          "Locate the value $r = 0.8188878$ in the regression output.",
+          "Round $r$ to 3 significant figures to get $0.819$."
+        ],
+        "common_pitfalls": "Do not mistake the coefficient of determination $r^2$ ($0.671$) for Pearson's correlation coefficient $r$ ($0.819$)."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Use your results to comment on the statement: \"Those who do well in languages also do well in mathematics.\"",
+      "final_answer": "$The statement is moderately reasonable.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Identifying a moderate, positive, linear correlation from $r \\approx 0.819$ and the scatter diagram."
+        },
+        {
+          "code": "A1",
+          "desc": "Concluding that the statement is moderately reasonable."
+        }
+      ],
+      "solution": "The data suggests that there is a moderate, positive, linear correlation between the students' language scores and their mathematics scores. So, \"Those who do well in languages also do well in mathematics.\" is a moderately reasonable statement.",
+      "ai_explanation": {
+        "concept_rule": "An $r$-value around $0.82$ together with a linear scatter trend indicates a moderate-to-strong positive linear correlation (this textbook classifies $r \\approx 0.819$ as moderate positive).",
+        "step_by_step": [
+          "State the correlation in context: moderate, positive, linear correlation between language and mathematics scores.",
+          "Connect this positive correlation to the claim that doing well in languages corresponds to doing well in mathematics.",
+          "Note that because the correlation is moderate rather than perfect, the statement is moderately reasonable."
+        ],
+        "common_pitfalls": "Avoid claiming the statement is definitely true for every individual student; correlation only describes a general trend."
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "topic_4_q28",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 28,
+  "question_text": "The following data shows the time, in minutes, taken for 12 contestants to complete a task on a TV game show. 20, 32, 15, 40, 26, 25, 19, 28, 21, 25, 16, 22",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the mean and standard deviation.",
+      "final_answer": "$\\text{mean} \\approx 24.1$, $\\text{standard deviation} \\approx 6.71$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Entering the 12 data values into a calculator using 1-variable statistics."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct mean $\\bar{x} \\approx 24.1$ (from $24.0833333$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct population standard deviation $\\sigma_x \\approx 6.71$ (from $6.7138952$)."
+        }
+      ],
+      "solution": "Using technology (1-Variable statistics): $n = 12$, $\\sum x = 289$, $\\sum x^2 = 7501$, $\\bar{x} = 24.0833333$, $\\sigma_x = 6.7138952$, $s_x = 7.01243484$. Therefore, $\\text{mean} \\approx 24.1$ and $\\text{standard deviation} \\approx 6.71$.",
+      "ai_explanation": {
+        "concept_rule": "The sample/population mean is $\\bar{x} = \\frac{\\sum x}{n}$ and the population standard deviation is $\\sigma_x = \\sqrt{\\frac{\\sum x^2}{n} - \\bar{x}^2}$, computed directly with 1-variable statistics on a GDC.",
+        "step_by_step": [
+          "Enter all $n = 12$ contestant times into a list on your graphing calculator.",
+          "Run the 1-Variable Statistics command on that list.",
+          "Read the mean $\\bar{x} = 24.0833333$ and round to 3 significant figures to get $24.1$.",
+          "Read the population standard deviation $\\sigma_x = 6.7138952$ and round to 3 significant figures to get $6.71$."
+        ],
+        "common_pitfalls": "Be careful not to confuse the population standard deviation $\\sigma_x$ ($6.71$) with the sample standard deviation $s_x$ ($7.01$) when reading calculator output."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "A contestant whose time is more than one standard deviation above the mean is immediately eliminated. List the times of the people who are immediately eliminated.",
+      "final_answer": "$The contestants who took $32$ minutes and $40$ minutes are immediately eliminated.$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculating the threshold one standard deviation above the mean: $\\bar{x} + \\sigma_x$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining the cutoff value $\\approx 30.81$ minutes."
+        },
+        {
+          "code": "A1",
+          "desc": "Identifying the contestants with times $32$ minutes and $40$ minutes."
+        }
+      ],
+      "solution": "Contestants with times greater than $\\approx 24.1 + 6.71 \\approx 30.81$ minutes will be eliminated. So, the contestants who took $32$ minutes and $40$ minutes are immediately eliminated.",
+      "ai_explanation": {
+        "concept_rule": "One standard deviation above the mean defines an upper cutoff value given by $\\mu + \\sigma$.",
+        "step_by_step": [
+          "Add the rounded mean and standard deviation from part a: $24.1 + 6.71 = 30.81$ minutes.",
+          "Compare each contestant's time to this upper threshold of $30.81$ minutes.",
+          "Select every time strictly greater than $30.81$ minutes: $32$ minutes and $40$ minutes."
+        ],
+        "common_pitfalls": "Check whether the unrounded values give a slightly different decimal ($24.0833 + 6.7139 = 30.797$), which still identifies the same two contestants."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Recalculate the mean and standard deviation for the remaining times.",
+      "final_answer": "$\\text{mean} = 21.7$, $\\text{standard deviation} = 4.1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Removing the eliminated values ($32$ and $40$) and computing 1-variable statistics for the remaining $10$ values."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct exact mean $\\bar{x} = 21.7$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct exact population standard deviation $\\sigma_x = 4.1$."
+        }
+      ],
+      "solution": "Using technology (1-Variable statistics) on the remaining data: $n = 10$, $\\sum x = 217$, $\\sum x^2 = 4877$, $\\bar{x} = 21.7$, $\\sigma_x = 4.1$, $s_x = 4.32177946$. Therefore, $\\text{mean} = 21.7$ and $\\text{standard deviation} = 4.1$.",
+      "ai_explanation": {
+        "concept_rule": "Removing outliers or extreme values changes the data size $n$, the sum $\\sum x$, the mean $\\bar{x}$, and the standard deviation $\\sigma_x$.",
+        "step_by_step": [
+          "Delete $32$ and $40$ from the calculator list so that $n = 10$ values remain.",
+          "Run 1-Variable Statistics on the updated list.",
+          "Read the exact mean $\\bar{x} = 21.7$ and exact population standard deviation $\\sigma_x = 4.1$."
+        ],
+        "common_pitfalls": "Make sure both eliminated times are removed before recalculating, and verify that $n = 10$ on the calculator screen."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "The remaining contestants whose times lie within one standard deviation of the new mean will participate in the next game. Find the number of contestants who will participate in the next game.",
+      "final_answer": "$6$ contestants",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculating the interval within one standard deviation of the new mean: $\\bar{x} - \\sigma_x$ to $\\bar{x} + \\sigma_x$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining the interval $17.6$ minutes to $25.8$ minutes."
+        },
+        {
+          "code": "A1",
+          "desc": "Counting the $6$ contestants ($20, 25, 19, 21, 25, 22$ minutes) within this interval."
+        }
+      ],
+      "solution": "Contestants with times between $21.7 - 4.1 = 17.6$ minutes and $21.7 + 4.1 = 25.8$ minutes will participate in the next game. Therefore, $6$ contestants (those taking $20, 25, 19, 21, 25, 22$ minutes) will participate in the next game.",
+      "ai_explanation": {
+        "concept_rule": "Values within one standard deviation of the mean satisfy $\\mu - \\sigma \\le x \\le \\mu + \\sigma$.",
+        "step_by_step": [
+          "Compute the lower bound: $21.7 - 4.1 = 17.6$ minutes.",
+          "Compute the upper bound: $21.7 + 4.1 = 25.8$ minutes.",
+          "Identify all times from the remaining data that fall between $17.6$ and $25.8$: $20, 25, 19, 21, 25, 22$.",
+          "Count these qualifying values to find $6$ contestants."
+        ],
+        "common_pitfalls": "Do not forget to count repeated values (here $25$ appears twice) as separate contestants."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "topic_4_q63",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 63,
+  "question_text": "In a class of 30 students, 17 have brown hair, 12 have blue eyes, and 4 have neither brown hair nor blue eyes.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Display this information in a Venn diagram.",
+      "final_answer": "$a = 14, b = 3, c = 9, d = 4$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up system of equations $a+b+c+d=30$, $a+b=17$, $b+c=12$, and $d=4$ from the Venn diagram."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly solves for $c=9$, $b=3$, and $a=14$ and draws the completed Venn diagram."
+        }
+      ],
+      "solution": "Let $Br$ represent a student with brown hair and $Bl$ represent a student with blue eyes. Denote the regions as $a$ ($Br$ only), $b$ ($Br \\cap Bl$), $c$ ($Bl$ only), and $d$ (neither). Given $a + b + c + d = 30$, $a + b = 17$, $b + c = 12$, and $d = 4$: we find $a + b + c = 26$. Since $a + b = 17$, $17 + c = 26 \\implies c = 9$. Since $b + c = 12$, $b + 9 = 12 \\implies b = 3$. Finally, $a + 3 = 17 \\implies a = 14$.",
+      "ai_explanation": {
+        "concept_rule": "Venn diagram region equations using total cardinality of sets and complements.",
+        "step_by_step": [
+          "Subtract $d = 4$ from the total $30$ to find $a + b + c = 26$.",
+          "Substitute $a + b = 17$ into $a + b + c = 26$ to obtain $c = 9$.",
+          "Substitute $c = 9$ into $b + c = 12$ to obtain $b = 3$.",
+          "Substitute $b = 3$ into $a + b = 17$ to obtain $a = 14$."
+        ],
+        "common_pitfalls": "Forgetting to account for the 4 students outside both circles when computing the union total."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "A student is randomly selected. Find the probability that the student has blue eyes but not brown hair",
+      "final_answer": "$0.3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identifies the region $Bl$ only ($c = 9$) out of the total 30 students."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculates $\\frac{9}{30} = 0.3$."
+        }
+      ],
+      "solution": "$P(Bl \\text{ but not } Br) = \\frac{9}{30} = 0.3$.",
+      "ai_explanation": {
+        "concept_rule": "Basic probability definition: $P(E) = \\frac{n(E)}{n(U)}$.",
+        "step_by_step": [
+          "Locate the number of students with blue eyes but not brown hair ($Bl \\cap Br'$): $c = 9$.",
+          "Divide by the total number of students $n(U) = 30$.",
+          "Simplify $\\frac{9}{30} = \\frac{3}{10} = 0.3$."
+        ],
+        "common_pitfalls": "Using all 12 students with blue eyes instead of excluding the 3 who also have brown hair."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "A student is randomly selected. Find the probability that the student has brown hair, given the student has blue eyes.",
+      "final_answer": "$0.25$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identifies the conditional probability ratio $\\frac{n(Br \\cap Bl)}{n(Bl)} = \\frac{3}{12}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Simplifies to $0.25$."
+        }
+      ],
+      "solution": "$P(Br | Bl) = \\frac{3}{12} = 0.25$.",
+      "ai_explanation": {
+        "concept_rule": "Conditional probability using counts: $P(Br | Bl) = \\frac{n(Br \\cap Bl)}{n(Bl)}$.",
+        "step_by_step": [
+          "Identify the number of students with both brown hair and blue eyes: $b = 3$.",
+          "Identify the total number of students with blue eyes (the conditioning group): $b + c = 3 + 9 = 12$.",
+          "Divide to obtain $\\frac{3}{12} = \\frac{1}{4} = 0.25$."
+        ],
+        "common_pitfalls": "Dividing by the total 30 students instead of restricting to the 12 students with blue eyes."
+      }
+    }
+  ]
+}

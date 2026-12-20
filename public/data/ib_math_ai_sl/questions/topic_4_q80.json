@@ -1,0 +1,73 @@
+{
+  "id": "topic_4_q80",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 80,
+  "question_text": "Suppose $X \\sim \\mathrm{N}(\\mu, \\sigma^2)$. Match each pair of parameters with the correct curve.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$\\mu = 4, \\sigma = 1$",
+      "final_answer": "$C$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Match $\\mu = 4, \\sigma = 1$ with curve C based on highest mean and narrowest spread."
+        }
+      ],
+      "solution": "Curves A and B both have the same mean, and C has a greater mean. Curve B has a greater spread, and hence a larger standard deviation than A. Since $\\mu = 4, \\sigma = 1$ has the greatest mean (and smallest standard deviation), it corresponds to C.",
+      "ai_explanation": {
+        "concept_rule": "In a normal distribution curve, the mean $\\mu$ determines the horizontal position of the axis of symmetry, while the standard deviation $\\sigma$ determines the spread (smaller $\\sigma$ gives a taller, narrower peak).",
+        "step_by_step": [
+          "Compare the means of the three parameter sets: $4$ is greater than $2$.",
+          "Locate the rightmost peak on the graph, which is curve C.",
+          "Verify that curve C is also the narrowest and tallest peak, matching the smallest standard deviation $\\sigma = 1$."
+        ],
+        "common_pitfalls": "Do not match solely by peak height; always check the horizontal location of the centre (mean $\\mu$) first."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$\\mu = 2, \\sigma = 2$",
+      "final_answer": "$A$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Match $\\mu = 2, \\sigma = 2$ with curve A based on shared smaller mean and smaller spread than B."
+        }
+      ],
+      "solution": "Curves A and B both have the same mean, and C has a greater mean. Curve B has a greater spread, and hence a larger standard deviation than A. Since $\\mu = 2, \\sigma = 2$ shares the smaller mean and has a smaller spread than $\\sigma = 3$, it corresponds to A.",
+      "ai_explanation": {
+        "concept_rule": "For normal curves sharing the same mean $\\mu$, the curve with the smaller standard deviation $\\sigma$ is narrower and taller.",
+        "step_by_step": [
+          "Identify curves A and B as sharing the same lower mean $\\mu = 2$.",
+          "Compare standard deviations: $\\sigma = 2$ is less than $\\sigma = 3$.",
+          "Select curve A, which is taller and narrower (less spread out) than curve B."
+        ],
+        "common_pitfalls": "Be careful not to swap curves A and B; a larger standard deviation flattens and widens the curve, not the opposite."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$\\mu = 2, \\sigma = 3$",
+      "final_answer": "$B$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Match $\\mu = 2, \\sigma = 3$ with curve B based on shared smaller mean and greatest spread."
+        }
+      ],
+      "solution": "Curves A and B both have the same mean, and C has a greater mean. Curve B has a greater spread, and hence a larger standard deviation than A. Since $\\mu = 2, \\sigma = 3$ has the smaller mean and the largest standard deviation (widest spread), it corresponds to B.",
+      "ai_explanation": {
+        "concept_rule": "Larger standard deviation $\\sigma$ increases the spread of a normal curve and decreases its peak height, because the total area under the curve must remain $1$.",
+        "step_by_step": [
+          "Identify that $\\mu = 2$ matches the left-side centre shared by curves A and B.",
+          "Note that $\\sigma = 3$ is the largest standard deviation of the three.",
+          "Select the widest, flattest curve, which is curve B."
+        ],
+        "common_pitfalls": "Remember that the total area under every normal probability density curve equals $1$, so a wider curve must necessarily be shorter."
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "topic_4_q21",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 21,
+  "question_text": "Consider this data set: 16, 20, 10, 16, 4, 12, 23, 18, 17, 9, 18, 16, 31, 26, 18, 14, 12, 14, 15",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write the data set in order, and construct a five-number summary.",
+      "final_answer": "$\\text{minimum} = 4, Q_1 = 12, \\text{median} = 16, Q_3 = 18, \\text{maximum} = 31$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Order the 19 data values and identify the median (10th value)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly identify $Q_1 = 12$ and $Q_3 = 18$."
+        },
+        {
+          "code": "A1",
+          "desc": "State the complete five-number summary including minimum $4$ and maximum $31$."
+        }
+      ],
+      "solution": "The ordered data set is: $4, 9, 10, 12, 12, 14, 14, 15, 16, 16, 16, 17, 18, 18, 18, 20, 23, 26, 31$ (19 data values). The 10th value is $\\text{median} = 16$. Excluding the median, the lower half has 9 values with middle (5th) value $Q_1 = 12$, and the upper half has 9 values with middle (15th overall) value $Q_3 = 18$. So the five-number summary is: $\\text{minimum} = 4$, $Q_1 = 12$, $\\text{median} = 16$, $Q_3 = 18$, $\\text{maximum} = 31$.",
+      "ai_explanation": {
+        "concept_rule": "The five-number summary consists of the minimum, $Q_1$, median, $Q_3$, and maximum. For an odd number of values, exclude the median before dividing into lower and upper halves.",
+        "step_by_step": [
+          "List all 19 values in ascending order and locate the minimum ($4$) and maximum ($31$).",
+          "Find the median at position $\\frac{19+1}{2} = 10$, giving $16$.",
+          "Exclude the 10th value; the lower half has 9 values (positions 1 to 9), whose middle (5th) value is $Q_1 = 12$.",
+          "The upper half has 9 values (positions 11 to 19), whose middle (15th) value is $Q_3 = 18$."
+        ],
+        "common_pitfalls": "Including the median in the lower and upper halves when $n$ is odd, or miscounting duplicate values."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Calculate the interquartile range.",
+      "final_answer": "$6$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply $\\text{IQR} = Q_3 - Q_1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $\\text{IQR} = 6$."
+        }
+      ],
+      "solution": "$\\text{IQR} = Q_3 - Q_1 = 18 - 12 = 6$.",
+      "ai_explanation": {
+        "concept_rule": "The interquartile range is the difference between the upper quartile and the lower quartile: $\\text{IQR} = Q_3 - Q_1$.",
+        "step_by_step": [
+          "Substitute $Q_3 = 18$ and $Q_1 = 12$ into the formula.",
+          "Calculate $18 - 12 = 6$."
+        ],
+        "common_pitfalls": "Calculating the full range ($31 - 4 = 27$) instead of the IQR."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Calculate the upper and lower boundaries, and hence identify any outliers in the data set.",
+      "final_answer": "$Upper boundary $= 27$, lower boundary $= 3$; $31$ is an outlier.$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute quartiles and IQR into the $1.5 \\times \\text{IQR}$ boundary formulas."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain upper boundary $= 27$ and lower boundary $= 3$."
+        },
+        {
+          "code": "R1",
+          "desc": "Identify $31$ as an outlier because $31 > 27$."
+        }
+      ],
+      "solution": "Upper boundary $= \\text{upper quartile} + 1.5 \\times \\text{IQR} = 18 + 1.5 \\times 6 = 27$. Lower boundary $= \\text{lower quartile} - 1.5 \\times \\text{IQR} = 12 - 1.5 \\times 6 = 3$. $31$ is above the upper boundary, so it is an outlier.",
+      "ai_explanation": {
+        "concept_rule": "By the $1.5 \\times \\text{IQR}$ rule, any data value less than $Q_1 - 1.5 \\times \\text{IQR}$ or greater than $Q_3 + 1.5 \\times \\text{IQR}$ is classified as an outlier.",
+        "step_by_step": [
+          "Compute $1.5 \\times \\text{IQR} = 1.5 \\times 6 = 9$.",
+          "Calculate the upper boundary: $18 + 9 = 27$.",
+          "Calculate the lower boundary: $12 - 9 = 3$.",
+          "Check all data values against $[3, 27]$: $4 \\ge 3$ (not an outlier), while $31 > 27$ (outlier)."
+        ],
+        "common_pitfalls": "Using the median instead of $Q_1$ and $Q_3$, or assuming the boundary values themselves must be in the data set."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Draw a box plot to represent the data.",
+      "final_answer": "$Box plot from $4$ to $26$ with box $[12, 18]$, median $16$, and outlier marked at $31$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Draw properly scaled axis and box showing $Q_1 = 12$, $\\text{median} = 16$, and $Q_3 = 18$."
+        },
+        {
+          "code": "A1",
+          "desc": "Extend whiskers to the minimum ($4$) and the highest non-outlier value ($26$), and mark the outlier ($31$) with an asterisk."
+        }
+      ],
+      "solution": "Construct a horizontal number line scaled from $0$ to $35$. Draw a box from $Q_1 = 12$ to $Q_3 = 18$ with a vertical line inside at $\\text{median} = 16$. Extend the left whisker to the minimum value $4$. Extend the right whisker to $26$ (the largest value not exceeding the upper boundary $27$). Mark the outlier $31$ separately with an asterisk ($*$).",
+      "ai_explanation": {
+        "concept_rule": "In a box plot showing outliers, whiskers only extend to the most extreme data values that are not outliers; outliers are plotted individually with a symbol such as an asterisk.",
+        "step_by_step": [
+          "Draw a uniformly scaled horizontal axis covering at least $4$ to $31$ (here $0$ to $35$).",
+          "Draw the central box from $12$ to $18$ and place the median line at $16$.",
+          "Connect the left whisker from $12$ to $4$.",
+          "Connect the right whisker from $18$ to $26$ (the greatest non-outlier value), not to $27$ or $31$.",
+          "Plot an asterisk ($*$) at $31$ to represent the outlier."
+        ],
+        "common_pitfalls": "Extending the upper whisker to the upper boundary ($27$) or all the way to the outlier ($31$) instead of the largest non-outlier data value ($26$)."
+      }
+    }
+  ]
+}

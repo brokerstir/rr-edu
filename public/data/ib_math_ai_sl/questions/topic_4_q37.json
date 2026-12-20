@@ -1,0 +1,115 @@
+{
+  "id": "topic_4_q37",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 37,
+  "question_text": "This scatter diagram shows the age and annual income of $10$ randomly chosen individuals. The mean age is $27$ and the mean income is $\\$40\\,000$.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Describe the relationship between the age and annual income for these individuals.",
+      "final_answer": "$Strong, positive correlation between the age of an individual and their annual income.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly describing the correlation as strong and positive."
+        },
+        {
+          "code": "R1",
+          "desc": "Referencing the variables age and annual income."
+        }
+      ],
+      "solution": "There is a strong, positive correlation between the age of an individual and their annual income.",
+      "ai_explanation": {
+        "concept_rule": "Visual inspection of a scatter plot shows direction (upward = positive) and strength (tightly clustered = strong).",
+        "step_by_step": [
+          "Inspect the plotted points from left to right.",
+          "Observe that points slope steadily upwards and lie close to a straight line.",
+          "State that there is a strong, positive correlation between age and annual income."
+        ],
+        "common_pitfalls": "Forgetting to name both variables in the context of the problem."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Do you think there is a causal relationship between the variables? Explain your answer.",
+      "final_answer": "$No$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Answering No."
+        },
+        {
+          "code": "R1",
+          "desc": "Explaining that the relationship is more likely due to confounding factors such as professional experience or qualifications."
+        }
+      ],
+      "solution": "No, the relationship is more likely dependent on the amount of professional experience or qualifications an individual has.",
+      "ai_explanation": {
+        "concept_rule": "Correlation does not imply direct causation; older individuals tend to earn more due to accumulated experience and qualifications rather than age alone.",
+        "step_by_step": [
+          "Consider whether age alone directly causes higher income.",
+          "Identify lurking variables such as work experience, skills, or qualifications that increase with age.",
+          "Conclude No and state the likely underlying factors."
+        ],
+        "common_pitfalls": "Confusing a strong positive correlation with a direct causal link."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Draw a line of best fit by eye on the graph.",
+      "final_answer": "$Line of best fit drawn through the mean point $(27, 40)$.$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Marking the mean point $(27, 40)$ on the scatter diagram."
+        },
+        {
+          "code": "A1",
+          "desc": "Drawing a straight line of best fit through $(27, 40)$ balancing the points."
+        }
+      ],
+      "solution": "Plot the mean point $(27, 40)$ on the scatter diagram and draw a straight line of best fit by eye passing through $(27, 40)$ so that the data points are evenly balanced above and below the line.",
+      "ai_explanation": {
+        "concept_rule": "A line of best fit passes through the mean point $(\\bar{x}, \\bar{y})$ and captures the overall linear trend.",
+        "step_by_step": [
+          "Locate and label the mean point $(27, 40)$ on the given scatter plot.",
+          "Align a ruler through $(27, 40)$ to match the slope of the plotted data.",
+          "Draw the straight line spanning the data range."
+        ],
+        "common_pitfalls": "Drawing the line slightly off the mean point or failing to balance the scatter evenly."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Estimate the annual income for someone who is $30$ years old. Comment on the reliability of your estimate.",
+      "final_answer": "$\\approx \\$45\\,000$ (reliable interpolation)",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Reading the line of best fit at $x = 30$ to obtain $y \\approx 45$."
+        },
+        {
+          "code": "A1",
+          "desc": "Converting to actual units: approximately $\\$45\\,000$."
+        },
+        {
+          "code": "R1",
+          "desc": "Justifying reliability because $x = 30$ is an interpolation within the data range."
+        }
+      ],
+      "solution": "When $x = 30$, $y \\approx 45$. The annual income of someone who is $30$ years old is approximately $\\$45\\,000$. This is an interpolation, so the estimate is reliable.",
+      "ai_explanation": {
+        "concept_rule": "Always check the axis scale factor (here $\\times 1000$) when interpreting a reading from a graph, and verify whether the value is inside the data range.",
+        "step_by_step": [
+          "Locate $x = 30$ on the age axis and trace vertically to the line of best fit.",
+          "Trace horizontally to the income axis to read $y \\approx 45$.",
+          "Multiply by $1000$ to express the answer in dollars: $\\$45\\,000$.",
+          "Confirm that $30$ lies inside the range of ages plotted, so this is a reliable interpolation."
+        ],
+        "common_pitfalls": "Giving the answer as $\\$45$ instead of $\\$45\\,000$ by ignoring the $(\\times 1000)$ label on the vertical axis."
+      }
+    }
+  ]
+}

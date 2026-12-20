@@ -1,0 +1,60 @@
+{
+  "id": "topic_4_q71",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 71,
+  "question_text": "Each day, Russell drinks 0, 1, 2, 3, 4, or 5 cups of tea, with the probabilities shown. Cups of tea: $0, 1, 2, 3, 4, 5$; Probability: $0.1, 0.07, 0.16, 0.37, 0.21, 0.09$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the mode of the distribution.",
+      "final_answer": "$3 cups$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the outcome with the highest probability from the table."
+        },
+        {
+          "code": "A1",
+          "desc": "State the correct mode of 3 cups."
+        }
+      ],
+      "solution": "From the probability distribution table, the highest probability is $0.37$, which corresponds to $3$ cups of tea. Russell is most likely to drink $3$ cups of tea in one day, so the mode is $3$ cups.",
+      "ai_explanation": {
+        "concept_rule": "The mode of a discrete probability distribution is the value of the random variable that has the greatest probability of occurring.",
+        "step_by_step": [
+          "Examine the probability row: $0.1, 0.07, 0.16, 0.37, 0.21, 0.09$.",
+          "Identify the maximum probability, which is $0.37$.",
+          "Read the corresponding number of cups of tea from the top row, which is $3$."
+        ],
+        "common_pitfalls": "Do not confuse the mode with the maximum probability itself ($0.37$). The mode must be given as the value of the random variable ($3$ cups)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "On average, how many cups of tea does Russell drink per day?",
+      "final_answer": "$2.79$ cups",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply the expected value formula $E(X) = \\sum x P(X=x)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate the expected value as $2.79$ cups."
+        }
+      ],
+      "solution": "Expected number of cups of tea $= 0 \\times 0.1 + 1 \\times 0.07 + 2 \\times 0.16 + 3 \\times 0.37 + 4 \\times 0.21 + 5 \\times 0.09 = 2.79$ cups. Therefore, on average, Russell drinks $2.79$ cups of tea per day.",
+      "ai_explanation": {
+        "concept_rule": "The expected value (mean) of a discrete random variable $X$ is given by $E(X) = \\sum x_i P(X = x_i)$.",
+        "step_by_step": [
+          "Multiply each number of cups by its corresponding probability: $0(0.1) = 0$, $1(0.07) = 0.07$, $2(0.16) = 0.32$, $3(0.37) = 1.11$, $4(0.21) = 0.84$, $5(0.09) = 0.45$.",
+          "Sum all products: $0 + 0.07 + 0.32 + 1.11 + 0.84 + 0.45 = 2.79$.",
+          "State the final answer in context: $2.79$ cups per day on average."
+        ],
+        "common_pitfalls": "Avoid rounding the expected value to the nearest whole number. Expected values represent long-run averages and do not need to be possible single-day outcomes."
+      }
+    }
+  ]
+}

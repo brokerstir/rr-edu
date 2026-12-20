@@ -1,0 +1,103 @@
+{
+  "id": "topic_4_q72",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 72,
+  "question_text": "A bag contains 1 blue ticket, 3 red tickets, and 8 yellow tickets. A player randomly selects a ticket from the bag, and receives $40 for a blue ticket, $20 for a red ticket, and $5 for a yellow ticket.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the expected return for one trial of this game.",
+      "final_answer": "$\\$11.67$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up the expected value formula for the return using winnings and probabilities."
+        },
+        {
+          "code": "A1",
+          "desc": "Compute $\\frac{140}{12}$ correctly."
+        },
+        {
+          "code": "A1",
+          "desc": "Round the expected return to the nearest cent ($\\$11.67$)."
+        }
+      ],
+      "solution": "Let $X$ be the return from each game. $E(X) = 40\\left(\\frac{1}{12}\\right) + 20\\left(\\frac{3}{12}\\right) + 5\\left(\\frac{8}{12}\\right) = \\frac{40 + 60 + 40}{12} = \\frac{140}{12} \\approx \\$11.67$.",
+      "ai_explanation": {
+        "concept_rule": "For a game of chance, the expected return is the weighted average of all possible winnings, weighted by their probabilities: $E(X) = \\sum x P(X=x)$.",
+        "step_by_step": [
+          "List the winnings and their probabilities: Blue ($40$, $\\frac{1}{12}$), Red ($20$, $\\frac{3}{12}$), Yellow ($5$, $\\frac{8}{12}$).",
+          "Multiply each winning amount by its probability and sum: $\\frac{40}{12} + \\frac{60}{12} + \\frac{40}{12} = \\frac{140}{12}$.",
+          "Divide and round to two decimal places for currency: $\\frac{140}{12} \\approx \\$11.67$."
+        ],
+        "common_pitfalls": "Do not subtract the cost of playing in this part since the question specifically asks for the expected return, not the expected gain."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Given that the game costs $15 to play, explain why it would not be advisable to play this game.",
+      "final_answer": "$No, expected gain $\\approx -\\$3.33$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate expected gain by subtracting the cost to play from the expected return."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain expected gain of approximately $-\\$3.33$."
+        },
+        {
+          "code": "R1",
+          "desc": "Justify that it is not advisable to play many times due to the expected loss."
+        }
+      ],
+      "solution": "The expected return per game is $\\$11.67$. It costs $\\$15$ to play. So, the expected gain $\\approx \\$11.67 - \\$15 \\approx -\\$3.33$. It is not advisable to play this game many times as the player can expect to lose $\\$3.33$ on average per game.",
+      "ai_explanation": {
+        "concept_rule": "Expected gain (profit or loss) equals expected return minus the cost to play.",
+        "step_by_step": [
+          "Use the expected return from part a: $\\$11.67$.",
+          "Subtract the ticket cost of $\\$15$: $\\$11.67 - \\$15 = -\\$3.33$.",
+          "Interpret the negative value: the player loses $\\$3.33$ per game on average, so playing repeatedly is not advisable."
+        ],
+        "common_pitfalls": "Be careful with signs: return minus cost gives a negative number ($-\\$3.33$), representing a loss."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the number of extra red tickets that should be added to the bag to make the game fair.",
+      "final_answer": "$k = 8$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Form updated probabilities with total tickets $12 + k$ and red tickets $k + 3$."
+        },
+        {
+          "code": "M1",
+          "desc": "Equate the new expected return expression to the cost of $\\$15$."
+        },
+        {
+          "code": "M1",
+          "desc": "Simplify and solve the linear equation for $k$."
+        },
+        {
+          "code": "A1",
+          "desc": "State that $8$ extra red tickets should be added."
+        }
+      ],
+      "solution": "Let $k$ be the number of extra red tickets added to the bag. The new probabilities are Blue $\\frac{1}{12+k}$, Red $\\frac{k+3}{12+k}$, and Yellow $\\frac{8}{12+k}$. For the game to be fair, the expected return must equal the cost of each game. Therefore, $E(X) = 40\\left(\\frac{1}{12+k}\\right) + 20\\left(\\frac{k+3}{12+k}\\right) + 5\\left(\\frac{8}{12+k}\\right) = 15$ (the cost of the game is $\\$15$). This simplifies to $\\frac{40}{12+k} + \\frac{20k+60}{12+k} + \\frac{40}{12+k} = 15$, so $\\frac{20k+140}{12+k} = 15$. Multiplying through gives $20k + 140 = 15(12 + k) = 180 + 15k$, hence $5k = 40$ and $k = 8$. So, $8$ extra red tickets should be added to the bag to make the game fair.",
+      "ai_explanation": {
+        "concept_rule": "A game is fair when the expected gain is $0$, which is equivalent to setting the expected return equal to the cost to play.",
+        "step_by_step": [
+          "Define $k$ as the number of added red tickets, updating both the red numerator ($k+3$) and the total denominator ($12+k$).",
+          "Write $E(X) = 15$ using the updated probabilities.",
+          "Combine fractions over the common denominator $12+k$: $\\frac{40 + 20k + 60 + 40}{12+k} = \\frac{20k + 140}{12+k} = 15$.",
+          "Multiply both sides by $(12+k)$ to get $20k + 140 = 180 + 15k$.",
+          "Rearrange and solve: $5k = 40 \\implies k = 8$."
+        ],
+        "common_pitfalls": "A very common error is forgetting to add $k$ to the total number of tickets in the denominator for all colours, or adding $k$ to the red numerator without updating the denominator."
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "topic_4_q86",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 86,
+  "question_text": "A machine fills bottles with tomato sauce. Each bottle is filled independently of all other bottles. The volume of sauce in each bottle is normally distributed with mean $500\\text{ mL}$ and standard deviation $2.5\\text{ mL}$. Bottles are deemed to require extra sauce if the machine delivers less than $495\\text{ mL}$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the probability that a randomly selected bottle requires extra sauce.",
+      "final_answer": "$0.0228$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines $X \\sim \\text{N}(500, (2.5)^2)$ and sets up $\\text{P}(X < 495)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Uses technology to obtain $\\text{NormCD}(-9 \\times 10^{99}, 495, 2.5, 500) = 0.02275013195 \\approx 0.0228$"
+        }
+      ],
+      "solution": "Let the volume of sauce in a randomly selected bottle be $X\\text{ mL}$. Then $X \\sim \\text{N}(500, (2.5)^2)$. Using technology, $\\text{NormCD}(-9 \\times 10^{99}, 495, 2.5, 500) = 0.02275013195$. Therefore, $\\text{P}(X < 495) \\approx 0.0228$.",
+      "ai_explanation": {
+        "concept_rule": "Evaluate lower-tail normal probabilities $\\text{P}(X < a)$ using $\\text{NormCD}(-9 \\times 10^{99}, a, \\sigma, \\mu)$ on a GDC.",
+        "step_by_step": [
+          "Model the sauce volume as $X \\sim \\text{N}(500, (2.5)^2)$.",
+          "Notice that $495$ is $5\\text{ mL}$ ($2$ standard deviations) below the mean $500$.",
+          "Evaluate $\\text{NormCD}(-9 \\times 10^{99}, 495, 2.5, 500) = 0.02275013195$.",
+          "Round to $3$ significant figures to obtain $0.0228$."
+        ],
+        "common_pitfalls": "Entering $\\mu$ and $\\sigma$ in the wrong order on the calculator command line (check whether your GDC expects $(\\text{lower}, \\text{upper}, \\sigma, \\mu)$ or $(\\text{lower}, \\text{upper}, \\mu, \\sigma)$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "From a sample of $200$ bottles, calculate the probability that at least $8$ bottles require extra sauce.",
+      "final_answer": "$0.0892$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines $Y \\sim \\text{B}(200, 0.0228)$ using the probability from part a"
+        },
+        {
+          "code": "M1",
+          "desc": "Sets up $\\text{P}(Y \\ge 8)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Uses technology to obtain $\\text{BinomialCD}(8, 200, 200, 0.02275013195) = 0.08921204063 \\approx 0.0892$"
+        }
+      ],
+      "solution": "Let $Y$ be the number of bottles which require extra sauce. From part a, $p \\approx 0.0228$, so $Y \\sim \\text{B}(200, 0.0228)$. Using technology (keeping full accuracy from part a), $\\text{BinomialCD}(8, 200, 200, 0.02275013195) = 0.08921204063$. Therefore, $\\text{P}(Y \\ge 8) \\approx 0.0892$.",
+      "ai_explanation": {
+        "concept_rule": "When finding an upper-tail binomial probability $\\text{P}(Y \\ge k)$ for $Y \\sim \\text{B}(n, p)$, use Lower $= k$ and Upper $= n$ in $\\text{BinomialCD}$ (or compute $1 - \\text{P}(Y \\le k - 1)$).",
+        "step_by_step": [
+          "Define $Y$ as the count of bottles needing extra sauce out of $n = 200$ bottles.",
+          "Carry over the unrounded probability $p = 0.02275013195$ from part a.",
+          "Compute $\\text{P}(Y \\ge 8)$ using $\\text{BinomialCD}$ from $8$ to $200$ to obtain $0.08921204063$.",
+          "Round to $3$ significant figures to get $0.0892$."
+        ],
+        "common_pitfalls": "Computing $1 - \\text{P}(Y \\le 8)$ instead of $1 - \\text{P}(Y \\le 7)$, which accidentally excludes the $Y = 8$ outcome."
+      }
+    }
+  ]
+}

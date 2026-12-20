@@ -1,0 +1,151 @@
+{
+  "id": "topic_4_q85",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 85,
+  "question_text": "The volume of drink dispensed by a coffee machine is normally distributed with mean $254\\text{ mL}$ and standard deviation $2.3\\text{ mL}$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the probability that a randomly selected drink from the machine will have volume less than $254\\text{ mL}$.",
+      "final_answer": "$0.5$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Defines $X \\sim \\text{N}(254, (2.3)^2)$ and correctly finds $\\text{P}(X < 254) = 0.5$"
+        }
+      ],
+      "solution": "Let the volume of a randomly selected drink be $X\\text{ mL}$. So, $X \\sim \\text{N}(254, (2.3)^2)$. Using Normal C.D on a GDC with Lower $= -9 \\times 10^{99}$, Upper $= 254$, $\\sigma = 2.3$, and $\\mu = 254$, we get $p = 0.5$ (with $z\\text{:Low} = -3.913 \\times 10^{99}$, $z\\text{:Up} = 0$). Therefore, $\\text{P}(X < 254) = 0.5$.",
+      "ai_explanation": {
+        "concept_rule": "Every normal distribution is perfectly symmetric about its mean $\\mu$, so $\\text{P}(X < \\mu) = \\text{P}(X > \\mu) = 0.5$.",
+        "step_by_step": [
+          "Identify that $254$ equals the mean $\\mu$ of $X \\sim \\text{N}(254, (2.3)^2)$.",
+          "Shade the region to the left of the line of symmetry $X = 254$.",
+          "By symmetry (or using Normal C.D on a GDC), conclude $\\text{P}(X < 254) = 0.5$."
+        ],
+        "common_pitfalls": "Unnecessarily worrying about the difference between $<$ and $\\le$; for any continuous distribution, $\\text{P}(X = 254) = 0$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the percentage of drinks dispensed by the machine which have volume between $252\\text{ mL}$ and $256\\text{ mL}$.",
+      "final_answer": "$61.5\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up $\\text{P}(252 \\le X \\le 256)$ with $\\mu = 254$ and $\\sigma = 2.3$"
+        },
+        {
+          "code": "A1",
+          "desc": "Computes $p = 0.61546194 \\approx 0.615$"
+        },
+        {
+          "code": "A1",
+          "desc": "States that about $61.5\\%$ of drinks have volume between $252\\text{ mL}$ and $256\\text{ mL}$"
+        }
+      ],
+      "solution": "Using Normal C.D on a GDC with Lower $= 252$, Upper $= 256$, $\\sigma = 2.3$, and $\\mu = 254$, we get $p = 0.61546194$ (with $z\\text{:Low} = -0.8695652$, $z\\text{:Up} = 0.86956521$). Thus, $\\text{P}(252 \\le X \\le 256) \\approx 0.615$. Therefore, about $61.5\\%$ of drinks dispensed by the machine have volume between $252\\text{ mL}$ and $256\\text{ mL}$.",
+      "ai_explanation": {
+        "concept_rule": "To find the probability that a normal variable lies between two bounds $a$ and $b$, use a GDC Normal CDF with Lower $= a$ and Upper $= b$.",
+        "step_by_step": [
+          "Write the required probability as $\\text{P}(252 \\le X \\le 256)$.",
+          "Sketch the normal curve centered at $254$ and shade the interval between $252$ and $256$.",
+          "Enter Lower $= 252$, Upper $= 256$, $\\sigma = 2.3$, $\\mu = 254$ into Normal C.D to obtain $0.61546194$.",
+          "Convert to a percentage: about $61.5\\%$ of drinks."
+        ],
+        "common_pitfalls": "Forgetting to convert the decimal probability $0.615$ to a percentage when interpreting the proportion of drinks."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "A sample of $80$ drinks is taken from the machine. Determine the number of drinks which will be expected to have volume at least two standard deviations above the mean.",
+      "final_answer": "$2$ drinks",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculates the cutoff two standard deviations above the mean: $254 + 2 \\times 2.3 = 258.6$"
+        },
+        {
+          "code": "A1",
+          "desc": "Finds $\\text{P}(X \\ge 258.6) = 0.02275013 \\approx 0.0228$"
+        },
+        {
+          "code": "A1",
+          "desc": "Multiplies by $80$ to find the expected number: $0.0228 \\times 80 \\approx 2$ drinks"
+        }
+      ],
+      "solution": "Two standard deviations above the mean is $254 + 2 \\times 2.3 = 258.6\\text{ mL}$. Using Normal C.D on a GDC with Lower $= 258.6$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.3$, and $\\mu = 254$, we get $p = 0.02275013$ (with $z\\text{:Low} = 2$, $z\\text{:Up} = 3.913 \\times 10^{99}$). So, $\\text{P}(X \\ge 254 + 2 \\times 2.3) = \\text{P}(X \\ge 258.6) \\approx 0.0228$. Therefore, we expect about $0.0228 \\times 80 \\approx 2$ drinks to have volume at least two standard deviations above the mean.",
+      "ai_explanation": {
+        "concept_rule": "The expected count in a sample of size $n$ is $E = np$, where $p$ is the probability of the event for a single randomly selected item. For any normal distribution, $\\text{P}(X \\ge \\mu + 2\\sigma) = \\text{P}(Z \\ge 2) \\approx 0.0228$.",
+        "step_by_step": [
+          "Compute the boundary value $\\mu + 2\\sigma = 254 + 2(2.3) = 258.6\\text{ mL}$.",
+          "Use Normal C.D with Lower $= 258.6$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.3$, $\\mu = 254$ to obtain $p = 0.02275013$.",
+          "Multiply the probability by the sample size $80$: $0.02275013 \\times 80 \\approx 1.82$.",
+          "Round to the nearest whole number to expect about $2$ drinks."
+        ],
+        "common_pitfalls": "Using $\\mu + \\sigma$ instead of $\\mu + 2\\sigma$, or stopping at the probability $0.0228$ without multiplying by $80$."
+      }
+    },
+    {
+      "subpart": "d i",
+      "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. Is the guarantee valid?",
+      "final_answer": "$Valid ($\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up $\\text{P}(X \\ge 250)$ using $X \\sim \\text{N}(254, (2.3)^2)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $\\text{P}(X \\ge 250) = 0.95899408 \\approx 0.959$"
+        },
+        {
+          "code": "R1",
+          "desc": "Concludes the guarantee is valid because $95.9\\% \\ge 95\\%$"
+        }
+      ],
+      "solution": "Using Normal C.D on a GDC with Lower $= 250$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.3$, and $\\mu = 254$, we get $p = 0.95899408$ (with $z\\text{:Low} = -1.7391304$, $z\\text{:Up} = 3.913 \\times 10^{99}$). So, $\\text{P}(X \\ge 250) \\approx 0.959$. Therefore, the operator's guarantee that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$ is valid.",
+      "ai_explanation": {
+        "concept_rule": "To verify a percentage guarantee for a minimum value $a$, compute $\\text{P}(X \\ge a)$ and compare the result directly against the guaranteed threshold ($0.95$).",
+        "step_by_step": [
+          "Write the probability that a drink meets the minimum volume: $\\text{P}(X \\ge 250)$.",
+          "Enter Lower $= 250$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.3$, $\\mu = 254$ into Normal C.D.",
+          "Obtain $p = 0.95899408 \\approx 0.959$ ($95.9\\%$).",
+          "Since $95.9\\% > 95\\%$, conclude that the operator's guarantee is valid."
+        ],
+        "common_pitfalls": "Computing $\\text{P}(X \\le 250)$ (the proportion failing the guarantee) instead of $\\text{P}(X \\ge 250)$ without subtracting from $1$."
+      }
+    },
+    {
+      "subpart": "d ii",
+      "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. A technician adjusts the machine so the standard deviation is now $2.5\\text{ mL}$. What effect does this have on the operator's guarantee?",
+      "final_answer": "$No longer valid ($\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Updates the model to $X \\sim \\text{N}(254, (2.5)^2)$ and evaluates $\\text{P}(X \\ge 250)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $\\text{P}(X \\ge 250) = 0.9452007 \\approx 0.945$"
+        },
+        {
+          "code": "R1",
+          "desc": "Concludes the guarantee is no longer valid because $94.5\\% < 95\\%$"
+        }
+      ],
+      "solution": "Suppose $X \\sim \\text{N}(254, (2.5)^2)$. Using Normal C.D on a GDC with Lower $= 250$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.5$, and $\\mu = 254$, we get $p = 0.9452007$ (with $z\\text{:Low} = -1.6$, $z\\text{:Up} = 3.6 \\times 10^{99}$). Thus, $\\text{P}(X \\ge 250) \\approx 0.945$. Therefore, about $94.5\\%$ of drinks will have volume at least $250\\text{ mL}$. So, the operator's guarantee is no longer valid.",
+      "ai_explanation": {
+        "concept_rule": "Increasing the standard deviation spreads the normal distribution wider, placing more area in the lower tail below $250\\text{ mL}$ and reducing $\\text{P}(X \\ge 250)$.",
+        "step_by_step": [
+          "Update the standard deviation to $\\sigma = 2.5$ while keeping $\\mu = 254$.",
+          "Use Normal C.D with Lower $= 250$, Upper $= 9 \\times 10^{99}$, $\\sigma = 2.5$, $\\mu = 254$.",
+          "Obtain $p = 0.9452007 \\approx 0.945$ ($94.5\\%$).",
+          "Compare with the $95\\%$ guarantee: since $94.5\\% < 95\\%$, the guarantee is no longer valid."
+        ],
+        "common_pitfalls": "Forgetting to change $\\sigma$ from $2.3$ to $2.5$ in the calculator, or failing to write a clear concluding sentence comparing $94.5\\%$ to $95\\%$."
+      }
+    }
+  ]
+}

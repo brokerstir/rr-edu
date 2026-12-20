@@ -1,0 +1,115 @@
+{
+  "id": "topic_4_q36",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 36,
+  "question_text": "In a sample of $2.5$ kg bags of potatoes, the number of potatoes and their median weight is given below. Table: Median weight ($x$ g): 88, 97, 105, 110, 125, 140, 145, 150 | Number in bag ($y$): 28, 26, 26, 23, 21, 19, 18, 16. $\\overline{x} = 120$ and $\\overline{y} = 22.125$.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Copy the scatter diagram, and draw a line of best fit by eye.",
+      "final_answer": "$Scatter diagram with line of best fit drawn through the mean point $(120, 22.125)$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Plotting all $8$ points accurately on labelled axes."
+        },
+        {
+          "code": "M1",
+          "desc": "Calculating the mean point $(\\bar{x}, \\bar{y}) = (120, 22.125)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Drawing a straight line of best fit by eye passing through the mean point $(120, 22.125)$."
+        }
+      ],
+      "solution": "Plot the eight points $(88, 28)$, $(97, 26)$, $(105, 26)$, $(110, 23)$, $(125, 21)$, $(140, 19)$, $(145, 18)$, and $(150, 16)$. Calculate the mean point: $\\bar{x} = \\frac{88+97+105+110+125+140+145+150}{8} = 120$ and $\\bar{y} = \\frac{28+26+26+23+21+19+18+16}{8} = 22.125$. Draw the line of best fit by eye passing through the mean point $(120, 22.125)$ with roughly an equal number of points above and below the line.",
+      "ai_explanation": {
+        "concept_rule": "A line of best fit drawn by eye must pass through the mean point $(\\bar{x}, \\bar{y})$ and balance the points evenly on either side.",
+        "step_by_step": [
+          "Plot the $8$ data points on labelled axes ($x$ in grams, $y$ as number in bag).",
+          "Calculate $\\bar{x} = 120$ and $\\bar{y} = 22.125$ and mark the mean point $(120, 22.125)$.",
+          "Use a ruler pivoting on $(120, 22.125)$ to draw a straight line balancing the scatter points."
+        ],
+        "common_pitfalls": "Forgetting to calculate and pass the line through the mean point $(\\bar{x}, \\bar{y})$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Hence estimate the number of potatoes in a bag if the median weight is: $100$ grams.",
+      "final_answer": "$y \\approx 26$ (about $26$ potatoes in a bag)",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Reading from the line of best fit at $x = 100$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining $y \\approx 26$ and stating in context."
+        }
+      ],
+      "solution": "When $x = 100$, $y \\approx 26$. If the median weight is $100$ grams, there are about $26$ potatoes in a bag.",
+      "ai_explanation": {
+        "concept_rule": "Use the line of best fit to estimate $y$ by moving vertically from a given $x$ to the line, then horizontally to the $y$-axis.",
+        "step_by_step": [
+          "Locate $x = 100$ on the horizontal axis.",
+          "Trace vertically up to the line of best fit.",
+          "Trace horizontally across to read $y \\approx 26$."
+        ],
+        "common_pitfalls": "Read from the line of best fit, not directly from the nearest plotted data point."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Hence estimate the number of potatoes in a bag if the median weight is: $70$ grams.",
+      "final_answer": "$y \\approx 31$ (about $31$ potatoes in a bag)",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Extending the line of best fit and reading at $x = 70$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining $y \\approx 31$ and stating in context."
+        }
+      ],
+      "solution": "When $x = 70$, $y \\approx 31$. If the median weight is $70$ grams, there are about $31$ potatoes in a bag.",
+      "ai_explanation": {
+        "concept_rule": "Estimating outside the data range requires extending the line of best fit and reading the corresponding $y$-value.",
+        "step_by_step": [
+          "Extend the line of best fit to the left past $x = 88$.",
+          "Locate $x = 70$ on the horizontal axis and move vertically to the extended line.",
+          "Move horizontally to read $y \\approx 31$."
+        ],
+        "common_pitfalls": "Because $x = 70$ is outside the data range $[88, 150]$, the line may not extend accurately into that region."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Which of the estimates in b is likely to be more reliable? Give a reason for your answer.",
+      "final_answer": "$The estimate in b i is likely to be more reliable.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Identifying b i as interpolation and b ii as extrapolation."
+        },
+        {
+          "code": "A1",
+          "desc": "Concluding that b i is likely to be more reliable."
+        }
+      ],
+      "solution": "The estimate in b i is an interpolation, and the estimate in b ii is an extrapolation. So, the estimate in b i is likely to be more reliable.",
+      "ai_explanation": {
+        "concept_rule": "Interpolation (estimating within the observed range of $x$-values) is generally more reliable than extrapolation (estimating outside the observed range).",
+        "step_by_step": [
+          "Note the data range of $x$: from $88$ g to $150$ g.",
+          "Since $100 \\in [88, 150]$, part b i is an interpolation.",
+          "Since $70 < 88$, part b ii is an extrapolation.",
+          "Conclude that interpolation (b i) is more reliable."
+        ],
+        "common_pitfalls": "Reversing the terms interpolation and extrapolation."
+      }
+    }
+  ]
+}

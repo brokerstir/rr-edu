@@ -1,0 +1,85 @@
+{
+  "id": "topic_4_q79",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 79,
+  "question_text": "Discuss whether the following variables are likely to be normally distributed. Sketch a graph to illustrate the possible distribution of each variable.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "the amount of sleep a person receives per night",
+      "final_answer": "$Likely to be normally distributed$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State that the variable is likely to be normally distributed."
+        },
+        {
+          "code": "R1",
+          "desc": "Justify using symmetry and clustering around the mean due to natural variation."
+        }
+      ],
+      "solution": "The variable is likely to be normally distributed as the amount of sleep will be generally centred around the mean, but will vary due to factors such as diet, exercise, and so on. (The distribution sketch is a continuous, symmetric bell curve.)",
+      "ai_explanation": {
+        "concept_rule": "Continuous variables influenced by many small, independent factors tend to cluster symmetrically around a central mean, following a normal distribution.",
+        "step_by_step": [
+          "Identify that the variable (amount of sleep) is continuous.",
+          "Reason that most values lie close to an average, with fewer extremely low or high values.",
+          "Conclude that a symmetric bell-shaped (normal) distribution is a reasonable model."
+        ],
+        "common_pitfalls": "Be sure to give a statistical reason (centred around a mean, continuous variation) rather than simply stating 'yes'."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "the number of lollies in a sample of 500 g bags of lollies",
+      "final_answer": "$Not likely to be normally distributed$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State that the variable is not likely to be normally distributed."
+        },
+        {
+          "code": "R1",
+          "desc": "Justify because it is a discrete variable, even though it may appear symmetric."
+        }
+      ],
+      "solution": "The variable is not likely to be normally distributed as it is a discrete variable. The number of lollies may vary from bag to bag, so the distribution may appear symmetric. (The distribution sketch is a symmetric discrete bar chart.)",
+      "ai_explanation": {
+        "concept_rule": "The normal distribution strictly models continuous random variables. Discrete count variables can approximate a normal shape but are not themselves normally distributed.",
+        "step_by_step": [
+          "Determine whether the variable (number of lollies in a bag) is continuous or discrete.",
+          "Recognise it is discrete because lollies are counted in whole numbers.",
+          "Conclude that it is not strictly normally distributed, even if its histogram appears symmetric."
+        ],
+        "common_pitfalls": "Students often assume that any symmetric distribution is normal; remember that a normal distribution must also be continuous."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "the ages of people attending a high school musical.",
+      "final_answer": "$Not likely to be normally distributed$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State that the variable is not likely to be normally distributed."
+        },
+        {
+          "code": "R1",
+          "desc": "Justify by noting the expected asymmetry / positive skew."
+        }
+      ],
+      "solution": "The variable is not likely to be normally distributed as it is more likely that there would be more people younger than the mean age than there are older. The distribution may be positively skewed. (The distribution sketch rises sharply on the left and has a longer tail to the right.)",
+      "ai_explanation": {
+        "concept_rule": "A normal distribution must be symmetric about its mean. Data that is skewed (with a longer tail on one side) is not normally distributed.",
+        "step_by_step": [
+          "Consider the shape of the age distribution.",
+          "Recognise that there tend to be more younger people than older people relative to the mean age, creating a tail toward higher ages.",
+          "Conclude the distribution is positively skewed, and therefore not normal."
+        ],
+        "common_pitfalls": "Ensure you distinguish positive skew (tail to the right, toward higher values) from negative skew (tail to the left, toward lower values)."
+      }
+    }
+  ]
+}

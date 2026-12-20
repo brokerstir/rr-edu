@@ -1,0 +1,136 @@
+{
+  "id": "topic_4_q47",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 47,
+  "question_text": "A hospital recorded the age and gender of its 1020 melanoma patients over one year. The data is shown alongside. Table ( | $< 40$ | $40 - 59$ | $\\geqslant 60$ | Total): Male | 56 | 127 | (blank) | (blank); Female | 75 | 113 | 230 | (blank); Total | (blank) | (blank) | (blank) | 1020.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Complete the table.",
+      "final_answer": "$Completed two-way table with totals $602$, $418$ (rows), $131$, $240$, $649$ (columns), and grand total $1020$$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly calculate row totals ($602$ and $418$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculate column totals ($131$, $240$, $649$) and grand total ($1020$)."
+        }
+      ],
+      "solution": "Completed table: Male: $<40$ is $56$, $40\\text{-}59$ is $127$, $\\geqslant 60$ is $419$, Total is $602$. Female: $<40$ is $75$, $40\\text{-}59$ is $113$, $\\geqslant 60$ is $230$, Total is $418$. Total: $<40$ is $131$, $40\\text{-}59$ is $240$, $\\geqslant 60$ is $649$, Grand Total is $1020$.",
+      "ai_explanation": {
+        "concept_rule": "In a two-way table, each row total equals the sum of entries in that row, each column total equals the sum of entries in that column, and the sum of row totals must equal the sum of column totals.",
+        "step_by_step": [
+          "Sum Male row: $56 + 127 + 419 = 602$.",
+          "Sum Female row: $75 + 113 + 230 = 418$.",
+          "Sum age columns: $<40$: $56 + 75 = 131$; $40\\text{-}59$: $127 + 113 = 240$; $\\geqslant 60$: $419 + 230 = 649$.",
+          "Verify grand total: $602 + 418 = 1020$ and $131 + 240 + 649 = 1020$."
+        ],
+        "common_pitfalls": "Skipping the cross-check between the sum of row totals and the sum of column totals, which catches arithmetic slips."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the probability that a randomly selected melanoma patient was: male",
+      "final_answer": "$0.590$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Form fraction $\\frac{602}{1020}$ using Male total and grand total."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $\\approx 0.590$."
+        }
+      ],
+      "solution": "$602$ out of the $1020$ patients were male. $\\therefore \\text{P(male)} \\approx \\frac{602}{1020} \\approx 0.590$",
+      "ai_explanation": {
+        "concept_rule": "A marginal probability from a two-way table is found by dividing the row or column total by the grand total.",
+        "step_by_step": [
+          "Read the Male row total: $602$.",
+          "Read the grand total: $1020$.",
+          "Calculate $\\frac{602}{1020} \\approx 0.590$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Rounding to $0.59$ instead of including the trailing zero for 3 significant figures ($0.590$)."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the probability that a randomly selected melanoma patient was: female and younger than 40",
+      "final_answer": "$0.0735$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify cell value $75$ and grand total $1020$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $\\frac{75}{1020} \\approx 0.0735$."
+        }
+      ],
+      "solution": "$75$ out of the $1020$ patients were female and younger than $40$. $\\therefore \\text{P(female and younger than 40)} \\approx \\frac{75}{1020} \\approx 0.0735$",
+      "ai_explanation": {
+        "concept_rule": "A joint probability (using 'and') from a two-way table is the intersecting cell frequency divided by the grand total.",
+        "step_by_step": [
+          "Locate the intersection of the Female row and the $<40$ column: $75$.",
+          "Divide by the grand total of $1020$.",
+          "Evaluate $\\frac{75}{1020} \\approx 0.0735$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Dividing by the Female total ($418$) or the $<40$ total ($131$) instead of the grand total ($1020$)."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "Find the probability that a randomly selected melanoma patient was: 60 or older, given they were female",
+      "final_answer": "$0.550$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Restrict denominator to the $418$ female patients and use numerator $230$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $\\frac{230}{418} \\approx 0.550$."
+        }
+      ],
+      "solution": "$230$ out of the $418$ female patients were $60$ or older. $\\therefore \\text{P(60 or older, given they were female)} \\approx \\frac{230}{418} \\approx 0.550$",
+      "ai_explanation": {
+        "concept_rule": "Conditional probability restricts the sample space to the given condition: $\\text{P}(A \\mid B) = \\frac{n(A \\cap B)}{n(B)}$.",
+        "step_by_step": [
+          "Restrict attention to the Female row (total $418$).",
+          "Find the count of females aged $\\geqslant 60$: $230$.",
+          "Calculate $\\frac{230}{418} \\approx 0.550$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Dividing by the grand total ($1020$) or by the $\\geqslant 60$ column total ($649$) instead of the given condition total ($418$)."
+      }
+    },
+    {
+      "subpart": "b iv",
+      "stem": "Find the probability that a randomly selected melanoma patient was: male, given they were 40 or older.",
+      "final_answer": "$0.614$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find males aged $40$ or older ($127 + 419 = 546$) and all patients aged $40$ or older ($240 + 649 = 889$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $\\frac{546}{889} \\approx 0.614$."
+        }
+      ],
+      "solution": "$127 + 419 = 546$ out of the $240 + 649 = 889$ patients who were $40$ or older were male. $\\therefore \\text{P(male, given they were 40 or older)} \\approx \\frac{546}{889} \\approx 0.614$",
+      "ai_explanation": {
+        "concept_rule": "For conditional probability involving a combined group ('40 or older'), sum both the relevant numerator cells and the corresponding column totals for the denominator.",
+        "step_by_step": [
+          "Combine columns $40\\text{-}59$ and $\\geqslant 60$ for the total: $240 + 649 = 889$.",
+          "Combine columns $40\\text{-}59$ and $\\geqslant 60$ in the Male row: $127 + 419 = 546$.",
+          "Calculate $\\frac{546}{889} \\approx 0.614$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Only using the $40\\text{-}59$ column or forgetting to include the $\\geqslant 60$ column in either the numerator or denominator."
+      }
+    }
+  ]
+}

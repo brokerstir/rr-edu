@@ -1,0 +1,89 @@
+{
+  "id": "topic_4_q23",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 23,
+  "question_text": "After a 10 minute run, a class of 24 students measured their pulse rates. The results were: 85, 106, 148, 112, 105, 96, 100, 108, 135, 126, 144, 156, 98, 108, 112, 128, 148, 140, 120, 123, 133, 144, 118, 125",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Construct a five-number summary for the data.",
+      "final_answer": "$\\text{minimum} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{maximum} = 156$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Order all 24 data values and split them into two halves of 12."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculate $\\text{median} = 121.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculate $Q_1 = 107$ and $Q_3 = 137.5$ and state the full five-number summary."
+        }
+      ],
+      "solution": "The ordered data set is: $85, 96, 98, 100, 105, 106, 108, 108, 112, 112, 118, 120, 123, 125, 126, 128, 133, 135, 140, 144, 144, 148, 148, 156$ (24 data values). The median is the average of the 12th and 13th values: $\\frac{120 + 123}{2} = 121.5$. The lower half has 12 values, so $Q_1$ is the average of the 6th and 7th values: $\\frac{106 + 108}{2} = 107$. The upper half has 12 values, so $Q_3$ is the average of the 18th and 19th values: $\\frac{135 + 140}{2} = 137.5$. So the five-number summary is: $\\text{minimum} = 85$, $Q_1 = 107$, $\\text{median} = 121.5$, $Q_3 = 137.5$, $\\text{maximum} = 156$.",
+      "ai_explanation": {
+        "concept_rule": "For an even data set of size $n = 24$, the median averages the 12th and 13th values, $Q_1$ averages the 6th and 7th values of the lower half, and $Q_3$ averages the 6th and 7th values of the upper half.",
+        "step_by_step": [
+          "Sort the 24 pulse rates in ascending order to identify $\\text{min} = 85$ and $\\text{max} = 156$.",
+          "Find the median: $\\frac{120 + 123}{2} = 121.5$.",
+          "Find $Q_1$ from the first 12 values: $\\frac{106 + 108}{2} = 107$.",
+          "Find $Q_3$ from the last 12 values: $\\frac{135 + 140}{2} = 137.5$."
+        ],
+        "common_pitfalls": "Dropping repeated values (like 108, 112, 144, 148) when ordering the data set."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Draw a box plot to represent the data.",
+      "final_answer": "$Box plot with $\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Draw a properly scaled horizontal axis labeled 'pulse rate' from $80$ to $160$."
+        },
+        {
+          "code": "A1",
+          "desc": "Accurately plot the whiskers ($85, 156$), box edges ($107, 137.5$), and median line ($121.5$)."
+        }
+      ],
+      "solution": "Draw a horizontal axis labeled 'pulse rate' scaled from $80$ to $160$. Plot whiskers at $85$ and $156$, a rectangular box from $Q_1 = 107$ to $Q_3 = 137.5$, and a vertical line inside the box at $\\text{median} = 121.5$.",
+      "ai_explanation": {
+        "concept_rule": "A box plot visually displays the five-number summary on a uniformly scaled number line with a labeled axis.",
+        "step_by_step": [
+          "Set up a horizontal axis with ticks every $1$ unit and labels every $10$ units from $80$ to $160$, labeled 'pulse rate'.",
+          "Mark points at $85$ and $156$ for the ends of the whiskers.",
+          "Draw the box between $107$ and $137.5$ and draw the median line at $121.5$."
+        ],
+        "common_pitfalls": "Using an uneven scale or forgetting the axis label 'pulse rate'."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the range and interquartile range.",
+      "final_answer": "$\\text{Range} = 71, \\text{IQR} = 30.5$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Calculate $\\text{Range} = 156 - 85 = 71$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $\\text{IQR} = 137.5 - 107 = 30.5$."
+        }
+      ],
+      "solution": "$\\text{Range} = \\text{maximum} - \\text{minimum} = 156 - 85 = 71$. $\\text{IQR} = Q_3 - Q_1 = 137.5 - 107 = 30.5$.",
+      "ai_explanation": {
+        "concept_rule": "$\\text{Range} = \\text{max} - \\text{min}$ and $\\text{IQR} = Q_3 - Q_1$.",
+        "step_by_step": [
+          "Compute range: $156 - 85 = 71$.",
+          "Compute IQR: $137.5 - 107 = 30.5$."
+        ],
+        "common_pitfalls": "Making arithmetic errors when subtracting decimal values ($137.5 - 107$)."
+      }
+    }
+  ]
+}

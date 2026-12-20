@@ -1,0 +1,109 @@
+{
+  "id": "topic_4_q67",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 67,
+  "question_text": "This Venn diagram illustrates the number of students in a particular class who play hockey ($H$) and tennis ($T$). [Venn diagram $U$ with circles $H$ and $T$: $H$ only has $(11)$, overlap has $(8)$, $T$ only has $(4)$, outside both circles has $(2)$.] A student from the class is picked at random. Find the probability that the student:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "plays hockey",
+      "final_answer": "$\\frac{19}{25}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Finds total students $11 + 8 + 4 + 2 = 25$ and total in $H$ as $11 + 8 = 19$."
+        },
+        {
+          "code": "A1",
+          "desc": "Writes $P(H) = \\frac{19}{25}$."
+        }
+      ],
+      "solution": "There are $11 + 8 + 4 + 2 = 25$ students. $P(H) = \\frac{11 + 8}{25} = \\frac{19}{25}$.",
+      "ai_explanation": {
+        "concept_rule": "Probability from a Venn diagram: sum the regions belonging to event $H$ and divide by total cardinality $n(U)$.",
+        "step_by_step": [
+          "Sum all four regions to find the total number of students: $11 + 8 + 4 + 2 = 25$.",
+          "Sum the two regions inside circle $H$: $11 + 8 = 19$.",
+          "Form the fraction $\\frac{19}{25}$."
+        ],
+        "common_pitfalls": "Using only the ``H only'' region (11) instead of including the intersection (8)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "does not play tennis",
+      "final_answer": "$\\frac{13}{25}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sums regions outside circle $T$: $11 + 2 = 13$."
+        },
+        {
+          "code": "A1",
+          "desc": "Writes $P(T') = \\frac{13}{25}$."
+        }
+      ],
+      "solution": "$P(T') = \\frac{11 + 2}{25} = \\frac{13}{25}$.",
+      "ai_explanation": {
+        "concept_rule": "Complement probability: $P(T')$ consists of all elements in the universal set outside circle $T$.",
+        "step_by_step": [
+          "Identify the regions outside circle $T$: $H$ only ($11$) and neither ($2$).",
+          "Add them together: $11 + 2 = 13$.",
+          "Divide by the total $25$ to get $\\frac{13}{25}$."
+        ],
+        "common_pitfalls": "Forgetting the 2 students outside both circles when counting $T'$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "plays at least one of the two sports",
+      "final_answer": "$\\frac{23}{25}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identifies ``at least one sport'' as the union $H \\cup T$ with $11 + 8 + 4 = 23$ students."
+        },
+        {
+          "code": "A1",
+          "desc": "Writes $P(H \\cup T) = \\frac{23}{25}$."
+        }
+      ],
+      "solution": "$P(\\text{plays at least one sport}) = P(H \\cup T) = \\frac{11 + 8 + 4}{25} = \\frac{23}{25}$.",
+      "ai_explanation": {
+        "concept_rule": "Union of events: ``at least one'' corresponds to $H \\cup T$ (all elements inside either circle or both).",
+        "step_by_step": [
+          "Sum all regions inside circles $H$ and $T$: $11 + 8 + 4 = 23$ (or use complement $25 - 2 = 23$).",
+          "Divide by the total number of students: $\\frac{23}{25}$."
+        ],
+        "common_pitfalls": "Adding $n(H) + n(T) = 19 + 12 = 31$ and double-counting the intersection of 8."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "plays tennis given that they play hockey.",
+      "final_answer": "$\\frac{8}{19}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Restricts sample space to circle $H$ ($11 + 8 = 19$) and takes the intersection ($8$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Writes $P(T | H) = \\frac{8}{19}$."
+        }
+      ],
+      "solution": "$P(T | H) = \\frac{8}{11 + 8} = \\frac{8}{19}$.",
+      "ai_explanation": {
+        "concept_rule": "Conditional probability: $P(T | H) = \\frac{n(T \\cap H)}{n(H)}$.",
+        "step_by_step": [
+          "Take the intersection count $n(T \\cap H) = 8$ as the numerator.",
+          "Take the total count inside circle $H$, $n(H) = 11 + 8 = 19$, as the denominator.",
+          "Write the resulting fraction $\\frac{8}{19}$."
+        ],
+        "common_pitfalls": "Using 12 ($n(T)$) in the denominator instead of 19 ($n(H)$)."
+      }
+    }
+  ]
+}

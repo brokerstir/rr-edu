@@ -1,0 +1,49 @@
+{
+  "id": "topic_4_q94",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 94,
+  "question_text": "Bao is a potato farmer. Between two harvests, he decides to change the fertiliser he uses. A sample of 100 potatoes is taken from each harvest, and the weights of each sample, in grams, are summarised below: Before change: Sample mean = 183, Sample standard deviation = 5.83; After change: Sample mean = 184, Sample standard deviation = 2.35. Conduct a two-sample $t$-test to determine whether the change in fertiliser has increased the mean weight of potatoes. Use a 5% level of significance.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Conduct a two-sample $t$-test to determine whether the change in fertiliser has increased the mean weight of potatoes. Use a 5% level of significance.",
+      "final_answer": "$Accept $H_0$ (cannot conclude the new fertiliser increased the mean weight)$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Define $\\mu_1, \\mu_2$ and state $H_0: \\mu_1 = \\mu_2$ and $H_1: \\mu_1 < \\mu_2$ at $\\alpha = 0.05$."
+        },
+        {
+          "code": "M1",
+          "desc": "Perform a pooled two-sample $t$-test with $\\bar{x}_1 = 183, s_1 = 5.83, n_1 = 100$ and $\\bar{x}_2 = 184, s_2 = 2.35, n_2 = 100$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain test statistic $t \\approx -1.59$ (with $\\text{df} = 198$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $p\\text{-value} \\approx 0.0566$."
+        },
+        {
+          "code": "R1",
+          "desc": "Compare $p\\text{-value} > 0.05 = \\alpha$, accept $H_0$, and state the conclusion in context."
+        }
+      ],
+      "solution": "Step 1: Let $\\mu_1$ be the population mean weight before the change in fertiliser, and $\\mu_2$ be the population mean weight after the change in fertiliser. The hypotheses to be considered are: $H_0: \\mu_1 = \\mu_2$ (the new fertiliser is no better than the old fertiliser) and $H_1: \\mu_1 < \\mu_2$ (the new fertiliser is better than the old fertiliser). Step 2: The significance level is $\\alpha = 0.05$. Step 3: Using technology (2-Sample tTest with $\\mu_1 < \\mu_2$, $\\bar{x}_1 = 183$, $s_{x1} = 5.83$, $n_1 = 100$, $\\bar{x}_2 = 184$, $s_{x2} = 2.35$, $n_2 = 100$, Pooled: On), $\\text{df} = 198$ and $t = -1.590885$, so $t \\approx -1.59$. Step 4: From the calculator screenshot, $p = 0.05661539$, so $p\\text{-value} \\approx 0.0566$. Step 5: Since the $p\\text{-value} > 0.05 = \\alpha$, we do not have enough evidence to reject $H_0$ in favour of $H_1$ on a $5\\%$ level of significance. We therefore accept $H_0$. Step 6: Since we have accepted $H_0$, we cannot conclude that the change in fertiliser has increased the mean weight of potatoes.",
+      "ai_explanation": {
+        "concept_rule": "A two-sample $t$-test compares the means of two independent populations. When pooling is turned on (assuming equal population variances), $\\text{df} = n_1 + n_2 - 2$.",
+        "step_by_step": [
+          "Define $\\mu_1$ (before change) and $\\mu_2$ (after change) and write $H_0: \\mu_1 = \\mu_2$, $H_1: \\mu_1 < \\mu_2$.",
+          "Note the significance level $\\alpha = 0.05$.",
+          "Enter the summary statistics into the calculator's 2-Sample tTest with $\\mu_1 < \\mu_2$ and Pooled: On.",
+          "Read off $t \\approx -1.59$ and $p \\approx 0.0566$.",
+          "Because $0.0566 > 0.05$, fail to reject (accept) $H_0$ and conclude there is insufficient evidence that the new fertiliser increased the mean weight."
+        ],
+        "common_pitfalls": "Reversing the inequality in $H_1$ (writing $\\mu_1 > \\mu_2$ when $\\mu_1$ represents 'before' and $\\mu_2$ represents 'after'), or misreading $0.0566$ as smaller than $0.05$."
+      }
+    }
+  ]
+}

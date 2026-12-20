@@ -1,0 +1,88 @@
+{
+  "id": "topic_4_q19",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 19,
+  "question_text": "For each of the following data sets, find: i the median; ii $Q_1$ and $Q_3$; iii the range; iv the interquartile range.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "7, 8, 8, 10, 11, 13, 14, 14, 15, 18, 21",
+      "final_answer": "$13$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses $n = 11$ to find median position $\\frac{11+1}{2} = 6$."
+        },
+        {
+          "code": "A1",
+          "desc": "Identifies the 6th value in the ordered list as 13."
+        }
+      ],
+      "solution": "The ordered data set is: $7, 8, 8, 10, 11, 13, 14, 14, 15, 18, 21$ ($11$ data values). Since $n = 11$, $\\frac{n+1}{2} = 6$. Therefore, the median is the 6th data value. Crossing off values from both ends leaves $13$, so $\\text{median} = 13$.",
+      "ai_explanation": {
+        "concept_rule": "For an odd number of ordered data values $n$, the median is the single middle value at position $\\frac{n+1}{2}$.",
+        "step_by_step": [
+          "Confirm the data set is ordered and count $n = 11$.",
+          "Compute $\\frac{11+1}{2} = 6$.",
+          "Read the 6th data value from the ordered list, which is $13$."
+        ],
+        "common_pitfalls": "Forgetting to arrange unsorted data in ascending order before locating the middle value."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "35, 32, 19, 26, 18, 22, 41, 43",
+      "final_answer": "$Q_1 = 8,\\ Q_3 = 15$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Excludes the median (13) and splits the remaining data into lower and upper halves of 5 values each."
+        },
+        {
+          "code": "A1",
+          "desc": "Finds $Q_1 = 8$ as the median of the lower half."
+        },
+        {
+          "code": "A1",
+          "desc": "Finds $Q_3 = 15$ as the median of the upper half."
+        }
+      ],
+      "solution": "Since the median is a data value we now ignore it and split the remaining data into two: lower half: $7, 8, 8, 10, 11$; upper half: $14, 14, 15, 18, 21$. $Q_1 = \\text{median of lower half} = 8$. $Q_3 = \\text{median of upper half} = 15$.",
+      "ai_explanation": {
+        "concept_rule": "When $n$ is odd, exclude the median value itself when splitting the ordered set into equal lower and upper halves to find $Q_1$ and $Q_3$.",
+        "step_by_step": [
+          "Remove the median value ($13$).",
+          "Take the lower half ($7, 8, 8, 10, 11$) and identify its middle value: $Q_1 = 8$.",
+          "Take the upper half ($14, 14, 15, 18, 21$) and identify its middle value: $Q_3 = 15$."
+        ],
+        "common_pitfalls": "Including the median value ($13$) in either the lower half or upper half."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "38, 25, 14, 20, 39, 16, 52, 46, 37, 29, 18, 27",
+      "final_answer": "$14$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Applies $\\text{Range} = \\text{maximum} - \\text{minimum} = 21 - 7$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluates range as 14."
+        }
+      ],
+      "solution": "$\\text{Range} = \\text{maximum} - \\text{minimum} = 21 - 7 = 14$.",
+      "ai_explanation": {
+        "concept_rule": "The range measures the total spread of a data set and equals the largest value minus the smallest value.",
+        "step_by_step": [
+          "Identify the minimum value ($7$) and maximum value ($21$).",
+          "Subtract: $21 - 7 = 14$."
+        ],
+        "common_pitfalls": "Writing the range as an interval ($7$ to $21$) rather than computing the single difference ($14$)."
+      }
+    }
+  ]
+}

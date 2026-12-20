@@ -1,0 +1,96 @@
+{
+  "id": "topic_4_q84",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 84,
+  "question_text": "Containers of a particular brand of ice cream have a capacity of $1050\\text{ mL}$. They are advertised as containing $1\\text{ litre}$ of ice cream. The quantity of ice cream added to each container is normally distributed with mean $1020\\text{ mL}$ and standard deviation $17\\text{ mL}$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the probability that the container has less than the advertised capacity.",
+      "final_answer": "$0.120$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines $X \\sim \\text{N}(1020, 17^2)$ and writes $\\text{P}(X \\le 1000)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Uses technology (Normal C.D: Lower $= -9 \\times 10^{99}$, Upper $= 1000$, $\\sigma = 17$, $\\mu = 1020$) to obtain $0.11970343 \\approx 0.120$"
+        }
+      ],
+      "solution": "Let the capacity of a randomly selected container be $X\\text{ mL}$. So, $X \\sim \\text{N}(1020, 17^2)$. Using Normal C.D on a GDC with Lower $= -9 \\times 10^{99}$, Upper $= 1000$, $\\sigma = 17$, and $\\mu = 1020$, we get $p = 0.11970343$ (with $z\\text{:Low} = -5.294 \\times 10^{98}$, $z\\text{:Up} = -1.1764706$). Therefore, $\\text{P}(X \\le 1000) \\approx 0.120$.",
+      "ai_explanation": {
+        "concept_rule": "For a continuous normal random variable $X \\sim \\text{N}(\\mu, \\sigma^2)$, $\\text{P}(X \\le a) = \\text{P}(X < a)$ is computed with a GDC Normal CDF using a very large negative number as the lower bound.",
+        "step_by_step": [
+          "Define the random variable $X \\sim \\text{N}(1020, 17^2)$.",
+          "Sketch the normal curve centered at $1020$ and shade the region to the left of $1000$.",
+          "Enter Lower $= -9 \\times 10^{99}$, Upper $= 1000$, $\\sigma = 17$, and $\\mu = 1020$ into Normal C.D.",
+          "Read $p = 0.11970343$ and round to $3$ significant figures to obtain $0.120$."
+        ],
+        "common_pitfalls": "Entering the variance $17^2 = 289$ instead of the standard deviation $\\sigma = 17$ into the calculator, or rounding $0.1197$ to $0.119$ instead of $0.120$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the percentage of containers that overflow.",
+      "final_answer": "$3.88\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identifies the overflow event as $X \\ge 1050$ and enters parameters into Normal C.D"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $\\text{P}(X \\ge 1050) = 0.0388066 \\approx 0.0388$"
+        },
+        {
+          "code": "A1",
+          "desc": "Converts the probability to a percentage: about $3.88\\%$ of containers overflow"
+        }
+      ],
+      "solution": "A container overflows if its capacity exceeds $1050\\text{ mL}$. Using Normal C.D on a GDC with Lower $= 1050$, Upper $= 9 \\times 10^{99}$, $\\sigma = 17$, and $\\mu = 1020$, we get $p = 0.0388066$ (with $z\\text{:Low} = 1.76470588$, $z\\text{:Up} = 5.2941 \\times 10^{98}$). Thus, $\\text{P}(X \\ge 1050) \\approx 0.0388$. Therefore, about $3.88\\%$ of containers overflow.",
+      "ai_explanation": {
+        "concept_rule": "Upper-tail normal probabilities $\\text{P}(X \\ge a)$ are evaluated using a GDC Normal CDF with $a$ as the lower bound and a very large positive number (e.g., $9 \\times 10^{99}$) as the upper bound.",
+        "step_by_step": [
+          "Express the overflow condition as $\\text{P}(X \\ge 1050)$.",
+          "Sketch the normal curve centered at $1020$ and shade the upper tail above $1050$.",
+          "Input Lower $= 1050$, Upper $= 9 \\times 10^{99}$, $\\sigma = 17$, $\\mu = 1020$ into Normal C.D to get $0.0388066$.",
+          "Multiply by $100\\%$ to state that approximately $3.88\\%$ of containers overflow."
+        ],
+        "common_pitfalls": "Giving the decimal probability $0.0388$ instead of converting to a percentage ($3.88\\%$) when the question asks for a percentage."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "A sample of $75$ containers are taken. Find the probability that at most three of the containers overflow.",
+      "final_answer": "$0.668$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines a binomial model $Y \\sim \\text{B}(75, 0.0388)$ using the probability from part b"
+        },
+        {
+          "code": "M1",
+          "desc": "Sets up the cumulative binomial probability $\\text{P}(Y \\le 3)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Uses technology (BinomialCD) to obtain $\\text{P}(Y \\le 3) = 0.6678189784 \\approx 0.668$"
+        }
+      ],
+      "solution": "Let $Y$ be the number of containers which overflow. Here $n = 75$, so $Y = 0, 1, 2, 3, \\ldots, 75$ and $p \\approx 0.0388$ (from part b). Thus, $Y \\sim \\text{B}(75, 0.0388)$. Using technology, $\\text{BinomialCD}(3, 75, 0.0388066) = 0.6678189784$. Therefore, $\\text{P}(Y \\le 3) \\approx 0.668$.",
+      "ai_explanation": {
+        "concept_rule": "When a fixed number $n$ of independent trials each have a constant probability $p$ of success, the count of successes $Y$ follows a binomial distribution $Y \\sim \\text{B}(n, p)$. Note that 'at most $3$' means $Y \\le 3$.",
+        "step_by_step": [
+          "Define $Y$ as the number of overflowing containers out of $n = 75$.",
+          "Use the unrounded overflow probability $p \\approx 0.0388066$ from part b to model $Y \\sim \\text{B}(75, 0.0388066)$.",
+          "Calculate $\\text{P}(Y \\le 3)$ using the cumulative binomial distribution function $\\text{BinomialCD}$.",
+          "Round $0.6678189784$ to $3$ significant figures to get $0.668$."
+        ],
+        "common_pitfalls": "Using Binomial PD for $Y = 3$ instead of Binomial CD for $Y \\le 3$, or losing accuracy by using a prematurely rounded value of $p$."
+      }
+    }
+  ]
+}

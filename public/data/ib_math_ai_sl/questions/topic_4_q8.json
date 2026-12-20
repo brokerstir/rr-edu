@@ -1,0 +1,107 @@
+{
+  "id": "topic_4_q8",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 8,
+  "question_text": "The following marks out of 100 were obtained by students in a Chemistry examination: 79, 29, 40, 33, 75, 74, 64, 40, 53, 95, 60, 86, 58, 51, 66, 53, 87, 43, 91, 58, 57, 68, 32, 65, 77, 44, 72, 24, 55, 77.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Construct a tally and frequency table for this data using class intervals $0 - 9$, $10 - 19$, ..., $90 - 99$.",
+      "final_answer": "$Frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$; Total $= 30$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Construct grouped frequency table with equal class intervals of width 10 (0-9 through 90-99) and tallies"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct frequencies (0, 0, 2, 2, 4, 7, 5, 6, 2, 2) and Total $= 30$"
+        }
+      ],
+      "solution": "Grouped frequency table — Marks (Frequency): 0-9 (0), 10-19 (0), 20-29 (2), 30-39 (2), 40-49 (4), 50-59 (7), 60-69 (5), 70-79 (6), 80-89 (2), 90-99 (2). Total $= 30$.",
+      "ai_explanation": {
+        "concept_rule": "Grouped frequency tables organise data into non-overlapping class intervals of equal width, using tallies to reduce counting errors before recording final frequencies.",
+        "step_by_step": [
+          "Set up intervals of width 10 from 0-9 up to 90-99.",
+          "Tally each mark into its correct interval.",
+          "Convert tallies to frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$.",
+          "Check the sum: $0 + 0 + 2 + 2 + 4 + 7 + 5 + 6 + 2 + 2 = 30$."
+        ],
+        "common_pitfalls": "Omitting the empty classes (0-9 and 10-19) or using overlapping intervals such as 10-20 and 20-30."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Draw a column graph of the data.",
+      "final_answer": "$Histogram with touching bars of heights $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Draw labelled axes with marks scaled 0 to 100 and touching bars for each class interval"
+        },
+        {
+          "code": "A1",
+          "desc": "Plot accurate bar heights matching the frequency table"
+        }
+      ],
+      "solution": "A frequency histogram with vertical axis 'frequency' (0 to 10) and horizontal axis 'marks' (0, 10, 20, ..., 90, 100), with touching bars corresponding to frequencies: 0-9: 0, 10-19: 0, 20-29: 2, 30-39: 2, 40-49: 4, 50-59: 7, 60-69: 5, 70-79: 6, 80-89: 2, 90-99: 2.",
+      "ai_explanation": {
+        "concept_rule": "A frequency histogram represents grouped numerical data with adjacent (touching) bars of width equal to the class interval and height equal to the frequency.",
+        "step_by_step": [
+          "Label the horizontal axis 'marks' with boundary ticks at $0, 10, 20, \\dots, 90$ and the vertical axis 'frequency'.",
+          "Leave height $0$ for the 0-9 and 10-19 intervals.",
+          "Draw touching rectangular bars for the remaining intervals at heights $2, 2, 4, 7, 5, 6, 2, 2$."
+        ],
+        "common_pitfalls": "Leaving gaps between bars of non-zero adjacent intervals or shifting the bars half a unit off their boundary labels."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Write down the modal class.",
+      "final_answer": "$50 - 59$ marks",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the modal class as $50 - 59$ marks"
+        }
+      ],
+      "solution": "The modal class is $50 - 59$ marks.",
+      "ai_explanation": {
+        "concept_rule": "The modal class of a grouped data set is the class interval with the highest frequency (represented by the tallest bar in the histogram).",
+        "step_by_step": [
+          "Find the maximum frequency in the table/histogram: $7$.",
+          "Identify the corresponding class interval: $50 - 59$ marks."
+        ],
+        "common_pitfalls": "Reporting the frequency ($7$) instead of the interval ($50 - 59$ marks)."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "If the number of marks required to pass was 50, what percentage of students passed the examination?",
+      "final_answer": "$73.3\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum frequencies for passing marks ($50$ and above) and divide by $30$: $\\frac{7 + 5 + 6 + 2 + 2}{30} \\times 100\\%$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain approximately $73.3\\%$"
+        }
+      ],
+      "solution": "$\\frac{7 + 5 + 6 + 2 + 2}{30} \\times 100\\% \\approx 73.3\\%$ of students passed the examination.",
+      "ai_explanation": {
+        "concept_rule": "Assuming a passing mark of $50$, the percentage of students who passed is found by summing the frequencies of all classes from $50$ upwards, dividing by the total number of students, and multiplying by $100\\%$.",
+        "step_by_step": [
+          "Identify the passing intervals: $50-59$, $60-69$, $70-79$, $80-89$, and $90-99$.",
+          "Add their frequencies: $7 + 5 + 6 + 2 + 2 = 22$.",
+          "Calculate the percentage: $\\frac{22}{30} \\times 100\\% \\approx 73.333\\%$.",
+          "Round to 1 decimal place: $73.3\\%$."
+        ],
+        "common_pitfalls": "Including the $40 - 49$ interval in the passing count."
+      }
+    }
+  ]
+}

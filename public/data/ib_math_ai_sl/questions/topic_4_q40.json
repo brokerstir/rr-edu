@@ -1,0 +1,118 @@
+{
+  "id": "topic_4_q40",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 40,
+  "question_text": "The average height $h$ (in mm) of grass $t$ days after being mowed, is shown in the table below. | Time ($t$ days) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Height ($h$ mm) | 5 | 5.7 | 5.7 | 6.2 | 6.8 | 7.1 | 8 | 8.3 | 9 | 9.3 |",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate Pearson's product-moment correlation coefficient $r$.",
+      "final_answer": "$r \\approx 0.993$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Performs linear regression on the $10$ data points using a GDC."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct Pearson's correlation coefficient $r \\approx 0.993$."
+        }
+      ],
+      "solution": "Using technology (LinearReg $ax+b$) on the data pairs $(t, h)$ gives $a = 0.48787878$, $b = 4.91454545$, $r = 0.99265002$, and $r^2 = 0.98535406$. So, $r \\approx 0.993$.",
+      "ai_explanation": {
+        "concept_rule": "Use the GDC's linear regression function to calculate Pearson's correlation coefficient $r$ accurately.",
+        "step_by_step": [
+          "Enter the time values $t$ ($0$ to $9$) into List 1 and height values $h$ into List 2.",
+          "Run LinearReg($ax+b$) to get $r = 0.99265002$.",
+          "Round $r$ to $3$ significant figures to obtain $0.993$."
+        ],
+        "common_pitfalls": "Missing one of the repeated $5.7$ values when typing the height data into the GDC."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Explain the significance of the size and sign of $r$.",
+      "final_answer": "$Very strong, positive correlation$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Links $r$ being very close to $1$ to a very strong correlation."
+        },
+        {
+          "code": "R1",
+          "desc": "Links positive sign of $r$ to a positive correlation (increase in one variable results in increase in the other)."
+        }
+      ],
+      "solution": "$r$ is very close to $1$ which indicates a very strong correlation between the variables. The sign of $r$ is positive which indicates that the variables are positively correlated. An increase in one variable results in an increase in the other.",
+      "ai_explanation": {
+        "concept_rule": "Both the magnitude ($|r|$ close to $1$) and sign ($+$ or $-$) of Pearson's correlation coefficient determine how the relationship is interpreted.",
+        "step_by_step": [
+          "Note that $|r| \\approx 0.993$ is extremely close to $1$, showing a very strong linear association.",
+          "Note that $r > 0$, meaning as time increases, grass height increases.",
+          "Summarize both aspects clearly."
+        ],
+        "common_pitfalls": "Only writing 'strong positive' without explaining what the sign and closeness to $1$ actually mean."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the:",
+      "final_answer": "",
+      "mark_breakdown": [],
+      "solution": "",
+      "ai_explanation": null
+    },
+    {
+      "subpart": "c i",
+      "stem": "height of the grass after 14 days",
+      "final_answer": "$11.7 \\text{ mm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses the regression line $h \\approx 0.4879t + 4.9145$ and substitutes $t = 14$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct predicted height of approximately $11.7 \\text{ mm}$."
+        }
+      ],
+      "solution": "From the GDC output in part a, $h \\approx 0.4879t + 4.9145$. When $t = 14$, $h \\approx 0.4879(14) + 4.9145 = 6.8306 + 4.9145 \\approx 11.7$. Therefore, after $14$ days, the grass is about $11.7 \\text{ mm}$ high.",
+      "ai_explanation": {
+        "concept_rule": "Retain extra significant figures (at least $4$) in intermediate regression coefficients before substituting to avoid rounding errors.",
+        "step_by_step": [
+          "Write the regression equation with extra precision: $h \\approx 0.4879t + 4.9145$.",
+          "Substitute $t = 14$: $h \\approx 0.4879(14) + 4.9145 = 11.7451$.",
+          "Round to $3$ significant figures: $11.7 \\text{ mm}$."
+        ],
+        "common_pitfalls": "Rounding $a$ and $b$ prematurely to $2$ significant figures, which can distort extrapolated predictions."
+      }
+    },
+    {
+      "subpart": "c ii",
+      "stem": "time required for the grass height to reach $20\\text{ mm}$.",
+      "final_answer": "$30.9 \\text{ days}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitutes $h = 20$ into $h \\approx 0.4879t + 4.9145$ and rearranges for $t$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct predicted time of approximately $30.9$ days."
+        }
+      ],
+      "solution": "When $h = 20$, $20 \\approx 0.4879t + 4.9145 \\therefore 15.0855 \\approx 0.4879t \\therefore t \\approx 30.9$. Therefore, the grass reaches a height of $20 \\text{ mm}$ after about $30.9$ days.",
+      "ai_explanation": {
+        "concept_rule": "Solve the linear regression equation inversely by substituting the target output $h$ and isolating the input variable $t$.",
+        "step_by_step": [
+          "Set $h = 20$ in $h \\approx 0.4879t + 4.9145$.",
+          "Subtract $4.9145$ from both sides: $15.0855 \\approx 0.4879t$.",
+          "Divide by $0.4879$: $t \\approx 30.919 \\approx 30.9$ days."
+        ],
+        "common_pitfalls": "Using rounded coefficients from an earlier step instead of the unrounded values stored in the GDC."
+      }
+    }
+  ]
+}

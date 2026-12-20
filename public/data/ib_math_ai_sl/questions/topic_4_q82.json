@@ -1,0 +1,73 @@
+{
+  "id": "topic_4_q82",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 82,
+  "question_text": "Suppose a population is normally distributed with mean $\\mu = 30$ and standard deviation $\\sigma = 5$. Copy and complete:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Approximately $68\\%$ of the population lies between ....... and $35$.",
+      "final_answer": "$Approximately $68\\%$ of the population lies between $25$ and $35$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly applies the empirical rule to state approximately $68\\%$ between $25$ and $35$"
+        }
+      ],
+      "solution": "Using the $68\\text{--}95\\text{--}99.7$ (empirical) rule for a normal distribution with mean $\\mu = 30$ and standard deviation $\\sigma = 5$, the interval $\\mu \\pm \\sigma = 30 \\pm 5$ is from $25$ to $35$. Therefore, approximately $68\\%$ of the population lies between $25$ and $35$.",
+      "ai_explanation": {
+        "concept_rule": "The empirical rule for a normal distribution states that approximately $68\\%$ of data lies within $1$ standard deviation of the mean ($\\mu \\pm \\sigma$).",
+        "step_by_step": [
+          "Identify the mean $\\mu = 30$ and standard deviation $\\sigma = 5$ implied by the symmetric intervals.",
+          "Calculate $\\mu - \\sigma = 30 - 5 = 25$ and $\\mu + \\sigma = 30 + 5 = 35$.",
+          "State that approximately $68\\%$ of the population lies within this range."
+        ],
+        "common_pitfalls": "Omitting the word 'approximately' or confusing the percentages for $1$, $2$, and $3$ standard deviations."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Approximately $95\\%$ of the population lies between $20$ and .......",
+      "final_answer": "$Approximately $95\\%$ of the population lies between $20$ and $40$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly applies the empirical rule to state approximately $95\\%$ between $20$ and $40$"
+        }
+      ],
+      "solution": "Using the empirical rule for a normal distribution with mean $\\mu = 30$ and standard deviation $\\sigma = 5$, the interval $\\mu \\pm 2\\sigma = 30 \\pm 2(5)$ is from $20$ to $40$. Therefore, approximately $95\\%$ of the population lies between $20$ and $40$.",
+      "ai_explanation": {
+        "concept_rule": "For a normal distribution, approximately $95\\%$ of the population lies within $2$ standard deviations of the mean ($\\mu \\pm 2\\sigma$).",
+        "step_by_step": [
+          "Compute $2\\sigma = 2 \\times 5 = 10$.",
+          "Calculate the lower bound $\\mu - 2\\sigma = 30 - 10 = 20$ and upper bound $\\mu + 2\\sigma = 30 + 10 = 40$.",
+          "Conclude that approximately $95\\%$ of the population lies between $20$ and $40$."
+        ],
+        "common_pitfalls": "Forgetting to multiply $\\sigma$ by $2$ before adding and subtracting from the mean."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Approximately ....... of the population lies between $15$ and $45$.",
+      "final_answer": "$Approximately $99.7\\%$ of the population lies between $15$ and $45$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly applies the empirical rule to state approximately $99.7\\%$ between $15$ and $45$"
+        }
+      ],
+      "solution": "Using the empirical rule for a normal distribution with mean $\\mu = 30$ and standard deviation $\\sigma = 5$, the interval $\\mu \\pm 3\\sigma = 30 \\pm 3(5)$ is from $15$ to $45$. Therefore, approximately $99.7\\%$ of the population lies between $15$ and $45$.",
+      "ai_explanation": {
+        "concept_rule": "For a normal distribution, approximately $99.7\\%$ of the population lies within $3$ standard deviations of the mean ($\\mu \\pm 3\\sigma$).",
+        "step_by_step": [
+          "Compute $3\\sigma = 3 \\times 5 = 15$.",
+          "Calculate the lower bound $\\mu - 3\\sigma = 30 - 15 = 15$ and upper bound $\\mu + 3\\sigma = 30 + 15 = 45$.",
+          "Conclude that approximately $99.7\\%$ of the population lies between $15$ and $45$."
+        ],
+        "common_pitfalls": "Writing $99\\%$ or $100\\%$ instead of the standard empirical rule value $99.7\\%$."
+      }
+    }
+  ]
+}

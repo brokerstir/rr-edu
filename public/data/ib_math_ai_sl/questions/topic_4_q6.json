@@ -1,0 +1,105 @@
+{
+  "id": "topic_4_q6",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 6,
+  "question_text": "A random sample of people were asked \"How many devices have you used to browse the internet in the last month?\". The results are displayed in the column graph.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "How many people were surveyed?",
+      "final_answer": "$57$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum all frequencies from the column graph: $2 + 14 + 22 + 12 + 3 + 3 + 1$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $57$ people"
+        }
+      ],
+      "solution": "$2 + 14 + 22 + 12 + 3 + 3 + 1 = 57$ people were surveyed.",
+      "ai_explanation": {
+        "concept_rule": "The total sample size represented by a frequency bar chart equals the sum of the heights (frequencies) of all bars.",
+        "step_by_step": [
+          "Read the frequency for each number of devices from the graph: 0 devices = 2, 1 device = 14, 2 devices = 22, 3 devices = 12, 4 devices = 3, 5 devices = 3, 6 devices = 1.",
+          "Add all frequencies: $2 + 14 + 22 + 12 + 3 + 3 + 1 = 57$."
+        ],
+        "common_pitfalls": "Misreading the height of bars between gridlines (e.g., odd values 1 and 3) or forgetting the bar at 0 devices."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the mode of the data.",
+      "final_answer": "$2$ devices",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the mode as $2$ devices"
+        }
+      ],
+      "solution": "The mode of the data is $2$ devices.",
+      "ai_explanation": {
+        "concept_rule": "The mode is the data value with the highest frequency, corresponding to the tallest bar in a column graph.",
+        "step_by_step": [
+          "Locate the tallest bar on the column graph (frequency = $22$).",
+          "Read the corresponding horizontal axis value: $2$ devices."
+        ],
+        "common_pitfalls": "Giving the highest frequency ($22$) instead of the data value ($2$ devices) as the mode."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "What percentage of people browsed the internet using 1 or 2 devices?",
+      "final_answer": "$63.2\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Add frequencies for 1 and 2 devices and divide by total: $\\frac{14 + 22}{57} \\times 100\\%$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain approximately $63.2\\%$"
+        }
+      ],
+      "solution": "$\\frac{14 + 22}{57} \\times 100\\% \\approx 63.2\\%$ of people browsed the internet using $1$ or $2$ devices.",
+      "ai_explanation": {
+        "concept_rule": "To find the percentage of a sample meeting a condition, divide the combined frequency of the qualifying values by the total sample size, then multiply by $100\\%$.",
+        "step_by_step": [
+          "Find the frequencies for 1 device ($14$) and 2 devices ($22$).",
+          "Add them: $14 + 22 = 36$.",
+          "Compute the percentage using the total from part a ($57$): $\\frac{36}{57} \\times 100\\% \\approx 63.158\\%$.",
+          "Round to 3 significant figures (1 decimal place): $63.2\\%$."
+        ],
+        "common_pitfalls": "Including 0 devices in the numerator or forgetting to multiply by $100\\%$."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Describe the distribution of the data.",
+      "final_answer": "$Positively skewed with no outliers$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Describe the distribution as positively skewed"
+        },
+        {
+          "code": "A1",
+          "desc": "State that there are no outliers"
+        }
+      ],
+      "solution": "The data is positively skewed with no outliers.",
+      "ai_explanation": {
+        "concept_rule": "A distribution is positively skewed (right-skewed) if the bulk of the data lies on the left with a longer tail extending to the right. An outlier is a value separated by a clear gap from the main body of data.",
+        "step_by_step": [
+          "Observe the shape of the graph: most data values cluster around 1 to 3 devices, while a longer tail stretches rightwards toward 4, 5, and 6 devices.",
+          "Classify the skewness as positively skewed.",
+          "Check for isolated bars separated by wide gaps: there are none, so there are no outliers."
+        ],
+        "common_pitfalls": "Confusing positively skewed (tail to the right) with negatively skewed (tail to the left)."
+      }
+    }
+  ]
+}

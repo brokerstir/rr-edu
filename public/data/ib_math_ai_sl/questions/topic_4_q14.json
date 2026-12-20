@@ -1,0 +1,69 @@
+{
+  "id": "topic_4_q14",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 14,
+  "question_text": "Janice uses a pedometer to record the number of steps she took each day for $14$ days: $10\\,613, 5453, 3526, 6321, 1468, 3417, 3504, 4093, 261, 6560, 5570, 4253, 2939, 8888$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the mean and median steps taken.",
+      "final_answer": "$\\text{mean} \\approx 4776\\text{ steps},\\ \\text{median} = 4173\\text{ steps}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sums all 14 step counts and divides by 14 for the mean."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains mean approximately 4776 steps."
+        },
+        {
+          "code": "M1",
+          "desc": "Orders the 14 values and finds median position $\\frac{14+1}{2} = 7.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Averages the 7th and 8th values (4093 and 4253) to obtain 4173 steps."
+        }
+      ],
+      "solution": "$\\text{mean} = \\frac{10\\,613 + 5453 + \\ldots + 8888}{14} = \\frac{66\\,866}{14} \\approx 4776\\text{ steps}$. As $n = 14$, $\\frac{n+1}{2} = 7.5$, so the median is the average of the 7th and 8th data values. The ordered data set is: $261, 1468, 2939, 3417, 3504, 3526, 4093, 4253, 5453, 5570, 6321, 6560, 8888, 10\\,613$. The 7th value is $4093$ and the 8th value is $4253$. Therefore, $\\text{median} = \\frac{4093 + 4253}{2} = 4173\\text{ steps}$.",
+      "ai_explanation": {
+        "concept_rule": "For an even number of ordered observations $n$, the median is the average of the two middle values at positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$.",
+        "step_by_step": [
+          "Add the 14 step counts to get $66\\,866$, then divide by $14$ to get $\\approx 4776\\text{ steps}$.",
+          "Compute $\\frac{14+1}{2} = 7.5$, indicating the median lies halfway between the 7th and 8th values.",
+          "Arrange all 14 data values from smallest to largest.",
+          "Find the average of the 7th value ($4093$) and the 8th value ($4253$) to get $4173\\text{ steps}$."
+        ],
+        "common_pitfalls": "Selecting only the 7th value or only the 8th value as the median instead of averaging them."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Which measure is the most suitable to determine the typical number of steps taken by Janice each day? Justify your answer.",
+      "final_answer": "$Median$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explains that the median is not affected by extreme values."
+        },
+        {
+          "code": "A1",
+          "desc": "Selects the median as the most suitable measure of centre."
+        }
+      ],
+      "solution": "The median is not affected by extreme values. So, the median is the most suitable to determine the typical number of steps taken by Janice each day.",
+      "ai_explanation": {
+        "concept_rule": "When a data set contains extreme values or outliers (such as $261$ and $10\\,613$ steps), the median is a better representation of a typical value than the mean.",
+        "step_by_step": [
+          "Inspect the ordered data set for unusually low or high values.",
+          "Recognize that $261$ and $10\\,613$ are extreme values that distort the mean.",
+          "Choose the median because it is resistant to extreme values."
+        ],
+        "common_pitfalls": "Automatically choosing the mean as the best measure of centre without checking for skewness or outliers."
+      }
+    }
+  ]
+}

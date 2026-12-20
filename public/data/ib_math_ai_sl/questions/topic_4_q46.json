@@ -1,0 +1,90 @@
+{
+  "id": "topic_4_q46",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 46,
+  "question_text": "An annual squash tournament groups players into 5 divisions according to their skill level. The table shows the number of players at the tournament over 3 years. Find the probability that a player: Table (Division | 2017 | 2018 | 2019): 1 | 4 | 5 | 5; 2 | 6 | 7 | 8; 3 | 13 | 12 | 14; 4 | 18 | 10 | 14; 5 | 20 | 17 | 16; Total | 61 | 51 | 57.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "in the 2017 tournament played in division 1",
+      "final_answer": "$0.0656$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the number of division 1 players in 2017 ($4$) and total number of players in 2017 ($61$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $\\frac{4}{61} \\approx 0.0656$."
+        }
+      ],
+      "solution": "$\\text{P(player in the 2017 tournament played in division 1)} \\approx \\frac{4}{61} \\approx 0.0656$",
+      "ai_explanation": {
+        "concept_rule": "Experimental probability (relative frequency) is calculated as $\\text{P}(E) \\approx \\frac{\\text{number of times } E \\text{ occurred}}{\\text{total number of trials}}$.",
+        "step_by_step": [
+          "Locate the column for 2017 in the table.",
+          "Read the number of players in division 1 in 2017, which is $4$.",
+          "Read the total number of players in the 2017 tournament, which is $61$.",
+          "Divide the favourable count by the total: $\\frac{4}{61} \\approx 0.0656$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Using the total number of players across all three years ($169$) instead of restricting to the 2017 column total ($61$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "in any of the past tournaments played in division 3",
+      "final_answer": "$0.231$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum division 3 players across all years ($13 + 12 + 14 = 39$)."
+        },
+        {
+          "code": "M1",
+          "desc": "Sum total players across all years ($61 + 51 + 57 = 169$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly compute $\\frac{39}{169} \\approx 0.231$."
+        }
+      ],
+      "solution": "There were $13 + 12 + 14 = 39$ division 3 players in total, and $61 + 51 + 57 = 169$ players in total. $\\therefore \\text{P(player in any of the past tournaments played in division 3)} \\approx \\frac{39}{169} \\approx 0.231$",
+      "ai_explanation": {
+        "concept_rule": "When finding an overall relative frequency across multiple years, combine the frequencies in the numerator and the totals in the denominator.",
+        "step_by_step": [
+          "Add the division 3 counts for 2017, 2018, and 2019: $13 + 12 + 14 = 39$.",
+          "Add the total players for 2017, 2018, and 2019: $61 + 51 + 57 = 169$.",
+          "Divide the total division 3 players by the grand total: $\\frac{39}{169} \\approx 0.231$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Averaging the three individual yearly probabilities instead of dividing the combined sum by the grand total."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "in the 2019 tournament did not play in division 2 or 4.",
+      "final_answer": "$0.614$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Subtract division 2 ($8$) and division 4 ($14$) players from the 2019 total ($57$) to get $35$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly compute $\\frac{35}{57} \\approx 0.614$."
+        }
+      ],
+      "solution": "In the 2019 tournament, $8$ players played in division 2 and $14$ players played in division 4. So, $57 - 8 - 14 = 35$ players in the 2019 tournament did not play in division 2 or 4. $\\therefore \\text{P(player in the 2019 tournament did not play in division 2 or 4)} \\approx \\frac{35}{57} \\approx 0.614$",
+      "ai_explanation": {
+        "concept_rule": "Use the complement rule or subtract unwanted mutually exclusive categories from the total: $n((A \\cup B)') = n(U) - n(A) - n(B)$.",
+        "step_by_step": [
+          "In the 2019 column, identify division 2 ($8$), division 4 ($14$), and the column total ($57$).",
+          "Subtract the excluded divisions from the total: $57 - 8 - 14 = 35$.",
+          "Divide by the 2019 total: $\\frac{35}{57} \\approx 0.614$ (to 3 significant figures)."
+        ],
+        "common_pitfalls": "Forgetting to subtract one of the two divisions, or using the wrong year column."
+      }
+    }
+  ]
+}

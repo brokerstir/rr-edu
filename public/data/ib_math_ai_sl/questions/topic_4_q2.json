@@ -1,0 +1,152 @@
+{
+  "id": "topic_4_q2",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 2,
+  "question_text": "The students at Hoylebury Middle School are to be surveyed on their attitudes on wearing school uniform. The numbers of students in each year level are shown. Year 8: Boys 135, Girls 140; Year 9: Boys 130, Girls 145; Year 10: Boys 125, Girls 130.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "What are the advantages of surveying 50 students?",
+      "final_answer": "$Reasonable time frame and large enough to be representative$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "State that 50 students can be surveyed in a reasonable time frame"
+        },
+        {
+          "code": "R1",
+          "desc": "State that 50 students is large enough to represent the whole student body"
+        }
+      ],
+      "solution": "A survey of 50 students can be completed in a reasonable time frame. It is also large enough that the results can be representative of the whole student body.",
+      "ai_explanation": {
+        "concept_rule": "An effective sample balances practicality (time, cost, effort) with representativeness (being sufficiently large and unbiased to reflect the population).",
+        "step_by_step": [
+          "Consider the practicality of surveying 50 students compared to the total population of 805.",
+          "Note that 50 responses can be gathered and processed efficiently.",
+          "Note that 50 is large enough to provide a useful representation of the student body."
+        ],
+        "common_pitfalls": "Giving only one reason (such as being quick) without addressing representativeness."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "What are the disadvantages of surveying all students?",
+      "final_answer": "$Time-consuming, impractical, and risk of non-response error$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that surveying all students is time-consuming and impractical"
+        },
+        {
+          "code": "R1",
+          "desc": "Identify that a non-response error may occur if students are absent"
+        }
+      ],
+      "solution": "Surveying all students is time-consuming and often impractical. A non-response error may be produced if students are absent.",
+      "ai_explanation": {
+        "concept_rule": "A census (surveying every member of a population) is often impractical for large groups and can suffer from non-response errors when members are unavailable or choose not to participate.",
+        "step_by_step": [
+          "Consider the effort required to survey all 805 students.",
+          "State that this process is time-consuming and impractical.",
+          "Identify that absent students will not participate, which can cause a non-response error."
+        ],
+        "common_pitfalls": "Assuming a census is always completely accurate without considering non-response from absent or unwilling participants."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "A stratified sample system is used to select 50 students.",
+      "final_answer": "",
+      "mark_breakdown": [],
+      "solution": "",
+      "ai_explanation": null
+    },
+    {
+      "subpart": "b i",
+      "stem": "How many Year 8 boys will be selected?",
+      "final_answer": "$8$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find total number of students: $135 + 140 + 130 + 145 + 125 + 130 = 805$"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate proportional stratum size: $\\frac{135}{805} \\times 50$"
+        },
+        {
+          "code": "A1",
+          "desc": "Round to nearest whole number to get $8$ Year 8 boys"
+        }
+      ],
+      "solution": "Total number of students $= 135 + 140 + 130 + 145 + 125 + 130 = 805$. For the survey, $\\frac{135}{805} \\times 50 \\approx 8$ Year 8 boys will be selected.",
+      "ai_explanation": {
+        "concept_rule": "In stratified sampling, the sample size for a stratum is proportional to the stratum's share of the total population: $\\text{stratum sample} = \\frac{\\text{stratum size}}{\\text{total population}} \\times \\text{total sample size}$.",
+        "step_by_step": [
+          "Add all entries in the table to find the total number of students: $135 + 140 + 130 + 145 + 125 + 130 = 805$.",
+          "Identify the number of Year 8 boys from the table: $135$.",
+          "Calculate $\\frac{135}{805} \\times 50 \\approx 8.385$.",
+          "Round to the nearest integer: $8$ Year 8 boys."
+        ],
+        "common_pitfalls": "Forgetting to include both boys and girls across all three year levels when calculating the total population."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "How many girls will be selected in total?",
+      "final_answer": "$26$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate total number of girls: $140 + 145 + 130$"
+        },
+        {
+          "code": "M1",
+          "desc": "Multiply proportion by sample size: $\\frac{140 + 145 + 130}{805} \\times 50$"
+        },
+        {
+          "code": "A1",
+          "desc": "Round to nearest whole number to get $26$ girls"
+        }
+      ],
+      "solution": "For the survey, $\\frac{140 + 145 + 130}{805} \\times 50 \\approx 26$ girls will be selected.",
+      "ai_explanation": {
+        "concept_rule": "The number of individuals selected from a combined subgroup in a stratified sample equals the subgroup's fraction of the population multiplied by the total sample size.",
+        "step_by_step": [
+          "Add the number of girls across all year levels: $140 + 145 + 130 = 415$.",
+          "Divide by the total student population ($805$) and multiply by the sample size ($50$): $\\frac{415}{805} \\times 50 \\approx 25.776$.",
+          "Round to the nearest integer: $26$ girls."
+        ],
+        "common_pitfalls": "Forgetting to sum all three year levels of girls or rounding down incorrectly to 25 instead of 26."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Explain why a stratified sample is better than a random sample in this case.",
+      "final_answer": "$Stratified sample ensures fair representation of each year level and gender$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "State that stratified sampling fairly represents each year level and gender"
+        },
+        {
+          "code": "R1",
+          "desc": "State that a random sample cannot guarantee such fair representation"
+        }
+      ],
+      "solution": "A stratified sample is better than a random sample in this case as a stratified sample will fairly represent each year level and gender. A random sample cannot guarantee such a fair representation.",
+      "ai_explanation": {
+        "concept_rule": "Stratified sampling divides a population into distinct subgroups (strata) and samples proportionally from each, guaranteeing representation across all key categories.",
+        "step_by_step": [
+          "Identify the distinct subgroups given in the table (year level and gender).",
+          "Explain that stratified sampling explicitly draws proportionally from each subgroup.",
+          "Contrast this with simple random sampling, which by chance could over-represent or under-represent certain year levels or genders."
+        ],
+        "common_pitfalls": "Claiming that a random sample is biased; rather, a random sample is unbiased in selection method but cannot guarantee exact proportional representation in a finite sample."
+      }
+    }
+  ]
+}

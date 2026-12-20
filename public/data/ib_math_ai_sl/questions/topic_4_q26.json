@@ -1,0 +1,84 @@
+{
+  "id": "topic_4_q26",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 26,
+  "question_text": "A soft drink distributor is testing a new recipe for one of their best selling drinks. A randomly selected group of people are asked to taste the old and new recipes, and to give each a score out of 10. The results are given below: Old recipe: 7, 8, 7.5, 9, 7, 6, 7, 8, 9, 7, 8, 8; New recipe: 6, 8, 7, 9, 7.5, 4, 6.5, 7, 8, 5, 7.5, 8.5",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the five-number summary for each data set.",
+      "final_answer": "$Old recipe: $\\text{min} = 6, Q_1 = 7, \\text{med} = 7.75, Q_3 = 8, \\text{max} = 9$; New recipe: $\\text{min} = 4, Q_1 = 6.25, \\text{med} = 7.25, Q_3 = 8, \\text{max} = 9$$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Extract correct five-number summary for the old recipe from calculator output."
+        },
+        {
+          "code": "A1",
+          "desc": "Extract correct five-number summary for the new recipe from calculator output."
+        }
+      ],
+      "solution": "Using technology (1-Variable statistics with $n = 12$ for each): Old recipe: $\\text{minimum} = 6$, $Q_1 = 7$, $\\text{median} = 7.75$, $Q_3 = 8$, $\\text{maximum} = 9$. New recipe: $\\text{minimum} = 4$, $Q_1 = 6.25$, $\\text{median} = 7.25$, $Q_3 = 8$, $\\text{maximum} = 9$.",
+      "ai_explanation": {
+        "concept_rule": "Technology (1-Variable statistics) outputs the five-number summary directly as $\\text{minX}$, $Q_1$, $\\text{Med}$, $Q_3$, and $\\text{maxX}$.",
+        "step_by_step": [
+          "Enter the old recipe scores into a list and compute 1-Variable statistics to read $6, 7, 7.75, 8, 9$.",
+          "Enter the new recipe scores into a second list and compute 1-Variable statistics to read $4, 6.25, 7.25, 8, 9$."
+        ],
+        "common_pitfalls": "Swapping values between the two calculator outputs or misreading decimals like $7.75$ and $7.25$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Draw a parallel box plot for the data.",
+      "final_answer": "$Parallel box plots on a score axis from $3$ to $10$ matching both five-number summaries.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Draw a single common horizontal axis labeled 'score' scaled from $3$ to $10$."
+        },
+        {
+          "code": "A1",
+          "desc": "Accurately plot and label the box plots for 'old recipe' ($6, 7, 7.75, 8, 9$) and 'new recipe' ($4, 6.25, 7.25, 8, 9$)."
+        }
+      ],
+      "solution": "Construct parallel horizontal box plots above a shared axis labeled 'score' scaled from $3$ to $10$. For 'old recipe', plot whiskers at $6$ and $9$, box from $7$ to $8$, and median at $7.75$. For 'new recipe', plot whiskers at $4$ and $9$, box from $6.25$ to $8$, and median at $7.25$.",
+      "ai_explanation": {
+        "concept_rule": "Parallel box plots share the same horizontal scale so two distributions can be directly compared visually.",
+        "step_by_step": [
+          "Draw one axis labeled 'score' spanning $3$ to $10$ with half-unit minor ticks.",
+          "Plot the old recipe box plot above the new recipe box plot using the exact summaries from part a.",
+          "Label each box plot clearly as 'old recipe' and 'new recipe'."
+        ],
+        "common_pitfalls": "Using separate axes with different scales or failing to label which box plot represents which recipe."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Do you think the distributor should adopt this new recipe for their drink? Explain your answer.",
+      "final_answer": "$No, the distributor should not adopt the new recipe.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Compare the five-number summary features: minimum, $Q_1$, and median are higher for the old recipe while $Q_3$ and maximum are equal."
+        },
+        {
+          "code": "A1",
+          "desc": "Conclude that the group preferred the old recipe, so the distributor should not adopt the new recipe."
+        }
+      ],
+      "solution": "The minimum, $Q_1$, and the median are higher for the old recipe, and $Q_3$ and the maximum are the same for both recipes. The group generally preferred the old recipe over the new recipe, so the distributor should not adopt this new recipe for their drink.",
+      "ai_explanation": {
+        "concept_rule": "To justify a decision from parallel box plots, compare centers (medians), spreads, and key summary points directly in context.",
+        "step_by_step": [
+          "Note that $Q_3 = 8$ and $\\text{max} = 9$ are identical for both recipes.",
+          "Observe that the old recipe has a higher median ($7.75$ vs $7.25$), higher $Q_1$ ($7$ vs $6.25$), and higher minimum ($6$ vs $4$).",
+          "Conclude that taste-testers generally preferred the old recipe, so the new recipe should not be adopted."
+        ],
+        "common_pitfalls": "Giving a recommendation without citing specific comparisons between the box plots."
+      }
+    }
+  ]
+}

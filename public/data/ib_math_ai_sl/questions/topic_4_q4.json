@@ -1,0 +1,84 @@
+{
+  "id": "topic_4_q4",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 4,
+  "question_text": "A ticket inspector checks the tickets of every 20th passenger leaving a train terminal, starting from the 8th passenger.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Identify the sampling method used. Explain your answer.",
+      "final_answer": "$Systematic sampling$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Note that passengers are selected at regular intervals"
+        },
+        {
+          "code": "A1",
+          "desc": "Identify the sampling method as systematic sampling"
+        }
+      ],
+      "solution": "The ticket inspector selects passengers at regular intervals, so the sampling method used is systematic sampling.",
+      "ai_explanation": {
+        "concept_rule": "Systematic sampling involves choosing a random starting point and then selecting every $k$th individual at regular intervals.",
+        "step_by_step": [
+          "Observe the selection rule used by the ticket inspector.",
+          "Recognise that passengers are checked at fixed, regular intervals (every 20th passenger).",
+          "Name this sampling method as systematic sampling."
+        ],
+        "common_pitfalls": "Confusing systematic sampling with simple random sampling."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "List the next six passengers to be checked.",
+      "final_answer": "$28$th, $48$th, $68$th, $88$th, $108$th, and $128$th passengers",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Start at the 8th passenger and repeatedly add the interval of 20"
+        },
+        {
+          "code": "A1",
+          "desc": "List the next 6 passengers correctly: 28th, 48th, 68th, 88th, 108th, and 128th"
+        }
+      ],
+      "solution": "The first passenger to be checked is the 8th passenger. So, the next 6 passengers to be checked are the 28th, 48th, 68th, 88th, 108th, and 128th passengers.",
+      "ai_explanation": {
+        "concept_rule": "In systematic sampling with starting position $a$ and sampling interval $k$, the selected positions follow the arithmetic sequence $a, a+k, a+2k, a+3k, \\dots$.",
+        "step_by_step": [
+          "Identify the first checked passenger: $8$th.",
+          "Add the sampling interval of $20$ successively to find the next 6 values: $8 + 20 = 28$, $28 + 20 = 48$, $48 + 20 = 68$, $68 + 20 = 88$, $88 + 20 = 108$, $108 + 20 = 128$."
+        ],
+        "common_pitfalls": "Including the 8th passenger as one of the 'next 6' passengers and stopping at the 108th passenger."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Given that 5000 passengers left the terminal that day, find the number of passengers checked.",
+      "final_answer": "$250$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Divide total passengers by sampling interval: $\\frac{5000}{20}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $250$ passengers"
+        }
+      ],
+      "solution": "$5000$ passengers left the terminal, and every $20$th passenger was checked. $\\therefore \\frac{5000}{20} = 250$ passengers were checked.",
+      "ai_explanation": {
+        "concept_rule": "When every $k$th member of a population of size $N$ is selected systematically, the total number selected is $\\frac{N}{k}$ (when $k$ divides $N$ evenly).",
+        "step_by_step": [
+          "Identify the total population: $N = 5000$.",
+          "Identify the sampling interval: $k = 20$.",
+          "Divide: $\\frac{5000}{20} = 250$ passengers."
+        ],
+        "common_pitfalls": "Forgetting to check whether the remainder leaves room for an extra check; here, starting at 8 and adding 20 gives $8 + 249(20) = 4988 \\le 5000$, and $4988 + 20 = 5008 > 5000$, confirming exactly $250$ passengers."
+      }
+    }
+  ]
+}

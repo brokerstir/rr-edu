@@ -1,0 +1,109 @@
+{
+  "id": "topic_4_q89",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 89,
+  "question_text": "The length of a zucchini is normally distributed with mean 24.3 cm and standard deviation 6.83 cm. A supermarket buying zucchinis in bulk finds that 15% of them are too small and 20% of them are too large for sale. The remainder, with lengths between $a$ cm and $b$ cm, are able to be sold.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $a$ and $b$.",
+      "final_answer": "$a \\approx 17.2, \\; b \\approx 30.0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Model the distribution as $X \\sim \\text{N}(24.3, (6.83)^2)$ and set up probability statements $P(X < a) = 0.15$ and $P(X > b) = 0.2$ (equivalently $P(X \\le b) = 0.8$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $a \\approx 17.2$ using the inverse normal distribution."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate $b \\approx 30.0$ using the inverse normal distribution."
+        }
+      ],
+      "solution": "Let the length of a randomly selected zucchini be $X$ cm, so $X \\sim \\text{N}(24.3, (6.83)^2)$. Since $15\\%$ of zucchinis are too small: $P(X < a) = 0.15$. Using technology (Inverse Normal with left tail, Area $= 0.15$, $\\sigma = 6.83$, $\\mu = 24.3$), $x\\text{Inv} = 17.2211599$, so $a \\approx 17.2$. Since $20\\%$ of zucchinis are too large: $P(X > b) = 0.2$, therefore $P(X \\le b) = 0.8$. Using technology (Inverse Normal with left tail, Area $= 0.8$, $\\sigma = 6.83$, $\\mu = 24.3$), $x\\text{Inv} = 30.048273$, so $b \\approx 30.0$.",
+      "ai_explanation": {
+        "concept_rule": "For a normal distribution $X \\sim \\text{N}(\\mu, \\sigma^2)$, finding a cutoff value from a given probability requires the inverse normal function. Most calculators take the cumulative left-tail area $P(X \\le x)$.",
+        "step_by_step": [
+          "Define the random variable $X$ with mean $\\mu = 24.3$ and standard deviation $\\sigma = 6.83$.",
+          "For the lower cutoff $a$, input left-tail area $0.15$ into the inverse normal function to get $a \\approx 17.2$.",
+          "For the upper cutoff $b$, convert the right-tail probability $P(X > b) = 0.2$ into the left-tail probability $P(X \\le b) = 1 - 0.2 = 0.8$.",
+          "Input left-tail area $0.8$ into the inverse normal function to get $b \\approx 30.0$."
+        ],
+        "common_pitfalls": "Entering $0.2$ instead of $0.8$ with a left-tail setting when finding the upper cutoff $b$, or accidentally entering the variance $(6.83)^2$ instead of the standard deviation $6.83$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "A zucchini is chosen at random. Find the probability that: it is of saleable length",
+      "final_answer": "$0.65$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use the complement rule to subtract the probabilities of being too small and too large from $1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain the correct probability $0.65$."
+        }
+      ],
+      "solution": "$P(\\text{saleable length}) = 1 - 0.2 - 0.15 = 0.65$.",
+      "ai_explanation": {
+        "concept_rule": "Total area under a normal distribution curve is $1$. The probability of falling between two cutoffs equals $1$ minus the sum of the two outer tail probabilities.",
+        "step_by_step": [
+          "Identify the outer tail probabilities: $0.15$ (too small) and $0.2$ (too large).",
+          "Subtract both from $1$: $1 - 0.2 - 0.15 = 0.65$."
+        ],
+        "common_pitfalls": "Forgetting to subtract one of the tails or using rounded values of $a$ and $b$ in a normal CDF calculation instead of using the exact given percentages."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "A zucchini is chosen at random. Find the probability that: its length lies between 20 cm and 26 cm",
+      "final_answer": "$0.334$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up normal CDF with lower bound $20$, upper bound $26$, $\\mu = 24.3$, and $\\sigma = 6.83$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $P(20 \\le X \\le 26) \\approx 0.334$."
+        }
+      ],
+      "solution": "Using technology (Normal C.D with Lower $= 20$, Upper $= 26$, $\\sigma = 6.83$, $\\mu = 24.3$), $p = 0.33379545$ (with $z:\\text{Low} = -0.6295754$ and $z:\\text{Up} = 0.2489019$). Therefore, $P(20 \\le X \\le 26) \\approx 0.334$.",
+      "ai_explanation": {
+        "concept_rule": "For a continuous normal distribution $X \\sim \\text{N}(\\mu, \\sigma^2)$, the probability $P(x_1 \\le X \\le x_2)$ is the area under the normal density curve between $x_1$ and $x_2$, computed with the normal CDF.",
+        "step_by_step": [
+          "Select the Normal CDF function on the calculator.",
+          "Enter Lower $= 20$, Upper $= 26$, $\\sigma = 6.83$, and $\\mu = 24.3$.",
+          "Round the resulting probability $0.33379545$ to three significant figures to get $0.334$."
+        ],
+        "common_pitfalls": "Swapping the inputs for $\\mu$ and $\\sigma$ on the calculator, or entering variance instead of standard deviation."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "A zucchini is chosen at random. Find the probability that: its length is less than 24.3 cm.",
+      "final_answer": "$0.5$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State $P(X < 24.3) = 0.5$ using symmetry about the mean or normal CDF."
+        }
+      ],
+      "solution": "Using technology (Normal C.D with Lower $= -9 \\times 10^{99}$, Upper $= 24.3$, $\\sigma = 6.83$, $\\mu = 24.3$), $p = 0.5$ (with $z:\\text{Up} = 0$). Therefore, $P(X < 24.3) = 0.5$.",
+      "ai_explanation": {
+        "concept_rule": "The normal distribution is symmetric about its mean $\\mu$, so exactly half of the probability lies below the mean: $P(X < \\mu) = P(X > \\mu) = 0.5$.",
+        "step_by_step": [
+          "Recognize that $24.3$ is the mean $\\mu$ of the distribution.",
+          "By symmetry (or using Normal CDF from $-\\infty$ to $24.3$), conclude that $P(X < 24.3) = 0.5$."
+        ],
+        "common_pitfalls": "Using a lower bound that is not sufficiently far below the mean when verifying with a calculator."
+      }
+    }
+  ]
+}

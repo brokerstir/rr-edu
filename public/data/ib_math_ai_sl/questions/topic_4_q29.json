@@ -1,0 +1,82 @@
+{
+  "id": "topic_4_q29",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 29,
+  "question_text": "Anthony and Katherine are two musicians in an orchestra. They each recorded the number of hours they spent practising in the 10 days before a performance. Anthony: $1\\frac{1}{2}$, $2$, $2\\frac{1}{2}$, $4$, $4\\frac{1}{2}$, $3$, $3\\frac{1}{2}$, $5$, $6$, $6$. Katherine: $3$, $3\\frac{1}{2}$, $4$, $3$, $3$, $3\\frac{1}{2}$, $4$, $4$, $4\\frac{1}{2}$, $4$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the mean and standard deviation of each data set.",
+      "final_answer": "$Anthony: $\\mu = 3.8\\text{ hours}, \\sigma \\approx 1.50\\text{ hours}$; Katherine: $\\mu = 3.65\\text{ hours}, \\sigma \\approx 0.502\\text{ hours}$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Using technology to compute 1-variable statistics for both Anthony's and Katherine's data sets."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct mean and standard deviation for Anthony: $\\mu = 3.8$ hours and $\\sigma \\approx 1.50$ hours."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct mean and standard deviation for Katherine: $\\mu = 3.65$ hours and $\\sigma \\approx 0.502$ hours."
+        }
+      ],
+      "solution": "Using technology: For Anthony ($1\\frac{1}{2}, 2, 2\\frac{1}{2}, 4, 4\\frac{1}{2}, 3, 3\\frac{1}{2}, 5, 6, 6$): $n = 10$, $\\sum x = 38$, $\\sum x^2 = 167$, $\\bar{x} = 3.8$, $\\sigma_x = 1.50332963$, $s_x = 1.58464857$. The mean $\\mu = 3.8$ hours and the standard deviation $\\sigma \\approx 1.50$ hours. For Katherine ($3, 3\\frac{1}{2}, 4, 3, 3, 3\\frac{1}{2}, 4, 4, 4\\frac{1}{2}, 4$): $n = 10$, $\\sum x = 36.5$, $\\sum x^2 = 135.75$, $\\bar{x} = 3.65$, $\\sigma_x = 0.50249378$, $s_x = 0.52967495$. The mean $\\mu = 3.65$ hours and the standard deviation $\\sigma \\approx 0.502$ hours.",
+      "ai_explanation": {
+        "concept_rule": "1-variable summary statistics describe the centre ($\\mu$) and spread ($\\sigma$) of each data set for comparison.",
+        "step_by_step": [
+          "Convert fractions to decimals (e.g. $1\\frac{1}{2} = 1.5$) and enter Anthony's $10$ values into List 1.",
+          "Run 1-Variable Statistics for List 1 to obtain $\\mu = 3.8$ and $\\sigma \\approx 1.50$ (3 s.f.).",
+          "Enter Katherine's $10$ values into List 2.",
+          "Run 1-Variable Statistics for List 2 to obtain $\\mu = 3.65$ and $\\sigma \\approx 0.502$ (3 s.f.)."
+        ],
+        "common_pitfalls": "Round $1.5033...$ to $1.50$ (keeping the trailing zero) and $0.50249...$ to $0.502$ to correctly express 3 significant figures."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Which person generally practised for longer?",
+      "final_answer": "$Anthony generally practised for longer.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Comparing the means ($3.8 > 3.65$) to justify that Anthony generally practised for longer."
+        }
+      ],
+      "solution": "Anthony's mean is higher than Katherine's ($3.8 > 3.65$), so Anthony generally practised for longer.",
+      "ai_explanation": {
+        "concept_rule": "The mean measures central tendency and indicates which data set has a higher typical value.",
+        "step_by_step": [
+          "Compare the two means: Anthony has $\\mu = 3.8$ hours and Katherine has $\\mu = 3.65$ hours.",
+          "Note that $3.8 > 3.65$.",
+          "Conclude in context that Anthony generally practised for longer."
+        ],
+        "common_pitfalls": "Do not compare standard deviations when answering a question about average/typical duration."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Which person practised more consistently?",
+      "final_answer": "$Katherine practised more consistently than Anthony.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Stating that Katherine's standard deviation is lower ($0.502 < 1.50$), meaning less deviation from the mean and therefore greater consistency."
+        }
+      ],
+      "solution": "Katherine's standard deviation is lower than Anthony's ($0.502 < 1.50$), so there is less deviation from the mean for her data set. Katherine therefore practised more consistently than Anthony.",
+      "ai_explanation": {
+        "concept_rule": "A smaller standard deviation indicates less spread around the mean and greater consistency.",
+        "step_by_step": [
+          "Compare the two standard deviations: Katherine has $\\sigma \\approx 0.502$ and Anthony has $\\sigma \\approx 1.50$.",
+          "Note that Katherine's standard deviation is smaller.",
+          "Interpret this in context: Katherine's practice times varied less from her mean, so she practised more consistently."
+        ],
+        "common_pitfalls": "Avoid saying a higher standard deviation means more consistency; smaller spread always corresponds to greater consistency."
+      }
+    }
+  ]
+}

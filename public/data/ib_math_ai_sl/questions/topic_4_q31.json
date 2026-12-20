@@ -1,0 +1,64 @@
+{
+  "id": "topic_4_q31",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 31,
+  "question_text": "Consider the scatter diagrams below. (Scatter diagrams A, B, and C with horizontal axis $x$ and vertical axis $y$.)",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "For each scatter diagram, determine whether the association between $x$ and $y$ is positive, negative, or zero.",
+      "final_answer": "$Each scatter diagram shows a positive association between $x$ and $y$.$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Observing that as $x$ increases, $y$ generally increases in all three scatter diagrams."
+        },
+        {
+          "code": "A1",
+          "desc": "Concluding that each shows a positive association between $x$ and $y$."
+        }
+      ],
+      "solution": "In each scatter diagram, as $x$ increases $y$ generally increases. Therefore, each scatter diagram shows a positive association between $x$ and $y$.",
+      "ai_explanation": {
+        "concept_rule": "Two variables have a positive association if the plotted points trend upwards from left to right (increasing $y$ as $x$ increases).",
+        "step_by_step": [
+          "Inspect each scatter diagram A, B, and C from left to right.",
+          "Observe that in every diagram, larger values of $x$ generally correspond to larger values of $y$.",
+          "Identify the common property as a positive association."
+        ],
+        "common_pitfalls": "Do not confuse strength (weak/moderate/strong) with direction (positive/negative)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Complete the table by matching each description with scatter diagram A, B, or C. Strength of correlation: Weak, Moderate, Strong; Scatter diagram: (blank).",
+      "final_answer": "$Weak: B; Moderate: A; Strong: C$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly matching Weak to B."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly matching Moderate to A."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly matching Strong to C."
+        }
+      ],
+      "solution": "Comparing how closely the points cluster around a straight line: Weak correlation corresponds to scatter diagram B; Moderate correlation corresponds to scatter diagram A; Strong correlation corresponds to scatter diagram C.",
+      "ai_explanation": {
+        "concept_rule": "The strength of linear correlation is judged visually by how tightly the points cluster around a straight line.",
+        "step_by_step": [
+          "Examine diagram C: points lie very tightly along a straight upward line, indicating a strong correlation.",
+          "Examine diagram A: points follow a clear upward linear trend with moderate scatter, indicating a moderate correlation.",
+          "Examine diagram B: points are widely dispersed with only a slight upward trend, indicating a weak correlation."
+        ],
+        "common_pitfalls": "Check carefully between A and B to ensure the more scattered plot (B) is classified as weak."
+      }
+    }
+  ]
+}

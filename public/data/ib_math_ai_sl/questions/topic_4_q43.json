@@ -1,0 +1,60 @@
+{
+  "id": "topic_4_q43",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 43,
+  "question_text": "Consider the scatter diagram alongside.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Which of the following scatter diagrams is the scatter diagram of the ranks? A (scatter diagram of rank of $y$ against rank of $x$), B (scatter diagram of rank of $y$ against rank of $x$), C (scatter diagram of rank of $y$ against rank of $x$).",
+      "final_answer": "$B$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Identifies that as $x$ increases, $y$ generally decreases, so rank of $y$ generally decreases as rank of $x$ increases."
+        },
+        {
+          "code": "A1",
+          "desc": "Selects diagram B by matching the relative ordering of the first few points."
+        }
+      ],
+      "solution": "As $x$ increases, $y$ generally decreases. So as the rank of $x$ increases, the rank of $y$ generally decreases. Looking at the first few points, we see that B is the correct rank scatter diagram.",
+      "ai_explanation": {
+        "concept_rule": "A rank scatter diagram replaces each raw data value with its integer rank in ascending order (smallest = $1$, largest = $n$), preserving the monotonic order of the points.",
+        "step_by_step": [
+          "Observe the downward trend in the original scatter diagram: as $x$ increases, $y$ tends to decrease.",
+          "Determine the rank order of the leftmost points (rank of $x = 1, 2, 3, \\dots$) and match their vertical order (rank of $y$).",
+          "Verify that diagram B accurately represents this ordering across all points."
+        ],
+        "common_pitfalls": "Guessing based only on the overall negative trend without checking the exact relative ordering of individual points."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Hence identify the correct value of Spearman's rank correlation coefficient for this data: A $r_{\\mathrm{s}} \\approx -0.612$, B $r_{\\mathrm{s}} \\approx 0.976$, C $r_{\\mathrm{s}} \\approx -0.960$.",
+      "final_answer": "$C ($r_s \\approx -0.960$)$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Identifies strong, negative linear correlation in the rank scatter diagram."
+        },
+        {
+          "code": "A1",
+          "desc": "Selects option C ($r_s \\approx -0.960$)."
+        }
+      ],
+      "solution": "The rank scatter diagram has a strong, negative linear correlation, so the correct value of Spearman's rank correlation coefficient is $r_s \\approx -0.960$ (C).",
+      "ai_explanation": {
+        "concept_rule": "Spearman's rank correlation coefficient $r_s$ is equal to Pearson's correlation coefficient $r$ applied to the ranked data.",
+        "step_by_step": [
+          "Inspect the rank scatter diagram from part (a) (diagram B).",
+          "Note that the points lie very tightly along a negatively sloped straight line.",
+          "Choose the option closest to $-1$, which is $r_s \\approx -0.960$ (C)."
+        ],
+        "common_pitfalls": "Choosing a positive value or a value too close to $0$ when the rank scatter diagram shows a very tight downward linear pattern."
+      }
+    }
+  ]
+}

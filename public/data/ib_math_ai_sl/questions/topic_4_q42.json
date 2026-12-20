@@ -1,0 +1,185 @@
+{
+  "id": "topic_4_q42",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 42,
+  "question_text": "The lengths and weights of a zoo's pygmy shrews were recorded during the annual health check. | Length (mm) | 95 | 83 | 91 | 82 | 75 | 62 | 79 | 63 | 81 | 69 | 94 | 88 | 72 | 77 | Weight (g) | 5.4 | 4.5 | 5.0 | 4.1 | 3.7 | 2.6 | 4.5 | 3.1 | 4.7 | 3.7 | 5.1 | 4.8 | 3.6 | 4.2 |",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Draw a scatter diagram for this data.",
+      "final_answer": "$Scatter diagram plotting Weight ($g$) against Length ($mm$)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Labelled axes with sensible scales (length from $60$ to $100$ mm, weight from $0$ to $6$ g)."
+        },
+        {
+          "code": "A1",
+          "desc": "All $14$ points plotted accurately."
+        }
+      ],
+      "solution": "Plot length (mm) on the horizontal axis (ranging from $60$ to $100$ with a break mark from $0$) and weight (g) on the vertical axis (ranging from $0$ to $6$). Plot all $14$ ordered pairs: $(95, 5.4)$, $(83, 4.5)$, $(91, 5.0)$, $(82, 4.1)$, $(75, 3.7)$, $(62, 2.6)$, $(79, 4.5)$, $(63, 3.1)$, $(81, 4.7)$, $(69, 3.7)$, $(94, 5.1)$, $(88, 4.8)$, $(72, 3.6)$, and $(77, 4.2)$.",
+      "ai_explanation": {
+        "concept_rule": "When data values start well above zero on one axis, a scale break symbol can be used to clearly spread out the plotted points.",
+        "step_by_step": [
+          "Set the horizontal axis for length (mm) from $60$ to $100$ (with a break from $0$ to $60$).",
+          "Set the vertical axis for weight (g) from $0$ to $6$.",
+          "Plot each of the $14$ length-weight pairs precisely."
+        ],
+        "common_pitfalls": "Forgetting to include the scale break symbol when the horizontal axis does not start uniformly from zero."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Calculate Pearson's product-moment correlation coefficient $r$ for the data.",
+      "final_answer": "$r \\approx 0.962$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enters all $14$ pairs into the GDC and performs linear regression."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct value $r \\approx 0.962$."
+        }
+      ],
+      "solution": "Using technology (LinearReg $ax+b$) gives $a = 0.07291841$, $b = -1.5723113$, $r = 0.96187039$, and $r^2 = 0.92519465$. So, $r \\approx 0.962$.",
+      "ai_explanation": {
+        "concept_rule": "Pearson's correlation coefficient $r$ quantifies the linearity of the scatter plot.",
+        "step_by_step": [
+          "Input all $14$ lengths into List 1 and corresponding weights into List 2.",
+          "Run LinearReg($ax+b$) to get $r = 0.96187039$.",
+          "Round $r$ to $3$ significant figures: $0.962$."
+        ],
+        "common_pitfalls": "Data entry mistakes due to the large number ($14$) of data pairs."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Hence describe the correlation between these two variables.",
+      "final_answer": "$Very strong, positive, linear correlation$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "States very strong, positive, linear correlation between length and weight."
+        }
+      ],
+      "solution": "There is very strong, positive, linear correlation between length and weight.",
+      "ai_explanation": {
+        "concept_rule": "Combine the evidence from both the scatter diagram (linear pattern) and $r \\approx 0.962$ (very strong, positive) to describe the relationship.",
+        "step_by_step": [
+          "Observe from part (a) that the points follow a tight straight-line upward pattern.",
+          "Confirm with $r \\approx 0.962$ (very close to $+1$).",
+          "Conclude there is a very strong, positive, linear correlation between length and weight."
+        ],
+        "common_pitfalls": "Leaving out the word 'linear' or the context ('length and weight')."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Find the equation of the least squares regression line.",
+      "final_answer": "$y \\approx 0.0729x - 1.57$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct least squares regression line $y \\approx 0.0729x - 1.57$."
+        }
+      ],
+      "solution": "From the screenshot in part b, $a = 0.07291841 \\approx 0.0729$ and $b = -1.5723113 \\approx -1.57$. Thus, the equation of the least squares regression line is $y \\approx 0.0729x - 1.57$.",
+      "ai_explanation": {
+        "concept_rule": "Express the regression line using the rounded gradient $a$ and intercept $b$ to $3$ significant figures.",
+        "step_by_step": [
+          "Round $a = 0.07291841$ to $3$ s.f.: $0.0729$ (leading zeros are not significant).",
+          "Round $b = -1.5723113$ to $3$ s.f.: $-1.57$.",
+          "Write the equation as $y \\approx 0.0729x - 1.57$."
+        ],
+        "common_pitfalls": "Rounding $0.07291841$ to $0.073$ (which is only $2$ significant figures) instead of $0.0729$."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Hence predict the weight of a pygmy shrew with length:",
+      "final_answer": "",
+      "mark_breakdown": [],
+      "solution": "",
+      "ai_explanation": null
+    },
+    {
+      "subpart": "e i",
+      "stem": "$110\\text{ mm}$",
+      "final_answer": "$6.45 \\text{ g}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitutes $x = 110$ into $y \\approx 0.0729x - 1.57$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct prediction $6.45 \\text{ g}$."
+        }
+      ],
+      "solution": "When $x = 110 \\text{ mm}$, $y \\approx 0.0729 \\times 110 - 1.57 = 8.019 - 1.57 = 6.449 \\approx 6.45 \\text{ g}$.",
+      "ai_explanation": {
+        "concept_rule": "Substitute the given $x$-value into the regression equation to predict $y$.",
+        "step_by_step": [
+          "Use $y \\approx 0.0729x - 1.57$ with $x = 110$.",
+          "Calculate $0.0729 \\times 110 = 8.019$.",
+          "Subtract $1.57$ to get $6.449 \\approx 6.45 \\text{ g}$."
+        ],
+        "common_pitfalls": "Rounding the intermediate product too early or omitting the unit (g)."
+      }
+    },
+    {
+      "subpart": "e ii",
+      "stem": "$70\\text{ mm}$",
+      "final_answer": "$3.53 \\text{ g}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitutes $x = 70$ into $y \\approx 0.0729x - 1.57$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct prediction $3.53 \\text{ g}$."
+        }
+      ],
+      "solution": "When $x = 70 \\text{ mm}$, $y \\approx 0.0729 \\times 70 - 1.57 = 5.103 - 1.57 = 3.533 \\approx 3.53 \\text{ g}$.",
+      "ai_explanation": {
+        "concept_rule": "Substitute the given $x$-value into the regression equation to predict $y$.",
+        "step_by_step": [
+          "Use $y \\approx 0.0729x - 1.57$ with $x = 70$.",
+          "Calculate $0.0729 \\times 70 = 5.103$.",
+          "Subtract $1.57$ to get $3.533 \\approx 3.53 \\text{ g}$."
+        ],
+        "common_pitfalls": "Confusing $x$ and $y$ or forgetting the unit (g)."
+      }
+    },
+    {
+      "subpart": "f",
+      "stem": "Which of your predictions in e is more likely to be reliable? Explain your answer.",
+      "final_answer": "$Prediction in e ii is more reliable (interpolation)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Selects prediction in e ii."
+        },
+        {
+          "code": "R1",
+          "desc": "Justifies because $x = 70$ lies within the data range (interpolation), whereas $x = 110$ is outside (extrapolation)."
+        }
+      ],
+      "solution": "The prediction in e ii is more likely to be reliable, as it is an interpolation.",
+      "ai_explanation": {
+        "concept_rule": "Predictions within the observed range of the independent variable (interpolation) are generally much more reliable than predictions outside the observed range (extrapolation).",
+        "step_by_step": [
+          "Find the observed range of lengths: from $62 \\text{ mm}$ to $95 \\text{ mm}$.",
+          "Note that $x = 70 \\text{ mm}$ lies inside $[62, 95]$ (interpolation).",
+          "Note that $x = 110 \\text{ mm}$ lies outside $[62, 95]$ (extrapolation), where the linear trend may no longer hold."
+        ],
+        "common_pitfalls": "Stating 'interpolation' without confirming which value lies inside the data range."
+      }
+    }
+  ]
+}

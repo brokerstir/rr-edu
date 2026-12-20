@@ -1,0 +1,130 @@
+{
+  "id": "topic_4_q9",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 9,
+  "question_text": "The heights of a sample of emperor penguins were measured. The results are given in the table alongside. Height ($h$ cm) | Frequency: $105 \\leqslant h < 110$ | $3$; $110 \\leqslant h < 115$ | $5$; $115 \\leqslant h < 120$ | $14$; $120 \\leqslant h < 125$ | $19$; $125 \\leqslant h < 130$ | $8$; $130 \\leqslant h < 135$ | $1$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Explain why height is a continuous variable.",
+      "final_answer": "$Continuous variable$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that height is a numerical variable which can be measured"
+        },
+        {
+          "code": "A1",
+          "desc": "Conclude that height is a continuous variable"
+        }
+      ],
+      "solution": "The height of an emperor penguin is a numerical variable which can be measured. $\\therefore$ height is a continuous variable.",
+      "ai_explanation": {
+        "concept_rule": "Measurements such as height, weight, and length can take any value within a range and are therefore continuous numerical variables.",
+        "step_by_step": [
+          "Note that height is expressed numerically.",
+          "Note that height is measured (not counted) and can take fractional values (e.g., $118.4$ cm).",
+          "Conclude that height is a continuous variable."
+        ],
+        "common_pitfalls": "Thinking height is discrete because the table groups it into intervals of width $5$ cm."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "How many emperor penguins were measured?",
+      "final_answer": "$50$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Add all frequencies in the table: $3 + 5 + 14 + 19 + 8 + 1$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $50$ emperor penguins"
+        }
+      ],
+      "solution": "$3 + 5 + 14 + 19 + 8 + 1 = 50$ emperor penguins were measured.",
+      "ai_explanation": {
+        "concept_rule": "The total number of observations in a grouped frequency table equals the sum of all class frequencies.",
+        "step_by_step": [
+          "Read each frequency from the table: $3, 5, 14, 19, 8, 1$.",
+          "Sum the frequencies: $3 + 5 + 14 + 19 + 8 + 1 = 50$."
+        ],
+        "common_pitfalls": "Forgetting to include the final interval with frequency $1$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Construct a frequency histogram to display the data.",
+      "final_answer": "$Histogram with broken axis before $105$ and bar heights $3, 5, 14, 19, 8, 1$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Draw labelled axes with broken horizontal axis starting at $105$ and touching bars"
+        },
+        {
+          "code": "A1",
+          "desc": "Plot accurate bar heights: 105-110 (3), 110-115 (5), 115-120 (14), 120-125 (19), 125-130 (8), 130-135 (1)"
+        }
+      ],
+      "solution": "A frequency histogram with vertical axis 'frequency' (0 to 20) and horizontal axis 'height (cm)' with a broken axis symbol before $105$, showing touching bars at intervals $105-110$ (height $3$), $110-115$ (height $5$), $115-120$ (height $14$), $120-125$ (height $19$), $125-130$ (height $8$), and $130-135$ (height $1$).",
+      "ai_explanation": {
+        "concept_rule": "Continuous grouped data is plotted on a histogram with touching bars whose boundaries match the inequality endpoints; a zig-zag (scale break) indicates omitted space between $0$ and the lowest class boundary.",
+        "step_by_step": [
+          "Label the vertical axis 'frequency' from $0$ to $20$ and the horizontal axis 'height (cm)'.",
+          "Add a scale break before $105$, then mark equal ticks at $105, 110, 115, 120, 125, 130, 135$.",
+          "Draw touching bars with heights $3, 5, 14, 19, 8, 1$."
+        ],
+        "common_pitfalls": "Omitting the scale break symbol when starting the horizontal axis at $105$ instead of $0$, or leaving gaps between bars."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Describe the distribution of the data.",
+      "final_answer": "$Approximately symmetrical$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Describe the distribution as approximately symmetrical"
+        }
+      ],
+      "solution": "The data appears to be approximately symmetrical.",
+      "ai_explanation": {
+        "concept_rule": "A distribution is approximately symmetrical when the bars rise to a central peak and taper off at a similar rate on both sides.",
+        "step_by_step": [
+          "Locate the peak of the histogram ($120 \\le h < 125$, frequency $19$).",
+          "Compare the left side (frequencies $14, 5, 3$) with the right side (frequencies $8, 1$).",
+          "Note that the shape is roughly balanced around the centre, so it is approximately symmetrical."
+        ],
+        "common_pitfalls": "Claiming it is perfectly symmetrical or strongly skewed."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "What is the modal class? Explain what this means.",
+      "final_answer": "$120 \\le h < 125$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the modal class as $120 \\le h < 125$"
+        },
+        {
+          "code": "R1",
+          "desc": "Explain that more emperor penguins have lengths/heights in this interval than in any other interval"
+        }
+      ],
+      "solution": "The modal class is $120 \\le h < 125$. More emperor penguins have lengths in this interval than in any other interval.",
+      "ai_explanation": {
+        "concept_rule": "The modal class is the interval containing the greatest frequency of observations.",
+        "step_by_step": [
+          "Identify the highest frequency in the table: $19$.",
+          "State the exact inequality class interval matching this frequency: $120 \\le h < 125$.",
+          "Justify by stating that more penguins fall in this interval than any other."
+        ],
+        "common_pitfalls": "Writing incorrect inequality signs (e.g., $120 < h \\le 125$) instead of matching the exact table notation $120 \\le h < 125$."
+      }
+    }
+  ]
+}

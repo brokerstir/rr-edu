@@ -1,0 +1,90 @@
+{
+  "id": "topic_4_q68",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 68,
+  "question_text": "A discrete random variable $X$ has probability mass function $P(x) = \\frac{a}{(x - 3)^2}$ for $x = 0, 1, 2$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $a$.",
+      "final_answer": "$a = \\frac{36}{49}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Evaluates $P(0) = \\frac{a}{9}$, $P(1) = \\frac{a}{4}$, and $P(2) = a$."
+        },
+        {
+          "code": "M1",
+          "desc": "Sets the sum of probabilities equal to 1: $\\frac{a}{9} + \\frac{a}{4} + a = 1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Simplifies to $\\frac{49}{36}a = 1$ and obtains $a = \\frac{36}{49}$."
+        }
+      ],
+      "solution": "$P(x) = \\frac{a}{(x - 3)^2}$ for $x = 0, 1, 2$. Therefore, $P(0) = \\frac{a}{9}$, $P(1) = \\frac{a}{4}$, and $P(2) = a$. Since $P(x)$ is a probability mass function, $\\sum_{i=1}^{n} P(x_i) = 1$. Hence $\\frac{a}{9} + \\frac{a}{4} + a = 1$, which simplifies to $\\frac{4 + 9 + 36}{36}a = \\frac{49}{36}a = 1$. Thus $a = \\frac{36}{49}$.",
+      "ai_explanation": {
+        "concept_rule": "A valid probability mass function (pmf) satisfies $\\sum P(x) = 1$ across all values in its domain.",
+        "step_by_step": [
+          "Substitute $x = 0, 1, 2$ into $P(x) = \\frac{a}{(x-3)^2}$ to get $\\frac{a}{9}, \\frac{a}{4}, a$.",
+          "Set their sum equal to 1: $\\frac{a}{9} + \\frac{a}{4} + a = 1$.",
+          "Find the common denominator 36: $\\frac{4a + 9a + 36a}{36} = \\frac{49}{36}a = 1$.",
+          "Multiply both sides by $\\frac{36}{49}$ to get $a = \\frac{36}{49}$."
+        ],
+        "common_pitfalls": "Errors in finding the common denominator for 9, 4, and 1, or leaving the answer inverted as $\\frac{49}{36}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find $\\mathrm{P}(X = 2)$.",
+      "final_answer": "$\\frac{36}{49}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Recognises $P(X = 2) = P(2) = a = \\frac{36}{49}$ from part a."
+        }
+      ],
+      "solution": "$P(X = 2) = P(2) = a = \\frac{36}{49}$ (from a).",
+      "ai_explanation": {
+        "concept_rule": "Direct evaluation of a probability mass function at a specific point.",
+        "step_by_step": [
+          "Substitute $x = 2$ into $P(x) = \\frac{a}{(x - 3)^2} = \\frac{a}{(-1)^2} = a$.",
+          "Use the value $a = \\frac{36}{49}$ found in part a."
+        ],
+        "common_pitfalls": "Forgetting that $(-1)^2 = +1$ and introducing a negative sign."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the mode and median of the distribution.",
+      "final_answer": "$Mode $= 2$, Median $= 2$$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly identifies the mode as $2$ since $P(X = 2) = \\frac{36}{49}$ is the highest probability."
+        },
+        {
+          "code": "M1",
+          "desc": "Computes cumulative probabilities $p_1 = \\frac{4}{49} \\approx 0.0816$, $p_1 + p_2 = \\frac{13}{49} \\approx 0.265$, and $p_1 + p_2 + p_3 = 1 \\ge 0.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Concludes that the median is $2$."
+        }
+      ],
+      "solution": "Since $P(X = 2) = \\frac{36}{49}$ is the greatest probability, the mode of the distribution is $2$. For the median, compute cumulative probabilities: $p_1 = P(0) = \\frac{a}{9} = \\frac{4}{49} \\approx 0.0816$. $p_1 + p_2 = \\frac{4}{49} + \\frac{9}{49} = \\frac{13}{49} \\approx 0.265$. Since $p_1 + p_2 + p_3 = 1 \\ge 0.5$, the median is $2$.",
+      "ai_explanation": {
+        "concept_rule": "For a discrete distribution, the mode is the value of $X$ with the largest probability; the median is the smallest value $x$ such that $P(X \\le x) \\ge 0.5$.",
+        "step_by_step": [
+          "Compare probabilities: $P(0) = \\frac{4}{49}$, $P(1) = \\frac{9}{49}$, $P(2) = \\frac{36}{49}$. The maximum is at $X = 2$, so mode $= 2$.",
+          "Compute cumulative probability at $X = 0$: $\\frac{4}{49} \\approx 0.0816 < 0.5$.",
+          "Compute cumulative probability at $X = 1$: $\\frac{4}{49} + \\frac{9}{49} = \\frac{13}{49} \\approx 0.265 < 0.5$.",
+          "Compute cumulative probability at $X = 2$: $\\frac{13}{49} + \\frac{36}{49} = 1 \\ge 0.5$. Therefore, median $= 2$."
+        ],
+        "common_pitfalls": "Reporting the probability $\\frac{36}{49}$ as the mode instead of the random variable value $x = 2$."
+      }
+    }
+  ]
+}

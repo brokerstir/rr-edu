@@ -1,0 +1,131 @@
+{
+  "id": "topic_4_q39",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 39,
+  "question_text": "9 students sat a Mathematics examination. The number of hours that each of them studied and the results they obtained are shown in the table. | Study time ($x\\text{ h}$) | 7 | 6 | 3 | 16 | 15 | 11 | 18 | 32 | 20 | Result ($y\\%$) | 56 | 42 | 25 | 80 | 65 | 60 | 85 | 96 | 90 |",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write down the equation of the least squares regression line.",
+      "final_answer": "$y \\approx 2.43x + 32.0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses GDC linear regression on the $9$ data pairs."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct regression line $y \\approx 2.43x + 32.0$ to $3$ significant figures."
+        }
+      ],
+      "solution": "Enter study time ($x$) into List 1 and result ($y$) into List 2. Using technology (LinearReg $ax+b$) yields $a = 2.43264433$, $b = 31.9579472$, $r = 0.91326692$, and $r^2 = 0.83405646$. Therefore, the least squares regression line is $y \\approx 2.43x + 32.0$.",
+      "ai_explanation": {
+        "concept_rule": "The least squares regression line $y = ax + b$ minimizes the sum of the squared vertical residuals between the observed data points and the line.",
+        "step_by_step": [
+          "Input the $9$ data pairs $(x, y)$ into the GDC.",
+          "Compute LinearReg($ax+b$) to find $a \\approx 2.4326$ and $b \\approx 31.9579$.",
+          "Round both coefficients to $3$ significant figures: $y \\approx 2.43x + 32.0$."
+        ],
+        "common_pitfalls": "Rounding $31.9579$ incorrectly to $31.9$ or omitting the trailing zero in $32.0$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Describe the correlation between the variables.",
+      "final_answer": "$r \\approx 0.913$; strong, positive correlation",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct value $r \\approx 0.913$."
+        },
+        {
+          "code": "A1",
+          "desc": "Describes the relationship as strong, positive correlation in context."
+        }
+      ],
+      "solution": "From part a, $r \\approx 0.913$. So, there is a strong, positive correlation between the number of hours that a student studies and their examination result.",
+      "ai_explanation": {
+        "concept_rule": "A value of $r$ close to $+1$ (typically $0.75 < r < 0.95$) indicates a strong positive linear correlation.",
+        "step_by_step": [
+          "Read $r = 0.91326692$ from the GDC output in part (a).",
+          "Round to $3$ significant figures: $r \\approx 0.913$.",
+          "Interpret the sign (positive) and magnitude (strong) in terms of study hours and exam results."
+        ],
+        "common_pitfalls": "Forgetting to actually state the numerical value of $r$ when asked to interpret correlation."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Do you think there is a causal relationship between the variables? Explain your answer.",
+      "final_answer": "$Yes, it is a causal relationship$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "States 'Yes' with a sensible justification linking study time directly to improved exam results."
+        }
+      ],
+      "solution": "Yes, this is a causal relationship as spending more time studying for the examination is likely to cause a better result.",
+      "ai_explanation": {
+        "concept_rule": "Correlation alone does not prove causation; a relationship is causal only when changes in the explanatory variable directly produce changes in the response variable.",
+        "step_by_step": [
+          "Consider whether increasing study time logically and directly leads to higher exam scores.",
+          "State that spending more time preparing for an exam directly improves understanding and performance.",
+          "Conclude that this relationship is likely causal."
+        ],
+        "common_pitfalls": "Assuming every strong correlation is automatically causal without evaluating the real-world mechanism."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Tony's score in the examination was $70\\%$. Use the line of best fit to estimate how long he studied for.",
+      "final_answer": "$15.6 \\text{ hours}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitutes $y = 70$ into the regression equation $y \\approx 2.43x + 32.0$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly solves for $x \\approx 15.6$ hours."
+        }
+      ],
+      "solution": "When $y = 70$, $70 \\approx 2.43x + 32.0 \\therefore 38 \\approx 2.43x \\therefore x \\approx 15.6$. So, Tony studied for approximately $15.6$ hours.",
+      "ai_explanation": {
+        "concept_rule": "To estimate $x$ from a known $y$-value, substitute $y$ into the $y$-on-$x$ regression line and solve algebraically for $x$ (note: for strict statistical validity, $y$ should be within the observed range and the correlation should be strong).",
+        "step_by_step": [
+          "Set $y = 70$ in $y \\approx 2.43x + 32.0$.",
+          "Subtract $32.0$ from both sides: $38 \\approx 2.43x$.",
+          "Divide by $2.43$: $x \\approx \\frac{38}{2.43} \\approx 15.6$ hours."
+        ],
+        "common_pitfalls": "Accidentally substituting $70$ for $x$ instead of $y$."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Interpret the $y$-intercept and the gradient of the equation of the line of best fit.",
+      "final_answer": "$y$-intercept $\\approx 32.0$: average score of $32\\%$ with no study; gradient $\\approx 2.43$: score rises by $2.43\\%$ per extra hour of study",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct contextual interpretation of the $y$-intercept ($32.0\\%$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct contextual interpretation of the gradient ($2.43\\%$ increase per hour)."
+        }
+      ],
+      "solution": "The $y$-intercept of the line of best fit $\\approx 32.0$. This indicates that if a student did not spend any time studying, they would obtain a result of $32\\%$ on average. The gradient of the line of best fit $\\approx 2.43$. This indicates that for every additional hour of study, the result obtained increases by an average of $2.43\\%$.",
+      "ai_explanation": {
+        "concept_rule": "In a linear model $y = ax + b$, the gradient $a$ is the average change in $y$ for a $1$-unit increase in $x$, and the $y$-intercept $b$ is the predicted value of $y$ when $x = 0$.",
+        "step_by_step": [
+          "Identify $b \\approx 32.0$: set study time $x = 0$ to interpret $32\\%$ as the average baseline score without studying.",
+          "Identify $a \\approx 2.43$: interpret this as the average percentage point increase per additional hour of study.",
+          "Include the qualifier 'on average' since the regression line models a trend rather than an exact rule."
+        ],
+        "common_pitfalls": "Reversing the meaning of gradient and $y$-intercept, or omitting the units (hours and percent)."
+      }
+    }
+  ]
+}

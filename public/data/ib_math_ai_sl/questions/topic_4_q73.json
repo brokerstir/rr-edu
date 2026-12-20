@@ -1,0 +1,124 @@
+{
+  "id": "topic_4_q73",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 73,
+  "question_text": "",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write down the first 4 rows of Pascal's triangle.",
+      "final_answer": "$n=1: 1, 1$; $n=2: 1, 2, 1$; $n=3: 1, 3, 3, 1$; $n=4: 1, 4, 6, 4, 1$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly generate rows $n=1$ through $n=3$ of Pascal's triangle."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly generate row $n=4$ as $1, 4, 6, 4, 1$."
+        }
+      ],
+      "solution": "The rows of Pascal's triangle for $n=1$ to $n=4$ are: for $n=1$: $1 \\quad 1$; for $n=2$: $1 \\quad 2 \\quad 1$; for $n=3$: $1 \\quad 3 \\quad 3 \\quad 1$; for $n=4$: $1 \\quad 4 \\quad 6 \\quad 4 \\quad 1$.",
+      "ai_explanation": {
+        "concept_rule": "In Pascal's triangle, each row begins and ends with $1$, and every interior entry is the sum of the two entries directly above it. Row $n$ gives the binomial coefficients $\\binom{n}{r}$ for $r = 0, 1, \\ldots, n$.",
+        "step_by_step": [
+          "Start with $n=1$: $1, 1$.",
+          "For $n=2$: add $1+1=2$ between the outer $1$s to get $1, 2, 1$.",
+          "For $n=3$: add $1+2=3$ and $2+1=3$ to get $1, 3, 3, 1$.",
+          "For $n=4$: add $1+3=4$, $3+3=6$, and $3+1=4$ to get $1, 4, 6, 4, 1$."
+        ],
+        "common_pitfalls": "Do not mislabel the row $1, 1$ as $n=0$; row $n=0$ is the single entry $1$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "The spinner alongside is spun 4 times. Find the probability of getting: exactly 3 numbers greater than 3",
+      "final_answer": "$0.366$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the binomial model $X \\sim \\text{B}(4, \\frac{5}{8})$."
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute $x=3$ into the binomial probability formula."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate the probability accurately to 3 significant figures ($0.366$)."
+        }
+      ],
+      "solution": "Let $X$ be the number of times we get a number greater than $3$. On the 8-sector spinner, the numbers greater than $3$ are $4, 5, 6, 7, 8$ ($5$ outcomes). Therefore, $X \\sim \\text{B}\\left(4, \\frac{5}{8}\\right)$ and $P(X = x) = \\binom{4}{x}\\left(\\frac{5}{8}\\right)^x\\left(\\frac{3}{8}\\right)^{4-x}$. So, $P(X = 3) = \\binom{4}{3}\\left(\\frac{5}{8}\\right)^3\\left(\\frac{3}{8}\\right)^1 = 4\\left(\\frac{5}{8}\\right)^3\\left(\\frac{3}{8}\\right) \\approx 0.366$.",
+      "ai_explanation": {
+        "concept_rule": "For a binomial distribution $X \\sim \\text{B}(n, p)$, the probability of exactly $x$ successes in $n$ independent trials is $P(X = x) = \\binom{n}{x}p^x(1-p)^{n-x}$.",
+        "step_by_step": [
+          "Count the successful outcomes: numbers greater than $3$ on an $8$-sided spinner are $4, 5, 6, 7, 8$, so $p = \\frac{5}{8}$ and $1-p = \\frac{3}{8}$.",
+          "With $n = 4$ spins and $x = 3$, identify the binomial coefficient $\\binom{4}{3} = 4$ from row $n=4$ of Pascal's triangle.",
+          "Compute $P(X=3) = 4 \\times \\left(\\frac{5}{8}\\right)^3 \\times \\left(\\frac{3}{8}\\right)^1 = \\frac{1500}{4096} \\approx 0.366$."
+        ],
+        "common_pitfalls": "Do not include $3$ when counting numbers 'greater than $3$'. Greater than $3$ means strictly greater ($4, 5, 6, 7, 8$)."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "The spinner alongside is spun 4 times. Find the probability of getting: at least 2 numbers greater than 5",
+      "final_answer": "$0.481$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the binomial distribution $X \\sim \\text{B}(4, \\frac{3}{8})$."
+        },
+        {
+          "code": "M1",
+          "desc": "Use the complement rule $P(X \\geq 2) = 1 - P(X = 0) - P(X = 1)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate the final probability to 3 significant figures ($0.481$)."
+        }
+      ],
+      "solution": "Let $X$ be the number of times we get a number greater than $5$. The numbers greater than $5$ are $6, 7, 8$ ($3$ outcomes). Therefore, $X \\sim \\text{B}\\left(4, \\frac{3}{8}\\right)$ and $P(X = x) = \\binom{4}{x}\\left(\\frac{3}{8}\\right)^x\\left(\\frac{5}{8}\\right)^{4-x}$. So, $P(X \\geq 2) = 1 - P(X < 2) = 1 - P(X = 0) - P(X = 1) = 1 - \\binom{4}{0}\\left(\\frac{3}{8}\\right)^0\\left(\\frac{5}{8}\\right)^4 - \\binom{4}{1}\\left(\\frac{3}{8}\\right)^1\\left(\\frac{5}{8}\\right)^3 = 1 - \\left(\\frac{5}{8}\\right)^4 - 4\\left(\\frac{3}{8}\\right)\\left(\\frac{5}{8}\\right)^3 \\approx 0.481$.",
+      "ai_explanation": {
+        "concept_rule": "Using the complement rule reduces calculations: $P(X \\geq 2) = 1 - P(X < 2) = 1 - [P(X = 0) + P(X = 1)]$.",
+        "step_by_step": [
+          "Count the outcomes greater than $5$: $6, 7, 8$, giving $p = \\frac{3}{8}$ and $1-p = \\frac{5}{8}$.",
+          "Write $P(X \\geq 2) = 1 - P(X=0) - P(X=1)$.",
+          "Evaluate $P(X=0) = \\binom{4}{0}\\left(\\frac{5}{8}\\right)^4 = \\frac{625}{4096}$ and $P(X=1) = \\binom{4}{1}\\left(\\frac{3}{8}\\right)\\left(\\frac{5}{8}\\right)^3 = \\frac{1500}{4096}$.",
+          "Subtract from $1$: $1 - \\frac{2125}{4096} = \\frac{1971}{4096} \\approx 0.481$."
+        ],
+        "common_pitfalls": "Be careful not to subtract $P(X=2)$ when computing $P(X \\geq 2)$. Since the inequality is inclusive, $X=2$ is part of the desired event."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "The spinner alongside is spun 4 times. Find the probability of getting: at most 1 number that is spelt with 3 letters.",
+      "final_answer": "$0.519$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the 3-letter words (one, two, six) giving $p = \\frac{3}{8}$."
+        },
+        {
+          "code": "M1",
+          "desc": "Set up $P(X \\leq 1) = P(X = 0) + P(X = 1)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Compute the probability accurately to 3 significant figures ($0.519$)."
+        }
+      ],
+      "solution": "The numbers from $1$ to $8$ spelt with $3$ letters are 'one', 'two', and 'six' ($3$ outcomes). Let $X$ be the number of times we get a number that is spelt with $3$ letters. Therefore, $X \\sim \\text{B}\\left(4, \\frac{3}{8}\\right)$ and $P(X = x) = \\binom{4}{x}\\left(\\frac{3}{8}\\right)^x\\left(\\frac{5}{8}\\right)^{4-x}$. So, $P(X \\leq 1) = P(X = 0) + P(X = 1) = \\binom{4}{0}\\left(\\frac{3}{8}\\right)^0\\left(\\frac{5}{8}\\right)^4 + \\binom{4}{1}\\left(\\frac{3}{8}\\right)^1\\left(\\frac{5}{8}\\right)^3 = \\left(\\frac{5}{8}\\right)^4 + 4\\left(\\frac{3}{8}\\right)\\left(\\frac{5}{8}\\right)^3 \\approx 0.519$.",
+      "ai_explanation": {
+        "concept_rule": "For at most $1$ success in a binomial distribution, $P(X \\leq 1) = P(X = 0) + P(X = 1)$.",
+        "step_by_step": [
+          "Check the spelling of each number from $1$ to $8$: one (3), two (3), three (5), four (4), five (4), six (3), seven (5), eight (5). There are $3$ numbers with $3$ letters.",
+          "Model with $X \\sim \\text{B}(4, \\frac{3}{8})$.",
+          "Sum the probabilities for $X=0$ and $X=1$: $\\left(\\frac{5}{8}\\right)^4 + 4\\left(\\frac{3}{8}\\right)\\left(\\frac{5}{8}\\right)^3 = \\frac{625 + 1500}{4096} = \\frac{2125}{4096} \\approx 0.519$."
+        ],
+        "common_pitfalls": "Notice that the probabilities in parts b ii and b iii are exact complements ($0.481 + 0.519 = 1$) because both use $p = \\frac{3}{8}$."
+      }
+    }
+  ]
+}

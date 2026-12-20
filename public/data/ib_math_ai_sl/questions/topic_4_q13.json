@@ -1,0 +1,125 @@
+{
+  "id": "topic_4_q13",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 13,
+  "question_text": "Miguel uses an application on his phone to find the amount of sleep he gets each night. The duration of his sleep, in hours, for the past $30$ nights are: $7.5, 6.8, 7.8, 6.3, 8.6, 9.1, 7.1, 5.8, 7.7, 7.3, 7.7, 7.4, 11.5, 7.1, 7.4, 8.0, 7.6, 7.1, 9.1, 8.0, 7.5, 7.4, 7.5, 8.1, 8.6, 8.7, 6.8, 7.4, 7.7, 8.5$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the mean and the median of the data.",
+      "final_answer": "$Mean $= 7.77$ hours; Median $= 7.55$ hours$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate mean: $\\frac{233.1}{30}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain mean $= 7.77$ hours"
+        },
+        {
+          "code": "M1",
+          "desc": "Order data, find 15th ($7.5$) and 16th ($7.6$) values, and average them"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain median $= 7.55$ hours"
+        }
+      ],
+      "solution": "$\\text{mean} = \\frac{7.5 + 6.8 + \\dots + 8.5}{30} = \\frac{233.1}{30} = 7.77$ hours. As $n = 30$, $\\frac{n+1}{2} = 15.5$. So the median is the average of the 15th and 16th data values. The ordered data set is: $5.8, 6.3, 6.8, 6.8, 7.1, 7.1, 7.1, 7.3, 7.4, 7.4, 7.4, 7.4, 7.5, 7.5, 7.5, 7.6, 7.7, 7.7, 7.7, 7.8, 8.0, 8.0, 8.1, 8.5, 8.6, 8.6, 8.7, 9.1, 9.1, 11.5$. The 15th value is $7.5$ and the 16th value is $7.6$. $\\therefore \\text{median} = \\frac{7.5 + 7.6}{2} = 7.55$ hours.",
+      "ai_explanation": {
+        "concept_rule": "For an ungrouped data set of size $n$, the mean is $\\frac{\\sum x}{n}$ and, when $n$ is even, the median is the average of the $\\frac{n}{2}$th and $(\\frac{n}{2} + 1)$th ordered values.",
+        "step_by_step": [
+          "Sum all $30$ values to get $233.1$, then divide by $30$: $\\text{mean} = \\frac{233.1}{30} = 7.77$ hours.",
+          "Arrange all $30$ values in ascending order.",
+          "Compute the median position: $\\frac{30 + 1}{2} = 15.5$.",
+          "Identify the 15th value ($7.5$) and the 16th value ($7.6$).",
+          "Average them: $\\text{median} = \\frac{7.5 + 7.6}{2} = 7.55$ hours."
+        ],
+        "common_pitfalls": "Rounding $7.77$ or $7.55$ unnecessarily when both are exact decimals, or miscounting repeated values ($7.1, 7.4, 7.5, 7.7$) when ordering the list."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Identify the outlier in this data set.",
+      "final_answer": "$11.5$ hours",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the outlier as $11.5$ hours"
+        }
+      ],
+      "solution": "The outlier is $11.5$ hours.",
+      "ai_explanation": {
+        "concept_rule": "An outlier is an extreme data value that lies significantly further away from the rest of the data set.",
+        "step_by_step": [
+          "Inspect the endpoints of the ordered data set from part a: lowest values are $5.8, 6.3, 6.8, \\dots$ and highest values are $\\dots, 8.7, 9.1, 9.1, 11.5$.",
+          "Notice the large gap between $9.1$ and $11.5$ ($2.4$ hours).",
+          "Identify $11.5$ hours as the outlier."
+        ],
+        "common_pitfalls": "Mistaking the lowest value ($5.8$) for an outlier even though it is only $0.5$ below the next value ($6.3$)."
+      }
+    },
+    {
+      "subpart": "c i",
+      "stem": "The outlier was the result of a recording error. Calculate the mean and the median of the data with the outlier removed.",
+      "final_answer": "$\\text{mean} \\approx 7.64\\text{ hours},\\ \\text{median} = 7.5\\text{ hours}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Correctly sums the 29 remaining data values and divides by 29 to find the mean."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculates the mean as approximately 7.64 hours."
+        },
+        {
+          "code": "M1",
+          "desc": "Orders the 29 values and uses $(n+1)/2 = 15$ to locate the median position."
+        },
+        {
+          "code": "A1",
+          "desc": "Identifies the 15th value as the median, 7.5 hours."
+        }
+      ],
+      "solution": "$\\text{mean} = \\frac{7.5 + 6.8 + \\ldots + 8.5}{29} = \\frac{221.6}{29} \\approx 7.64\\text{ hours}$. As $n = 29$ with the outlier removed, $\\frac{n+1}{2} = 15$. The ordered data set is: $5.8, 6.3, 6.8, 6.8, 7.1, 7.1, 7.1, 7.3, 7.4, 7.4, 7.4, 7.4, 7.5, 7.5, 7.5, 7.6, 7.7, 7.7, 7.7, 7.8, 8.0, 8.0, 8.1, 8.5, 8.6, 8.6, 8.7, 9.1, 9.1$. The 15th value is $7.5$, so $\\text{median} = 7.5\\text{ hours}$.",
+      "ai_explanation": {
+        "concept_rule": "The mean is the sum of all data values divided by the number of values ($\\bar{x} = \\frac{\\sum x}{n}$). For an ordered data set of size $n$, the median is located at position $\\frac{n+1}{2}$.",
+        "step_by_step": [
+          "Sum all 29 remaining data values to get $221.6$ and divide by $29$ to obtain the mean $\\approx 7.64\\text{ hours}$.",
+          "Calculate the median position using $\\frac{29 + 1}{2} = 15$.",
+          "Sort the 29 data values in ascending order.",
+          "Cross off values from both ends equally to isolate the 15th value, which is $7.5\\text{ hours}$."
+        ],
+        "common_pitfalls": "Forgetting to change the denominator $n$ from 30 to 29 after removing the outlier, or failing to order the data before finding the 15th value."
+      }
+    },
+    {
+      "subpart": "c ii",
+      "stem": "Which measure of centre is most affected if the outlier is removed?",
+      "final_answer": "$Mean$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "States that the mean is most affected by extreme values."
+        },
+        {
+          "code": "A1",
+          "desc": "Concludes that the mean is most affected if the outlier is removed."
+        }
+      ],
+      "solution": "The measure of centre which is most affected by extreme values is the mean. So, the mean is most affected if the outlier is removed.",
+      "ai_explanation": {
+        "concept_rule": "The mean incorporates the exact numerical value of every observation, making it highly sensitive to outliers and extreme values, whereas the median depends only on middle positions.",
+        "step_by_step": [
+          "Recall how each measure of centre responds to extreme values.",
+          "Note that removing an outlier pulls the mean strongly back toward the bulk of the data.",
+          "Conclude that the mean experiences the greatest change when the outlier is removed."
+        ],
+        "common_pitfalls": "Mistaking the median for being strongly affected by outliers; because the median only shifts by half a position when a value is removed, its numerical value rarely changes significantly."
+      }
+    }
+  ]
+}

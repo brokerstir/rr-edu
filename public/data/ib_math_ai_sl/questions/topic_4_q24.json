@@ -1,0 +1,214 @@
+{
+  "id": "topic_4_q24",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 24,
+  "question_text": "Employees in a law firm often work overtime. In a given week, the number of hours of overtime worked by the employees were: 0, 0, 1, 2, 4, 4, 4, 5, 5, 5, 5, 6, 6, 7, 9, 9, 11, 11, 12, 13, 15, 18, 22, 26, 34",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Calculate the value of: $Q_1$",
+      "final_answer": "$Q_1 = 4$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Order the 25 data values and take the lower half of 12 values."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $Q_1 = 4$."
+        }
+      ],
+      "solution": "The ordered data set is: $0, 0, 1, 2, 4, 4, 4, 5, 5, 5, 5, 6, 6, 7, 9, 9, 11, 11, 12, 13, 15, 18, 22, 26, 34$ (25 data values). Excluding the median (13th value), the lower half has 12 values; $Q_1$ is the average of the 6th and 7th values: $\\frac{4 + 4}{2} = 4$.",
+      "ai_explanation": {
+        "concept_rule": "For an odd data set of $n = 25$, remove the median (13th value) so the lower half has 12 values, then average its 6th and 7th values.",
+        "step_by_step": [
+          "Order all 25 overtime values from smallest ($0$) to largest ($34$).",
+          "Take the first 12 values: $0, 0, 1, 2, 4, 4, 4, 5, 5, 5, 5, 6$.",
+          "Average the 6th and 7th values ($4$ and $4$) to get $Q_1 = 4$."
+        ],
+        "common_pitfalls": "Including the median in the lower half, which changes the middle positions."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Calculate the value of: the median",
+      "final_answer": "$\\text{median} = 6$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the 13th ordered value as $\\text{median} = 6$."
+        }
+      ],
+      "solution": "With 25 ordered data values, the median is the 13th value, which is $6$.",
+      "ai_explanation": {
+        "concept_rule": "The median of $n$ ordered values lies at position $\\frac{n + 1}{2}$.",
+        "step_by_step": [
+          "Compute the median position: $\\frac{25 + 1}{2} = 13$.",
+          "Count to the 13th value in the ordered list to find $\\text{median} = 6$."
+        ],
+        "common_pitfalls": "Miscounting the repeated values of $4$ and $5$ before the $6$s."
+      }
+    },
+    {
+      "subpart": "a iii",
+      "stem": "Calculate the value of: $Q_3$",
+      "final_answer": "$Q_3 = 12.5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Locate the 6th and 7th values in the upper half of 12 values ($12$ and $13$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $Q_3 = 12.5$."
+        }
+      ],
+      "solution": "Excluding the median (13th value), the upper half has 12 values: $7, 9, 9, 11, 11, 12, 13, 15, 18, 22, 26, 34$. $Q_3$ is the average of the 6th and 7th values of the upper half: $\\frac{12 + 13}{2} = 12.5$.",
+      "ai_explanation": {
+        "concept_rule": "For $n = 25$, the upper quartile averages the 6th and 7th values of the 12-value upper half (positions 19 and 20 overall).",
+        "step_by_step": [
+          "Isolate the upper 12 values above the median.",
+          "Identify the 6th and 7th values in this half ($12$ and $13$).",
+          "Average them: $\\frac{12 + 13}{2} = 12.5$."
+        ],
+        "common_pitfalls": "Rounding $12.5$ instead of keeping the exact decimal value."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Draw a box plot to illustrate the data.",
+      "final_answer": "$Box plot with $\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Draw a uniformly scaled axis labeled 'overtime (hours)' from $0$ to $35$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly plot $\\text{min} = 0$, $Q_1 = 4$, $\\text{median} = 6$, $Q_3 = 12.5$, and $\\text{max} = 34$."
+        }
+      ],
+      "solution": "Draw a horizontal axis labeled 'overtime (hours)' scaled from $0$ to $35$. Plot the lower whisker at $0$, the box from $Q_1 = 4$ to $Q_3 = 12.5$ with median line at $6$, and the upper whisker extending to $34$.",
+      "ai_explanation": {
+        "concept_rule": "A box plot represents the five-number summary accurately to scale with an appropriately labeled horizontal axis.",
+        "step_by_step": [
+          "Label the horizontal axis 'overtime (hours)' and scale from $0$ to $35$.",
+          "Place the lower whisker at $0$ and the upper whisker at $34$.",
+          "Draw the box from $4$ to $12.5$ with the median dividing line at $6$."
+        ],
+        "common_pitfalls": "Drawing the right whisker shorter or misplacing $12.5$ between $12$ and $13$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Based on your box plot, comment on whether the data appears symmetric or not. Explain your answer.",
+      "final_answer": "$The data is positively skewed.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State that the data is not symmetric, but positively skewed."
+        },
+        {
+          "code": "R1",
+          "desc": "Justify using comparisons of quartile and extreme distances from the median."
+        }
+      ],
+      "solution": "The data is not symmetric, but rather is positively skewed. The median value is $2$ hours above the first quartile, but $6.5$ hours below the upper quartile. Additionally, the median is $6$ hours above the minimum, but $28$ hours below the maximum.",
+      "ai_explanation": {
+        "concept_rule": "A distribution is positively (right) skewed when the upper part of the box and/or upper whisker is much longer than the lower part.",
+        "step_by_step": [
+          "Compare distances from the median to the quartiles: $6 - 4 = 2$ (lower) vs. $12.5 - 6 = 6.5$ (upper).",
+          "Compare distances from the median to the extremes: $6 - 0 = 6$ (lower) vs. $34 - 6 = 28$ (upper).",
+          "Because the upper tail stretches much further to the right, conclude the distribution is positively skewed."
+        ],
+        "common_pitfalls": "Stating the skewness without providing numerical evidence from the five-number summary, or confusing positive skew with negative skew."
+      }
+    },
+    {
+      "subpart": "d i",
+      "stem": "For the given data, write down the: range",
+      "final_answer": "$34\\text{ hours}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Calculate $\\text{Range} = 34 - 0 = 34\\text{ hours}$."
+        }
+      ],
+      "solution": "$\\text{Range} = 34 - 0 = 34\\text{ hours}$.",
+      "ai_explanation": {
+        "concept_rule": "The range is the difference between the maximum and minimum values.",
+        "step_by_step": [
+          "Identify $\\text{max} = 34$ and $\\text{min} = 0$.",
+          "Subtract: $34 - 0 = 34\\text{ hours}$."
+        ],
+        "common_pitfalls": "Forgetting to include the units (hours)."
+      }
+    },
+    {
+      "subpart": "d ii",
+      "stem": "For the given data, write down the: interquartile range.",
+      "final_answer": "$8.5\\text{ hours}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply $\\text{IQR} = Q_3 - Q_1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $8.5\\text{ hours}$."
+        }
+      ],
+      "solution": "$\\text{IQR} = Q_3 - Q_1 = 12.5 - 4 = 8.5\\text{ hours}$.",
+      "ai_explanation": {
+        "concept_rule": "The interquartile range is given by $\\text{IQR} = Q_3 - Q_1$.",
+        "step_by_step": [
+          "Substitute $Q_3 = 12.5$ and $Q_1 = 4$.",
+          "Calculate $12.5 - 4 = 8.5\\text{ hours}$."
+        ],
+        "common_pitfalls": "Forgetting units or confusing IQR with the median."
+      }
+    },
+    {
+      "subpart": "e i",
+      "stem": "Complete the following statements about the data: \"The central $50\\%$ of employees work between ....... and ....... hours of overtime.\"",
+      "final_answer": "$The central 50% of employees work between 4 and 12.5 hours of overtime.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State $4$ and $12.5$ as the boundaries of the central 50% of employees."
+        }
+      ],
+      "solution": "\"The central 50% of employees work between $4$ and $12.5$ hours of overtime.\"",
+      "ai_explanation": {
+        "concept_rule": "The middle 50% of any data set lies between the lower quartile $Q_1$ and the upper quartile $Q_3$.",
+        "step_by_step": [
+          "Recall $Q_1 = 4$ (25th percentile) and $Q_3 = 12.5$ (75th percentile).",
+          "Insert these values into the sentence to describe the central $75\\% - 25\\% = 50\\%$ of employees."
+        ],
+        "common_pitfalls": "Using the minimum ($0$) and maximum ($34$) instead of the quartiles."
+      }
+    },
+    {
+      "subpart": "e ii",
+      "stem": "Complete the following statements about the data: \"$75\\%$ of employees work a maximum of approximately ....... hours overtime.\"",
+      "final_answer": "$75% of employees work a maximum of approximately 12.5 hours overtime.$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly state $12.5$ hours as the upper quartile threshold for 75% of employees."
+        }
+      ],
+      "solution": "\"75% of employees work a maximum of approximately $12.5$ hours overtime.\"",
+      "ai_explanation": {
+        "concept_rule": "The upper quartile ($Q_3$) is the 75th percentile, meaning 75% of data values lie at or below $Q_3$.",
+        "step_by_step": [
+          "Identify that 75% of the distribution corresponds to the upper quartile $Q_3$.",
+          "Use $Q_3 = 12.5$ hours to complete the statement."
+        ],
+        "common_pitfalls": "Using $Q_1$ (25th percentile) or the median (50th percentile) instead of $Q_3$."
+      }
+    }
+  ]
+}

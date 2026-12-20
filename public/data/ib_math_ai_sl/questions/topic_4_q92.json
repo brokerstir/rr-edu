@@ -1,0 +1,39 @@
+{
+  "id": "topic_4_q92",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 92,
+  "question_text": "Every day, Eugene walks a 5 km route and records his time. Last year, his average time was 40 minutes. Eugene wants to know if his time has improved this year. What set of hypotheses should be considered?",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Every day, Eugene walks a 5 km route and records his time. Last year, his average time was 40 minutes. Eugene wants to know if his time has improved this year. What set of hypotheses should be considered?",
+      "final_answer": "$H_0: \\mu = 40, \\; H_1: \\mu < 40$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Define $\\mu$ as the population mean time Eugene takes to walk the $5$ km route."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the null hypothesis $H_0: \\mu = 40$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the one-tailed alternative hypothesis $H_1: \\mu < 40$."
+        }
+      ],
+      "solution": "Let $\\mu$ be the population mean time Eugene takes to walk the $5$ km route. The hypotheses that should be considered are: $H_0: \\mu = 40$ (the average time is $40$ minutes) and $H_1: \\mu < 40$ (the average time is below $40$ minutes).",
+      "ai_explanation": {
+        "concept_rule": "The null hypothesis $H_0$ always states equality regarding the population parameter ($\\mu = \\mu_0$). The alternative hypothesis $H_1$ states the claim being tested using a strict inequality ($<$, $>$, or $\\neq$).",
+        "step_by_step": [
+          "Define the population parameter $\\mu$ clearly in context.",
+          "Write $H_0$ assuming no difference from the benchmark value: $\\mu = 40$.",
+          "Write $H_1$ reflecting the claim that the average time is below $40$ minutes: $\\mu < 40$."
+        ],
+        "common_pitfalls": "Using the sample mean $\\bar{x}$ instead of the population mean $\\mu$ in the hypotheses, or putting an inequality sign in $H_0$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "topic_4_q90",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 90,
+  "question_text": "Consider the continuous random variable $X \\sim \\mathrm{N}(44, 20)$. Suppose $\\mathrm{P}(X \\leqslant m) = 0.65$ and $\\mathrm{P}(m \\leqslant X \\leqslant n) = 0.2$. Find $n - m$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Consider the continuous random variable $X \\sim \\mathrm{N}(44, 20)$. Suppose $\\mathrm{P}(X \\leqslant m) = 0.65$ and $\\mathrm{P}(m \\leqslant X \\leqslant n) = 0.2$. Find $n - m$.",
+      "final_answer": "$2.92$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify standard deviation $\\sigma = \\sqrt{20}$ from $X \\sim \\text{N}(44, 20)$."
+        },
+        {
+          "code": "M1",
+          "desc": "Use inverse normal with left-tail areas $0.65$ and $0.65 + 0.2 = 0.85$ to find $m$ and $n$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly compute $m \\approx 45.72$ and $n \\approx 48.64$."
+        },
+        {
+          "code": "A1",
+          "desc": "Subtract to find $n - m \\approx 48.64 - 45.72 \\approx 2.92$."
+        }
+      ],
+      "solution": "We are given $X \\sim \\text{N}(44, 20)$, so $\\mu = 44$ and $\\sigma = \\sqrt{20}$. First, $P(X \\le m) = 0.65$, so using technology ($\\text{InvNormCD}(0.65, \\sqrt{20}, 44) = 45.72320551$), $m \\approx 45.72$. Next, $P(X < n) = 0.65 + 0.2 = 0.85$, so using technology ($\\text{InvNormCD}(0.85, \\sqrt{20}, 44) = 48.63507103$), $n \\approx 48.64$. Therefore, $n - m \\approx 48.64 - 45.72 \\approx 2.92$.",
+      "ai_explanation": {
+        "concept_rule": "In the notation $X \\sim \\text{N}(\\mu, \\sigma^2)$, the second parameter is the variance $\\sigma^2$, so the standard deviation is $\\sigma = \\sqrt{\\sigma^2}$. Cumulative left-tail probabilities are found by adding areas from the left.",
+        "step_by_step": [
+          "Extract the mean $\\mu = 44$ and standard deviation $\\sigma = \\sqrt{20}$.",
+          "Find $m$ using the inverse normal function with area $0.65$, giving $m \\approx 45.72$.",
+          "Find the cumulative area to the left of $n$: $0.65 + 0.2 = 0.85$.",
+          "Find $n$ using the inverse normal function with area $0.85$, giving $n \\approx 48.64$.",
+          "Compute $n - m \\approx 48.64 - 45.72 \\approx 2.92$."
+        ],
+        "common_pitfalls": "Using $20$ instead of $\\sqrt{20}$ as the standard deviation, using $0.2$ instead of $0.85$ when finding $n$, or premature rounding (note that using unrounded values gives $48.6351 - 45.7232 = 2.9119 \\approx 2.91$ rather than $2.92$)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "topic_4_q25",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 25,
+  "question_text": "These parallel box plots show the weights of particular species of fungi collected from 3 different sites in a forest.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write down the five-number summary for site 1.",
+      "final_answer": "$\\text{minimum} = 15, Q_1 = 30, \\text{median} = 50, Q_3 = 60, \\text{maximum} = 70$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read $\\text{minimum} = 15$ and $\\text{maximum} = 70$ for site 1."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly read $Q_1 = 30$, $\\text{median} = 50$, and $Q_3 = 60$ for site 1."
+        }
+      ],
+      "solution": "Reading from the vertical box plot for site 1, the five-number summary is: $\\text{minimum} = 15$, $Q_1 = 30$, $\\text{median} = 50$, $Q_3 = 60$, $\\text{maximum} = 70$.",
+      "ai_explanation": {
+        "concept_rule": "In a vertical box plot, the five-number summary is read from bottom to top: bottom whisker (min), bottom of box ($Q_1$), line inside box (median), top of box ($Q_3$), and top whisker (max).",
+        "step_by_step": [
+          "Determine the vertical axis scale: $4$ intervals from $0$ to $40$ means each tick mark represents $10\\text{ g}$.",
+          "Read bottom whisker midway between $10$ and $20$: $\\text{min} = 15$.",
+          "Read box bottom ($Q_1 = 30$), median line ($50$), box top ($Q_3 = 60$), and top whisker ($70$)."
+        ],
+        "common_pitfalls": "Misinterpreting the axis scale as $5\\text{ g}$ per tick instead of $10\\text{ g}$ per tick."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Which site has the greatest range of weights?",
+      "final_answer": "$Site 3$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify site 3 as having the greatest range of weights."
+        }
+      ],
+      "solution": "Site 3 has the greatest range of weights.",
+      "ai_explanation": {
+        "concept_rule": "On parallel box plots, the data set with the longest total span from minimum whisker to maximum whisker has the greatest range.",
+        "step_by_step": [
+          "Compare the total vertical height (from bottom whisker to top whisker) for each site.",
+          "Site 3 spans from approximately $10$ to $80$ (range $\\approx 70$), which is larger than sites 1 ($55$) and 2 ($40$)."
+        ],
+        "common_pitfalls": "Comparing only the box heights (IQR) instead of the full whisker-to-whisker span (range)."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "At which site do the weights of fungi have the least variation?",
+      "final_answer": "$Site 2$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify site 2 as having the least variation."
+        }
+      ],
+      "solution": "The weights of fungi have the least variation at site 2.",
+      "ai_explanation": {
+        "concept_rule": "Least variation corresponds to the smallest spread (both smallest range and smallest IQR).",
+        "step_by_step": [
+          "Compare both box lengths (IQR) and total lengths (range) across all three sites.",
+          "Site 2 clearly has the shortest box and shortest overall whisker-to-whisker span."
+        ],
+        "common_pitfalls": "Confusing least variation with lowest median or lowest minimum."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Which site has the highest median weight of fungi?",
+      "final_answer": "$Site 1$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify site 1 as having the highest median weight."
+        }
+      ],
+      "solution": "Site 1 has the highest median weight of fungi.",
+      "ai_explanation": {
+        "concept_rule": "The median is shown by the horizontal line inside each vertical box.",
+        "step_by_step": [
+          "Compare the heights of the horizontal median lines across sites 1, 2, and 3.",
+          "Site 1's median is at $50\\text{ g}$, which is higher than the medians for sites 2 ($40\\text{ g}$) and 3 ($30\\text{ g}$)."
+        ],
+        "common_pitfalls": "Looking at the maximum value (site 3) instead of the median line."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Which site has the highest proportion of weights above 40 grams?",
+      "final_answer": "$Site 1$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify site 1 as having the highest proportion of weights above $40\\text{ g}$."
+        }
+      ],
+      "solution": "Site 1 has the highest proportion of weights above $40$ grams.",
+      "ai_explanation": {
+        "concept_rule": "Each section of a box plot represents 25% of the data. Compare where the $40\\text{ g}$ line cuts through each box plot.",
+        "step_by_step": [
+          "At site 1, $40\\text{ g}$ lies between $Q_1$ ($30$) and the median ($50$), so more than 50% of weights are above $40\\text{ g}$.",
+          "At site 2, $40\\text{ g}$ is the median, so exactly 50% are above $40\\text{ g}$.",
+          "At site 3, $40\\text{ g}$ is above the median ($30$), so fewer than 50% are above $40\\text{ g}$."
+        ],
+        "common_pitfalls": "Assuming that site 3 has a higher proportion above $40\\text{ g}$ just because its maximum value is higher."
+      }
+    }
+  ]
+}

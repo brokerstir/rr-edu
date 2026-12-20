@@ -1,0 +1,103 @@
+{
+  "id": "topic_4_q91",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 91,
+  "question_text": "The times taken for the 200 runners in the school cross country event were normally distributed with mean 26 minutes and standard deviation 4 minutes.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Estimate the number of runners who completed the course in: less than 22 minutes",
+      "final_answer": "$32$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate $P(X < 22)$ using $X \\sim \\text{N}(26, 4^2)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $P(X < 22) \\approx 0.159$."
+        },
+        {
+          "code": "M1",
+          "desc": "Multiply the probability by $200$ to estimate the expected number of runners."
+        },
+        {
+          "code": "A1",
+          "desc": "Round to get approximately $32$ runners."
+        }
+      ],
+      "solution": "Let the finishing time of a randomly selected runner be $X$ minutes, so $X \\sim \\text{N}(26, 4^2)$. Using technology (Normal C.D with Lower $= -9 \\times 10^{99}$, Upper $= 22$, $\\sigma = 4$, $\\mu = 26$), $p = 0.15865525$, so $P(X < 22) \\approx 0.159$. Therefore, we expect about $200 \\times 0.159 \\approx 32$ runners to have completed the course in less than $22$ minutes.",
+      "ai_explanation": {
+        "concept_rule": "The expected count out of $N$ trials/individuals meeting a condition is $E = N \\times p$, where $p$ is the probability computed from the normal distribution.",
+        "step_by_step": [
+          "Model finishing time as $X \\sim \\text{N}(26, 4^2)$, where $\\mu = 26$ and $\\sigma = 4$.",
+          "Use Normal CDF with Upper $= 22$ to find $P(X < 22) \\approx 0.159$.",
+          "Multiply by the total number of runners ($200$): $200 \\times 0.159 = 31.8 \\approx 32$.",
+          "State the conclusion in context: about $32$ runners finished in less than $22$ minutes."
+        ],
+        "common_pitfalls": "Stopping at the probability $0.159$ without multiplying by $200$, or using $\\sigma = 16$ instead of $\\sigma = 4$."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Estimate the number of runners who completed the course in: more than 27 minutes.",
+      "final_answer": "$80$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate $P(X > 27)$ using $X \\sim \\text{N}(26, 4^2)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $P(X > 27) \\approx 0.401$."
+        },
+        {
+          "code": "M1",
+          "desc": "Multiply the probability by $200$ to find the expected number of runners."
+        },
+        {
+          "code": "A1",
+          "desc": "Round to get approximately $80$ runners."
+        }
+      ],
+      "solution": "Using technology (Normal C.D with Lower $= 27$, Upper $= 9 \\times 10^{99}$, $\\sigma = 4$, $\\mu = 26$), $p = 0.40129367$, so $P(X > 27) \\approx 0.401$. Therefore, we expect about $200 \\times 0.401 \\approx 80$ runners to have completed the course in more than $27$ minutes.",
+      "ai_explanation": {
+        "concept_rule": "To find an upper-tail probability $P(X > x)$, set the lower bound to $x$ and the upper bound to a very large number (representing $+\\infty$), then multiply by the sample size to find the expected count.",
+        "step_by_step": [
+          "Use Normal CDF with Lower $= 27$, Upper $= 9 \\times 10^{99}$, $\\sigma = 4$, and $\\mu = 26$.",
+          "Obtain $P(X > 27) \\approx 0.401$.",
+          "Multiply by $200$: $200 \\times 0.401 = 80.2 \\approx 80$.",
+          "State the answer in context: about $80$ runners finished in more than $27$ minutes."
+        ],
+        "common_pitfalls": "Computing $P(X < 27)$ instead of $P(X > 27)$, or forgetting to multiply by $200$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "The fastest 40% of runners finished quicker than what time?",
+      "final_answer": "$k \\approx 25.0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Recognize that the fastest $40\\%$ correspond to the shortest times, so $P(X < k) = 0.4$."
+        },
+        {
+          "code": "A1",
+          "desc": "Use inverse normal to obtain $k \\approx 25.0$ minutes."
+        }
+      ],
+      "solution": "The fastest $40\\%$ of runners have the lowest finishing times, so $P(X < k) = 0.4$. Using technology (Inverse Normal with left tail, Area $= 0.4$, $\\sigma = 4$, $\\mu = 26$), $x\\text{Inv} = 24.9866116$. Thus $k \\approx 25.0$. The fastest $40\\%$ of runners finished quicker than about $25.0$ minutes.",
+      "ai_explanation": {
+        "concept_rule": "In a race, being faster means taking less time. Therefore, the fastest $40\\%$ lie in the left tail of the finishing-time distribution.",
+        "step_by_step": [
+          "Set up the left-tail probability statement $P(X < k) = 0.4$.",
+          "Apply the inverse normal function with left-tail area $0.4$, $\\sigma = 4$, and $\\mu = 26$.",
+          "Round $24.9866116$ to three significant figures to obtain $k \\approx 25.0$ minutes."
+        ],
+        "common_pitfalls": "Confusing 'fastest $40\\%$' with the upper $40\\%$ (right tail) of finishing times and incorrectly computing $P(X > k) = 0.4$."
+      }
+    }
+  ]
+}
