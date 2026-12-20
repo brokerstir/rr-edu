@@ -9,51 +9,55 @@
     {
       "subpart": "a",
       "stem": "Given that $\\theta$ is obtuse, find the value of $\\theta$.",
-      "final_answer": "$\\text{mean} \\approx 24.1,\\ \\text{standard deviation} \\approx 6.71$",
+      "final_answer": "$150^\\circ$",
       "mark_breakdown": [
         {
-          "code": "A1",
-          "desc": "Correct mean"
+          "code": "M1",
+          "desc": "Using the area formula to find sin theta = 1/2"
+        },
+        {
+          "code": "R1",
+          "desc": "Identifying that theta is obtuse and finding 180 - 30 = 150"
         },
         {
           "code": "A1",
-          "desc": "Correct standard deviation"
+          "desc": "Correct value of theta"
         }
       ],
-      "solution": "Using technology:\n$\\text{mean} \\approx 24.1$, $\\text{standard deviation} \\approx 6.71$",
+      "solution": "$\\text{Area} = \\frac{1}{2}ab\\sin \\theta\\n= \\frac{1}{2} \\times 4 \\times 4 \\times \\sin \\theta\\n\\therefore 4 = 8\\sin \\theta\\n\\therefore \\sin \\theta = \\frac{1}{2}\\n\\therefore \\theta = 150^\\circ \\quad \\{\\text{since } \\theta \\text{ is obtuse}\\}$",
       "ai_explanation": {
-        "concept_rule": "Use the statistics function on a calculator to enter data and compute sample mean ($\\bar{x}$) and sample standard deviation ($s_x$).",
+        "concept_rule": "When $\\sin\\theta = k > 0$, there are two solutions in $[0^\\circ, 180^\\circ]$: an acute angle $\\theta_1$ and an obtuse angle $\\theta_2 = 180^\\circ - \\theta_1$.",
         "step_by_step": [
-          "Enter the 12 data values into the calculator.",
-          "Calculate 1-variable statistics.",
-          "Identify $\\bar{x} \\approx 24.083 \\approx 24.1$ and $s_x \\approx 6.71$ (or $\\sigma_x \\approx 6.71$ as shown on screen)."
+          "Set $\\text{Area} = 4 = \\frac{1}{2}(4)(4)\\sin\\theta = 8\\sin\\theta$.",
+          "Solve for $\\sin\\theta = \\frac{4}{8} = \\frac{1}{2}$.",
+          "Since the diagram shows that $\\theta$ is obtuse, $\\theta = 180^\\circ - 30^\\circ = 150^\\circ$."
         ],
-        "common_pitfalls": "Rounding prematurely before writing down the final answer."
+        "common_pitfalls": "Giving the acute answer $30^\\circ$ instead of checking the diagram for an obtuse angle."
       }
     },
     {
       "subpart": "b",
       "stem": "Find $x$.",
-      "final_answer": "$Contestants taking 32 minutes and 40 minutes$",
+      "final_answer": "$7.73$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate threshold: mean + 1 standard deviation"
+          "desc": "Applying the cosine rule with sides 4, 4 and angle 150 degrees"
         },
         {
           "code": "A1",
-          "desc": "Correctly identify contestants exceeding threshold"
+          "desc": "Correct value of x rounded to 3 significant figures"
         }
       ],
-      "solution": "Contestants with times greater than $24.1 + 6.71 \\approx 30.81\\text{ minutes}$ will be eliminated.\nSo, the contestants who took 32 minutes and 40 minutes are immediately eliminated.",
+      "solution": "Using the cosine rule, $x^2 = 4^2 + 4^2 - 2 \\times 4 \\times 4 \\times \\cos 150^\\circ$\\n$\\therefore x = \\sqrt{4^2 + 4^2 - 2 \\times 4 \\times 4 \\times \\cos 150^\\circ}$\\n$\\therefore x \\approx 7.73$",
       "ai_explanation": {
-        "concept_rule": "Elimination threshold is one standard deviation above the mean: $\\bar{x} + s$.",
+        "concept_rule": "Use the cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ to find the side opposite the angle.",
         "step_by_step": [
-          "Add one standard deviation to the mean: $24.1 + 6.71 = 30.81\\text{ minutes}$.",
-          "Identify all times in the data set that are strictly greater than $30.81$.",
-          "The times are $32$ and $40$."
+          "Substitute $a = 4$, $b = 4$, and $C = 150^\\circ$ into the cosine rule.",
+          "Note that $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$, so the subtraction becomes addition.",
+          "Evaluate $x = \\sqrt{16 + 16 - 32(-\\sqrt{3}/2)} = \\sqrt{32 + 16\\sqrt{3}} \\approx 7.73$."
         ],
-        "common_pitfalls": "Subtracting the standard deviation instead of adding it."
+        "common_pitfalls": "Sign error with $\\cos(150^\\circ) = -\\cos(30^\\circ)$."
       }
     }
   ]

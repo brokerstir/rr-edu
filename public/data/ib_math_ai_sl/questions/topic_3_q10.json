@@ -3,28 +3,43 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 10,
-  "question_text": "The distance from $\\text{P}(k, 6, -5)$ to $\\text{Q}(2, -1, -8)$ is 9 units. Find the possible values of $k$.",
+  "question_text": "The distance from $\\text{P}(k, 6, -5)$ to $\\text{Q}(2, -1, -8)$ is $9$ units. Find the possible values of $k$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "",
-      "stem": "The distance from $\\text{P}(k, 6, -5)$ to $\\text{Q}(2, -1, -8)$ is 9 units. Find the possible values of $k$.",
-      "final_answer": "$26\\text{ customers}$",
+      "stem": "The distance from $\\text{P}(k, 6, -5)$ to $\\text{Q}(2, -1, -8)$ is $9$ units. Find the possible values of $k$.",
+      "final_answer": "$k \\approx -2.80 \\text{ or } 6.80$",
       "mark_breakdown": [
         {
+          "code": "M1",
+          "desc": "Substitute coordinates of P and Q into the 3D distance formula"
+        },
+        {
           "code": "A1",
-          "desc": "Correct mode stated with units"
+          "desc": "Simplify distance expression under the square root to k^2 - 4k + 62"
+        },
+        {
+          "code": "M1",
+          "desc": "Set the distance equal to 9 and square both sides to form a quadratic equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve the quadratic equation k^2 - 4k - 19 = 0 using technology or the quadratic formula"
         }
       ],
-      "solution": "26 is the data value which occurs most often, so the mode is 26 customers.",
+      "solution": "$\\text{P}(k, 6, -5)$ and $\\text{Q}(2, -1, -8)$\n\n$\\text{PQ} = \\sqrt{(2 - k)^2 + (-1 - 6)^2 + (-8 - (-5))^2}$\n$= \\sqrt{(2 - k)^2 + (-7)^2 + (-3)^2}$\n$= \\sqrt{4 - 4k + k^2 + 49 + 9}$\n$= \\sqrt{k^2 - 4k + 62}$\n\nNow $\\text{PQ} = 9\\text{ units}$\n\n$\\therefore \\sqrt{k^2 - 4k + 62} = 9$\n$\\therefore k^2 - 4k + 62 = 81$\n$\\therefore k^2 - 4k - 19 = 0$\n$\\therefore k \\approx -2.80 \\text{ or } 6.80 \\quad \\{\\text{technology}\\}$",
       "ai_explanation": {
-        "concept_rule": "The mode is the value that appears most frequently in a dataset.",
+        "concept_rule": "The distance between two points $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ in three dimensions is given by $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.",
         "step_by_step": [
-          "Inspect the data set for the most frequent number.",
-          "26 appears twice, while all other numbers appear once.",
-          "Therefore, the mode is 26 customers."
+          "Apply the distance formula to points P and Q in terms of $k$.",
+          "Simplify the algebraic terms under the radical.",
+          "Equate the radical expression to the given distance of 9.",
+          "Square both sides to eliminate the square root and rearrange into standard quadratic form $k^2 - 4k - 19 = 0$.",
+          "Solve for $k$ using the quadratic formula $k = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-19)}}{2} = 2 \\pm \\sqrt{23} \\approx -2.80 \\text{ or } 6.80$."
         ],
-        "common_pitfalls": "Missing repeated values or reporting the frequency instead of the value."
+        "common_pitfalls": "Sign errors when subtracting negative coordinates (e.g., $-8 - (-5) = -3$) or incorrectly expanding $(2 - k)^2$."
       }
     }
   ]

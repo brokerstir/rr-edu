@@ -5,22 +5,56 @@
   "question_number": 5,
   "question_text": "A sector of a circle of radius $10\\text{ cm}$ has perimeter $40\\text{ cm}$. Find:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "the arc length of the sector",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$20\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Setting up the perimeter of a sector formula: $\\text{Perimeter} = 2r + \\text{arc length}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Substituting $r = 10\\text{ cm}$ and finding the arc length to be $20\\text{ cm}$."
+        }
+      ],
+      "solution": "$\\text{Perimeter} = 2r + \\text{arc length}$\n$\\therefore 40 = 2(10) + \\text{arc length}$\n$\\therefore \\text{arc length} = 20\\text{ cm}$",
+      "ai_explanation": {
+        "concept_rule": "The perimeter of a circular sector is formed by two straight radii and the curved arc: $P = 2r + l$.",
+        "step_by_step": [
+          "State the perimeter equation: $P = 2r + \\text{arc length}$.",
+          "Substitute $P = 40\\text{ cm}$ and $r = 10\\text{ cm}$: $40 = 2(10) + \\text{arc length}$.",
+          "Solve for the arc length: $\\text{arc length} = 40 - 20 = 20\\text{ cm}$."
+        ],
+        "common_pitfalls": "Assuming perimeter is equal to just the arc length without including the two radii."
+      }
     },
     {
       "subpart": "b",
       "stem": "the area of the sector.",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$100\\text{ cm}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Using the arc length from (a) to express the sector angle $\\theta$ or using $A = \\frac{1}{2} r l$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculating the sector area to be $100\\text{ cm}^2$."
+        }
+      ],
+      "solution": "Now, $\\text{arc length} = \\frac{\\theta}{360} \\times 2\\pi r$\n$\\therefore 20 = \\frac{\\theta}{360} \\times 2\\pi(10) \\quad \\{\\text{from a}\\}$\n$\\therefore 20 = \\frac{\\theta\\pi}{18}$\n$\\therefore \\theta = \\frac{360}{\\pi}$\n$\\therefore \\text{area} = \\frac{\\theta}{360} \\times \\pi r^2$\n$= \\frac{\\left(\\frac{360}{\\pi}\\right)}{360} \\times \\pi(10)^2$\n$= 100\\text{ cm}^2$",
+      "ai_explanation": {
+        "concept_rule": "The area of a sector can be found by $A = \\frac{\\theta}{360^{\\circ}} \\pi r^2$, or directly using the relationship $A = \\frac{1}{2} r l$ where $l$ is the arc length.",
+        "step_by_step": [
+          "Set up the arc length formula: $20 = \\frac{\\theta}{360} \\times 2\\pi(10)$ to solve for $\\frac{\\theta}{360} = \\frac{1}{\\pi}$.",
+          "Substitute into the area formula: $A = \\frac{1}{\\pi} \\times \\pi (10)^2 = 10^2 = 100\\text{ cm}^2$."
+        ],
+        "common_pitfalls": "Rounding intermediate values of $\\theta$ early, leading to an inaccurate final area instead of the exact integer $100$."
+      }
     }
   ]
 }

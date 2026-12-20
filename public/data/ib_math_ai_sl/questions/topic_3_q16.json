@@ -9,63 +9,70 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$Cumulative frequencies: $78, 195, 264, 282, 284$; Total $= 284$$",
+      "final_answer": "$x \\approx 5.16, \\; \\theta \\approx 47.5^\\circ, \\; y \\approx 12.1$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculating successive running totals of frequencies"
+          "desc": "Use right triangle trigonometry in triangle ABC to find x"
+        },
+        {
+          "code": "M1",
+          "desc": "Use right triangle trigonometry in triangle ACD to find theta"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate angle DAB and use the cosine rule in triangle DAB to find y"
         },
         {
           "code": "A1",
-          "desc": "All cumulative frequencies correctly evaluated"
+          "desc": "Obtain final values for x, theta, and y"
         }
       ],
-      "solution": "\\begin{array}{|c|c|c|}\n\\hline\n\\text{Number of cars} & \\text{Frequency} & \\text{Cumulative frequency} \\\\\n\\hline\n0 & 78 & 78 \\\\\n1 & 117 & 195 \\\\\n2 & 69 & 264 \\\\\n3 & 18 & 282 \\\\\n4 & 2 & 284 \\\\\n\\hline\n\\text{Total} & 284 & \\\\\n\\hline\n\\end{array}",
+      "solution": "$\\text{In triangle ABC}, \\quad \\sin 35^\\circ = \\frac{x}{9} \\implies x = 9 \\sin 35^\\circ \\approx 5.16$\n\n$\\text{In triangle ACD}, \\quad \\sin\\theta = \\frac{x}{7} = \\frac{9\\sin 35^\\circ}{7}$\n$\\therefore \\theta = \\sin^{-1}\\left(\\frac{9\\sin 35^\\circ}{7}\\right) \\approx 47.5^\\circ$\n\n$\\text{D}\\widehat{\\text{A}}\\text{B} \\approx 180^\\circ - 35^\\circ - 47.5^\\circ \\quad \\{\\text{angles in triangle DAB}\\}$\n$\\approx 97.5^\\circ$\n\n$\\text{Using the cosine rule in triangle DAB}, \\quad y \\approx \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$",
       "ai_explanation": {
-        "concept_rule": "Cumulative frequency is found by calculating the running total of frequencies up to each category.",
+        "concept_rule": "Use right-angle trigonometry for shared perpendicular height, then use the cosine rule $c^2 = a^2 + b^2 - 2ab\\cos C$ to find the third side of a non-right-angled triangle.",
         "step_by_step": [
-          "Row 0: $78$",
-          "Row 1: $78 + 117 = 195$",
-          "Row 2: $195 + 69 = 264$",
-          "Row 3: $264 + 18 = 282$",
-          "Row 4: $282 + 2 = 284$",
-          "Total frequency $= 284$."
+          "From right triangle $ABC$, find height $x = 9\\sin 35^\\circ \\approx 5.16$.",
+          "From right triangle $ACD$, find angle $\\theta = \\sin^{-1}(x/7) \\approx 47.5^\\circ$.",
+          "Angle $DAB = 180^\\circ - 35^\\circ - \\theta \\approx 97.5^\\circ$.",
+          "Apply the cosine rule in triangle $DAB$ with sides 7 and 9 and included angle $97.5^\\circ$: $y = \\sqrt{7^2 + 9^2 - 2(7)(9)\\cos 97.5^\\circ} \\approx 12.1$."
         ],
-        "common_pitfalls": "Arithmetic errors when adding subsequent frequencies."
+        "common_pitfalls": "Using rounded values for $x$ and $\\theta$ during intermediate steps, which can cause inaccuracy in the cosine rule calculation."
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$0.485$",
+      "final_answer": "$\\theta \\approx 36.7^\\circ, \\; x \\approx 0.485$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate side AD using tangent in triangle ACD"
+          "desc": "Find AD using tan(40 deg) in triangle ACD"
         },
         {
           "code": "M1",
-          "desc": "Calculate angle theta in triangle ADE using tangent"
+          "desc": "Find theta using tan(theta) = 5 / AD in triangle ADE"
         },
         {
           "code": "M1",
-          "desc": "Calculate length AE and angle EAB"
+          "desc": "Find AE and angle EAB"
         },
         {
           "code": "A1",
-          "desc": "Calculate x using cosine in triangle ABE"
+          "desc": "Use cos(angle EAB) = x / AE to find x"
         }
       ],
-      "solution": "In triangle $ACD$, $\\tan 40^\\circ = \\frac{AD}{8} \\implies AD = 8\\tan 40^\\circ$. In triangle $ADE$, $\\tan\\theta = \\frac{5}{AD} = \\frac{5}{8\\tan 40^\\circ} \\implies \\theta = \\tan^{-1}\\left(\\frac{5}{8\\tan 40^\\circ}\\right) \\approx 36.68^\\circ \\approx 36.7^\\circ$. Also, $\\sin 36.68^\\circ \\approx \\frac{5}{AE} \\implies AE \\approx \\frac{5}{\\sin 36.68^\\circ}$. Now $D\\hat{A}C = 90^\\circ - 40^\\circ = 50^\\circ$ {angles in triangle $ACD$}, so $E\\hat{A}B \\approx 50^\\circ + 36.68^\\circ \\approx 86.68^\\circ$. In triangle $ABE$, $\\cos E\\hat{A}B = \\frac{x}{AE} \\implies \\cos 86.68^\\circ \\approx \\frac{x}{\\frac{5}{\\sin 36.68^\\circ}} \\implies x \\approx \\frac{5\\cos 86.68^\\circ}{\\sin 36.68^\\circ} \\approx 0.485$.",
+      "solution": "$\\text{In triangle ACD}, \\quad \\tan 40^\\circ = \\frac{\\text{AD}}{8} \\implies \\text{AD} = 8\\tan 40^\\circ$\n\n$\\text{In triangle ADE}, \\quad \\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ}$\n$\\therefore \\theta = \\tan^{-1}\\left(\\frac{5}{8\\tan 40^\\circ}\\right) \\approx 36.68^\\circ \\approx 36.7^\\circ$\n\n$\\text{and } \\sin 36.68^\\circ \\approx \\frac{5}{\\text{AE}} \\implies \\text{AE} \\approx \\frac{5}{\\sin 36.68^\\circ}$\n\n$\\text{Now } \\text{D}\\widehat{\\text{A}}\\text{C} = 90^\\circ - 40^\\circ = 50^\\circ \\quad \\{\\text{angles in triangle ACD}\\}$\n$\\therefore \\text{E}\\widehat{\\text{A}}\\text{B} \\approx 50^\\circ + 36.68^\\circ \\approx 86.68^\\circ$\n\n$\\text{In triangle ABE}, \\quad \\cos \\text{E}\\widehat{\\text{A}}\\text{B} = \\frac{x}{\\text{AE}}$\n$\\therefore \\cos 86.68^\\circ \\approx \\frac{x}{\\left(\\frac{5}{\\sin 36.68^\\circ}\\right)}$\n$\\therefore x \\approx \\frac{5\\cos 86.68^\\circ}{\\sin 36.68^\\circ} \\approx 0.485$",
       "ai_explanation": {
-        "concept_rule": "Apply trigonometric ratios sequentially across adjacent right-angled triangles sharing common sides.",
+        "concept_rule": "Use nested right-angled triangles to step-by-step resolve side lengths and angles using trigonometric definitions.",
         "step_by_step": [
-          "Find length $AD$ using $\\tan 40^\\circ = \\frac{AD}{8}$.",
-          "Find angle $\\theta$ and hypotenuse $AE$ in $\\triangle ADE$.",
-          "Compute angle $D\\hat{A}C$ and sum it with $\\theta$ to determine angle $E\\hat{A}B$.",
-          "Use $\\cos E\\hat{A}B = \\frac{x}{AE}$ to calculate $x$."
+          "In right $\\triangle ACD$, $\\text{AD} = 8\\tan 40^\\circ$.",
+          "In right $\\triangle ADE$, $\\tan\\theta = \\frac{5}{\\text{AD}} = \\frac{5}{8\\tan 40^\\circ} \\implies \\theta \\approx 36.68^\\circ$.",
+          "Find length $AE = \\frac{5}{\\sin\\theta}$.",
+          "Determine angle $EAB = DAC + DAE = (90^\\circ - 40^\\circ) + 36.68^\\circ = 86.68^\\circ$.",
+          "In right $\\triangle ABE$, $\\cos(EAB) = \\frac{x}{AE} \\implies x = AE\\cos(86.68^\\circ) \\approx 0.485$."
         ],
-        "common_pitfalls": "Confusing which side is adjacent and opposite for angles measured at vertex $A$ versus other vertices."
+        "common_pitfalls": "Confusing which angle corresponds to which triangle vertex."
       }
     }
   ]

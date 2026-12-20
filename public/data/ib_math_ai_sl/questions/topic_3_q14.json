@@ -5,61 +5,349 @@
   "question_number": 14,
   "question_text": "Find all unknown angles:",
   "has_diagram": true,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$\\text{Mean} \\approx 4776\\text{ steps}, \\text{Median} = 4173\\text{ steps}$",
+      "final_answer": "$\\theta \\approx 51.3^\\circ, \\; \\phi \\approx 38.7^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Correct method for mean and median for n = 14"
+          "desc": "Identify correct trigonometric ratios for theta and phi"
         },
         {
           "code": "A1",
-          "desc": "Accurate mean and median values"
+          "desc": "Calculate theta using inverse cosine"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi using inverse sine or complementary angles"
         }
       ],
-      "solution": "$\\text{mean} = \\frac{10613 + 5453 + \\dots + 8888}{14} = \\frac{66866}{14} \\approx 4776\\text{ steps}$. As $n = 14$, $\\frac{n+1}{2} = 7.5$. So the median is the average of the 7th and 8th data values. The ordered data set is: $261, 1468, 2939, 3417, 3504, 3526, 4093, 4253, 5453, 5570, 6321, 6560, 8888, 10613$. $\\therefore \\text{median} = \\frac{4093 + 4253}{2} = 4173\\text{ steps}$.",
+      "solution": "$\\cos\\theta = \\frac{5}{8} \\implies \\theta = \\cos^{-1}\\left(\\frac{5}{8}\\right) \\approx 51.3^\\circ$\n\n$\\sin\\phi = \\frac{5}{8} \\implies \\phi = \\sin^{-1}\\left(\\frac{5}{8}\\right) \\approx 38.7^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Sum all 14 data points and divide by 14 for the mean. For the median, average the 7th and 8th ordered values.",
+        "concept_rule": "Use inverse trigonometric ratios: $\\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}}$ and $\\sin\\phi = \\frac{\\text{opp}}{\\text{hyp}}$.",
         "step_by_step": [
-          "Sum the 14 values: 66866.",
-          "Divide by 14: $66866 / 14 \\approx 4776.14 \\approx 4776$.",
-          "Order values and find 7th (4093) and 8th (4253) values.",
-          "Average them: $(4093 + 4253)/2 = 4173$."
+          "With respect to $\\theta$, side 5 is adjacent and 8 is hypotenuse, so $\\cos\\theta = \\frac{5}{8}$.",
+          "Calculate $\\theta = \\arccos(5/8) \\approx 51.3^\\circ$.",
+          "With respect to $\\phi$, side 5 is opposite and 8 is hypotenuse, so $\\sin\\phi = \\frac{5}{8}$.",
+          "Calculate $\\phi = \\arcsin(5/8) \\approx 38.7^\\circ$."
         ],
-        "common_pitfalls": "Calculating the median without first sorting the step counts."
+        "common_pitfalls": "Calculator in radian mode instead of degree mode."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "A",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "C",
+            "x": 4.755,
+            "y": -1.545,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 6.685,
+            "y": 4.394,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "label": "8 cm",
+            "labelOffset": [
+              -14,
+              -14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "5 cm",
+            "labelOffset": [
+              -10,
+              16
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "B",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "A",
+            "arm2": "B",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 30,
+            "color": "#38bdf8"
+          }
+        ]
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$Median$",
+      "final_answer": "$\\theta \\approx 52.1^\\circ, \\; \\phi \\approx 37.9^\\circ$",
       "mark_breakdown": [
         {
-          "code": "R1",
-          "desc": "Selecting median and stating it is not affected by extreme values"
+          "code": "M1",
+          "desc": "Identify correct trigonometric ratios for theta and phi"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate theta using inverse sine"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi using inverse cosine"
         }
       ],
-      "solution": "The median is not affected by extreme values. So, the median is the most suitable to determine the typical number of steps taken by Janice each day.",
+      "solution": "$\\sin\\theta = \\frac{15}{19} \\implies \\theta = \\sin^{-1}\\left(\\frac{15}{19}\\right) \\approx 52.1^\\circ$\n\n$\\cos\\phi = \\frac{15}{19} \\implies \\phi = \\cos^{-1}\\left(\\frac{15}{19}\\right) \\approx 37.9^\\circ$",
       "ai_explanation": {
-        "concept_rule": "When data contains extreme values (outliers such as 261 or 10613), the median is a more robust and representative measure of central tendency than the mean.",
+        "concept_rule": "Use inverse trigonometric functions based on the side of length 15 (opposite to $\\theta$, adjacent to $\\phi$) and hypotenuse of length 19.",
         "step_by_step": [
-          "Check the data for extreme values (e.g. 261 is very low, 10613 is very high).",
-          "Recognize that extreme values pull the mean away from the typical centre.",
-          "Choose the median as the suitable measure."
+          "For $\\theta$: opposite $= 15$, hypotenuse $= 19$, so $\\sin\\theta = \\frac{15}{19}$.",
+          "Solve for $\\theta = \\arcsin(15/19) \\approx 52.1^\\circ$.",
+          "For $\\phi$: adjacent $= 15$, hypotenuse $= 19$, so $\\cos\\phi = \\frac{15}{19}$.",
+          "Solve for $\\phi = \\arccos(15/19) \\approx 37.9^\\circ$."
         ],
-        "common_pitfalls": "Choosing the mean by default without considering skewness or extreme values."
+        "common_pitfalls": "Swapping the trigonometric functions for $\\theta$ and $\\phi$."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "C",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 15,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "A",
+            "x": 0,
+            "y": 11.662,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "C",
+            "to": "B",
+            "label": "15 m",
+            "labelOffset": [
+              0,
+              15
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "label": "19 m",
+            "labelOffset": [
+              16,
+              -12
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "A",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "B",
+            "arm2": "A",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 34,
+            "color": "#38bdf8"
+          }
+        ]
       }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
+      "final_answer": "$\\theta \\approx 57.5^\\circ, \\; \\phi \\approx 32.5^\\circ$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up inverse tangent ratios for theta and phi"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate theta"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate phi"
+        }
+      ],
+      "solution": "$\\tan\\theta = \\frac{11}{7} \\implies \\theta = \\tan^{-1}\\left(\\frac{11}{7}\\right) \\approx 57.5^\\circ$\n\n$\\tan\\phi = \\frac{7}{11} \\implies \\phi = \\tan^{-1}\\left(\\frac{7}{11}\\right) \\approx 32.5^\\circ$",
+      "ai_explanation": {
+        "concept_rule": "In a right triangle where two legs are known, use $\\tan = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+        "step_by_step": [
+          "For $\\theta$, the opposite leg is 11 and adjacent leg is 7: $\\tan\\theta = \\frac{11}{7}$.",
+          "Evaluate $\\theta = \\arctan(11/7) \\approx 57.5^\\circ$.",
+          "For $\\phi$, the opposite leg is 7 and adjacent leg is 11: $\\tan\\phi = \\frac{7}{11}$.",
+          "Evaluate $\\phi = \\arctan(7/11) \\approx 32.5^\\circ$."
+        ],
+        "common_pitfalls": "Inverting the ratio $\\frac{\\text{opp}}{\\text{adj}}$."
+      },
+      "diagramSpec": {
+        "title": "Right-Angled Triangle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "C",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 10.049,
+            "y": -4.474,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "A",
+            "x": 2.847,
+            "y": 6.395,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "C",
+            "to": "A",
+            "label": "7 cm",
+            "labelOffset": [
+              -22,
+              -6
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "C",
+            "to": "B",
+            "label": "11 cm",
+            "labelOffset": [
+              -12,
+              18
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "B",
+            "arm2": "A",
+            "size": 12,
+            "color": "#cbd5e1"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          },
+          {
+            "vertex": "B",
+            "from": "A",
+            "to": "C",
+            "label": "φ",
+            "radius": 36,
+            "color": "#38bdf8"
+          }
+        ]
+      }
     }
   ]
 }

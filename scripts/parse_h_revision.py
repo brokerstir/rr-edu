@@ -53,8 +53,9 @@ COURSE_TOPIC_PAGES: Dict[str, Dict[int, Dict[str, Any]]] = {
         },
         3: {
             "name": "Geometry and Trigonometry",
-            "q_pages": list(range(17, 24)),       # PDF pages 17-23 of 51 (41 questions)
-            "s_pages": list(range(30, 50))
+            "q_pages": list(range(19, 25)),       # PDF pages 19-24 of 51
+            "s_pages": list(range(30, 46)),       # PDF pages 30-45 of 91
+            "expected_questions": 45
         },
         4: {
             "name": "Statistics and Probability",

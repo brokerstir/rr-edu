@@ -3,32 +3,29 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 36,
-  "question_text": "Monument X is observed from two points B and C which are 330 m apart. $\\mathrm{X}\\hat{\\mathrm{B}}\\mathrm{C}$ is $63^\\circ$ and $\\mathrm{B}\\hat{\\mathrm{C}}\\mathrm{X}$ is $75^\\circ$.",
+  "question_text": "Monument X is observed from two points B and C which are 330 m apart. $\\mathrm{X}\\widehat{\\mathrm{B}}\\mathrm{C}$ is $63^\\circ$ and $\\mathrm{B}\\widehat{\\mathrm{C}}\\mathrm{X}$ is $75^\\circ$.",
   "has_diagram": false,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Draw a neat, labelled diagram to illustrate this information.",
-      "final_answer": "$Scatter plot with line of best fit passing through $(\\bar{x}, \\bar{y}) = (120, 22.125)$$",
+      "final_answer": "$\\text{Diagram}$",
       "mark_breakdown": [
         {
           "code": "A1",
-          "desc": "Scatter plot of data points"
-        },
-        {
-          "code": "A1",
-          "desc": "Correctly drawn line of best fit through the mean point"
+          "desc": "Correct sketch of triangle XBC with given measurements"
         }
       ],
-      "solution": "Calculate the mean point:\n$\\bar{x} = \\frac{88 + 97 + 105 + 110 + 125 + 140 + 145 + 150}{8} = 120$\n$\\bar{y} = \\frac{28 + 26 + 26 + 23 + 21 + 19 + 18 + 16}{8} = 22.125$\n\nPlot the data points and draw the line of best fit through the mean point $(120, 22.125)$.",
+      "solution": "A triangle labeled $XBC$ is constructed with $XB = x\\text{ m}$, $BC = 330\\text{ m}$, angle at $B = 63^\\circ$, and angle at $C = 75^\\circ$.",
       "ai_explanation": {
-        "concept_rule": "A line of best fit drawn by eye should always pass through the mean point $(\\bar{x}, \\bar{y})$ and balance the distribution of points above and below.",
+        "concept_rule": "Visualizing non-right-angled triangle problems by translating descriptive geometric text into a labeled sketch.",
         "step_by_step": [
-          "Find the mean of the $x$-values and the mean of the $y$-values.",
-          "Plot the mean point $(120, 22.125)$.",
-          "Draw a straight line passing through this point that best follows the trend of data points."
+          "Draw triangle $XBC$.",
+          "Label vertices $X$, $B$, and $C$.",
+          "Mark the side $BC = 330\\text{ m}$ and $XB = x\\text{ m}$.",
+          "Mark the angles $\\angle B = 63^\\circ$ and $\\angle C = 75^\\circ$."
         ],
-        "common_pitfalls": "Failing to make the line of best fit pass through the mean point."
+        "common_pitfalls": "Placing angles or side lengths at the wrong vertices."
       }
     },
     {
@@ -38,27 +35,27 @@
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Calculate the third angle $\\text{C}\\hat{\\text{X}}\\text{B}$"
+          "desc": "Finding the third angle of the triangle"
         },
         {
           "code": "M1",
-          "desc": "Apply the sine rule to solve for $x$"
+          "desc": "Application of the sine rule"
         },
         {
           "code": "A1",
-          "desc": "Correct final distance of about $476\\text{ m}$"
+          "desc": "Correct calculation and rounding to 3 s.f."
         }
       ],
-      "solution": "Let $XB$ be $x\\text{ m}$.\n$$\\text{C}\\hat{\\text{X}}\\text{B} = 180^\\circ - 63^\\circ - 75^\\circ = 42^\\circ \\quad \\{\\text{angles in a triangle}\\}$$\n$$\\frac{x}{\\sin 75^\\circ} = \\frac{330}{\\sin 42^\\circ} \\quad \\{\\text{sine rule}\\}$$\n$$x = \\frac{330\\sin 75^\\circ}{\\sin 42^\\circ} \\approx 476$$\nThe distance between the monument and B is about $476\\text{ m}$.",
+      "solution": "Let $XB$ be $x\\text{ m}$.\n$$\\text{C}\\hat{\\text{X}}\\text{B} = 180^\\circ - 63^\\circ - 75^\\circ = 42^\\circ \\quad \\{\\text{angles in a triangle}\\}$$\nBy sine rule:\n$$\\frac{x}{\\sin 75^\\circ} = \\frac{330}{\\sin 42^\\circ}$$\n$$\\therefore x = \\frac{330\\sin 75^\\circ}{\\sin 42^\\circ} \\approx 476$$\nThe distance between the monument and B is about $476\\text{ m}$.",
       "ai_explanation": {
-        "concept_rule": "Use the angle sum of a triangle to find the missing angle, then apply the sine rule.",
+        "concept_rule": "The sum of interior angles in a triangle is $180^\\circ$. The sine rule $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$ allows calculation of unknown sides.",
         "step_by_step": [
-          "Calculate angle at $X$: $180^\\circ - 63^\\circ - 75^\\circ = 42^\\circ$.",
-          "Set up the sine rule equation: $\\frac{x}{\\sin 75^\\circ} = \\frac{330}{\\sin 42^\\circ}$.",
-          "Solve for $x$: $x = \\frac{330\\sin 75^\\circ}{\\sin 42^\\circ} \\approx 476$.",
-          "State the contextual conclusion: the distance is about $476\\text{ m}$."
+          "Calculate angle $X$: $\\angle X = 180^\\circ - 63^\\circ - 75^\\circ = 42^\\circ$.",
+          "Use the sine rule pairing side $x$ with opposite angle $75^\\circ$ and side $330$ with opposite angle $42^\\circ$: $\\frac{x}{\\sin 75^\\circ} = \\frac{330}{\\sin 42^\\circ}$.",
+          "Solve for $x$: $x = \\frac{330\\sin 75^\\circ}{\\sin 42^\\circ} \\approx 476.43\\text{ m}$.",
+          "State final answer: about $476\\text{ m}$."
         ],
-        "common_pitfalls": "Using the sine rule with $63^\\circ$ instead of $42^\\circ$ opposite side $330$."
+        "common_pitfalls": "Using the wrong angle opposite to $x$ (e.g., using $63^\\circ$ instead of $75^\\circ$)."
       }
     }
   ]

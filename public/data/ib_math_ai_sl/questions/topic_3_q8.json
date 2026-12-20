@@ -9,26 +9,31 @@
     {
       "subpart": "",
       "stem": "How many of these petrol containers can be completely filled with $300\\text{ L}$ of petrol?",
-      "final_answer": "$See completed frequency table$",
+      "final_answer": "$6$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Correctly grouping marks into intervals of 10"
+          "desc": "Calculating cross-sectional trapezoidal area and total container volume in $\\text{cm}^3$."
+        },
+        {
+          "code": "M1",
+          "desc": "Converting volume to liters: $1\\text{ L} = 1000\\text{ cm}^3$."
         },
         {
           "code": "A1",
-          "desc": "Accurate tallies and frequencies summing to 30"
+          "desc": "Dividing $300\\text{ L}$ by $45\\text{ L}$ to conclude 6 petrol containers can be completely filled."
         }
       ],
-      "solution": "Construct the frequency table with class intervals: 0-9 (0), 10-19 (0), 20-29 (2), 30-39 (2), 40-49 (4), 50-59 (7), 60-69 (5), 70-79 (6), 80-89 (2), 90-99 (2). Total = 30.",
+      "solution": "$\\text{Volume} = \\text{cross-sectional area} \\times \\text{length}$\n$= \\left(\\frac{60 + 40}{2}\\right) \\times 30 \\times 30$\n$= 50 \\times 30 \\times 30$\n$= 45\\,000\\text{ cm}^3$\n$\\therefore \\text{capacity} = 45\\,000\\text{ mL} = 45\\text{ L}$\n$\\therefore \\text{number of filled containers} = \\frac{300\\text{ L}}{45\\text{ L}} = 6\\frac{2}{3}$\n$\\therefore 6$ petrol containers can be completely filled with $300\\text{ L}$ of petrol.",
       "ai_explanation": {
-        "concept_rule": "Grouped frequency distributions organize continuous or large discrete datasets into non-overlapping class intervals.",
+        "concept_rule": "Volume of a prism with trapezoidal cross section is $V = \\frac{a+b}{2} \\times h_{\\text{trap}} \\times L$. The number of completely filled containers is the integer part (floor) of the total volume available divided by the capacity of one container.",
         "step_by_step": [
-          "Define consistent class intervals from 0-9 to 90-99.",
-          "Tally each given score into its corresponding interval.",
-          "Sum the tallies to record frequencies and check that the total equals 30."
+          "Compute cross-sectional area: $\\frac{60 + 40}{2} \\times 30 = 50 \\times 30 = 1500\\text{ cm}^2$.",
+          "Compute total container volume: $1500 \\times 30 = 45\\,000\\text{ cm}^3$.",
+          "Convert to liters: $45\\,000\\text{ cm}^3 = 45\\text{ L}$.",
+          "Determine containers filled: $\\frac{300}{45} = 6\\frac{2}{3}$. Since only completely filled containers count, the answer is $6$."
         ],
-        "common_pitfalls": "Placing boundary values in two overlapping intervals if classes are poorly defined."
+        "common_pitfalls": "Rounding $6\\frac{2}{3}$ up to 7 instead of taking the floor for 'completely filled' containers."
       }
     }
   ]

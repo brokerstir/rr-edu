@@ -9,78 +9,78 @@
     {
       "subpart": "a",
       "stem": "Draw a diagram and label it with the given information.",
-      "final_answer": "$a = 10$",
+      "final_answer": "$\\text{Diagram drawn}$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Set up equation using mean formula: $\\bar{x} = \\frac{\\sum xf}{\\sum f} = 11$"
-        },
-        {
           "code": "A1",
-          "desc": "Simplify equation to $a + 67 = 77$ and solve for $a$"
+          "desc": "Correct sketch of rhombus showing bisected diagonals forming right-angled triangles with half-lengths 4 cm and 2.5 cm"
         }
       ],
-      "solution": "$$\\bar{x} = \\frac{\\sum x f}{\\sum f}$$\n$$\\therefore 11 = \\frac{7 \\times 1 + 9 \\times 2 + a \\times 1 + 13 \\times 2 + 16 \\times 1}{1 + 2 + 1 + 2 + 1}$$\n$$\\therefore 11 = \\frac{a + 67}{7}$$\n$$\\therefore a + 67 = 77$$\n$$\\therefore a = 10$$",
+      "solution": "[Rhombus diagram showing perpendicular diagonals bisecting each other with half-lengths $4\\text{ cm}$ and $2.5\\text{ cm}$, side length $x\\text{ cm}$].",
       "ai_explanation": {
-        "concept_rule": "Mean $\\bar{x} = \\frac{\\sum x f}{\\sum f}$. Form a linear equation to solve for an unknown score.",
+        "concept_rule": "The diagonals of a rhombus are perpendicular bisectors of each other, dividing the rhombus into four congruent right-angled triangles.",
         "step_by_step": [
-          "Calculate total frequency: $\\sum f = 1 + 2 + 1 + 2 + 1 = 7$.",
-          "Calculate $\\sum xf = 7(1) + 9(2) + a(1) + 13(2) + 16(1) = 7 + 18 + a + 26 + 16 = a + 67$.",
-          "Equate to mean: $\\frac{a + 67}{7} = 11$.",
-          "Multiply by 7: $a + 67 = 77 \\implies a = 10$."
+          "Draw a rhombus.",
+          "Draw its two diagonals intersecting at $90^\\circ$.",
+          "Label the half-diagonals as $4\\text{ cm}$ and $2.5\\text{ cm}$, and the side length as $x\\text{ cm}$."
         ],
-        "common_pitfalls": "Forgetting to multiply each score by its respective frequency."
+        "common_pitfalls": "Labeling full diagonal lengths instead of half-diagonal lengths."
       }
     },
     {
       "subpart": "b",
       "stem": "Find the length of the sides of the rhombus.",
-      "final_answer": "$19\\text{ goals}$",
+      "final_answer": "$\\approx 4.72 \\text{ cm}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Set up the equation for the new mean of 8 games: $\\frac{k + 77}{8} = 12$"
+          "desc": "Apply Pythagoras' theorem in one of the right triangles formed by the diagonals"
         },
         {
           "code": "A1",
-          "desc": "Solve for $k$ to find the required goals"
+          "desc": "Evaluate x to find the side length"
         }
       ],
-      "solution": "Let $k$ be the number of goals that Kai will need to score in the next game.\nSince she averaged $11$ goals in her first $7$ games, her average after the next game $= \\frac{7 \\times 11 + k}{8} = \\frac{k + 77}{8}$.\nFor her overall average to improve to $12$, we require:\n$$\\frac{k + 77}{8} = 12$$\n$$\\therefore k + 77 = 96$$\n$$\\therefore k = 19$$\nSo, Kai will need to score $19$ goals in the next game to improve her overall average to $12$.",
+      "solution": "Let $x\\text{ cm}$ be the side length of the rhombus.\n\n$\\therefore x^2 = 4^2 + (2.5)^2 \\quad \\{\\text{Pythagoras}\\}$\n$\\therefore x^2 = 22.25$\n$\\therefore x = \\sqrt{22.25} \\quad \\{x > 0\\}$\n$\\therefore x \\approx 4.72$\n\n$\\therefore \\text{the length of the rhombus' sides are approximately } 4.72\\text{ cm}.$",
       "ai_explanation": {
-        "concept_rule": "New mean equals total sum of all scores (previous sum plus new score) divided by total number of games.",
+        "concept_rule": "In a rhombus, each side is the hypotenuse of a right triangle whose legs are half the lengths of the diagonals: $s^2 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2$.",
         "step_by_step": [
-          "Previous total score: $7 \\times 11 = 77$.",
-          "Total score after 8 games: $77 + k$.",
-          "Required total score for an average of 12: $8 \\times 12 = 96$.",
-          "Solve for $k$: $k = 96 - 77 = 19$."
+          "Identify legs of the right triangle: $a = 4\\text{ cm}$ and $b = 2.5\\text{ cm}$.",
+          "Apply Pythagoras' theorem: $x^2 = 4^2 + 2.5^2 = 16 + 6.25 = 22.25$.",
+          "Take the square root: $x = \\sqrt{22.25} \\approx 4.72\\text{ cm}$."
         ],
-        "common_pitfalls": "Dividing by 7 instead of 8 for the new mean."
+        "common_pitfalls": "Using the full diagonal lengths instead of half-lengths in the Pythagorean theorem."
       }
     },
     {
       "subpart": "c",
       "stem": "Find the measure of the larger angle in the rhombus.",
-      "final_answer": "$116^\\circ$",
+      "final_answer": "$\\approx 116^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Use tangent ratio with half-angles of the rhombus"
+          "desc": "Recognize that the larger diagonal bisects the larger angle, or use tan(theta/2) = 4 / 2.5"
         },
         {
           "code": "A1",
-          "desc": "Multiply by 2 to obtain the full obtuse angle"
+          "desc": "Solve for half-angle"
+        },
+        {
+          "code": "A1",
+          "desc": "Multiply by 2 to obtain the full obtuse angle theta"
         }
       ],
-      "solution": "Let $\\theta$ be the larger angle in the rhombus. $A\\hat{C}B = \\frac{\\theta}{2}$ {diagonals of a rhombus bisect its angles}. $\\tan\\frac{\\theta}{2} = \\frac{4}{2.5} \\implies \\frac{\\theta}{2} = \\tan^{-1}\\left(\\frac{4}{2.5}\\right) \\implies \\theta = 2\\tan^{-1}\\left(\\frac{4}{2.5}\\right) \\approx 116^\\circ$.",
+      "solution": "Let $\\theta$ be the larger angle in the rhombus.\n\n$\\therefore \\text{A}\\widehat{\\text{C}}\\text{B} = \\frac{\\theta}{2} \\quad \\{\\text{diagonals of a rhombus bisect its angles}\\}$\n\n$\\therefore \\tan\\frac{\\theta}{2} = \\frac{4}{2.5}$\n\n$\\therefore \\frac{\\theta}{2} = \\tan^{-1}\\left(\\frac{4}{2.5}\\right)$\n\n$\\therefore \\theta = 2\\tan^{-1}\\left(\\frac{4}{2.5}\\right) \\approx 116^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Diagonals of a rhombus bisect the vertex angles.",
+        "concept_rule": "The diagonals of a rhombus bisect the vertex angles. The larger interior angle faces the longer diagonal.",
         "step_by_step": [
-          "Recognize that the larger angle is split into two equal halves $\\frac{\\theta}{2}$ opposite the larger half-diagonal ($4\\text{ cm}$).",
-          "Set up $\\tan\\frac{\\theta}{2} = \\frac{4}{2.5}$.",
-          "Evaluate $\\frac{\\theta}{2}$ and double it to find $\\theta \\approx 116^\\circ$."
+          "The larger angle $\\theta$ faces the longer half-diagonal ($4\\text{ cm}$).",
+          "The diagonal bisects $\\theta$, so half the angle is in a right triangle with opposite side $4$ and adjacent side $2.5$.",
+          "Set up $\\tan\\left(\\frac{\\theta}{2}\\right) = \\frac{4}{2.5} = 1.6$.",
+          "Calculate $\\frac{\\theta}{2} = \\arctan(1.6) \\approx 57.99^\\circ$.",
+          "Multiply by 2 to find $\\theta = 2 \\times 57.99^\\circ \\approx 116^\\circ$."
         ],
-        "common_pitfalls": "Finding the acute angle instead of the larger (obtuse) angle by choosing $\\frac{2.5}{4}$."
+        "common_pitfalls": "Forgetting to multiply the half-angle by 2, or calculating the smaller angle ($2\\tan^{-1}(2.5/4) \\approx 64^\\circ$) instead of the larger angle."
       }
     }
   ]

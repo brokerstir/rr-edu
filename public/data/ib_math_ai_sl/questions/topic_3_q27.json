@@ -3,57 +3,58 @@
   "topic_number": 3,
   "topic_name": "Geometry and Trigonometry",
   "question_number": 27,
-  "question_text": "In triangle ABC, $AB = 72\\text{ cm}$, $BC = 61\\text{ cm}$, and $\\mathrm{A\\widehat{B}C} = 43^\\circ$.",
+  "question_text": "In triangle ABC, $\\mathrm{AB} = 72\\text{ cm}$, $\\mathrm{BC} = 61\\text{ cm}$, and $\\mathrm{A\\hat{B}C} = 43^\\circ$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
       "stem": "Calculate the length of AC.",
-      "final_answer": "$Cumulative frequency curve drawn through points (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$",
+      "final_answer": "$49.8\\text{ cm}$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Correct cumulative frequencies computed: 8, 67, 141, 163, 164"
+          "desc": "Correctly applying the cosine rule to find AC^2"
         },
         {
           "code": "A1",
-          "desc": "Cumulative frequency curve plotted correctly against upper class boundaries"
+          "desc": "Taking square root and stating the length of AC to 3 significant figures"
         }
       ],
-      "solution": "Cumulative frequency table:\n$7 < h \\leqslant 8$: CF $= 8$\n$8 < h \\leqslant 9$: CF $= 8 + 59 = 67$\n$9 < h \\leqslant 10$: CF $= 67 + 74 = 141$\n$10 < h \\leqslant 11$: CF $= 141 + 22 = 163$\n$11 < h \\leqslant 12$: CF $= 163 + 1 = 164$\nPlot points $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$ and join with a smooth curve.",
+      "solution": "Using the cosine rule, $\\text{AC}^2 = 61^2 + 72^2 - 2 \\times 61 \\times 72 \\times \\cos 43^\\circ\\n\\approx 2480.8$\\n$\\therefore \\text{AC} \\approx 49.808\\n\\approx 49.8\\text{ cm} \\quad \\{\\text{as } \\text{AC} > 0\\}$",
       "ai_explanation": {
-        "concept_rule": "Cumulative frequencies are plotted against the upper boundary of each class interval.",
+        "concept_rule": "The cosine rule for an unknown side opposite a known angle is $c^2 = a^2 + b^2 - 2ab\\cos C$.",
         "step_by_step": [
-          "Sum frequencies cumulatively to get 8, 67, 141, 163, 164.",
-          "Plot points at upper boundaries: $h = 8, 9, 10, 11, 12$, starting at $(7, 0)$.",
-          "Draw a smooth S-shaped curve (ogive) through the points."
+          "Substitute sides $61\\text{ cm}$, $72\\text{ cm}$, and angle $43^\\circ$ into the cosine rule formula.",
+          "Calculate $\\text{AC}^2 = 3721 + 5184 - 8784\\cos 43^\\circ \\approx 2480.8$.",
+          "Take the positive square root: $\\text{AC} = \\sqrt{2480.8} \\approx 49.8\\text{ cm}$."
         ],
-        "common_pitfalls": "Plotting points at midpoints instead of upper boundaries."
+        "common_pitfalls": "Performing $61^2 + 72^2 - 2 \\times 61 \\times 72$ before multiplying by $\\cos 43^\\circ$ (order of operations error)."
       }
     },
     {
       "subpart": "b",
-      "stem": "Find the measure of $\\mathrm{A\\widehat{C}B}$.",
-      "final_answer": "$\\approx 9.1\\text{ m}$",
+      "stem": "Find the measure of $\\mathrm{A\\hat{C}B}$.",
+      "final_answer": "$80.4^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Locate 50% of 164 = 82 on the cumulative frequency axis"
+          "desc": "Setting up the sine rule using side AC and its opposite angle"
         },
         {
           "code": "A1",
-          "desc": "Read correct median height from the graph"
+          "desc": "Correctly calculating the angle ACB to 3 significant figures"
         }
       ],
-      "solution": "The median is the 50th percentile. As $50\\%$ of $164$ is $82$, we start with the cumulative frequency $82$ and find the corresponding height.\nFrom the graph, the median $\\approx 9.1\\text{ m}$.",
+      "solution": "Let $\\text{A}\\widehat{\\text{C}}\\text{B} = \\theta$\\nUsing the sine rule, $\\frac{\\sin \\theta}{72} = \\frac{\\sin 43^\\circ}{\\text{AC}}$\\n$\\therefore \\sin \\theta \\approx \\frac{72\\sin 43^\\circ}{49.808} \\approx 0.9859$\\n$\\therefore \\theta \\approx 80.4^\\circ$\\nand so $\\text{A}\\widehat{\\text{C}}\\text{B} \\approx 80.4^\\circ$",
       "ai_explanation": {
-        "concept_rule": "The median corresponds to $0.5 \\times N$ on the cumulative frequency axis.",
+        "concept_rule": "The sine rule states that $\\frac{\\sin A}{a} = \\frac{\\sin B}{b} = \\frac{\\sin C}{c}$.",
         "step_by_step": [
-          "Calculate $50\\%$ of $164 = 82$.",
-          "Find 82 on the vertical axis, go across to the curve, and read down to the horizontal axis.",
-          "The corresponding height is approximately $9.1\\text{ m}$."
+          "Set up the sine ratio: $\\frac{\\sin \\theta}{72} = \\frac{\\sin 43^\\circ}{\\text{AC}}$.",
+          "Rearrange to solve for $\\sin \\theta = \\frac{72\\sin 43^\\circ}{49.808} \\approx 0.9859$.",
+          "Compute $\\theta = \\sin^{-1}(0.9859) \\approx 80.4^\\circ$."
         ],
-        "common_pitfalls": "Reading 50 directly from the cumulative frequency axis instead of $50\\%$ of 164."
+        "common_pitfalls": "Using the rounded value $49.8$ instead of storing unrounded precision for intermediate calculations."
       }
     }
   ]

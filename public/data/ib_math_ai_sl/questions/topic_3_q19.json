@@ -9,81 +9,659 @@
     {
       "subpart": "a",
       "stem": "",
-      "final_answer": "$45.6^\\circ$",
+      "final_answer": "$\\theta \\approx 45.6^\\circ$",
       "mark_breakdown": [
         {
-          "code": "M1",
-          "desc": "Recognize angle in a semicircle is a right angle"
+          "code": "R1",
+          "desc": "Stating that $\\text{A}\\widehat{\\text{C}}\\text{B} = 90^\\circ$ as an angle in a semicircle"
         },
         {
           "code": "M1",
-          "desc": "Identify hypotenuse as diameter (10 cm)"
+          "desc": "Setting up the cosine ratio: $\\cos\\theta = \\frac{7}{10}$ (where diameter is $10\\text{ cm}$)"
         },
         {
           "code": "A1",
-          "desc": "Solve for theta using cosine"
+          "desc": "Calculating $\\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$"
         }
       ],
-      "solution": "$A\\hat{C}B = 90^\\circ$ {angle in a semi-circle}, so $\\triangle ABC$ is right angled at $C$. Since the radius is $5\\text{ cm}$, the diameter is $AB = 10\\text{ cm}$. $\\cos\\theta = \\frac{7}{AB} = \\frac{7}{10} \\implies \\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$.",
+      "solution": "$\\text{A}\\widehat{\\text{C}}\\text{B} = 90^\\circ$ {angle in a semi-circle}\n$\\therefore \\Delta\\text{ABC}$ is right angled at C.\n$\\therefore \\cos\\theta = \\frac{7}{\\text{AB}}$\n$\\therefore \\cos\\theta = \\frac{7}{10}$\n$\\therefore \\theta = \\cos^{-1}\\left(\\frac{7}{10}\\right) \\approx 45.6^\\circ$",
       "ai_explanation": {
-        "concept_rule": "Thales's theorem: An angle inscribed in a semicircle is a right angle ($90^\\circ$).",
+        "concept_rule": "Thales's Theorem states that the angle subtended by a diameter at any point on the circumference of a circle is a right angle ($90^\\circ$).",
         "step_by_step": [
-          "Recognize that $\\triangle ABC$ is a right-angled triangle with hypotenuse equal to the diameter $2 \\times 5 = 10\\text{ cm}$.",
-          "Set up $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{7}{10}$.",
-          "Calculate $\\theta = \\cos^{-1}(0.7) \\approx 45.6^\\circ$."
+          "Recognize that segment $AB$ is the diameter, having length $2 \\times 5\\text{ cm} = 10\\text{ cm}$.",
+          "Use Thales's theorem to identify that $\\angle ACB = 90^\\circ$, making $\\triangle ABC$ a right-angled triangle.",
+          "Use the cosine ratio for angle $\\theta$: $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{7}{10}$.",
+          "Evaluate $\\theta = \\cos^{-1}(0.7) \\approx 45.6^\\circ$."
         ],
-        "common_pitfalls": "Using the radius $5\\text{ cm}$ as the hypotenuse instead of the diameter $10\\text{ cm}$."
+        "common_pitfalls": "Using the radius $5\\text{ cm}$ as the hypotenuse instead of the full diameter $10\\text{ cm}$."
+      },
+      "diagramSpec": {
+        "title": "Triangle Inscribed in a Circle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "A",
+            "x": -4.415,
+            "y": -2.347,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 4.415,
+            "y": 2.347,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "C",
+            "x": 2.259,
+            "y": -4.461,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "O",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "O",
+            "to": "B",
+            "label": "5 cm",
+            "labelOffset": [
+              -6,
+              -14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "7 cm",
+            "labelOffset": [
+              -4,
+              14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 5,
+            "color": "#94a3b8",
+            "strokeWidth": 1.8
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          }
+        ]
+      },
+      "answerDiagramSpec": {
+        "title": "Angle in a Semicircle (Thales’s Theorem)",
+        "caption": "∠ACB = 90° and diameter AB = 2 × 5 = 10 cm ⇒ cos θ = 7 / 10",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "A",
+            "x": -4.415,
+            "y": -2.347,
+            "label": "A",
+            "labelOffset": [
+              -14,
+              6
+            ],
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 4.415,
+            "y": 2.347,
+            "label": "B",
+            "labelOffset": [
+              14,
+              -6
+            ],
+            "dot": false
+          },
+          {
+            "id": "C",
+            "x": 2.259,
+            "y": -4.461,
+            "label": "C",
+            "labelOffset": [
+              10,
+              14
+            ],
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "label": "10 cm",
+            "labelOffset": [
+              -10,
+              -14
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "7 cm",
+            "labelOffset": [
+              -4,
+              14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 5,
+            "color": "#64748b",
+            "strokeWidth": 1.5
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "C",
+            "arm1": "B",
+            "arm2": "A",
+            "size": 12,
+            "color": "#38bdf8"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "A",
+            "from": "C",
+            "to": "B",
+            "label": "θ",
+            "radius": 28,
+            "color": "#818cf8"
+          }
+        ]
       }
     },
     {
       "subpart": "b",
       "stem": "",
-      "final_answer": "$61.6$",
+      "final_answer": "$x \\approx 61.6$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Use tangent-radius property to identify right angle"
+          "desc": "Recognizing the tangent to a circle is perpendicular to the radius, creating a right triangle with angle $18^\\circ$ and opposite side $20\\text{ m}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up $\\tan 18^\\circ = \\frac{20}{x}$"
         },
         {
           "code": "A1",
-          "desc": "Solve for x using tangent"
+          "desc": "Solving for $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$"
         }
       ],
-      "solution": "We construct the right angled triangle as shown. For the shaded triangle, $\\tan 18^\\circ = \\frac{20}{x} \\implies x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$.",
+      "solution": "We construct the right angled triangle as shown.\nFor the shaded triangle, $\\tan 18^\\circ = \\frac{20}{x}$\n$\\therefore x = \\frac{20}{\\tan 18^\\circ}$\n$\\therefore x \\approx 61.6$",
       "ai_explanation": {
-        "concept_rule": "A tangent to a circle is perpendicular to the radius at the point of contact.",
+        "concept_rule": "A tangent to a circle is perpendicular to the radius drawn to the point of contact, forming a right-angled triangle.",
         "step_by_step": [
-          "Identify that the radius of $20\\text{ m}$ is perpendicular to the tangent line.",
-          "In the resulting right triangle, set up $\\tan 18^\\circ = \\frac{20}{x}$.",
-          "Solve for $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6$."
+          "Connect the centre of the circle to the point of tangency; the angle formed is $90^\\circ$.",
+          "In the right-angled triangle formed, the opposite side to $18^\\circ$ is the radius $20\\text{ m}$ and the adjacent side is $x$.",
+          "Apply the tangent definition: $\\tan 18^\\circ = \\frac{20}{x}$.",
+          "Rearrange and solve: $x = \\frac{20}{\\tan 18^\\circ} \\approx 61.6\\text{ m}$."
         ],
-        "common_pitfalls": "Confusing sine and tangent when dealing with tangent lines to circles."
+        "common_pitfalls": "Multiplying by $\\tan 18^\\circ$ instead of dividing, i.e., incorrectly writing $x = 20\\tan 18^\\circ$."
+      },
+      "diagramSpec": {
+        "title": "Tangents from an External Point",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "P",
+            "x": -64.721,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "T1",
+            "x": -6.18,
+            "y": 19.021,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "T2",
+            "x": -6.18,
+            "y": -19.021,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "R_end",
+            "x": 16.383,
+            "y": 11.472,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "P",
+            "to": "T1",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "P",
+            "to": "T2",
+            "label": "x m",
+            "labelOffset": [
+              -6,
+              16
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "O",
+            "to": "R_end",
+            "label": "20 m",
+            "labelOffset": [
+              4,
+              -14
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 1.8
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 20,
+            "color": "#f8fafc",
+            "strokeWidth": 1.8
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "P",
+            "from": "T2",
+            "to": "T1",
+            "label": "36°",
+            "radius": 40,
+            "color": "#818cf8"
+          }
+        ]
+      },
+      "answerDiagramSpec": {
+        "title": "Constructed Right-Angled Triangle",
+        "caption": "Radius ⊥ tangent at point of contact and line to centre bisects 36° into 18°",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "O",
+            "labelOffset": [
+              12,
+              -10
+            ],
+            "dot": true
+          },
+          {
+            "id": "P",
+            "x": -64.721,
+            "y": 0,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "T1",
+            "x": -6.18,
+            "y": 19.021,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "T2",
+            "x": -6.18,
+            "y": -19.021,
+            "label": "",
+            "dot": true
+          }
+        ],
+        "segments": [
+          {
+            "from": "P",
+            "to": "T1",
+            "color": "#64748b",
+            "strokeWidth": 1.4
+          },
+          {
+            "from": "P",
+            "to": "O",
+            "dashed": true,
+            "color": "#38bdf8",
+            "strokeWidth": 1.8
+          },
+          {
+            "from": "O",
+            "to": "T2",
+            "label": "20 m",
+            "labelOffset": [
+              20,
+              4
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "from": "P",
+            "to": "T2",
+            "label": "x m",
+            "labelOffset": [
+              -6,
+              16
+            ],
+            "color": "#818cf8",
+            "strokeWidth": 2.2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 20,
+            "color": "#64748b",
+            "strokeWidth": 1.5
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "T2",
+            "arm1": "O",
+            "arm2": "P",
+            "size": 11,
+            "color": "#38bdf8"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "P",
+            "from": "T2",
+            "to": "O",
+            "label": "18°",
+            "radius": 52,
+            "color": "#818cf8"
+          }
+        ]
       }
     },
     {
       "subpart": "c",
       "stem": "",
-      "final_answer": "$97.2^\\circ$",
+      "final_answer": "$\\theta \\approx 97.2^\\circ$",
       "mark_breakdown": [
         {
           "code": "M1",
-          "desc": "Construct altitude to split chord and apex angle"
+          "desc": "Dropping an altitude from the centre to the chord of length $6\\text{ m}$, bisecting it into segments of $3\\text{ m}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting up the sine ratio in the shaded right triangle: $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$"
         },
         {
           "code": "A1",
-          "desc": "Solve for theta using sine"
+          "desc": "Calculating $\\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$"
         }
       ],
-      "solution": "We construct the altitude as shown. For the shaded triangle, $\\sin\\frac{\\theta}{2} = \\frac{3}{4} \\implies \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{3}{4}\\right) \\implies \\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$.",
+      "solution": "We construct the altitude as shown.\nFor the shaded triangle, $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$\n$\\therefore \\frac{\\theta}{2} = \\sin^{-1}\\left(\\frac{3}{4}\\right)$\n$\\therefore \\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right)$\n$\\therefore \\theta \\approx 97.2^\\circ$",
       "ai_explanation": {
-        "concept_rule": "The perpendicular from the center of a circle to a chord bisects the chord and the central angle.",
+        "concept_rule": "A perpendicular from the centre of a circle to a chord bisects the chord and the central angle subtended by the chord.",
         "step_by_step": [
-          "The chord of length $6\\text{ m}$ is bisected into two segments of $3\\text{ m}$.",
-          "The radius of $4\\text{ m}$ serves as the hypotenuse.",
-          "Formulate $\\sin\\frac{\\theta}{2} = \\frac{3}{4}$.",
-          "Compute $\\theta = 2\\sin^{-1}(0.75) \\approx 97.2^\\circ$."
+          "Construct the altitude from the centre of the circle to the chord, dividing the chord into two lengths of $3\\text{ m}$.",
+          "This altitude also bisects the central angle $\\theta$ into $\\frac{\\theta}{2}$.",
+          "In the resulting right triangle, the opposite side is $3\\text{ m}$ and the hypotenuse (radius) is $4\\text{ m}$.",
+          "Use the sine ratio: $\\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{3}{4}$.",
+          "Compute $\\theta = 2\\sin^{-1}\\left(\\frac{3}{4}\\right) \\approx 97.2^\\circ$."
         ],
-        "common_pitfalls": "Using $6$ instead of $3$ as the opposite side length."
+        "common_pitfalls": "Using the full chord length of $6\\text{ m}$ in the sine ratio instead of half the chord ($3\\text{ m}$)."
+      },
+      "diagramSpec": {
+        "title": "Chord and Central Angle",
+        "caption": "Diagram not to scale",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "A",
+            "x": -0.735,
+            "y": 3.932,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 3.993,
+            "y": 0.238,
+            "label": "",
+            "dot": false
+          }
+        ],
+        "segments": [
+          {
+            "from": "O",
+            "to": "A",
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "O",
+            "to": "B",
+            "label": "4 m",
+            "labelOffset": [
+              4,
+              14
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "label": "6 m",
+            "labelOffset": [
+              14,
+              -12
+            ],
+            "color": "#f8fafc",
+            "strokeWidth": 2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 4,
+            "color": "#94a3b8",
+            "strokeWidth": 1.8
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "O",
+            "from": "B",
+            "to": "A",
+            "label": "θ",
+            "radius": 24,
+            "color": "#818cf8"
+          }
+        ]
+      },
+      "answerDiagramSpec": {
+        "title": "Perpendicular Bisector of Chord",
+        "caption": "Altitude bisects chord into 3 m and central angle into θ/2 ⇒ sin(θ/2) = 3/4",
+        "points": [
+          {
+            "id": "O",
+            "x": 0,
+            "y": 0,
+            "label": "",
+            "dot": true
+          },
+          {
+            "id": "A",
+            "x": -0.735,
+            "y": 3.932,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "B",
+            "x": 3.993,
+            "y": 0.238,
+            "label": "",
+            "dot": false
+          },
+          {
+            "id": "M",
+            "x": 1.629,
+            "y": 2.085,
+            "label": "",
+            "dot": true
+          }
+        ],
+        "segments": [
+          {
+            "from": "O",
+            "to": "A",
+            "color": "#64748b",
+            "strokeWidth": 1.5
+          },
+          {
+            "from": "A",
+            "to": "M",
+            "color": "#64748b",
+            "strokeWidth": 1.5
+          },
+          {
+            "from": "O",
+            "to": "M",
+            "dashed": true,
+            "color": "#38bdf8",
+            "strokeWidth": 2
+          },
+          {
+            "from": "M",
+            "to": "B",
+            "label": "3 m",
+            "labelOffset": [
+              16,
+              -8
+            ],
+            "color": "#38bdf8",
+            "strokeWidth": 2.2
+          },
+          {
+            "from": "O",
+            "to": "B",
+            "label": "4 m",
+            "labelOffset": [
+              4,
+              14
+            ],
+            "color": "#818cf8",
+            "strokeWidth": 2.2
+          }
+        ],
+        "circles": [
+          {
+            "cx": 0,
+            "cy": 0,
+            "r": 4,
+            "color": "#64748b",
+            "strokeWidth": 1.5
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "M",
+            "arm1": "B",
+            "arm2": "O",
+            "size": 11,
+            "color": "#38bdf8"
+          }
+        ],
+        "angles": [
+          {
+            "vertex": "O",
+            "from": "B",
+            "to": "M",
+            "label": "θ/2",
+            "radius": 34,
+            "color": "#818cf8"
+          }
+        ]
       }
     }
   ]
