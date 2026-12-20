@@ -53,6 +53,12 @@ const Q41_VORONOI_SITES = [
   { x: -1, y: -1, label: 'H', labelPos: 'bottom-right', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
 ];
 
+const Q43_ORIGINAL_SITES = [
+  { x: -6, y: 1, label: 'A', labelPos: 'top', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: 4, y: -1, label: 'B', labelPos: 'bottom', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+  { x: -2, y: -5, label: 'C', labelPos: 'bottom', color: '#38bdf8', stroke: '#0f172a', r: 3.5, fontSize: 11 },
+];
+
 // Course-scoped registry of graph specifications by courseId -> questionId -> ('question' | subpart)
 export const GRAPH_SPECS = {
   ib_math_aa_sl: {
@@ -366,6 +372,94 @@ export const GRAPH_SPECS = {
               : { ...s, color: '#64748b', labelColor: '#94a3b8' }
           ),
           { x: 2, y: 3, label: '(2, 3)', labelPos: 'bottom-left', color: '#f59e0b', stroke: '#0f172a', labelColor: '#fbbf24', r: 4.5, fontSize: 10 },
+        ],
+      },
+    },
+
+    // Topic 3, Question 43: Incremental Voronoi diagram construction on [-7, 7] x [-7, 7]
+    // Original sites: A(-6, 1), B(4, -1), C(-2, -5); existing Voronoi vertex: (-1, 0)
+    topic_3_q43: {
+      question: {
+        domain: [-7, 7],
+        range: [-7, 7],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x',
+        yLabel: 'y',
+        title: 'Original Voronoi Diagram',
+        caption: 'Original Voronoi diagram with 3 sites at A(-6, 1), B(4, -1), and C(-2, -5).',
+        segments: [
+          { points: [[-7, -4], [-1, 0]], color: '#38bdf8', strokeWidth: 1.8 },
+          { points: [[-1, 0], [0.4, 7]], color: '#38bdf8', strokeWidth: 1.8 },
+          { points: [[-1, 0], [3.6667, -7]], color: '#38bdf8', strokeWidth: 1.8 },
+        ],
+        points: Q43_ORIGINAL_SITES,
+      },
+      a: {
+        domain: [-7, 7],
+        range: [-7, 7],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x',
+        yLabel: 'y',
+        title: 'Updated Voronoi Diagram — New Site at (2, -5)',
+        caption: 'Red edges show new perpendicular bisectors meeting at (0, -1.5); dashed segment shows the erased interior edge.',
+        polygons: [
+          { points: [[0, -7], [7, -7], [7, -5], [0, -1.5]], fill: '#f43f5e', fillOpacity: 0.08 },
+        ],
+        segments: [
+          // Retained original edges
+          { points: [[-7, -4], [-1, 0]], color: '#38bdf8', strokeWidth: 1.8 },
+          { points: [[-1, 0], [0.4, 7]], color: '#38bdf8', strokeWidth: 1.8 },
+          { points: [[-1, 0], [0, -1.5]], color: '#38bdf8', strokeWidth: 1.8 },
+          // Erased interior portion of PB(B, C)
+          { points: [[0, -1.5], [3.6667, -7]], color: '#64748b', strokeWidth: 1.4, dashed: true, opacity: 0.65 },
+          // New perpendicular bisectors PB(C, N): x = 0 and PB(B, N): y = -0.5x - 1.5
+          { points: [[0, -7], [0, -1.5]], color: '#f43f5e', strokeWidth: 2 },
+          { points: [[0, -1.5], [7, -5]], color: '#f43f5e', strokeWidth: 2 },
+        ],
+        points: [
+          ...Q43_ORIGINAL_SITES,
+          { x: 2, y: -5, label: '(2, -5)', labelPos: 'bottom', color: '#f43f5e', stroke: '#0f172a', labelColor: '#fb7185', r: 4.2, fontSize: 10 },
+        ],
+      },
+      b: {
+        domain: [-7, 7],
+        range: [-7, 7],
+        xStep: 1,
+        yStep: 1,
+        equalAspect: true,
+        gridColor: '#1e293b',
+        showBorder: true,
+        xLabel: 'x',
+        yLabel: 'y',
+        title: 'Updated Voronoi Diagram — New Site at Vertex (-1, 0)',
+        caption: 'Red edges show new bisectors through (-4, -2) and (1, -3); dashed segments show the erased interior edges.',
+        polygons: [
+          { points: [[-2.2, 7], [-4, -2], [1, -3], [3, 7]], fill: '#f43f5e', fillOpacity: 0.08 },
+        ],
+        segments: [
+          // Retained original edges
+          { points: [[-7, -4], [-4, -2]], color: '#38bdf8', strokeWidth: 1.8 },
+          { points: [[1, -3], [3.6667, -7]], color: '#38bdf8', strokeWidth: 1.8 },
+          // Erased interior portions of the three original edges meeting at (-1, 0)
+          { points: [[-4, -2], [-1, 0]], color: '#64748b', strokeWidth: 1.4, dashed: true, opacity: 0.65 },
+          { points: [[-1, 0], [0.4, 7]], color: '#64748b', strokeWidth: 1.4, dashed: true, opacity: 0.65 },
+          { points: [[-1, 0], [1, -3]], color: '#64748b', strokeWidth: 1.4, dashed: true, opacity: 0.65 },
+          // New perpendicular bisectors PB(A, V), PB(C, V), PB(B, V)
+          { points: [[-2.2, 7], [-4, -2]], color: '#f43f5e', strokeWidth: 2 },
+          { points: [[-4, -2], [1, -3]], color: '#f43f5e', strokeWidth: 2 },
+          { points: [[1, -3], [3, 7]], color: '#f43f5e', strokeWidth: 2 },
+        ],
+        points: [
+          ...Q43_ORIGINAL_SITES,
+          { x: -1, y: 0, label: '(-1, 0)', labelPos: 'top-left', color: '#f43f5e', stroke: '#0f172a', labelColor: '#fb7185', r: 4.2, fontSize: 10 },
         ],
       },
     },
