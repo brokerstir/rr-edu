@@ -1,0 +1,65 @@
+{
+  "id": "topic_4_q18",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 18,
+  "question_text": "This table shows the weekly rent for a sample of studio apartments in Italy. Table (Weekly rent (€$r$) | Frequency): $80 \\leqslant r < 100$ | 3; $100 \\leqslant r < 120$ | 15; $120 \\leqslant r < 140$ | 26; $140 \\leqslant r < 160$ | 30; $160 \\leqslant r < 180$ | 14; $180 \\leqslant r < 200$ | 1.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Estimate the mean weekly rent.",
+      "final_answer": "$\\approx \\text{\\u20ac}139$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Finds class midpoints ($90, 110, 130, 150, 170, 190$) and computes products $xf$ summing to 12370."
+        },
+        {
+          "code": "M1",
+          "desc": "Divides $\\sum xf = 12\\,370$ by $\\sum f = 89$."
+        },
+        {
+          "code": "A1",
+          "desc": "Rounds to obtain approximately \\u20ac139."
+        }
+      ],
+      "solution": "From the grouped frequency table: $(80 \\le r < 100, f=3, x=90, xf=270)$, $(100 \\le r < 120, f=15, x=110, xf=1650)$, $(120 \\le r < 140, f=26, x=130, xf=3380)$, $(140 \\le r < 160, f=30, x=150, xf=4500)$, $(160 \\le r < 180, f=14, x=170, xf=2380)$, $(180 \\le r < 200, f=1, x=190, xf=190)$. Totals: $\\sum f = 89$, $\\sum xf = 12\\,370$. $\\bar{x} = \\frac{\\sum xf}{\\sum f} = \\frac{12\\,370}{89} \\approx 139$. Therefore, the mean weekly rent was about \\u20ac139.",
+      "ai_explanation": {
+        "concept_rule": "To estimate the mean of grouped continuous data, use the midpoint $x$ of each class interval to represent all values in that interval: $\\bar{x} \\approx \\frac{\\sum xf}{\\sum f}$.",
+        "step_by_step": [
+          "Calculate the midpoint of each interval (e.g., $\\frac{80+100}{2} = 90$).",
+          "Multiply each midpoint by its frequency $f$ to obtain $xf$.",
+          "Sum the frequencies ($\\sum f = 89$) and the products ($\\sum xf = 12\\,370$).",
+          "Divide $12\\,370$ by $89$ to get $\\approx 138.99$, which rounds to about \\u20ac139."
+        ],
+        "common_pitfalls": "Using lower or upper interval bounds instead of midpoints, or dividing by the number of intervals (6) instead of total frequency (89)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the probability that the weekly rent for a randomly chosen studio apartment will be €140 or greater.",
+      "final_answer": "$\\approx 0.506$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sums the frequencies of classes satisfying $r \\ge 140$: $30 + 14 + 1 = 45$."
+        },
+        {
+          "code": "A1",
+          "desc": "Divides by total frequency 89 and rounds to approximately 0.506."
+        }
+      ],
+      "solution": "$\\text{P}(r \\ge 140) = \\frac{30 + 14 + 1}{89} = \\frac{45}{89} \\approx 0.506$.",
+      "ai_explanation": {
+        "concept_rule": "Experimental probability from a frequency table is the number of favourable outcomes divided by the total number of outcomes.",
+        "step_by_step": [
+          "Identify all intervals where weekly rent $r \\ge 140$: $140 \\le r < 160$, $160 \\le r < 180$, and $180 \\le r < 200$.",
+          "Add their frequencies: $30 + 14 + 1 = 45$.",
+          "Divide by the total frequency $89$: $\\frac{45}{89} \\approx 0.5056 \\approx 0.506$."
+        ],
+        "common_pitfalls": "Accidentally including the $120 \\le r < 140$ class when the inequality is $r \\ge 140$."
+      }
+    }
+  ]
+}

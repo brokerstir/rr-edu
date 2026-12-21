@@ -1,0 +1,70 @@
+{
+  "id": "topic_4_q75",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 75,
+  "question_text": "5% of all items coming off a production line are defective. The manufacturer packages the items in boxes of six, and guarantees a refund if more than two items in a box are defective.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "On what percentage of boxes will the manufacturer have to pay a refund?",
+      "final_answer": "$0.223\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Define $X \\sim \\text{B}(6, 0.05)$ and recognise $P(X > 2) = P(X \\geq 3)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $P(X \\geq 3) \\approx 0.00223$ using technology."
+        },
+        {
+          "code": "A1",
+          "desc": "Convert the probability to a percentage ($0.223\\%$)."
+        }
+      ],
+      "solution": "Let $X$ be the number of defective items. Here $n = 6$, so $X = 0, 1, 2, 3, 4, 5$, or $6$, and $p = 5\\% = 0.05$. Therefore, $X \\sim \\text{B}(6, 0.05)$. Using technology, $\\text{BinomialCD}(3, 6, 6, 0.05) = 2.22984375 \\times 10^{-3}$, so $P(X > 2) = P(X \\geq 3) \\approx 0.00223$. Therefore, the manufacturer will have to pay a refund on about $0.00223 \\times 100\\% \\approx 0.223\\%$ of boxes.",
+      "ai_explanation": {
+        "concept_rule": "For discrete random variables, strict inequality $X > 2$ is equivalent to $X \\geq 3$. To convert a probability to a percentage, multiply by $100\\%$.",
+        "step_by_step": [
+          "Model the defective items in a box of $6$ as $X \\sim \\text{B}(6, 0.05)$.",
+          "Rewrite $P(X > 2)$ as $P(X \\geq 3)$.",
+          "Compute `BinomialCD(3, 6, 6, 0.05) = 0.00222984... \\approx 0.00223`.",
+          "Multiply by $100\\%$ to get the percentage of boxes refunded: $0.223\\%$."
+        ],
+        "common_pitfalls": "Do not compute $P(X \\geq 2)$ when the condition is 'more than $2$'. Also remember to express the final answer as a percentage."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Patrick purchases 10 boxes. Find the probability that he will get a refund for exactly 1 box.",
+      "final_answer": "$0.0219$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up the second binomial model $Y \\sim \\text{B}(10, 0.00223)$ using part a."
+        },
+        {
+          "code": "M1",
+          "desc": "Identify the required probability as $P(Y = 1)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate using technology to obtain $0.0219$ (3 s.f.)."
+        }
+      ],
+      "solution": "Let $Y$ be the number of boxes refunded. Here $n = 10$, so $Y = 0, 1, 2, 3, \\ldots$, or $10$, and $p \\approx 0.00223$ (from a). Therefore, $Y \\sim \\text{B}(10, 0.00223)$. Using technology, $\\text{BinomialPD}(1, 10, 0.00223) = 0.02185641054$, so $P(Y = 1) \\approx 0.0219$. So, the probability that Patrick will get a refund for exactly $1$ box is about $0.0219$.",
+      "ai_explanation": {
+        "concept_rule": "Nested binomial problems use the probability obtained from one binomial model as the probability parameter $p$ for a new binomial model.",
+        "step_by_step": [
+          "Define $Y$ as the number of refunded boxes out of $10$.",
+          "Use $p \\approx 0.00223$ from part a to state $Y \\sim \\text{B}(10, 0.00223)$.",
+          "Evaluate $P(Y = 1)$ using `BinomialPD(1, 10, 0.00223) = 0.0218564...`.",
+          "Round to $3$ significant figures: $0.0219$."
+        ],
+        "common_pitfalls": "Be careful not to accidentally use $0.223$ (the percentage value without dividing by $100$) as the probability $p$."
+      }
+    }
+  ]
+}

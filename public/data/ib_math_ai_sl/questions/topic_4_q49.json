@@ -1,0 +1,179 @@
+{
+  "id": "topic_4_q49",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 49,
+  "question_text": "A die is rolled, and a square spinner with sectors $1$, $2$, $3$, and $4$ is spun.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Draw a grid to illustrate the sample space of possible outcomes.",
+      "final_answer": "$2D grid diagram with die outcomes $$1\\text{--}6$ on the horizontal axis and spinner outcomes $1\\text{--}4$ on the vertical axis (24 equally likely points).",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Draw axes labelled die ($1$ to $6$) and spinner ($1$ to $4$)"
+        },
+        {
+          "code": "A1",
+          "desc": "Plot all $24$ grid points accurately"
+        }
+      ],
+      "solution": "Draw a 2-dimensional sample space grid with 'die' on the horizontal axis ($1, 2, 3, 4, 5, 6$) and 'spinner' on the vertical axis ($1, 2, 3, 4$). Mark a dot at every integer coordinate $(d, s)$ for $d \\in \\{1,2,3,4,5,6\\}$ and $s \\in \\{1,2,3,4\\}$, giving $6 \\times 4 = 24$ equally likely outcomes.",
+      "ai_explanation": {
+        "concept_rule": "A 2D grid represents the Cartesian product of two independent single-stage sample spaces; total outcomes equal the product of individual outcome counts.",
+        "step_by_step": [
+          "Draw a horizontal axis labelled 'die' marked $1$ through $6$.",
+          "Draw a vertical axis labelled 'spinner' marked $1$ through $4$.",
+          "Plot a dot at every intersection of the $6$ vertical and $4$ horizontal grid lines ($24$ dots total)."
+        ],
+        "common_pitfalls": "Plotting outcomes for $5$ or $6$ on the spinner axis even though the spinner only has values $1$ to $4$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Use your grid to find the probability of getting: two $1$s",
+      "final_answer": "$\\frac{1}{24}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct probability $\\frac{1}{24}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{two 1s}) = \\frac{1}{24}$",
+      "ai_explanation": {
+        "concept_rule": "Count matching points on the $24$-point grid and divide by $24$.",
+        "step_by_step": [
+          "Locate the outcome $(\\text{die } 1, \\text{spinner } 1)$ on the grid.",
+          "There is only $1$ matching point out of $24$.",
+          "Write the probability as $\\frac{1}{24}$."
+        ],
+        "common_pitfalls": "Using an incorrect total number of outcomes such as $36$ instead of $24$."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Use your grid to find the probability of getting: two $5$s",
+      "final_answer": "$0$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct probability $0$ with reason that the spinner does not have a 5"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{two 5s}) = 0$ {the spinner does not have a $5$}",
+      "ai_explanation": {
+        "concept_rule": "An impossible event contains $0$ favourable outcomes and therefore has probability $0$.",
+        "step_by_step": [
+          "Check whether $5$ appears on both the die and the spinner.",
+          "The die has a $5$, but the spinner only has values $1, 2, 3, 4$.",
+          "Since no point on the grid is $(5, 5)$, the probability is $0$."
+        ],
+        "common_pitfalls": "Forgetting that the spinner only goes up to $4$ and mistakenly writing $\\frac{1}{24}$."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "Use your grid to find the probability of getting: a sum of $6$",
+      "final_answer": "$\\frac{1}{6}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify the $4$ grid points summing to $6$: $(2,4), (3,3), (4,2), (5,1)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{4}{24} = \\frac{1}{6}$"
+        }
+      ],
+      "solution": "Highlighting the diagonal of points with sum $6$ gives $4$ points: $(2,4), (3,3), (4,2), (5,1)$. $\\text{P}(\\text{a sum of } 6) = \\frac{4}{24} = \\frac{1}{6}$",
+      "ai_explanation": {
+        "concept_rule": "Outcomes with a constant sum lie along a diagonal running from top-left to bottom-right on a 2D sample space grid.",
+        "step_by_step": [
+          "Find all pairs $(d, s)$ with $d + s = 6$ where $d \\in \\{1..6\\}$ and $s \\in \\{1..4\\}$: $(2,4), (3,3), (4,2), (5,1)$.",
+          "Count the highlighted points: $4$.",
+          "Divide by $24$ and simplify: $\\frac{4}{24} = \\frac{1}{6}$."
+        ],
+        "common_pitfalls": "Including $(1,5)$ which is not possible because the spinner cannot land on $5$."
+      }
+    },
+    {
+      "subpart": "b iv",
+      "stem": "Use your grid to find the probability of getting: a $2$ and a $3$",
+      "final_answer": "$\\frac{1}{12}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify both points $(2,3)$ and $(3,2)$ on the grid"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{2}{24} = \\frac{1}{12}$"
+        }
+      ],
+      "solution": "Highlighting the points with a $2$ and a $3$ gives $2$ points: $(2,3)$ and $(3,2)$. $\\text{P}(\\text{a } 2\\text{ and a } 3) = \\frac{2}{24} = \\frac{1}{12}$",
+      "ai_explanation": {
+        "concept_rule": "When order is not specified, both $(2,3)$ and $(3,2)$ satisfy the event 'a 2 and a 3'.",
+        "step_by_step": [
+          "Identify (die $2$, spinner $3$) and (die $3$, spinner $2$) on the grid.",
+          "Count the matching points: $2$.",
+          "Compute and simplify: $\\frac{2}{24} = \\frac{1}{12}$."
+        ],
+        "common_pitfalls": "Counting only one ordering and giving $\\frac{1}{24}$ instead of $\\frac{2}{24} = \\frac{1}{12}$."
+      }
+    },
+    {
+      "subpart": "b v",
+      "stem": "Use your grid to find the probability of getting: a $2$ or a $3$ (or both)",
+      "final_answer": "$\\frac{2}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Highlight columns die $=2, 3$ and rows spinner $=2, 3$, counting $16$ unique points"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{16}{24} = \\frac{2}{3}$"
+        }
+      ],
+      "solution": "Highlighting columns die $=2, 3$ and rows spinner $=2, 3$ captures $16$ distinct points. $\\text{P}(\\text{a } 2\\text{ or a } 3\\text{ (or both)}) = \\frac{16}{24} = \\frac{2}{3}$",
+      "ai_explanation": {
+        "concept_rule": "Use the inclusion-exclusion principle so intersection points are not counted twice.",
+        "step_by_step": [
+          "Count points where die is $2$ or $3$: $2 \\times 4 = 8$.",
+          "Count points where spinner is $2$ or $3$: $2 \\times 6 = 12$.",
+          "Subtract the overlap where both are $2$ or $3$: $2 \\times 2 = 4$, giving $8 + 12 - 4 = 16$ points.",
+          "Divide by $24$ and simplify: $\\frac{16}{24} = \\frac{2}{3}$."
+        ],
+        "common_pitfalls": "Double-counting the four overlapping points $(2,2), (2,3), (3,2), (3,3)$ and getting $\\frac{20}{24}$."
+      }
+    },
+    {
+      "subpart": "b vi",
+      "stem": "Use your grid to find the probability of getting: exactly one $4$.",
+      "final_answer": "$\\frac{1}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Highlight column die $=4$ and row spinner $=4$, excluding intersection $(4,4)$, giving $8$ points"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{8}{24} = \\frac{1}{3}$"
+        }
+      ],
+      "solution": "Highlighting column die $=4$ (excluding $(4,4)$) gives $3$ points and row spinner $=4$ (excluding $(4,4)$) gives $5$ points, for a total of $8$ points. $\\text{P}(\\text{exactly one } 4) = \\frac{8}{24} = \\frac{1}{3}$",
+      "ai_explanation": {
+        "concept_rule": "'Exactly one 4' excludes the intersection outcome $(4,4)$ where two 4s occur.",
+        "step_by_step": [
+          "Count points where only the spinner shows $4$: $(1,4), (2,4), (3,4), (5,4), (6,4)$ ($5$ points).",
+          "Count points where only the die shows $4$: $(4,1), (4,2), (4,3)$ ($3$ points).",
+          "Add them: $5 + 3 = 8$ points.",
+          "Compute and simplify: $\\frac{8}{24} = \\frac{1}{3}$."
+        ],
+        "common_pitfalls": "Including the intersection point $(4,4)$ and obtaining $\\frac{9}{24}$."
+      }
+    }
+  ]
+}

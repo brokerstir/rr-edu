@@ -1,0 +1,85 @@
+{
+  "id": "topic_4_q45",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 45,
+  "question_text": "Arthur records his time spent travelling to work over several months. Find, to 3 decimal places, the experimental probability that his next trip to work will last: Table (Time (min) | Frequency): 35 - 39 | 10; 40 - 44 | 46; 45 - 49 | 43; 50+ | 15.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "40 to 44 minutes",
+      "final_answer": "$\\frac{46}{114} \\approx 0.404$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Divides the frequency for $40$–$44$ minutes ($46$) by the total frequency ($114$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $\\approx 0.404$."
+        }
+      ],
+      "solution": "$\\text{P}(40 \\text{ to } 44 \\text{ minutes}) \\approx \\frac{46}{114} \\approx 0.404$.",
+      "ai_explanation": {
+        "concept_rule": "Experimental probability (relative frequency) is given by $\\text{P}(E) = \\frac{\\text{frequency of event } E}{\\text{total frequency}}$.",
+        "step_by_step": [
+          "Read the frequency for the interval $40$–$44$ minutes from the table: $46$.",
+          "Divide by the total number of observations: $114$.",
+          "Evaluate $\\frac{46}{114} \\approx 0.4035$, rounding to $3$ significant figures gives $0.404$."
+        ],
+        "common_pitfalls": "Rounding $\\frac{46}{114}$ incorrectly to $0.403$ or failing to express probability as a value between $0$ and $1$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "at least 50 minutes",
+      "final_answer": "$\\frac{15}{114} \\approx 0.132$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identifies the frequency for $50+$ minutes ($15$) and divides by the total ($114$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $\\approx 0.132$."
+        }
+      ],
+      "solution": "$\\text{P}(\\text{at least } 50 \\text{ minutes}) \\approx \\frac{15}{114} \\approx 0.132$.",
+      "ai_explanation": {
+        "concept_rule": "'At least $50$ minutes' corresponds to the interval $50+$.",
+        "step_by_step": [
+          "Read the frequency for $50+$ minutes from the table: $15$.",
+          "Divide by the total frequency: $114$.",
+          "Calculate $\\frac{15}{114} \\approx 0.13158 \\approx 0.132$."
+        ],
+        "common_pitfalls": "Misinterpreting 'at least $50$' as 'less than $50$'."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "between 35 and 49 minutes (inclusive).",
+      "final_answer": "$\\frac{99}{114} \\approx 0.868$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sums the frequencies for $35$–$39$, $40$–$44$, and $45$–$49$ ($10 + 46 + 43 = 99$) and divides by $114$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $\\approx 0.868$."
+        }
+      ],
+      "solution": "$\\text{P}(\\text{between } 35 \\text{ and } 49 \\text{ minutes inclusive}) \\approx \\frac{10 + 46 + 43}{114} = \\frac{99}{114} \\approx 0.868$.",
+      "ai_explanation": {
+        "concept_rule": "For mutually exclusive intervals, sum the individual frequencies and divide by the total. Alternatively, use the complement: $1 - \\text{P}(50+)$. ",
+        "step_by_step": [
+          "Add the frequencies of the intervals from $35$ to $49$ inclusive: $10 + 46 + 43 = 99$.",
+          "Divide by the total frequency $114$: $\\frac{99}{114} \\approx 0.8684$.",
+          "Round to $3$ significant figures: $0.868$ (check: $1 - 0.132 = 0.868$)."
+        ],
+        "common_pitfalls": "Excluding the boundary intervals $35$–$39$ or $45$–$49$ despite the wording 'inclusive'."
+      }
+    }
+  ]
+}

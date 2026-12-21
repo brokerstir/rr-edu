@@ -1,0 +1,153 @@
+{
+  "id": "topic_4_q15",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 15,
+  "question_text": "The frequency table alongside shows the number of touchdowns scored by teams in a professional gridiron league after one round. Table (Number of touchdowns | Frequency): 0 | 2; 1 | 10; 2 | 7; 3 | 6; 4 | 4; 5 | 2; 6 | 1.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "For this data set, find the: mean",
+      "final_answer": "$2.3125\\text{ touchdowns}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Constructs frequency table products $xf$ and sums to $\\sum xf = 74$ and $\\sum f = 32$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculates mean $\\bar{x} = \\frac{74}{32} = 2.3125$ touchdowns."
+        }
+      ],
+      "solution": "From the frequency table with rows $(x, f, xf, \\text{CF})$: $(0, 2, 0, 2)$, $(1, 10, 10, 12)$, $(2, 7, 14, 19)$, $(3, 6, 18, 25)$, $(4, 4, 16, 29)$, $(5, 2, 10, 31)$, $(6, 1, 6, 32)$, giving totals $\\sum f = 32$ and $\\sum xf = 74$. $\\bar{x} = \\frac{\\sum xf}{\\sum f} = \\frac{74}{32} = 2.3125\\text{ touchdowns}$.",
+      "ai_explanation": {
+        "concept_rule": "For discrete data in a frequency table, the mean is calculated using $\\bar{x} = \\frac{\\sum xf}{\\sum f}$.",
+        "step_by_step": [
+          "Multiply each data value $x$ by its corresponding frequency $f$ to fill the $xf$ column.",
+          "Sum the frequency column to obtain $\\sum f = 32$.",
+          "Sum the product column to obtain $\\sum xf = 74$.",
+          "Divide $74$ by $32$ to find $\\bar{x} = 2.3125\\text{ touchdowns}$."
+        ],
+        "common_pitfalls": "Dividing by the number of rows (7) instead of the total frequency $\\sum f = 32$."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "For this data set, find the: median",
+      "final_answer": "$2\\text{ touchdowns}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculates median position $\\frac{32+1}{2} = 16.5$ and checks the cumulative frequency column."
+        },
+        {
+          "code": "A1",
+          "desc": "Identifies the 16th and 17th values as 2 touchdowns and concludes median is 2 touchdowns."
+        }
+      ],
+      "solution": "There are $32$ data values, so $n = 32$. $\\frac{n+1}{2} = 16.5$, so the median is the average of the 16th and 17th ordered data values. From the cumulative frequency column, the 13th to 19th ordered data values are $2$ touchdowns. Therefore, the 16th and 17th ordered data values are $2$ touchdowns. Therefore, the median is $2$ touchdowns.",
+      "ai_explanation": {
+        "concept_rule": "Use cumulative frequencies to locate the position $\\frac{n+1}{2}$ in an ordered discrete frequency distribution.",
+        "step_by_step": [
+          "Find total frequency $n = 32$.",
+          "Calculate median position $\\frac{32+1}{2} = 16.5$, meaning the average of the 16th and 17th values.",
+          "Look at the cumulative frequency column: up to $x = 1$ there are $12$ values, and up to $x = 2$ there are $19$ values.",
+          "Since both the 16th and 17th values fall between 13 and 19, both are $2$, giving a median of $2$ touchdowns."
+        ],
+        "common_pitfalls": "Finding the median of the listed $x$-values ($0$ to $6$) instead of taking frequencies into account."
+      }
+    },
+    {
+      "subpart": "a iii",
+      "stem": "For this data set, find the: mode.",
+      "final_answer": "$1\\text{ touchdown}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identifies the highest frequency as 10 and reports the corresponding value, 1 touchdown."
+        }
+      ],
+      "solution": "Looking down the frequency column, the highest frequency is $10$. This corresponds to $1$ touchdown, so the mode is $1$ touchdown.",
+      "ai_explanation": {
+        "concept_rule": "The mode is the data value $x$ that occurs most frequently (the value with the largest frequency $f$).",
+        "step_by_step": [
+          "Scan the frequency ($f$) column to find the maximum value, which is $10$.",
+          "Read across to the corresponding number of touchdowns ($x$), which is $1$."
+        ],
+        "common_pitfalls": "Reporting the highest frequency ($10$) as the mode instead of the corresponding data value ($1$ touchdown)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Construct a column graph for the data.",
+      "final_answer": "Column graph with bar heights $2, 10, 7, 6, 4, 2, 1$ for $0$ to $6$ touchdowns",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Draws properly labelled axes for number of touchdowns and frequency with uniform scale."
+        },
+        {
+          "code": "A1",
+          "desc": "Plots bars of heights 2, 10, 7, 6, 4, 2, 1 corresponding to 0, 1, 2, 3, 4, 5, 6 touchdowns."
+        }
+      ],
+      "solution": "A column graph (histogram with equal-width touching bars) is plotted with horizontal axis labelled 'touchdowns' ($0$ to $6$, centred under each bar) and vertical axis labelled 'frequency' ($0$ to $10$). The bar heights are: $0$ touchdowns: $2$; $1$ touchdown: $10$; $2$ touchdowns: $7$; $3$ touchdowns: $6$; $4$ touchdowns: $4$; $5$ touchdowns: $2$; $6$ touchdowns: $1$.",
+      "ai_explanation": {
+        "concept_rule": "Discrete numerical data in a frequency table can be visualised with a column graph where bar height equals frequency and bars are centred on each discrete value.",
+        "step_by_step": [
+          "Draw and label the horizontal axis for touchdowns ($0$ to $6$) and the vertical axis for frequency ($0$ to $10$).",
+          "For each touchdown count, draw a bar rising to its exact frequency from the table.",
+          "Verify the bar heights match $2, 10, 7, 6, 4, 2, 1$."
+        ],
+        "common_pitfalls": "Swapping the axes or drawing bars centred on the tick boundaries instead of the discrete integer values."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Describe the distribution of the data.",
+      "final_answer": "Positively skewed",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly identifies the distribution as positively skewed."
+        }
+      ],
+      "solution": "The data appears to be positively skewed.",
+      "ai_explanation": {
+        "concept_rule": "A distribution is positively skewed (right-skewed) if the peak is on the left and a longer tail stretches out toward the larger values on the right.",
+        "step_by_step": [
+          "Examine the shape of the column graph drawn in part b.",
+          "Notice the peak frequency ($10$) occurs near the left at $1$ touchdown.",
+          "Observe the frequencies tapering off slowly toward $6$ touchdowns on the right, indicating positive skewness."
+        ],
+        "common_pitfalls": "Confusing the direction of skewness by pointing to the location of the peak instead of the direction of the longer tail."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Which measure of centre is most appropriate for this data?",
+      "final_answer": "$Mode$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Rules out mean due to extreme values and rules out median due to positive skewness (as stated in the worked solution)."
+        },
+        {
+          "code": "A1",
+          "desc": "Concludes that the mode is the most suitable measure of centre."
+        }
+      ],
+      "solution": "The data appears to be positively skewed, so the median is not a suitable measure of centre for this data. The mean is affected by extreme values, so the mean is not a suitable measure of centre for this data. The mode gives the most frequent number of touchdowns scored, and so is the most suitable measure of centre for this data.",
+      "ai_explanation": {
+        "concept_rule": "Compare the mean, median, and mode in context; in this textbook solution, the mode is selected because it represents the most frequently occurring score while skewness and extreme values limit the other two measures.",
+        "step_by_step": [
+          "Note that the data is positively skewed.",
+          "Explain why the mean is affected by extreme values.",
+          "Follow the worked solution's reasoning to select the mode as the most frequent number of touchdowns scored."
+        ],
+        "common_pitfalls": "In many statistics curricula, the median is often recommended for skewed data; always read the specific textbook worked solution context carefully to see why the mode is chosen here."
+      }
+    }
+  ]
+}

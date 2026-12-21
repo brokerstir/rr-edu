@@ -1,0 +1,139 @@
+{
+  "id": "topic_4_q53",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 53,
+  "question_text": "One ball is drawn from each of the boxes shown.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Draw a tree diagram to illustrate the situation.",
+      "final_answer": "$3-stage tree diagram: Box X ($$B: \\frac{1}{4}, R: \\frac{3}{4}$), Box Y ($B: \\frac{3}{5}, R: \\frac{2}{5}$), Box Z ($B: \\frac{2}{3}, R: \\frac{1}{3}$$).$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Construct 3-stage tree diagram for Box X, Box Y, and Box Z with $8$ terminal branches"
+        },
+        {
+          "code": "A1",
+          "desc": "Label all branch probabilities accurately"
+        }
+      ],
+      "solution": "Box X has $1$ B and $3$ R ($\\text{P}(B)=\\frac{1}{4}, \\text{P}(R)=\\frac{3}{4}$). Box Y has $3$ B and $2$ R ($\\text{P}(B)=\\frac{3}{5}, \\text{P}(R)=\\frac{2}{5}$). Box Z has $4$ B and $2$ R ($\\text{P}(B)=\\frac{4}{6}=\\frac{2}{3}, \\text{P}(R)=\\frac{2}{6}=\\frac{1}{3}$). Draw a 3-stage tree diagram branching into $B$ and $R$ at each box with these identical conditional probabilities since the draws are from separate boxes (independent).",
+      "ai_explanation": {
+        "concept_rule": "Each stage of a tree diagram lists all possible outcomes and their probabilities summing to $1$. Draws from separate boxes are independent.",
+        "step_by_step": [
+          "Count balls in Box X ($4$ total: $1$ blue, $3$ red) and label stage 1 branches $\\frac{1}{4}$ and $\\frac{3}{4}$.",
+          "Count balls in Box Y ($5$ total: $3$ blue, $2$ red) and label stage 2 branches $\\frac{3}{5}$ and $\\frac{2}{5}$ from each stage 1 node.",
+          "Count balls in Box Z ($6$ total: $4$ blue, $2$ red) and simplify to label stage 3 branches $\\frac{2}{3}$ and $\\frac{1}{3}$ from each stage 2 node."
+        ],
+        "common_pitfalls": "Decreasing the denominator between boxes as if drawing without replacement from a single box."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the probability that: exactly two red balls are drawn",
+      "final_answer": "$\\frac{23}{60}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify all three favourable paths: $RRB, RBR, BRR$"
+        },
+        {
+          "code": "M1",
+          "desc": "Multiply along branches and sum the probabilities"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct exact fraction $\\frac{23}{60}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{exactly 2 red balls are drawn}) = \\text{P}(RRB) + \\text{P}(RBR) + \\text{P}(BRR) = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} + \\frac{3}{4} \\times \\frac{3}{5} \\times \\frac{1}{3} + \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} = \\frac{1}{5} + \\frac{3}{20} + \\frac{1}{30} = \\frac{23}{60}$",
+      "ai_explanation": {
+        "concept_rule": "Multiply probabilities along a tree path (AND), then add probabilities across mutually exclusive paths (OR).",
+        "step_by_step": [
+          "List all combinations with exactly 2 reds and 1 blue: $RRB, RBR, BRR$.",
+          "Compute each product: $\\text{P}(RRB) = \\frac{12}{60} = \\frac{1}{5}$, $\\text{P}(RBR) = \\frac{9}{60} = \\frac{3}{20}$, $\\text{P}(BRR) = \\frac{2}{60} = \\frac{1}{30}$.",
+          "Add using common denominator $60$: $\\frac{12 + 9 + 2}{60} = \\frac{23}{60}$."
+        ],
+        "common_pitfalls": "Forgetting one of the three orderings ($RRB, RBR, BRR$)."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the probability that: blue balls are drawn from boxes X and Z",
+      "final_answer": "$\\frac{1}{6}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Identify both paths with blue from X and Z: $BBB$ and $BRB$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified fraction $\\frac{1}{6}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{blue balls are drawn from boxes X and Z}) = \\text{P}(BBB) + \\text{P}(BRB) = \\frac{1}{4} \\times \\frac{3}{5} \\times \\frac{2}{3} + \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} = \\frac{1}{10} + \\frac{1}{15} = \\frac{1}{6}$",
+      "ai_explanation": {
+        "concept_rule": "When the outcome of Box Y is unconstrained, include both possible outcomes ($B$ and $R$) for Box Y and sum their path probabilities.",
+        "step_by_step": [
+          "List paths with $B$ first and $B$ third: $BBB$ and $BRB$.",
+          "Calculate $\\text{P}(BBB) = \\frac{1}{4} \\times \\frac{3}{5} \\times \\frac{2}{3} = \\frac{1}{10}$ and $\\text{P}(BRB) = \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} = \\frac{1}{15}$.",
+          "Add them: $\\frac{3}{30} + \\frac{2}{30} = \\frac{5}{30} = \\frac{1}{6}$."
+        ],
+        "common_pitfalls": "Considering only $BBB$ and forgetting $BRB$."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "Find the probability that: at most one blue ball is drawn.",
+      "final_answer": "$\\frac{29}{60}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Decompose event into $\\text{P}(RRR) + \\text{P}(\\text{exactly 1 blue})$"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate $\\text{P}(RRR) = \\frac{1}{10}$ and add the three 1-blue paths"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct exact fraction $\\frac{29}{60}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{at most one blue ball is drawn}) = \\text{P}(\\text{no blue balls are drawn}) + \\text{P}(\\text{exactly one blue ball is drawn}) = \\text{P}(RRR) + [\\text{P}(BRR) + \\text{P}(RBR) + \\text{P}(RRB)] = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} + [\\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} + \\frac{3}{4} \\times \\frac{3}{5} \\times \\frac{1}{3} + \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{2}{3}] = \\frac{1}{10} + \\frac{1}{30} + \\frac{3}{20} + \\frac{1}{5} = \\frac{29}{60}$",
+      "ai_explanation": {
+        "concept_rule": "'At most one blue' means $0$ blue balls ($RRR$) OR exactly $1$ blue ball (equivalent to exactly $2$ red balls from part **b i**).",
+        "step_by_step": [
+          "Compute $\\text{P}(RRR) = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} = \\frac{6}{60} = \\frac{1}{10}$.",
+          "Reuse the sum of the three 1-blue paths from part **b i**: $\\frac{23}{60}$.",
+          "Add them together: $\\frac{6}{60} + \\frac{23}{60} = \\frac{29}{60}$."
+        ],
+        "common_pitfalls": "Omitting the $RRR$ (zero blue balls) case when interpreting 'at most one'."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Suppose an extra red ball is added to box Y. Which of the probabilities in b will be affected?",
+      "final_answer": "b i and b iii",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify that the probabilities in **b i** and **b iii** will be affected"
+        }
+      ],
+      "solution": "If an extra red ball is added to box Y, the probabilities in **b i** and **b iii** will be affected.",
+      "ai_explanation": {
+        "concept_rule": "Altering the contents of Box Y changes any probability that depends on the specific colour drawn from Box Y, while leaving events independent of Box Y unchanged.",
+        "step_by_step": [
+          "Check **b i** (exactly 2 red balls): depends on Box Y's colour probabilities, so it changes.",
+          "Check **b ii** (blue from X and Z): Box Y can be any colour ($\\text{P}(B)+\\text{P}(R)=1$), so it stays $\\frac{1}{4} \\times \\frac{2}{3} = \\frac{1}{6}$ and is unaffected.",
+          "Check **b iii** (at most 1 blue ball): depends on Box Y's colour probabilities, so it changes."
+        ],
+        "common_pitfalls": "Assuming all three parts change simply because Box Y's probability distribution changed."
+      }
+    }
+  ]
+}

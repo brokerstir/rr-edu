@@ -1,0 +1,78 @@
+{
+  "id": "topic_4_q66",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 66,
+  "question_text": "Two fair dice are rolled. Let $X$ be the difference between the numbers rolled.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Explain why $X$ is a discrete random variable.",
+      "final_answer": "Discrete random variable because $X$ has a set of distinct possible values.",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Correctly justifies that $X$ is discrete because it takes a finite/countable set of distinct values."
+        }
+      ],
+      "solution": "$X$ is the difference of a number from one die and a number from the other die. So $X$ is a discrete random variable because $X$ has a set of distinct possible values.",
+      "ai_explanation": {
+        "concept_rule": "A discrete random variable takes countable, distinct (isolated) numerical values, rather than continuous intervals.",
+        "step_by_step": [
+          "Describe what $X$ measures: the absolute difference between the results of two dice.",
+          "Observe that the values can only be whole numbers in a distinct set (specifically 0 to 5).",
+          "Conclude that $X$ is discrete because its possible values are distinct and countable."
+        ],
+        "common_pitfalls": "Claiming a variable is continuous just because it involves subtraction or arithmetic."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "State the possible values of $X$.",
+      "final_answer": "$X = 0, 1, 2, 3, 4, 5$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly lists all six possible values $0, 1, 2, 3, 4, 5$."
+        }
+      ],
+      "solution": "The possible values of $X$ are $0, 1, 2, 3, 4, 5$.",
+      "ai_explanation": {
+        "concept_rule": "Sample space values for the absolute difference $|d_1 - d_2|$ where $d_1, d_2 \\in \\{1, 2, 3, 4, 5, 6\\}$.",
+        "step_by_step": [
+          "Find the minimum difference when both dice match: e.g., $|1 - 1| = 0$.",
+          "Find the maximum difference between the extreme faces: $|6 - 1| = 5$.",
+          "Include every integer between 0 and 5 since all are attainable: $0, 1, 2, 3, 4, 5$."
+        ],
+        "common_pitfalls": "Including negative values (forgetting ``difference'' is non-negative) or including 6."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find $\\mathrm{P}(X = 3)$.",
+      "final_answer": "$\\frac{1}{6}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Constructs the $6 \\times 6$ sample space grid of differences and identifies the 6 outcomes equal to 3."
+        },
+        {
+          "code": "A1",
+          "desc": "Simplifies $\\frac{6}{36} = \\frac{1}{6}$."
+        }
+      ],
+      "solution": "Using the $6 \\times 6$ grid of differences $|d_1 - d_2|$ (36 equally likely outcomes), the outcomes where $X = 3$ are $(1, 4), (2, 5), (3, 6), (4, 1), (5, 2), (6, 3)$, giving 6 favourable outcomes. Therefore, $P(X = 3) = \\frac{6}{36} = \\frac{1}{6}$.",
+      "ai_explanation": {
+        "concept_rule": "Classical probability on an equally likely 2D sample space grid: $P(X = k) = \\frac{\\text{number of cells equal to } k}{36}$.",
+        "step_by_step": [
+          "Create a $6 \\times 6$ grid with die 1 on the horizontal axis and die 2 on the vertical axis, filling each cell with $|d_1 - d_2|$.",
+          "Highlight all cells showing the value $3$: $(1,4), (2,5), (3,6), (4,1), (5,2), (6,3)$.",
+          "Count the favourable cells: 6 out of 36 total.",
+          "Simplify $\\frac{6}{36} = \\frac{1}{6}$."
+        ],
+        "common_pitfalls": "Only counting pairs where die 1 is greater than die 2 (getting $\\frac{3}{36}$) and missing the symmetric pairs."
+      }
+    }
+  ]
+}

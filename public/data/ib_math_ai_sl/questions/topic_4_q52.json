@@ -1,0 +1,39 @@
+{
+  "id": "topic_4_q52",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 52,
+  "question_text": "Given that $\\mathrm{P}(A) = \\frac{23}{50}$, $\\mathrm{P}(B) = \\frac{5}{7}$, and $\\mathrm{P}((A \\cup B)') = \\frac{1}{12}$, find $\\mathrm{P}(A \\cap B)$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Given that $\\mathrm{P}(A) = \\frac{23}{50}$, $\\mathrm{P}(B) = \\frac{5}{7}$, and $\\mathrm{P}((A \\cup B)') = \\frac{1}{12}$, find $\\mathrm{P}(A \\cap B)$.",
+      "final_answer": "$\\frac{541}{2100}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use complement rule to find $\\text{P}(A \\cup B) = 1 - \\frac{1}{12} = \\frac{11}{12}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute into addition law $\\frac{11}{12} = \\frac{23}{50} + \\frac{5}{7} - \\text{P}(A \\cap B)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct exact fraction $\\frac{541}{2100}$"
+        }
+      ],
+      "solution": "$\\text{P}(A \\cup B) = 1 - \\text{P}((A \\cup B)') = 1 - \\frac{1}{12} = \\frac{11}{12}$. Now $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore \\frac{11}{12} = \\frac{23}{50} + \\frac{5}{7} - \\text{P}(A \\cap B)$. $\\therefore \\text{P}(A \\cap B) = \\frac{541}{2100}$",
+      "ai_explanation": {
+        "concept_rule": "Combine the complement rule $\\text{P}(E) = 1 - \\text{P}(E')$ with the addition law $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$.",
+        "step_by_step": [
+          "Find $\\text{P}(A \\cup B) = 1 - \\frac{1}{12} = \\frac{11}{12}$.",
+          "Rearrange the addition law: $\\text{P}(A \\cap B) = \\frac{23}{50} + \\frac{5}{7} - \\frac{11}{12}$.",
+          "Convert to the common denominator $2100$: $\\frac{966}{2100} + \\frac{1500}{2100} - \\frac{1925}{2100} = \\frac{541}{2100}$."
+        ],
+        "common_pitfalls": "Using $\\text{P}((A \\cup B)') = \\frac{1}{12}$ directly as $\\text{P}(A \\cup B)$, or rounding to a decimal instead of keeping the exact fraction."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "topic_4_q64",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 64,
+  "question_text": "In tennis, the probability of Roger getting a \"first serve\" in is $\\frac{7}{9}$. How many \"first serves\" would you expect Roger to get in out of 180 attempts?",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "In tennis, the probability of Roger getting a \"first serve\" in is $\\frac{7}{9}$. How many \"first serves\" would you expect Roger to get in out of 180 attempts?",
+      "final_answer": "$140$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses the expected value formula $np = 180 \\times \\frac{7}{9}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluates correctly to obtain $140$."
+        }
+      ],
+      "solution": "Given $n = 180$ attempts and $p = P(\\text{Roger getting a ``first serve'' in}) = \\frac{7}{9}$, Roger would be expected to get $np = 180 \\times \\frac{7}{9} = 140$ ``first serves'' in.",
+      "ai_explanation": {
+        "concept_rule": "Expected number of successes in $n$ independent trials with probability $p$ is $E = np$.",
+        "step_by_step": [
+          "Identify the number of trials $n = 180$.",
+          "Identify the probability of success per trial $p = \\frac{7}{9}$.",
+          "Multiply $n$ and $p$: $180 \\times \\frac{7}{9} = 20 \\times 7 = 140$."
+        ],
+        "common_pitfalls": "Leaving the answer as a probability fraction or decimal instead of multiplying by the total number of trials."
+      }
+    }
+  ]
+}

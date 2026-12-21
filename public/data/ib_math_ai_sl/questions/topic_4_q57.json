@@ -1,0 +1,111 @@
+{
+  "id": "topic_4_q57",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 57,
+  "question_text": "A bag contains seven purple tickets and three red tickets. Michelle draws two tickets from the bag without replacement.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Illustrate on a tree diagram the possible outcomes and the probabilities for each draw.",
+      "final_answer": "Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Define events $P$ and $R$ and draw 2-stage tree diagram"
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly adjust numerators and denominators to $9$ for sampling without replacement"
+        }
+      ],
+      "solution": "Let $P$ be the event that a purple ticket is drawn, and $R$ be the event that a red ticket is drawn. 1st draw: $P$ ($\\frac{7}{10}$), $R$ ($\\frac{3}{10}$). 2nd draw from $P$: $P$ ($\\frac{6}{9}$), $R$ ($\\frac{3}{9}$). 2nd draw from $R$: $P$ ($\\frac{7}{9}$), $R$ ($\\frac{2}{9}$).",
+      "ai_explanation": {
+        "concept_rule": "When sampling without replacement, the total number of items decreases by $1$ on the second draw, and the count of whichever colour was drawn first also decreases by $1$.",
+        "step_by_step": [
+          "Define $P$ = purple ticket and $R$ = red ticket.",
+          "Set stage 1 probabilities out of $10$: $\\text{P}(P) = \\frac{7}{10}$ and $\\text{P}(R) = \\frac{3}{10}$.",
+          "After drawing $P$, $9$ tickets remain ($6$ purple, $3$ red): label branches $\\frac{6}{9}$ and $\\frac{3}{9}$.",
+          "After drawing $R$, $9$ tickets remain ($7$ purple, $2$ red): label branches $\\frac{7}{9}$ and $\\frac{2}{9}$."
+        ],
+        "common_pitfalls": "Keeping the denominator as $10$ on the second draw (treating it as with replacement)."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the probability that Michelle will select: at least one red ticket",
+      "final_answer": "$\\frac{8}{15}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use complement rule $1 - \\text{P}(PP) = 1 - \\frac{7}{10} \\times \\frac{6}{9}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified fraction $\\frac{8}{15}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{at least one red ticket}) = 1 - \\text{P}(\\text{no red tickets}) = 1 - \\text{P}(PP) = 1 - \\frac{7}{10} \\times \\frac{6}{9} = 1 - \\frac{42}{90} = \\frac{48}{90} = \\frac{8}{15}$",
+      "ai_explanation": {
+        "concept_rule": "The complement of 'at least one red ticket' is 'no red tickets', which is the single path $PP$.",
+        "step_by_step": [
+          "Calculate $\\text{P}(PP) = \\frac{7}{10} \\times \\frac{6}{9} = \\frac{42}{90}$.",
+          "Subtract from $1$: $1 - \\frac{42}{90} = \\frac{48}{90}$.",
+          "Simplify by dividing numerator and denominator by $6$: $\\frac{8}{15}$."
+        ],
+        "common_pitfalls": "Forgetting to simplify $\\frac{48}{90}$ to $\\frac{8}{15}$."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the probability that Michelle will select: one ticket of each colour",
+      "final_answer": "$\\frac{7}{15}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum both orderings $\\text{P}(PR) + \\text{P}(RP) = \\frac{7}{10} \\times \\frac{3}{9} + \\frac{3}{10} \\times \\frac{7}{9}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified fraction $\\frac{7}{15}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{one ticket of each colour}) = \\text{P}(PR\\text{ or }RP) = \\frac{7}{10} \\times \\frac{3}{9} + \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90} + \\frac{21}{90} = \\frac{42}{90} = \\frac{7}{15}$",
+      "ai_explanation": {
+        "concept_rule": "'One ticket of each colour' covers both orders: purple then red ($PR$) and red then purple ($RP$).",
+        "step_by_step": [
+          "Compute $\\text{P}(PR) = \\frac{7}{10} \\times \\frac{3}{9} = \\frac{21}{90}$.",
+          "Compute $\\text{P}(RP) = \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90}$.",
+          "Sum and simplify: $\\frac{42}{90} = \\frac{7}{15}$."
+        ],
+        "common_pitfalls": "Only calculating $\\text{P}(PR) = \\frac{21}{90} = \\frac{7}{30}$ and omitting the reverse order $RP$."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "Find the probability that Michelle will select: a purple ticket second.",
+      "final_answer": "$\\frac{7}{10}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum both paths ending in purple: $\\text{P}(PP) + \\text{P}(RP) = \\frac{7}{10} \\times \\frac{6}{9} + \\frac{3}{10} \\times \\frac{7}{9}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified fraction $\\frac{7}{10}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{purple ticket second}) = \\text{P}(PP\\text{ or }RP) = \\frac{7}{10} \\times \\frac{6}{9} + \\frac{3}{10} \\times \\frac{7}{9} = \\frac{42}{90} + \\frac{21}{90} = \\frac{63}{90} = \\frac{7}{10}$",
+      "ai_explanation": {
+        "concept_rule": "Total probability for a second-draw event sums all paths leading to that outcome. By symmetry, the unconditional probability on the second draw equals the first-draw probability.",
+        "step_by_step": [
+          "Calculate $\\text{P}(PP) = \\frac{7}{10} \\times \\frac{6}{9} = \\frac{42}{90}$.",
+          "Calculate $\\text{P}(RP) = \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90}$.",
+          "Add and simplify: $\\frac{42}{90} + \\frac{21}{90} = \\frac{63}{90} = \\frac{7}{10}$."
+        ],
+        "common_pitfalls": "Forgetting one of the first-draw branches (either $PP$ or $RP$) when computing the total probability."
+      }
+    }
+  ]
+}

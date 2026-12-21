@@ -1,0 +1,163 @@
+{
+  "id": "topic_4_q97",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 97,
+  "question_text": "An experiment was conducted in an orchard to determine whether a fertiliser affected the yield of three varieties of oranges in the same way. The number of oranges per tree was calculated and the results were as follows: $\\begin{array}{|l|c|c|c|c|} \\hline & \\text{Variety A} & \\text{Variety B} & \\text{Variety C} & \\text{Sum} \\\\ \\hline \\text{Fertiliser} & 65 & 48 & 75 & 188 \\\\ \\hline \\text{No fertiliser} & 40 & 54 & 58 & 152 \\\\ \\hline \\text{Sum} & 105 & 102 & 133 & 340 \\\\ \\hline \\end{array}$ The expected frequency table below shows some of the expected yields of each variety of orange, assuming the effect of the fertiliser is independent of the variety of orange. $\\begin{array}{|l|c|c|c|} \\hline & \\text{Variety A} & \\text{Variety B} & \\text{Variety C} \\\\ \\hline \\text{Fertiliser} & & & 73.5 \\\\ \\hline \\text{No fertiliser} & & 45.6 & 59.5 \\\\ \\hline \\end{array}$",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write down a suitable null hypothesis $H_0$ and alternative hypothesis $H_1$ to test this independence.",
+      "final_answer": "$H_0$: The effect of fertiliser is independent of the variety of orange. $H_1$: The effect of fertiliser is not independent of the variety of orange.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "State $H_0$ correctly in terms of independence of the two variables."
+        },
+        {
+          "code": "A1",
+          "desc": "State $H_1$ correctly as the negation of $H_0$."
+        }
+      ],
+      "solution": "$H_0$: The effect of fertiliser is independent of the variety of orange. $H_1$: The effect of fertiliser is not independent of the variety of orange.",
+      "ai_explanation": {
+        "concept_rule": "For a chi-squared test of independence, the null hypothesis ($H_0$) always states that the two categorical variables are independent, while the alternative hypothesis ($H_1$) states that they are not independent (i.e. dependent).",
+        "step_by_step": [
+          "Identify the two categorical variables from the contingency table: the effect of fertiliser and the variety of orange.",
+          "Formulate $H_0$ stating independence between the variables.",
+          "Formulate $H_1$ stating non-independence (dependence) between the variables."
+        ],
+        "common_pitfalls": "Do not phrase $H_1$ as one variable 'causing' or 'determining' the other. A chi-squared test of independence only tests for association or dependence, not causation."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Copy and complete the expected frequency table.",
+      "final_answer": "Fertiliser: $58.1, 56.4, 73.5$; No fertiliser: $46.9, 45.6, 59.5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply the expected frequency formula $E = \\frac{\\text{row total} \\times \\text{column total}}{\\text{grand total}}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculate expected frequencies for Fertiliser: $58.1, 56.4, 73.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly calculate expected frequencies for No fertiliser: $46.9, 45.6, 59.5$."
+        }
+      ],
+      "solution": "Using $E = \\frac{\\text{row total} \\times \\text{column total}}{\\text{grand total}}$ with grand total $340$: For Fertiliser (row total $188$): Variety A $= \\frac{188 \\times 105}{340} \\approx 58.1$, Variety B $= \\frac{188 \\times 102}{340} \\approx 56.4$, Variety C $= 73.5$. For No fertiliser (row total $152$): Variety A $= \\frac{152 \\times 105}{340} \\approx 46.9$, Variety B $= 45.6$, Variety C $= 59.5$.",
+      "ai_explanation": {
+        "concept_rule": "Under the null hypothesis of independence, the expected frequency for any cell in a contingency table is calculated by $E = \\frac{\\text{row total} \\times \\text{column total}}{\\text{grand total}}$.",
+        "step_by_step": [
+          "Read the row totals ($188, 152$), column totals ($105, 102, 133$), and grand total ($340$) from the contingency table.",
+          "For Fertiliser, compute $\\frac{188 \\times 105}{340} \\approx 58.1$, $\\frac{188 \\times 102}{340} = 56.4$, and $\\frac{188 \\times 133}{340} \\approx 73.5$.",
+          "For No fertiliser, compute $\\frac{152 \\times 105}{340} \\approx 46.9$, $\\frac{152 \\times 102}{340} = 45.6$, and $\\frac{152 \\times 133}{340} \\approx 59.5$.",
+          "Verify that each row and column of expected frequencies sums to its corresponding original total."
+        ],
+        "common_pitfalls": "Rounding errors can accumulate if you rely solely on subtracting rounded values from totals, so calculate each value directly from the formula and verify totals. Note that $56.4$ and $45.6$ are exact values."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Write down the value of the test statistic $\\chi^2_{\\text{calc}}$.",
+      "final_answer": "$\\chi^2_{\\text{calc}} \\approx 4.72$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enter the observed $2 \\times 3$ contingency table into Matrix A on a GDC."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $\\chi^2_{\\text{calc}} \\approx 4.72$ ($4.71939928$)."
+        }
+      ],
+      "solution": "Enter the observed frequencies into Matrix A ($2 \\times 3$): Row 1: $65, 48, 75$; Row 2: $40, 54, 58$. Run the $\\chi^2$ Test (Two-Way) with Observed: Mat A and Expected: Mat B. The GDC output displays $\\chi^2 = 4.71939928$, $p = 0.09444858$, and $\\text{df} = 2$. Using technology, $\\chi^2_{\\text{calc}} \\approx 4.72$.",
+      "ai_explanation": {
+        "concept_rule": "A graphing display calculator computes the chi-squared test statistic $\\chi^2_{\\text{calc}} = \\sum \\frac{(O - E)^2}{E}$ directly from the observed frequency matrix and automatically populates the expected frequency matrix.",
+        "step_by_step": [
+          "Enter the observed frequencies into a $2 \\times 3$ matrix (Mat A), excluding the row and column sums.",
+          "Select the 2-way $\\chi^2$ Test in the statistics menu and specify Observed: Mat A and Expected: Mat B.",
+          "Execute the test to obtain $\\chi^2 = 4.71939928$, $p = 0.09444858$, and $\\text{df} = 2$.",
+          "Round the test statistic to 3 significant figures: $\\chi^2_{\\text{calc}} \\approx 4.72$."
+        ],
+        "common_pitfalls": "Do not accidentally include the total row or total column when entering the $2 \\times 3$ matrix into the calculator. Ensure the final value is rounded correctly to 3 significant figures."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Find the number of degrees of freedom.",
+      "final_answer": "$2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply the degrees of freedom formula $\\text{df} = (r - 1)(c - 1)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $\\text{df} = 2$."
+        }
+      ],
+      "solution": "$\\text{df} = (2 - 1)(3 - 1) = 2$.",
+      "ai_explanation": {
+        "concept_rule": "For a contingency table with $r$ rows and $c$ columns (excluding total rows and columns), the degrees of freedom are given by $\\text{df} = (r - 1)(c - 1)$.",
+        "step_by_step": [
+          "Count the number of data rows: $r = 2$ (Fertiliser, No fertiliser).",
+          "Count the number of data columns: $c = 3$ (Variety A, Variety B, Variety C).",
+          "Substitute into the formula: $\\text{df} = (2 - 1)(3 - 1) = 1 \\times 2 = 2$."
+        ],
+        "common_pitfalls": "Make sure not to count the 'Sum' row or 'Sum' column when determining $r$ and $c$. Doing so would wrongly give $(3 - 1)(4 - 1) = 6$."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Find the $p$-value.",
+      "final_answer": "$0.0944$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Read the $p$-value correctly from the GDC output in part c and round to 3 significant figures: $p \\approx 0.0944$."
+        }
+      ],
+      "solution": "From the screenshots in c, $p\\text{-value} \\approx 0.0944$.",
+      "ai_explanation": {
+        "concept_rule": "The $p$-value is the probability of obtaining a test statistic at least as extreme as $\\chi^2_{\\text{calc}}$, assuming the null hypothesis $H_0$ is true. It is provided directly in the GDC $\\chi^2$ test output.",
+        "step_by_step": [
+          "Look at the $\\chi^2$ Test result screen from part c.",
+          "Locate the $p$-value: $p = 0.09444858$.",
+          "Round to 3 significant figures to obtain $p\\text{-value} \\approx 0.0944$."
+        ],
+        "common_pitfalls": "Remember that leading zeros after the decimal point do not count as significant figures, so $0.09444858$ rounded to 3 significant figures is $0.0944$, not $0.094$."
+      }
+    },
+    {
+      "subpart": "f",
+      "stem": "At the $5\\%$ significance level, is the effect of the fertiliser independent of the variety of orange?",
+      "final_answer": "Accept $H_0$; the effect of the fertiliser is independent of the variety of orange.",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Compare the $p$-value with the significance level ($0.0944 > 0.05$) to justify not rejecting $H_0$."
+        },
+        {
+          "code": "A1",
+          "desc": "Conclude in context that the effect of the fertiliser is independent of the variety of orange."
+        }
+      ],
+      "solution": "The significance level is $\\alpha = 0.05$. Since $p\\text{-value} > 0.05 = \\alpha$, we do not have enough evidence to reject $H_0$ in favour of $H_1$ on a $5\\%$ significance level. We therefore accept $H_0$. We conclude that the effect of the fertiliser is independent of the variety of orange.",
+      "ai_explanation": {
+        "concept_rule": "When using the $p$-value method in hypothesis testing: if $p\\text{-value} < \\alpha$, reject $H_0$; if $p\\text{-value} > \\alpha$, do not reject (accept) $H_0$.",
+        "step_by_step": [
+          "Identify the significance level $\\alpha = 0.05$ ($5\\%$).",
+          "Compare the $p$-value from part e with $\\alpha$: $0.0944 > 0.05$.",
+          "Since the $p$-value is greater than $\\alpha$, there is insufficient evidence to reject $H_0$, so we accept $H_0$.",
+          "State the conclusion in context: the effect of the fertiliser is independent of the variety of orange."
+        ],
+        "common_pitfalls": "Students often confuse the rejection rule between the $p$-value method and the critical value method. Remember: reject $H_0$ when $\\chi^2_{\\text{calc}} > \\chi^2_{\\text{crit}}$, which corresponds to $p\\text{-value} < \\alpha$."
+      }
+    }
+  ]
+}

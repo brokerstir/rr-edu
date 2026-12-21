@@ -1,0 +1,52 @@
+{
+  "id": "topic_4_q93",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 93,
+  "question_text": "The minimum international standard diameter of a tennis ball is 6.541 cm. A sample of 500 tennis balls manufactured by a company was taken, and the mean diameter of the sample was $\\bar{x} = 6.548$ cm with sample standard deviation $s = 0.173$ cm. It is known that the diameters of the tennis balls are normally distributed. At the 5% level of significance, is there sufficient evidence to conclude that the tennis balls produced by this company do not meet the minimum international standard diameter?",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "At the 5% level of significance, is there sufficient evidence to conclude that the tennis balls produced by this company do not meet the minimum international standard diameter?",
+      "final_answer": "Accept $H_0$ (insufficient evidence to reject $H_0$)",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Define $\\mu$ and state hypotheses $H_0: \\mu = 6.541$ and $H_1: \\mu < 6.541$ at significance level $\\alpha = 0.05$."
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate the one-sample $t$-test statistic $t = \\frac{6.548 - 6.541}{0.173 / \\sqrt{500}}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $t \\approx 0.905$."
+        },
+        {
+          "code": "M1",
+          "desc": "Find the left-tailed $p$-value using $T \\sim t_{499}$: $p\\text{-value} = P(T \\le 0.905)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $p\\text{-value} \\approx 0.817$."
+        },
+        {
+          "code": "R1",
+          "desc": "Compare $p\\text{-value} > 0.05 = \\alpha$, accept $H_0$, and state the conclusion in context."
+        }
+      ],
+      "solution": "Step 1: Let $\\mu$ be the population mean diameter of the tennis balls manufactured by the company. The hypotheses to be considered are: $H_0: \\mu = 6.541$ (the mean diameter is $6.541$ cm) and $H_1: \\mu < 6.541$ (the mean diameter is below $6.541$ cm). Step 2: The significance level is $\\alpha = 0.05$. Step 3: Given $\\bar{x} = 6.548$ cm, $s = 0.173$ cm, and $n = 500$, the value of the test statistic is $t = \\frac{6.548 - 6.541}{0.173 / \\sqrt{500}} \\approx 0.905$. Step 4: Since $H_1: \\mu < 6.541$, $p\\text{-value} = P(T \\le t)$ where $T \\sim t_{499}$, so $p\\text{-value} \\approx P(T \\le 0.905) \\approx 0.817$ (using technology). Step 5: Since $p\\text{-value} > 0.05 = \\alpha$, we do not have enough evidence to reject $H_0$ in favour of $H_1$ on a $5\\%$ level of significance. We therefore accept $H_0$. Step 6: Since we have accepted $H_0$, there is insufficient evidence to conclude that the tennis balls produced by this company do not meet the minimum international standard diameter.",
+      "ai_explanation": {
+        "concept_rule": "When the population standard deviation $\\sigma$ is unknown, a one-sample $t$-test uses $t = \\frac{\\bar{x} - \\mu_0}{s / \\sqrt{n}}$ with degrees of freedom $\\text{df} = n - 1$. For a left-tailed test ($H_1: \\mu < \\mu_0$), $p = P(T \\le t)$.",
+        "step_by_step": [
+          "State $H_0: \\mu = 6.541$ and $H_1: \\mu < 6.541$ and note $\\alpha = 0.05$.",
+          "Substitute $\\bar{x} = 6.548$, $\\mu_0 = 6.541$, $s = 0.173$, and $n = 500$ into the $t$-statistic formula to get $t \\approx 0.905$.",
+          "Compute the left-tail probability $P(T \\le 0.905)$ with $\\text{df} = 499$ to get $p \\approx 0.817$.",
+          "Since $0.817 > 0.05$, fail to reject (accept) $H_0$ and conclude there is insufficient evidence that the mean diameter is below $6.541$ cm."
+        ],
+        "common_pitfalls": "Computing the upper tail $P(T \\ge 0.905)$ instead of the lower tail $P(T \\le 0.905)$ for a less-than alternative hypothesis; the positive test statistic $t = 0.905$ is in the opposite direction of $H_1: \\mu < 6.541$, which explains why the $p$-value is very large ($0.817$)."
+      }
+    }
+  ]
+}

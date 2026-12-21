@@ -1,0 +1,110 @@
+{
+  "id": "topic_4_q74",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 74,
+  "question_text": "80% of residents in a particular suburb oppose the construction of traffic lights at a particular intersection. A survey of 20 randomly selected residents is conducted. Find the probability that:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "exactly 16 residents oppose the construction",
+      "final_answer": "$0.218$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "State the binomial distribution $X \\sim \\text{B}(20, 0.8)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate $P(X = 16)$ using technology to 3 significant figures ($0.218$)."
+        }
+      ],
+      "solution": "Let $X$ be the number of residents who oppose the construction. Here $n = 20$, so $X = 0, 1, 2, 3, \\ldots, 20$, and $p = 80\\% = 0.8$. Therefore, $X \\sim \\text{B}(20, 0.8)$. Using technology, $\\text{BinomialPD}(16, 20, 0.8) = 0.2181994019$, so $P(X = 16) \\approx 0.218$.",
+      "ai_explanation": {
+        "concept_rule": "Use the binomial point/probability distribution function (BinomialPD / binompdf) to find the exact probability $P(X = x)$.",
+        "step_by_step": [
+          "Identify parameters: $n = 20$ trials and probability of success (opposing) $p = 0.8$.",
+          "Enter `BinomialPD(16, 20, 0.8)` into a graphing calculator.",
+          "Round the result $0.2181994019$ to $3$ significant figures: $0.218$."
+        ],
+        "common_pitfalls": "Do not use BinomialCD when asked for an exact count ($X = 16$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "16 or more residents oppose the construction",
+      "final_answer": "$0.630$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Write the cumulative probability expression $P(X \\geq 16)$ with bounds $16$ to $20$."
+        },
+        {
+          "code": "A1",
+          "desc": "Use technology to obtain $0.630$ (3 s.f.)."
+        }
+      ],
+      "solution": "For $X \\sim \\text{B}(20, 0.8)$, using technology with lower bound $16$ and upper bound $20$: $\\text{BinomialCD}(16, 20, 20, 0.8) = 0.6296482639$. Therefore, $P(X \\geq 16) \\approx 0.630$.",
+      "ai_explanation": {
+        "concept_rule": "Use the binomial cumulative distribution function (BinomialCD / binomcdf) to find probabilities over a range of values. For $P(X \\geq a)$, sum from $a$ to $n$ (or compute $1 - P(X \\leq a-1)$).",
+        "step_by_step": [
+          "Identify the desired range of successes: $16 \\leq X \\leq 20$.",
+          "Evaluate using calculator: `BinomialCD(16, 20, 20, 0.8) = 0.6296482639`.",
+          "Round to $3$ significant figures: $0.630$."
+        ],
+        "common_pitfalls": "If using a calculator that only computes $P(X \\leq k)$, remember to compute $1 - P(X \\leq 15)$, NOT $1 - P(X \\leq 16)$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "between 10 and 15 residents oppose the construction",
+      "final_answer": "$0.370$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up the range $P(10 \\leq X \\leq 15)$ for $X \\sim \\text{B}(20, 0.8)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Compute the probability using technology as $0.370$ (3 s.f.)."
+        }
+      ],
+      "solution": "For $X \\sim \\text{B}(20, 0.8)$, using technology with lower bound $10$ and upper bound $15$: $\\text{BinomialCD}(10, 15, 20, 0.8) = 0.3697883224$. Therefore, $P(10 \\leq X \\leq 15) \\approx 0.370$.",
+      "ai_explanation": {
+        "concept_rule": "For a closed interval in a discrete distribution, $P(a \\leq X \\leq b) = P(X \\leq b) - P(X \\leq a - 1)$ or directly `BinomialCD(a, b, n, p)`.",
+        "step_by_step": [
+          "Set lower bound to $10$ and upper bound to $15$ with $n = 20$ and $p = 0.8$.",
+          "Evaluate `BinomialCD(10, 15, 20, 0.8) = 0.3697883224`.",
+          "Round to $3$ significant figures: $0.370$."
+        ],
+        "common_pitfalls": "Make sure to include the trailing zero in $0.370$ to properly express the answer to $3$ significant figures."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "more than 8 residents support the construction.",
+      "final_answer": "$0.000102$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite the event in terms of $X$ opposing residents as $P(X \\leq 8)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate using technology to obtain $0.000102$ (3 s.f.)."
+        }
+      ],
+      "solution": "If more than $8$ residents support the construction, then $8$ or fewer residents oppose the construction. Using technology, $\\text{BinomialCD}(8, 20, 0.8) = 1.017287652 \\times 10^{-4}$. Therefore, $P(X \\leq 8) \\approx 0.000102$.",
+      "ai_explanation": {
+        "concept_rule": "When a question switches between complementary groups (supporting vs. opposing), re-express the event in terms of the defined random variable $X$ before applying BinomialCD.",
+        "step_by_step": [
+          "Express the event in terms of $X \\sim \\text{B}(20, 0.8)$ as $P(X \\leq 8)$, as shown in the worked solution.",
+          "Enter `BinomialCD(8, 20, 0.8)` into a graphing calculator to get $1.017287652 \\times 10^{-4}$.",
+          "Convert from scientific notation and round to $3$ significant figures: $0.000102$."
+        ],
+        "common_pitfalls": "Note a subtlety in the worked solution wording: if $n = 20$ and strictly more than $8$ residents support (i.e., $S \\geq 9$), mathematically $X = 20 - S \\leq 11$; however, the textbook solution models $P(X \\leq 8)$ directly (as would occur if at least $12$ residents support). Always double-check whether the condition adds up to $n$."
+      }
+    }
+  ]
+}

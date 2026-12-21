@@ -1,0 +1,39 @@
+{
+  "id": "topic_4_q76",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 76,
+  "question_text": "A company manufactures computer chips, and it is known that 3% of them are faulty. In a batch of 500 chips, find the probability that between 1 and 2 percent (inclusive) of them are faulty.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "A company manufactures computer chips, and it is known that 3% of them are faulty. In a batch of 500 chips, find the probability that between 1 and 2 percent (inclusive) of them are faulty.",
+      "final_answer": "$0.114$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Define the binomial distribution $X \\sim \\text{B}(500, 0.03)$."
+        },
+        {
+          "code": "M1",
+          "desc": "Convert percentage bounds ($1\\%$ and $2\\%$ of $500$) to exact chip counts ($5$ and $10$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate $P(5 \\leq X \\leq 10)$ using technology to 3 significant figures ($0.114$)."
+        }
+      ],
+      "solution": "Let $F$ be the event of a faulty chip. Therefore, $P(F) = 0.03$ and $P(F') = 0.97$. If $X$ is the number which are faulty then $X \\sim \\text{B}(500, 0.03)$. $1\\%$ of $500$ is $5$ chips and $2\\%$ of $500$ is $10$ chips. Using technology, $\\text{BinomialCD}(5, 10, 500, 0.03) = 0.1140330949$. Therefore, $P(5 \\leq X \\leq 10) \\approx 0.114$.",
+      "ai_explanation": {
+        "concept_rule": "Convert percentage ranges into integer counts before evaluating cumulative binomial probabilities.",
+        "step_by_step": [
+          "Identify parameters: $n = 500$ chips and $p = P(F) = 0.03$.",
+          "Calculate the boundary counts: $1\\% \\times 500 = 5$ and $2\\% \\times 500 = 10$.",
+          "Compute $P(5 \\leq X \\leq 10)$ using `BinomialCD(5, 10, 500, 0.03) = 0.114033... \\approx 0.114$`."
+        ],
+        "common_pitfalls": "Do not enter percentages ($1, 2$ or $0.01, 0.02$) directly as bounds in `BinomialCD`; the calculator expects integer counts of successes."
+      }
+    }
+  ]
+}

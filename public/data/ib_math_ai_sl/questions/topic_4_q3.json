@@ -1,0 +1,85 @@
+{
+  "id": "topic_4_q3",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 3,
+  "question_text": "Marie is organising a staff lunch in a large office building. She asks the first 10 people to visit her office for their preferences, and then makes a decision.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Explain why this is a convenience sample.",
+      "final_answer": "Convenience sample",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify the method as convenience sampling"
+        },
+        {
+          "code": "R1",
+          "desc": "Explain that sampling the first 10 office visitors is easier than sampling 10 random people from the whole building"
+        }
+      ],
+      "solution": "This is a convenience sample because it is more convenient for Marie to sample the first 10 people to visit her office than to sample 10 random people from the whole building for example.",
+      "ai_explanation": {
+        "concept_rule": "Convenience sampling selects individuals who are easiest to reach or readily available, rather than using a random or systematic selection process.",
+        "step_by_step": [
+          "Examine how Marie selects her participants: the first 10 people to visit her office.",
+          "Recognise that no randomisation or structured interval is used.",
+          "Conclude that this is a convenience sample because participants are selected solely for ease of access."
+        ],
+        "common_pitfalls": "Mistaking 'first 10 visitors' for systematic sampling (which requires selecting every $k$th person at regular intervals)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "In what ways will Marie's sample be biased?",
+      "final_answer": "The sample may be biased and not representative of the whole building",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Note that the first 10 visitors are likely colleagues who work directly with Marie"
+        },
+        {
+          "code": "A1",
+          "desc": "Conclude that the sample may not be representative and is therefore biased"
+        }
+      ],
+      "solution": "The preferences of the first 10 people to visit Marie's office are likely to come from people who work with her. This may not be representative of the preferences of all people in the building, and so the sample may be biased.",
+      "ai_explanation": {
+        "concept_rule": "Convenience sampling frequently introduces selection bias because the most accessible subgroup often differs in important ways from the broader population.",
+        "step_by_step": [
+          "Consider who is most likely to visit Marie's office (close colleagues or people on the same floor/department).",
+          "Recognise that their preferences may differ from employees elsewhere in the building.",
+          "State that this lack of representativeness may result in a biased sample."
+        ],
+        "common_pitfalls": "Only stating that the sample size is small without explaining why choosing visitors to one office specifically introduces bias."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Suggest a more appropriate sampling method that Marie should use.",
+      "final_answer": "Stratified sample",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Suggest stratified sampling"
+        },
+        {
+          "code": "R1",
+          "desc": "Give appropriate subgroups such as departments or floor numbers to ensure fair representation"
+        }
+      ],
+      "solution": "Marie could use a stratified sample where the subgroups may correspond to departments, floor number, and so on. In this way, a fair representation of preferences is more likely to be obtained.",
+      "ai_explanation": {
+        "concept_rule": "To obtain a fair, representative sample from a structured population, use stratified sampling based on meaningful subgroups (strata).",
+        "step_by_step": [
+          "Identify logical groupings within an office building (e.g., departments or floor numbers).",
+          "Propose taking proportional random samples from each group (stratified sampling).",
+          "Explain that this ensures all parts of the building are fairly represented."
+        ],
+        "common_pitfalls": "Naming a sampling method (like stratified) without specifying what the subgroups would be in the given context."
+      }
+    }
+  ]
+}

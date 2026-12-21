@@ -1,0 +1,100 @@
+{
+  "id": "topic_4_q88",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 88,
+  "question_text": "The mean birth weight of babies in a population is normally distributed with mean $3.4\\text{ kg}$ and standard deviation $300$ grams.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "What proportion of babies in this population have birth weights: in excess of $4\\text{ kg}$",
+      "final_answer": "$2.28\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines $X \\sim \\text{N}(3.4, (0.3)^2)$ and sets up $\\text{P}(X > 4)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Computes $p = 0.02275013 \\approx 0.0228$"
+        },
+        {
+          "code": "A1",
+          "desc": "States that about $2.28\\%$ of babies have birth weights in excess of $4\\text{ kg}$"
+        }
+      ],
+      "solution": "Let the birth weight of a randomly selected baby be $X\\text{ kg}$. So, $X \\sim \\text{N}(3.4, (0.3)^2)$. Using Normal C.D on a GDC with Lower $= 4$, Upper $= 9 \\times 10^{99}$, $\\sigma = 0.3$, and $\\mu = 3.4$, we get $p = 0.02275013$ (with $z\\text{:Low} = 2$, $z\\text{:Up} = 9.99 \\times 10^{99}$). Thus, $\\text{P}(X > 4) \\approx 0.0228$. Therefore, about $2.28\\%$ of babies have birth weights in excess of $4\\text{ kg}$.",
+      "ai_explanation": {
+        "concept_rule": "For a normal variable $X \\sim \\text{N}(\\mu, \\sigma^2)$, find $\\text{P}(X > a)$ using Normal C.D with Lower $= a$ and Upper $= 9 \\times 10^{99}$, then convert to a percentage if requested.",
+        "step_by_step": [
+          "Define $X \\sim \\text{N}(3.4, (0.3)^2)$.",
+          "Shade the upper tail to the right of $4\\text{ kg}$ on the normal curve.",
+          "Use Normal C.D with Lower $= 4$, Upper $= 9 \\times 10^{99}$, $\\sigma = 0.3$, $\\mu = 3.4$ to obtain $0.02275013$.",
+          "Convert to a percentage: about $2.28\\%$ of babies."
+        ],
+        "common_pitfalls": "Entering $0.3^2 = 0.09$ as $\\sigma$ instead of $0.3$, or leaving the final answer as a decimal rather than a percentage."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "What proportion of babies in this population have birth weights: between $3\\text{ kg}$ and $4\\text{ kg}$?",
+      "final_answer": "$88.6\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up $\\text{P}(3 \\le X \\le 4)$ with $\\mu = 3.4$ and $\\sigma = 0.3$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $p = 0.88603864 \\approx 0.886$"
+        },
+        {
+          "code": "A1",
+          "desc": "States that about $88.6\\%$ of babies have birth weights between $3\\text{ kg}$ and $4\\text{ kg}$"
+        }
+      ],
+      "solution": "Using Normal C.D on a GDC with Lower $= 3$, Upper $= 4$, $\\sigma = 0.3$, and $\\mu = 3.4$, we get $p = 0.88603864$ (with $z\\text{:Low} = -1.3333333$, $z\\text{:Up} = 2$). Thus, $\\text{P}(3 \\le X \\le 4) \\approx 0.886$. Therefore, about $88.6\\%$ of babies have birth weights between $3\\text{ kg}$ and $4\\text{ kg}$.",
+      "ai_explanation": {
+        "concept_rule": "Use Normal C.D with finite bounds Lower $= a$ and Upper $= b$ to calculate the proportion of a normally distributed population between $a$ and $b$.",
+        "step_by_step": [
+          "Write the desired probability as $\\text{P}(3 \\le X \\le 4)$.",
+          "Input Lower $= 3$, Upper $= 4$, $\\sigma = 0.3$, $\\mu = 3.4$ into Normal C.D.",
+          "Read $p = 0.88603864$ and round to $3$ significant figures to obtain $0.886$.",
+          "Convert to a percentage: about $88.6\\%$ of babies."
+        ],
+        "common_pitfalls": "Forgetting to multiply by $100$ to express the answer as a percentage."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "A low birth weight corresponds to any newborn weighing in the lowest $10\\%$ of birth weights. State the weight below which a baby is classified as having a low birth weight.",
+      "final_answer": "$3.02\\text{ kg}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Formulates the inverse normal equation $\\text{P}(X \\le w) = 0.1$"
+        },
+        {
+          "code": "A1",
+          "desc": "Uses technology (Inverse Normal: Tail Left, Area $= 0.1$, $\\sigma = 0.3$, $\\mu = 3.4$) to obtain $x\\text{Inv} = 3.01553453$"
+        },
+        {
+          "code": "A1",
+          "desc": "Rounds correctly with units to conclude $w \\approx 3.02\\text{ kg}$"
+        }
+      ],
+      "solution": "Let $w\\text{ kg}$ be the cutoff weight below which a baby is classified as having low birth weight. Then $\\text{P}(X \\le w) = 0.1$. Using Inverse Normal on a GDC with Tail: Left, Area $= 0.1$, $\\sigma = 0.3$, and $\\mu = 3.4$, we get $x\\text{Inv} = 3.01553453$. Thus, $w \\approx 3.02$. Therefore, the weight below which a baby is classified as having low birth weight is about $3.02\\text{ kg}$.",
+      "ai_explanation": {
+        "concept_rule": "When a probability (area) is known and the corresponding data value $w$ is required, use the Inverse Normal function on a GDC with the correct tail setting ('Left' for $\\text{P}(X \\le w) = p$).",
+        "step_by_step": [
+          "Sketch the normal curve centered at $3.4$ and shade the leftmost $10\\%$ ($0.1$) tail below $w$.",
+          "Write the condition $\\text{P}(X \\le w) = 0.1$.",
+          "Enter Tail: Left, Area $= 0.1$, $\\sigma = 0.3$, and $\\mu = 3.4$ into Inverse Normal to get $3.01553453$.",
+          "Round to $3$ significant figures and include units: approximately $3.02\\text{ kg}$."
+        ],
+        "common_pitfalls": "Setting the tail to 'Right' instead of 'Left', or entering Area $= 10$ instead of the decimal $0.1$."
+      }
+    }
+  ]
+}

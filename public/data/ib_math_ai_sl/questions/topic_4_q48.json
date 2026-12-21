@@ -1,0 +1,123 @@
+{
+  "id": "topic_4_q48",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 48,
+  "question_text": "A card is randomly selected from a deck of playing cards. Determine the probability that the card is:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "black",
+      "final_answer": "$\\frac{1}{2}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{26}{52} = \\frac{1}{2}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{card is black}) = \\frac{26}{52} = \\frac{1}{2}$",
+      "ai_explanation": {
+        "concept_rule": "A standard deck has $52$ equally likely cards: $26$ black (spades and clubs) and $26$ red (hearts and diamonds).",
+        "step_by_step": [
+          "Count the black cards: $13$ spades $+ 13$ clubs $= 26$.",
+          "Divide by the total number of cards: $\\frac{26}{52}$.",
+          "Simplify the fraction to $\\frac{1}{2}$."
+        ],
+        "common_pitfalls": "Leaving the fraction unsimplified as $\\frac{26}{52}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "a club",
+      "final_answer": "$\\frac{1}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{13}{52} = \\frac{1}{4}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{card is a club}) = \\frac{13}{52} = \\frac{1}{4}$",
+      "ai_explanation": {
+        "concept_rule": "A standard deck is divided equally into $4$ suits, each containing $13$ cards.",
+        "step_by_step": [
+          "Count the clubs in a standard deck: $13$.",
+          "Divide by $52$: $\\frac{13}{52}$.",
+          "Simplify the fraction to $\\frac{1}{4}$."
+        ],
+        "common_pitfalls": "Confusing clubs with all black cards and giving $\\frac{1}{2}$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "a red number between 3 and 6 (inclusive)",
+      "final_answer": "$\\frac{2}{13}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Count favourable cards: $2$ red suits $\\times 4$ numbers (3, 4, 5, 6) $= 8$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{8}{52} = \\frac{2}{13}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{card is a red number between } 3\\text{ and } 6\\text{ inclusive}) = \\frac{2 \\times 4}{52} = \\frac{2}{13}$",
+      "ai_explanation": {
+        "concept_rule": "Count favourable outcomes by multiplying the number of matching suits by the number of matching ranks.",
+        "step_by_step": [
+          "List the numbers between $3$ and $6$ inclusive: $3, 4, 5, 6$ ($4$ values).",
+          "Identify the red suits: hearts and diamonds ($2$ suits).",
+          "Multiply to find favourable cards: $2 \\times 4 = 8$.",
+          "Form the fraction and simplify: $\\frac{8}{52} = \\frac{2}{13}$."
+        ],
+        "common_pitfalls": "Excluding $3$ and $6$ despite the word 'inclusive', which would give only $2$ numbers instead of $4$."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "not a number",
+      "final_answer": "$\\frac{3}{13}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Count non-number cards as $4$ suits $\\times 3$ picture cards (J, Q, K) $= 12$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct simplified probability $\\frac{12}{52} = \\frac{3}{13}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{card is not a number}) = \\frac{4 \\times 3}{52} = \\frac{3}{13}$",
+      "ai_explanation": {
+        "concept_rule": "Determine the number of cards that are not numbers per suit and multiply by the $4$ suits.",
+        "step_by_step": [
+          "Following the textbook solution, identify the $3$ picture (face) cards per suit: Jack, Queen, and King.",
+          "Multiply by $4$ suits: $4 \\times 3 = 12$.",
+          "Compute and simplify: $\\frac{12}{52} = \\frac{3}{13}$."
+        ],
+        "common_pitfalls": "Note that depending on convention, Aces are sometimes counted as non-number cards (which would give $\\frac{16}{52} = \\frac{4}{13}$). This worked solution treats Aces as $1$ (a number), counting only J, Q, and K."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "the ace of spades.",
+      "final_answer": "$\\frac{1}{52}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct probability $\\frac{1}{52}$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{card is ace of spades}) = \\frac{1}{52}$",
+      "ai_explanation": {
+        "concept_rule": "Each unique card in a standard $52$-card deck occurs exactly once.",
+        "step_by_step": [
+          "There is only $1$ ace of spades in a standard deck of $52$ cards.",
+          "Divide $1$ by $52$ to get $\\frac{1}{52}$."
+        ],
+        "common_pitfalls": "Writing $\\frac{4}{52}$ by counting all four aces instead of only the ace of spades."
+      }
+    }
+  ]
+}

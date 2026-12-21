@@ -16,5 +16,11 @@
     "topic_name": "Geometry and Trigonometry",
     "question_count": 45,
     "bundle_file": "data/ib_math_ai_sl/topic_3.json"
+  },
+  {
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_count": 97,
+    "bundle_file": "data/ib_math_ai_sl/topic_4.json"
   }
 ]

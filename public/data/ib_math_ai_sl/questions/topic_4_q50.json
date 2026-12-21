@@ -1,0 +1,56 @@
+{
+  "id": "topic_4_q50",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 50,
+  "question_text": "Suppose $\\mathrm{P}(A) = 0.37$, $\\mathrm{P}(B) = 0.41$, and $\\mathrm{P}(A \\cup B) = 0.78$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $\\mathrm{P}(A \\cap B)$.",
+      "final_answer": "$0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply addition law $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct answer $\\text{P}(A \\cap B) = 0$"
+        }
+      ],
+      "solution": "$\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore 0.78 = 0.37 + 0.41 - \\text{P}(A \\cap B)$. $\\therefore \\text{P}(A \\cap B) = 0$",
+      "ai_explanation": {
+        "concept_rule": "Addition law of probability: $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$.",
+        "step_by_step": [
+          "Substitute $\\text{P}(A \\cup B) = 0.78$, $\\text{P}(A) = 0.37$, and $\\text{P}(B) = 0.41$ into the addition law.",
+          "Sum $\\text{P}(A) + \\text{P}(B) = 0.37 + 0.41 = 0.78$.",
+          "Solve $0.78 = 0.78 - \\text{P}(A \\cap B)$ to get $\\text{P}(A \\cap B) = 0$."
+        ],
+        "common_pitfalls": "Careless rearrangement signs when solving for $\\text{P}(A \\cap B)$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "What can you say about $A$ and $B$?",
+      "final_answer": "Mutually exclusive",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Conclude $A$ and $B$ are mutually exclusive since $\\text{P}(A \\cap B) = 0$"
+        }
+      ],
+      "solution": "Since $\\text{P}(A \\cap B) = 0$, $A$ and $B$ are mutually exclusive events.",
+      "ai_explanation": {
+        "concept_rule": "Two events $A$ and $B$ are mutually exclusive if and only if they cannot happen simultaneously, i.e. $\\text{P}(A \\cap B) = 0$.",
+        "step_by_step": [
+          "Recall the result from part **a**: $\\text{P}(A \\cap B) = 0$.",
+          "Identify the definition of mutually exclusive events.",
+          "Conclude that $A$ and $B$ are mutually exclusive."
+        ],
+        "common_pitfalls": "Confusing mutually exclusive events ($\\text{P}(A \\cap B) = 0$) with independent events ($\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$)."
+      }
+    }
+  ]
+}

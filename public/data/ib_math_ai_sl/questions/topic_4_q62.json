@@ -1,0 +1,91 @@
+{
+  "id": "topic_4_q62",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 62,
+  "question_text": "40% of students in a class own an orange highlighter, 20% own a blue highlighter, and 50% do not own either coloured highlighter.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Draw a Venn diagram to describe the situation.",
+      "final_answer": "$x = 0.1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Assigns variable $x$ to $O \\cap B$ and expresses disjoint Venn diagram regions as $0.4 - x$, $x$, $0.2 - x$, and $0.5$."
+        },
+        {
+          "code": "M1",
+          "desc": "Sets up the total probability equation $(0.4 - x) + x + (0.2 - x) = 1 - 0.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solves correctly for $x = 0.1$ and completes the Venn diagram with regions $0.3, 0.1, 0.1, 0.5$."
+        }
+      ],
+      "solution": "Let $O$ represent a student who owns an orange highlighter, and $B$ represent a student who owns a blue highlighter. Let the proportion of students in $O \\cap B$ be $x$. Then the proportion in $O \\cap B'$ is $0.4 - x$, the proportion in $O' \\cap B$ is $0.2 - x$, and the proportion in $O' \\cap B'$ is $0.5$. Thus $(0.4 - x) + x + (0.2 - x) = 1 - 0.5$, giving $0.6 - x = 0.5$, so $x = 0.1$. The completed Venn diagram regions are $0.3$ (only $O$), $0.1$ ($O \\cap B$), $0.1$ (only $B$), and $0.5$ (neither).",
+      "ai_explanation": {
+        "concept_rule": "Inclusion-exclusion / Venn diagram partitioning: total probability inside the sample space $U$ sums to 1.",
+        "step_by_step": [
+          "Define $x = P(O \\cap B)$ as the overlapping intersection region.",
+          "Subtract $x$ from the given totals to express the exclusive regions: $O \\cap B' = 0.4 - x$ and $O' \\cap B = 0.2 - x$.",
+          "Since the outside region $O' \\cap B'$ is $0.5$, the union $P(O \\cup B)$ must equal $1 - 0.5 = 0.5$.",
+          "Set $(0.4 - x) + x + (0.2 - x) = 0.5$, simplify to $0.6 - x = 0.5$, and solve to get $x = 0.1$.",
+          "Fill in the Venn diagram values: $0.3, 0.1, 0.1, 0.5$."
+        ],
+        "common_pitfalls": "Double counting $x$ when summing the union by using $0.4 + 0.2 = 0.5$ instead of subtracting $x$."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the probability that a randomly selected student owns a blue highlighter, given they own an orange highlighter",
+      "final_answer": "$\\frac{1}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Applies conditional probability formula $P(B | O) = \\frac{P(B \\cap O)}{P(O)}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluates $\\frac{0.1}{0.4} = \\frac{1}{4}$."
+        }
+      ],
+      "solution": "$P(B | O) = \\frac{P(B \\cap O)}{P(O)} = \\frac{0.1}{0.4} = \\frac{1}{4}$.",
+      "ai_explanation": {
+        "concept_rule": "Conditional probability: $P(B | O) = \\frac{P(B \\cap O)}{P(O)}$.",
+        "step_by_step": [
+          "Identify the intersection probability $P(B \\cap O) = 0.1$ from the Venn diagram.",
+          "Identify the conditioning event probability $P(O) = 0.3 + 0.1 = 0.4$.",
+          "Calculate the ratio $\\frac{0.1}{0.4} = \\frac{1}{4}$."
+        ],
+        "common_pitfalls": "Dividing by $P(B) = 0.2$ instead of $P(O) = 0.4$."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the probability that a randomly selected student owns an orange highlighter, given they do not own a blue highlighter.",
+      "final_answer": "$\\frac{3}{8}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Applies conditional probability formula $P(O | B') = \\frac{P(O \\cap B')}{P(B')}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluates $\\frac{0.3}{0.8} = \\frac{3}{8}$."
+        }
+      ],
+      "solution": "$P(O | B') = \\frac{P(O \\cap B')}{P(B')} = \\frac{0.3}{0.8} = \\frac{3}{8}$.",
+      "ai_explanation": {
+        "concept_rule": "Conditional probability with a complement: $P(O | B') = \\frac{P(O \\cap B')}{P(B')}$.",
+        "step_by_step": [
+          "Identify $P(O \\cap B')$ (students in $O$ but not $B$) from the Venn diagram: $0.3$.",
+          "Identify $P(B') = 1 - P(B) = 1 - 0.2 = 0.8$ (or $0.3 + 0.5 = 0.8$).",
+          "Calculate the ratio $\\frac{0.3}{0.8} = \\frac{3}{8}$."
+        ],
+        "common_pitfalls": "Using the entire sample space 1 in the denominator instead of restricting to $B'$ ($0.8$)."
+      }
+    }
+  ]
+}

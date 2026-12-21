@@ -1,0 +1,158 @@
+{
+  "id": "topic_4_q22",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 22,
+  "question_text": "A box plot has been drawn to show the heights of some petunia seedlings, in centimetres. State the:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "minimum value",
+      "final_answer": "$4\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read the minimum value from the left end of the whisker as $4\\text{ cm}$."
+        }
+      ],
+      "solution": "Reading from the left end of the whisker on the box plot, $\\text{minimum value} = 4\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The leftmost endpoint of a standard box plot represents the minimum value of the data set.",
+        "step_by_step": [
+          "Determine the scale of the number line (each minor tick represents $1\\text{ cm}$).",
+          "Locate the left end of the lower whisker, which aligns with $4$."
+        ],
+        "common_pitfalls": "Misreading the tick interval or forgetting to include the units ($\\text{cm}$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "maximum value",
+      "final_answer": "$22\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read the maximum value from the right end of the whisker as $22\\text{ cm}$."
+        }
+      ],
+      "solution": "Reading from the right end of the whisker on the box plot, $\\text{maximum value} = 22\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The rightmost endpoint of a standard box plot represents the maximum value of the data set.",
+        "step_by_step": [
+          "Locate the right end of the upper whisker on the axis.",
+          "Read its value using the $1$-unit tick marks: $2$ units past $20$, giving $22\\text{ cm}$."
+        ],
+        "common_pitfalls": "Reading the right edge of the box ($Q_3 = 19$) instead of the end of the whisker."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "median",
+      "final_answer": "$17\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read the median from the line inside the box as $17\\text{ cm}$."
+        }
+      ],
+      "solution": "Reading from the vertical line inside the box, $\\text{median} = 17\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The vertical line dividing the rectangular box of a box plot marks the median ($Q_2$).",
+        "step_by_step": [
+          "Locate the vertical line inside the box.",
+          "Read directly down to the horizontal axis: $2$ units past $15$, giving $17\\text{ cm}$."
+        ],
+        "common_pitfalls": "Assuming the median is always in the exact geometric center of the box."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "upper quartile",
+      "final_answer": "$19\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read the upper quartile from the right edge of the box as $19\\text{ cm}$."
+        }
+      ],
+      "solution": "Reading from the right edge of the box, $\\text{upper quartile} = 19\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The right edge of the box represents the upper quartile ($Q_3$).",
+        "step_by_step": [
+          "Locate the right side of the shaded rectangular box.",
+          "Read its position on the number line: $1$ unit before $20$, giving $19\\text{ cm}$."
+        ],
+        "common_pitfalls": "Confusing the upper quartile with the maximum value."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "lower quartile",
+      "final_answer": "$11\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly read the lower quartile from the left edge of the box as $11\\text{ cm}$."
+        }
+      ],
+      "solution": "Reading from the left edge of the box, $\\text{lower quartile} = 11\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The left edge of the box represents the lower quartile ($Q_1$).",
+        "step_by_step": [
+          "Locate the left side of the shaded rectangular box.",
+          "Read its position on the number line: $1$ unit past $10$, giving $11\\text{ cm}$."
+        ],
+        "common_pitfalls": "Confusing the lower quartile with the minimum value."
+      }
+    },
+    {
+      "subpart": "f",
+      "stem": "range",
+      "final_answer": "$18\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use $\\text{range} = \\text{maximum} - \\text{minimum}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $18\\text{ cm}$."
+        }
+      ],
+      "solution": "$\\text{range} = \\text{maximum} - \\text{minimum} = 22 - 4 = 18\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "The range is the difference between the maximum and minimum values.",
+        "step_by_step": [
+          "Use $\\text{maximum} = 22\\text{ cm}$ from part b and $\\text{minimum} = 4\\text{ cm}$ from part a.",
+          "Subtract: $22 - 4 = 18\\text{ cm}$."
+        ],
+        "common_pitfalls": "Omitting the units or subtracting the quartiles instead of the extremes."
+      }
+    },
+    {
+      "subpart": "g",
+      "stem": "interquartile range.",
+      "final_answer": "$8\\text{ cm}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use $\\text{IQR} = Q_3 - Q_1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $8\\text{ cm}$."
+        }
+      ],
+      "solution": "$\\text{IQR} = Q_3 - Q_1 = 19 - 11 = 8\\text{ cm}$.",
+      "ai_explanation": {
+        "concept_rule": "On a box plot, the interquartile range equals the length of the box: $Q_3 - Q_1$.",
+        "step_by_step": [
+          "Use $Q_3 = 19\\text{ cm}$ from part d and $Q_1 = 11\\text{ cm}$ from part e.",
+          "Subtract: $19 - 11 = 8\\text{ cm}$."
+        ],
+        "common_pitfalls": "Subtracting the median from $Q_3$ instead of $Q_1$ from $Q_3$."
+      }
+    }
+  ]
+}

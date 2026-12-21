@@ -1,0 +1,40 @@
+{
+  "id": "topic_4_q30",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 30,
+  "question_text": "This table shows the distribution of marks obtained on a logic test. Mark: 3, 4, 5, 6, 7, 8, 9, 10; Frequency: 1, 3, 5, 8, 4, 2, 0, 1.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Use technology to find the mean and population standard deviation of the test scores.",
+      "final_answer": "$\\mu \\approx 5.92$, $\\sigma \\approx 1.50$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Entering marks in List 1 and corresponding frequencies in List 2, then calculating 1-variable statistics with frequency."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct mean $\\mu \\approx 5.92$ (from $5.91666666$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct population standard deviation $\\sigma \\approx 1.50$ (from $1.49768339$)."
+        }
+      ],
+      "solution": "Using technology with marks ($3, 4, 5, 6, 7, 8, 9, 10$) and frequencies ($1, 3, 5, 8, 4, 2, 0, 1$): $n = 24$, $\\sum x = 142$, $\\sum x^2 = 894$, $\\bar{x} = 5.91666666$, $\\sigma_x = 1.49768339$, $s_x = 1.52989532$. The mean test score $\\mu \\approx 5.92$, and the population standard deviation $\\sigma \\approx 1.50$.",
+      "ai_explanation": {
+        "concept_rule": "For a frequency table, $\\mu = \\frac{\\sum fx}{\\sum f}$ and $\\sigma = \\sqrt{\\frac{\\sum fx^2}{\\sum f} - \\mu^2}$.",
+        "step_by_step": [
+          "Enter the marks ($3$ through $10$) into List 1.",
+          "Enter the frequencies ($1, 3, 5, 8, 4, 2, 0, 1$) into List 2.",
+          "Configure 1-Variable Statistics to use List 1 as data and List 2 as frequency.",
+          "Read $\\bar{x} = 5.91666666 \\approx 5.92$ and $\\sigma_x = 1.49768339 \\approx 1.50$."
+        ],
+        "common_pitfalls": "Forgetting to specify the frequency list causes the calculator to treat each mark as occurring once ($n = 8$ instead of $n = 24$)."
+      }
+    }
+  ]
+}

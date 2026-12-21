@@ -1,0 +1,110 @@
+{
+  "id": "topic_4_q32",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 32,
+  "question_text": "A journalist compares the scores given to two camera models by 6 online reviewers. Camera A: 8.5, 8, 9, 7, 8.5, 7.5; Camera B: 7, 6, 7.5, 9, 7.5, 6.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Draw a scatter diagram of the data.",
+      "final_answer": "Scatter diagram plotting points $(8.5, 7), (8, 6), (9, 7.5), (7, 9), (8.5, 7.5), (7.5, 6)$.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Appropriately labelled and scaled axes for camera A ($x$) and camera B ($y$)."
+        },
+        {
+          "code": "A1",
+          "desc": "All six data points accurately plotted."
+        }
+      ],
+      "solution": "Draw axes with camera A scores on the horizontal axis (from $5$ to $11$) and camera B scores on the vertical axis (from $5$ to $10$). Plot the six coordinate pairs: $(8.5, 7)$, $(8, 6)$, $(9, 7.5)$, $(7, 9)$, $(8.5, 7.5)$, and $(7.5, 6)$.",
+      "ai_explanation": {
+        "concept_rule": "A scatter diagram represents bivariate data by plotting ordered pairs $(x, y)$ on Cartesian axes.",
+        "step_by_step": [
+          "Draw and label the horizontal axis for camera A and vertical axis for camera B with suitable scales and axis breaks near the origin.",
+          "Read each pair of scores vertically from the table as a coordinate $(A, B)$.",
+          "Plot each of the $6$ points accurately on the grid."
+        ],
+        "common_pitfalls": "Do not swap the coordinates or omit the axis breaks if the axes do not start continuously from zero."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Identify the outlier in the data.",
+      "final_answer": "$(7, 9)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identifying the outlier as $(7, 9)$."
+        },
+        {
+          "code": "R1",
+          "desc": "Interpreting that this review scored camera A a $7$ and camera B a $9$."
+        }
+      ],
+      "solution": "The point $(7, 9)$ appears to be an outlier. This corresponds to the review scoring camera A a $7$, and camera B a $9$.",
+      "ai_explanation": {
+        "concept_rule": "An outlier is a data point that lies noticeably far away from the general pattern formed by the other points.",
+        "step_by_step": [
+          "Locate the cluster of $5$ points near $(7.5, 6)$ to $(9, 7.5)$.",
+          "Identify the isolated point far above and to the left of the cluster: $(7, 9)$.",
+          "State its meaning in the context of the camera review scores."
+        ],
+        "common_pitfalls": "Remember to write both the coordinate pair and its contextual interpretation if required."
+      }
+    },
+    {
+      "subpart": "c i",
+      "stem": "It was found that the outlier was a recording error, and was removed. Describe the correlation between camera A's scores and camera B's scores.",
+      "final_answer": "Strong, positive, linear correlation",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Stating the strength as strong."
+        },
+        {
+          "code": "A1",
+          "desc": "Stating the direction as positive and form as linear between camera A's and camera B's scores."
+        }
+      ],
+      "solution": "With the outlier removed, there appears to be a strong, positive, linear correlation between camera A's scores and camera B's scores.",
+      "ai_explanation": {
+        "concept_rule": "When describing correlation between two variables, state its strength (weak/moderate/strong), direction (positive/negative), and form (linear/non-linear).",
+        "step_by_step": [
+          "Ignore the outlier $(7, 9)$ and examine the remaining $5$ points.",
+          "Note that they closely follow a straight line sloping upward from left to right.",
+          "Describe the relationship using strength, direction, and form in context."
+        ],
+        "common_pitfalls": "Omitting one of the three descriptors (strong, positive, linear) can result in lost marks."
+      }
+    },
+    {
+      "subpart": "c ii",
+      "stem": "It was found that the outlier was a recording error, and was removed. Does an increase in camera A's scores cause an increase in camera B's scores? Explain your answer.",
+      "final_answer": "$No$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Answering No."
+        },
+        {
+          "code": "R1",
+          "desc": "Explaining that correlation does not imply causation; both scores are likely influenced by each reviewer's preferences."
+        }
+      ],
+      "solution": "No, an increase in camera A's scores is not likely to cause an increase in camera B's scores. It is more likely that both scores are related to the preferences of each reviewer.",
+      "ai_explanation": {
+        "concept_rule": "Correlation does not imply causation; two variables can be strongly correlated because of a lurking/confounding variable.",
+        "step_by_step": [
+          "Evaluate whether changing camera A's score directly affects camera B's score.",
+          "Recognise that the two cameras are reviewed independently, so one score cannot cause the other.",
+          "Suggest a plausible common factor such as reviewer preference or rating strictness."
+        ],
+        "common_pitfalls": "Assuming a strong linear correlation automatically proves a cause-and-effect relationship."
+      }
+    }
+  ]
+}

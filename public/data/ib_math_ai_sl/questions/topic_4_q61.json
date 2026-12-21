@@ -1,0 +1,62 @@
+{
+  "id": "topic_4_q61",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 61,
+  "question_text": "Find $k$ in each of these probability distributions:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$x$: $0, 1, 2, 3$; $\\mathrm{P}(X = x)$: $k, 0.2, 0.5, 0.1$",
+      "final_answer": "$k = 0.2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets the sum of all probabilities equal to 1: $k + 0.2 + 0.5 + 0.1 = 1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solves accurately to get $k = 0.2$."
+        }
+      ],
+      "solution": "Since $\\sum P(X = x) = 1$, we have $k + 0.2 + 0.5 + 0.1 = 1$. Therefore, $k + 0.8 = 1$, which gives $k = 0.2$.",
+      "ai_explanation": {
+        "concept_rule": "Probability distribution property: the sum of all probabilities of a discrete random variable equals 1, i.e., $\\sum P(X = x) = 1$.",
+        "step_by_step": [
+          "List all probability values from the table: $k, 0.2, 0.5, 0.1$.",
+          "Set their sum equal to 1: $k + 0.2 + 0.5 + 0.1 = 1$.",
+          "Combine the constants: $k + 0.8 = 1$.",
+          "Subtract $0.8$ from both sides to find $k = 0.2$."
+        ],
+        "common_pitfalls": "Arithmetic errors while adding decimal values or forgetting to include one of the entries."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$x$: $2, 4, 6$; $\\mathrm{P}(X = x)$: $2k, 0.1, 0.6 - k$",
+      "final_answer": "$k = 0.3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets the sum of all probabilities equal to 1: $2k + 0.1 + (0.6 - k) = 1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solves accurately to get $k = 0.3$."
+        }
+      ],
+      "solution": "Since $\\sum P(X = x) = 1$, we have $2k + 0.1 + (0.6 - k) = 1$. Combining like terms gives $k + 0.7 = 1$, so $k = 0.3$.",
+      "ai_explanation": {
+        "concept_rule": "Probability distribution property: $\\sum P(X = x) = 1$. Each probability must also satisfy $0 \\le P(X = x) \\le 1$.",
+        "step_by_step": [
+          "Write the equation summing all table probabilities to 1: $2k + 0.1 + (0.6 - k) = 1$.",
+          "Group the $k$ terms ($2k - k = k$) and constant terms ($0.1 + 0.6 = 0.7$).",
+          "Solve $k + 0.7 = 1$ to obtain $k = 0.3$.",
+          "Verify valid probabilities: $2(0.3) = 0.6$, $0.1$, and $0.6 - 0.3 = 0.3$, all between 0 and 1."
+        ],
+        "common_pitfalls": "Forgetting the negative sign on $-k$ when simplifying $2k + (0.6 - k)$."
+      }
+    }
+  ]
+}

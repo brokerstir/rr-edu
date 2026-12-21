@@ -1,0 +1,81 @@
+{
+  "id": "topic_4_q5",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 5,
+  "question_text": "Classify each variable as categorical, discrete, or continuous:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "The number of houses on a particular street.",
+      "final_answer": "Discrete variable",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that the number of houses can be counted"
+        },
+        {
+          "code": "A1",
+          "desc": "Classify as a discrete variable"
+        }
+      ],
+      "solution": "The number of houses on a particular street can be counted, so it is a discrete variable.",
+      "ai_explanation": {
+        "concept_rule": "A discrete numerical variable takes exact, countable values (typically whole numbers) with no intermediate values possible.",
+        "step_by_step": [
+          "Ask whether the number of houses is counted or measured.",
+          "Since you can only have whole numbers of houses (e.g., 12, 13, not 12.4), it is counted.",
+          "Conclude that it is a discrete variable."
+        ],
+        "common_pitfalls": "Labeling countable quantities simply as numerical without specifying discrete."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "The number of hours spent travelling on an airplane.",
+      "final_answer": "Continuous variable",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that hours spent travelling can be measured and take any value between certain limits"
+        },
+        {
+          "code": "A1",
+          "desc": "Classify as a continuous variable"
+        }
+      ],
+      "solution": "The number of hours spent travelling on an airplane can be measured and can take any value between certain limits, so it is a continuous variable.",
+      "ai_explanation": {
+        "concept_rule": "A continuous numerical variable is obtained by measurement and can take any real value within a given interval.",
+        "step_by_step": [
+          "Note that time (hours) is measured rather than counted.",
+          "Recognise that flight duration can include fractional values (e.g., $2.35$ hours).",
+          "Conclude that it is a continuous variable."
+        ],
+        "common_pitfalls": "Thinking time is discrete because people often round flight durations to the nearest hour or minute."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "The brand of laptop someone uses.",
+      "final_answer": "Categorical variable",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Classify the brand of laptop as a categorical variable"
+        }
+      ],
+      "solution": "The brand of laptop someone uses is a categorical variable.",
+      "ai_explanation": {
+        "concept_rule": "A categorical variable describes qualities, labels, or categories rather than numerical quantities.",
+        "step_by_step": [
+          "Consider the possible data values (e.g., Apple, Dell, Lenovo, HP).",
+          "Recognise that these are non-numerical labels/categories.",
+          "Conclude that it is a categorical variable."
+        ],
+        "common_pitfalls": "Confusing categorical data with discrete numerical data."
+      }
+    }
+  ]
+}

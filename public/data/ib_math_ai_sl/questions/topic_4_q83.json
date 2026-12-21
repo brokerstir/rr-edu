@@ -1,0 +1,64 @@
+{
+  "id": "topic_4_q83",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 83,
+  "question_text": "A normally distributed random variable $X$ has a mean of $90$. The probability $\\mathrm{P}(X < 85) \\approx 0.1587$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $\\mathrm{P}(90 < X < 95)$.",
+      "final_answer": "$0.3413$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses symmetry about the mean $\\mu = 90$ to equate $\\text{P}(90 < X < 95) = \\text{P}(85 < X < 90)$"
+        },
+        {
+          "code": "M1",
+          "desc": "Subtracts the tail probability from $0.5$: $0.5 - 0.1587$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $\\text{P}(90 < X < 95) \\approx 0.3413$"
+        }
+      ],
+      "solution": "We are given $\\text{P}(X < 85) \\approx 0.1587$ and mean $\\mu = 90$. From the symmetric normal distribution diagram, $\\text{P}(90 < X < 95) = \\text{P}(85 < X < 90) \\approx 0.5 - 0.1587 \\approx 0.3413$.",
+      "ai_explanation": {
+        "concept_rule": "A normal curve is symmetric about its mean $\\mu$, and the area on each side of the mean equals $0.5$. Thus, $\\text{P}(\\mu < X < \\mu + k) = \\text{P}(\\mu - k < X < \\mu) = 0.5 - \\text{P}(X < \\mu - k)$.",
+        "step_by_step": [
+          "Locate the mean $\\mu = 90$ and observe that $85$ and $95$ are each $5$ units from the mean.",
+          "Since the total area below $X = 90$ is $0.5$, find the area between $85$ and $90$: $0.5 - 0.1587 = 0.3413$.",
+          "By symmetry, the area between $90$ and $95$ is also approximately $0.3413$."
+        ],
+        "common_pitfalls": "Subtracting $0.1587$ from $1$ instead of from $0.5$, which fails to account for the right half of the distribution."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Estimate the standard deviation of $X$.",
+      "final_answer": "$\\sigma \\approx 5$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Recognizes that roughly $34.13\\%$ (half of $68.26\\%$) of scores lie between $\\mu$ and $\\mu + \\sigma$"
+        },
+        {
+          "code": "A1",
+          "desc": "Deduces $\\mu + \\sigma = 95$, hence $\\sigma \\approx 5$"
+        }
+      ],
+      "solution": "As roughly $34.13\\%$ of scores lie between $\\mu$ and $\\mu + \\sigma$ for the normal distribution, from part a we have $\\mu + \\sigma \\approx 95$. Since $\\mu = 90$, it follows that $\\sigma \\approx 95 - 90 = 5$.",
+      "ai_explanation": {
+        "concept_rule": "In a normal distribution, approximately $68.26\\%$ of scores lie between $\\mu - \\sigma$ and $\\mu + \\sigma$, so by symmetry half of that ($34.13\\%$) lies between $\\mu$ and $\\mu + \\sigma$.",
+        "step_by_step": [
+          "Compare the probability $0.3413$ ($34.13\\%$) from part a with the standard normal distribution property.",
+          "Match the interval $(90, 95)$ to $(\\mu, \\mu + \\sigma)$.",
+          "Subtract the mean $\\mu = 90$ from $95$ to conclude $\\sigma \\approx 5$."
+        ],
+        "common_pitfalls": "Stating $95$ as the standard deviation instead of the distance $95 - 90 = 5$ from the mean."
+      }
+    }
+  ]
+}

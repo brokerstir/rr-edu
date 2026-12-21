@@ -1,0 +1,101 @@
+{
+  "id": "topic_4_q20",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 20,
+  "question_text": "Cailan and Miles regularly play golf together, and have recorded their scores from their last 10 rounds: Cailan: 84, 81, 86, 92, 85, 83, 80, 87, 90, 79; Miles: 87, 85, 83, 90, 88, 82, 84, 84, 91, 82.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate the range and interquartile range for each data set.",
+      "final_answer": "Cailan: $\\text{range} = 13$, $\\text{IQR} = 6$; Miles: $\\text{range} = 9$, $\\text{IQR} = 5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Order both data sets and split each of the 10 values into halves of 5 values."
+        },
+        {
+          "code": "A1",
+          "desc": "Find Cailan's range ($13$) and IQR ($6$)."
+        },
+        {
+          "code": "A1",
+          "desc": "Find Miles' range ($9$) and IQR ($5$)."
+        }
+      ],
+      "solution": "The ordered data sets are: Cailan: $79, 80, 81, 83, 84, 85, 86, 87, 90, 92$ (10 data values); Miles: $82, 82, 83, 84, 84, 85, 87, 88, 90, 91$ (10 data values). For Cailan: $\\text{range} = 92 - 79 = 13$. Splitting into two halves of 5 values gives lower half $79, 80, 81, 83, 84$ ($Q_1 = 81$) and upper half $85, 86, 87, 90, 92$ ($Q_3 = 87$), so $\\text{IQR} = 87 - 81 = 6$. For Miles: $\\text{range} = 91 - 82 = 9$. Splitting into two halves of 5 values gives lower half $82, 82, 83, 84, 84$ ($Q_1 = 83$) and upper half $85, 87, 88, 90, 91$ ($Q_3 = 88$), so $\\text{IQR} = 88 - 83 = 5$.",
+      "ai_explanation": {
+        "concept_rule": "When a data set has an even number of values, split all values equally into a lower half and an upper half to find $Q_1$ and $Q_3$.",
+        "step_by_step": [
+          "Sort both Cailan's and Miles' scores in ascending order.",
+          "Calculate each golfer's range as $\\text{maximum} - \\text{minimum}$.",
+          "Divide each 10-value set into two halves of 5 values and locate the middle (3rd) value of each half to get $Q_1$ and $Q_3$.",
+          "Compute $\\text{IQR} = Q_3 - Q_1$ for each golfer."
+        ],
+        "common_pitfalls": "Excluding the middle two values when finding quartiles of an even-sized data set; all 10 values must be included."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Which golfer had the lower: range",
+      "final_answer": "Miles' data has the lower range.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly identify Miles as having the lower range ($9 < 13$)."
+        }
+      ],
+      "solution": "Miles' range is $9$, whereas Cailan's range is $13$. Therefore, Miles' data has the lower range.",
+      "ai_explanation": {
+        "concept_rule": "A smaller range indicates a smaller total spread between the lowest and highest values.",
+        "step_by_step": [
+          "Compare Cailan's range ($13$) with Miles' range ($9$).",
+          "Conclude that Miles has the lower range since $9 < 13$."
+        ],
+        "common_pitfalls": "Confusing range with median or mean score."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Which golfer had the lower: interquartile range?",
+      "final_answer": "Miles' data has the lower interquartile range.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly identify Miles as having the lower interquartile range ($5 < 6$)."
+        }
+      ],
+      "solution": "Miles' IQR is $5$, whereas Cailan's IQR is $6$. Therefore, Miles' data has the lower interquartile range.",
+      "ai_explanation": {
+        "concept_rule": "A smaller interquartile range indicates less spread among the middle 50% of values.",
+        "step_by_step": [
+          "Compare Cailan's IQR ($6$) with Miles' IQR ($5$).",
+          "Conclude that Miles has the lower interquartile range since $5 < 6$."
+        ],
+        "common_pitfalls": "Misreading the values calculated in part a."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Which measure of spread is more appropriate for determining who is generally the more consistent golfer? Explain your answer.",
+      "final_answer": "The interquartile range is more appropriate as it is less affected by outliers.",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "State that the interquartile range is less affected by outliers (extreme values) than the range."
+        }
+      ],
+      "solution": "The interquartile range is more appropriate than the range for determining who is generally the more consistent golfer as it is less affected by outliers.",
+      "ai_explanation": {
+        "concept_rule": "The IQR is a resistant measure of spread because it ignores the lowest 25% and highest 25% of data, making it unaffected by outliers.",
+        "step_by_step": [
+          "Recall that range depends strictly on the maximum and minimum values.",
+          "Note that a single unusually good or bad round drastically alters the range, whereas the IQR measures the middle 50% of rounds.",
+          "State that the IQR is therefore more appropriate for assessing general consistency."
+        ],
+        "common_pitfalls": "Choosing the range because it uses all data extremes, without recognizing its sensitivity to outliers."
+      }
+    }
+  ]
+}

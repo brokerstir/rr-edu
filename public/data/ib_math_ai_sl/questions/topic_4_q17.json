@@ -1,0 +1,70 @@
+{
+  "id": "topic_4_q17",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 17,
+  "question_text": "After seven netball matches, Kai has averaged 11 goals per game. Table (Score | Frequency): 7 | 1; 9 | 2; $a$ | 1; 13 | 2; 16 | 1.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the value of $a$.",
+      "final_answer": "$a = 10$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up the mean equation $11 = \\frac{7(1) + 9(2) + a(1) + 13(2) + 16(1)}{1 + 2 + 1 + 2 + 1}$."
+        },
+        {
+          "code": "M1",
+          "desc": "Simplifies to $11 = \\frac{a + 67}{7}$ and multiplies both sides by 7."
+        },
+        {
+          "code": "A1",
+          "desc": "Solves to obtain $a = 10$."
+        }
+      ],
+      "solution": "$\\bar{x} = \\frac{\\sum xf}{\\sum f}$. Therefore, $11 = \\frac{7 \\times 1 + 9 \\times 2 + a \\times 1 + 13 \\times 2 + 16 \\times 1}{1 + 2 + 1 + 2 + 1}$. Simplifying gives $11 = \\frac{a + 67}{7}$. Multiplying both sides by $7$: $a + 67 = 77$. Therefore, $a = 10$.",
+      "ai_explanation": {
+        "concept_rule": "When an unknown value is included in a frequency table whose mean is known, substitute into $\\bar{x} = \\frac{\\sum xf}{\\sum f}$ and solve the resulting linear equation.",
+        "step_by_step": [
+          "Compute the known sum of products: $7 + 18 + 26 + 16 = 67$, so $\\sum xf = a + 67$.",
+          "Sum the frequencies: $1 + 2 + 1 + 2 + 1 = 7$.",
+          "Set $\\frac{a + 67}{7} = 11$.",
+          "Multiply both sides by $7$ to get $a + 67 = 77$, then subtract $67$ to find $a = 10$."
+        ],
+        "common_pitfalls": "Forgetting to multiply scores by their frequencies (e.g., adding $9$ and $13$ only once each), or dividing by $5$ instead of $7$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "How many goals will she need to score in the next game to improve her overall average to 12?",
+      "final_answer": "$19\\text{ goals}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Expresses the new 8-game mean as $\\frac{7 \\times 11 + k}{8}$."
+        },
+        {
+          "code": "M1",
+          "desc": "Sets the expression equal to 12: $\\frac{k + 77}{8} = 12$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solves $k + 77 = 96$ to find $k = 19$ goals."
+        }
+      ],
+      "solution": "Let $k$ be the number of goals that Kai will need to score in the next game. Since she averaged $11$ goals in her first $7$ games, her average after the next game $= \\frac{7 \\times 11 + k}{8} = \\frac{k + 77}{8}$. For her overall average to improve to $12$, we require $\\frac{k + 77}{8} = 12$. Therefore, $k + 77 = 96$, so $k = 19$. So, Kai will need to score $19$ goals in the next game to improve her overall average to $12$.",
+      "ai_explanation": {
+        "concept_rule": "The total of a set of values equals the mean multiplied by the count of values ($\\sum x = n\\bar{x}$).",
+        "step_by_step": [
+          "Let $k$ be the goals scored in the 8th game.",
+          "Calculate total goals in the first 7 games: $7 \\times 11 = 77$.",
+          "Calculate required total goals across 8 games for a mean of $12$: $8 \\times 12 = 96$.",
+          "Find the difference: $k = 96 - 77 = 19$ goals."
+        ],
+        "common_pitfalls": "Using $\\frac{11 + k}{2} = 12$, which mistakenly treats the 7-game mean and the single 8th game as having equal weight."
+      }
+    }
+  ]
+}

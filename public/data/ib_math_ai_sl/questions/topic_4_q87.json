@@ -1,0 +1,90 @@
+{
+  "id": "topic_4_q87",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 87,
+  "question_text": "The time taken for a skier to complete a particular downhill run is normally distributed with mean $45$ seconds and standard deviation $4$ seconds.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Find the probability that the skier completes: one downhill run in under $40$ seconds",
+      "final_answer": "$0.106$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Defines $X \\sim \\text{N}(45, 4^2)$ and sets up $\\text{P}(X < 40)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluates $\\text{NormCD}(-9 \\times 10^{99}, 40, 4, 45) = 0.1056497737 \\approx 0.106$"
+        }
+      ],
+      "solution": "Let the completion time of a randomly selected run be $X$ seconds. Then $X \\sim \\text{N}(45, 4^2)$. Using technology, $\\text{NormCD}(-9 \\times 10^{99}, 40, 4, 45) = 0.1056497737$. Therefore, $\\text{P}(X < 40) \\approx 0.106$.",
+      "ai_explanation": {
+        "concept_rule": "Lower-tail normal probability $\\text{P}(X < a)$ is computed via $\\text{NormCD}(-9 \\times 10^{99}, a, \\sigma, \\mu)$.",
+        "step_by_step": [
+          "Define $X \\sim \\text{N}(45, 4^2)$ where $X$ is the run completion time in seconds.",
+          "Input Lower $= -9 \\times 10^{99}$, Upper $= 40$, $\\sigma = 4$, $\\mu = 45$ into Normal C.D.",
+          "Read $0.1056497737$ and round to $3$ significant figures to get $0.106$."
+        ],
+        "common_pitfalls": "Entering variance $16$ instead of standard deviation $4$, or rounding prematurely before part a ii."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Find the probability that the skier completes: two consecutive downhill runs in under $40$ seconds each.",
+      "final_answer": "$0.0112$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Applies independence to write $\\text{P}(\\text{two consecutive runs under } 40\\text{ s}) = [\\text{P}(X < 40)]^2$"
+        },
+        {
+          "code": "A1",
+          "desc": "Computes $(0.1056497737)^2 = 0.01116187468 \\approx 0.0112$"
+        }
+      ],
+      "solution": "Assuming consecutive runs are independent, $\\text{P}(\\text{two consecutive runs under } 40\\text{ seconds}) = [\\text{P}(X < 40)]^2 = (0.1056497737)^2 = 0.01116187468 \\approx 0.0112$.",
+      "ai_explanation": {
+        "concept_rule": "For two independent events $A$ and $B$, $\\text{P}(A \\text{ and } B) = \\text{P}(A)\\text{P}(B)$. If both have the same probability $p$, the joint probability is $p^2$.",
+        "step_by_step": [
+          "Keep the unrounded answer $\\text{Ans} = 0.1056497737$ from part a i.",
+          "Square it: $\\text{Ans}^2 = 0.01116187468$.",
+          "Round to $3$ significant figures to get $0.0112$."
+        ],
+        "common_pitfalls": "Multiplying $\\text{P}(X < 40)$ by $2$ instead of squaring it, or squaring the rounded value $0.106$ (which would still give $0.011236 \\approx 0.0112$ here, though rounding error can break accuracy in general)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "The skier completes a total of $60$ independent runs. How many times would you expect the run to take between $44$ seconds and $47$ seconds?",
+      "final_answer": "$17$ runs",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sets up $\\text{P}(44 \\le X \\le 47)$ with $\\mu = 45$ and $\\sigma = 4$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $p = 0.29016878 \\approx 0.290$"
+        },
+        {
+          "code": "A1",
+          "desc": "Multiplies by $60$ to get the expected count: $0.290 \\times 60 \\approx 17$ runs"
+        }
+      ],
+      "solution": "Using Normal C.D on a GDC with Lower $= 44$, Upper $= 47$, $\\sigma = 4$, and $\\mu = 45$, we get $p = 0.29016878$ (with $z\\text{:Low} = -0.25$, $z\\text{:Up} = 0.5$). So, $\\text{P}(44 \\le X \\le 47) \\approx 0.290$. Therefore, we expect about $0.290 \\times 60 \\approx 17$ runs to take between $44$ seconds and $47$ seconds.",
+      "ai_explanation": {
+        "concept_rule": "Find the interval probability $p = \\text{P}(a \\le X \\le b)$ using Normal C.D, then multiply by the total number of trials $n$ to obtain the expected frequency $E = np$.",
+        "step_by_step": [
+          "Write the probability $\\text{P}(44 \\le X \\le 47)$.",
+          "Enter Lower $= 44$, Upper $= 47$, $\\sigma = 4$, $\\mu = 45$ into Normal C.D to find $p = 0.29016878$.",
+          "Multiply by $60$ runs: $0.29016878 \\times 60 \\approx 17.41$.",
+          "Round to the nearest whole number to conclude we expect about $17$ runs."
+        ],
+        "common_pitfalls": "Stopping at the probability $0.290$ and forgetting to multiply by $60$ to find the expected number of runs."
+      }
+    }
+  ]
+}

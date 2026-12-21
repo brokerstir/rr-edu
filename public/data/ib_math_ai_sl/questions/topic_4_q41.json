@@ -1,0 +1,81 @@
+{
+  "id": "topic_4_q41",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 41,
+  "question_text": "The following table lists the ages of contestants in a game, and the times they took to complete a task. | Age ($x$ years) | 28 | 40 | 21 | 38 | 30 | 26 | 18 | 32 | 25 | 29 | 20 | 24 | Time ($y$ min) | 20 | 32 | 15 | 40 | 26 | 25 | 19 | 28 | 21 | 25 | 16 | 22 |",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the value of the correlation coefficient $r$, and explain what this value means.",
+      "final_answer": "$r \\approx 0.898$; strong, positive correlation",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct correlation coefficient $r \\approx 0.898$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly interprets as strong, positive correlation between age and time."
+        }
+      ],
+      "solution": "Using technology (LinearReg $ax+b$) on the $12$ data pairs gives $a = 0.92969136$, $b = -1.5606535$, $r = 0.89822155$, and $r^2 = 0.80680195$. So, $r \\approx 0.898$. There is a strong, positive correlation between the age of contestants and the time taken to complete the task.",
+      "ai_explanation": {
+        "concept_rule": "Correlation coefficient $r$ values near $+1$ indicate a strong positive linear relationship between the two variables.",
+        "step_by_step": [
+          "Enter all $12$ ages ($x$) and corresponding times ($y$) into the GDC.",
+          "Execute LinearReg($ax+b$) to find $r = 0.89822155 \\approx 0.898$.",
+          "Describe the relationship as strong and positive in the context of contestant age and task completion time."
+        ],
+        "common_pitfalls": "Failing to mention the variables (age and time) when describing the correlation."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Write down the equation of the linear regression line in the form $y = mx + c$.",
+      "final_answer": "$y \\approx 0.930x - 1.56$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correct gradient $a \\approx 0.930$ and $y$-intercept $b \\approx -1.56$."
+        },
+        {
+          "code": "A1",
+          "desc": "Equation correctly written in the form $y \\approx 0.930x - 1.56$."
+        }
+      ],
+      "solution": "From the screenshot in part a, $a = 0.92969136 \\approx 0.930$ and $b = -1.5606535 \\approx -1.56$. Therefore, the linear regression line is $y \\approx 0.930x - 1.56$.",
+      "ai_explanation": {
+        "concept_rule": "Round the slope $a$ and intercept $b$ from the GDC linear regression screen to $3$ significant figures to write the standard regression equation.",
+        "step_by_step": [
+          "Read $a = 0.92969136$ and round to $3$ s.f.: $0.930$.",
+          "Read $b = -1.5606535$ and round to $3$ s.f.: $-1.56$.",
+          "Combine into $y \\approx 0.930x - 1.56$."
+        ],
+        "common_pitfalls": "Forgetting the negative sign on the $y$-intercept or omitting the trailing zero in $0.930$."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Interpret the gradient of the regression line.",
+      "final_answer": "Each $1$-year increase in age adds about $0.93$ minutes to completion time",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly interprets the gradient $0.930$ as an increase of about $0.93$ minutes per year of age."
+        }
+      ],
+      "solution": "The gradient $\\approx 0.930$. This means that an increase of one year in age will add about $0.93$ minutes to the time to complete the task.",
+      "ai_explanation": {
+        "concept_rule": "The gradient of a regression line represents the expected change in the dependent variable ($y$) for each $1$-unit increase in the independent variable ($x$).",
+        "step_by_step": [
+          "Identify the gradient from part (b)(i) as $0.930$.",
+          "Express the units of the gradient as $\\frac{\\text{minutes}}{\\text{year}}$.",
+          "State that each additional year of age increases the expected completion time by approximately $0.93$ minutes."
+        ],
+        "common_pitfalls": "Interpreting the gradient in reverse (saying $0.93$ years per minute)."
+      }
+    }
+  ]
+}

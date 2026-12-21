@@ -1,0 +1,115 @@
+{
+  "id": "topic_4_q27",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 27,
+  "question_text": "The heights of a random sample of trees in an apple orchard are summarised in the table alongside. Height ($h$ m) | Frequency: $7 \\leqslant h < 8$ | 8; $8 \\leqslant h < 9$ | 59; $9 \\leqslant h < 10$ | 74; $10 \\leqslant h < 11$ | 22; $11 \\leqslant h < 12$ | 1",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Construct a cumulative frequency graph for the data.",
+      "final_answer": "Cumulative frequency curve passing through $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Complete the cumulative frequency column accurately: $8, 67, 141, 163, 164$."
+        },
+        {
+          "code": "A1",
+          "desc": "Plot points at the upper class boundaries $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$ and join with a smooth S-shaped curve on labeled axes."
+        }
+      ],
+      "solution": "Compute the cumulative frequencies: for $7 \\le h < 8$, $8$; for $8 \\le h < 9$, $8 + 59 = 67$; for $9 \\le h < 10$, $67 + 74 = 141$; for $10 \\le h < 11$, $141 + 22 = 163$; for $11 \\le h < 12$, $163 + 1 = 164$. Set up horizontal axis 'height (m)' with a break before $7$ and vertical axis 'cumulative frequency' from $0$ to $180$. Plot $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$ and draw a smooth curve through these points.",
+      "ai_explanation": {
+        "concept_rule": "On a cumulative frequency graph (ogive), cumulative frequencies are plotted against the upper boundary of each class interval, starting from cumulative frequency $0$ at the lower boundary of the first class.",
+        "step_by_step": [
+          "Add each frequency to the running total to fill the cumulative frequency column ($8, 67, 141, 163, 164$).",
+          "Label axes: 'height (m)' horizontally and 'cumulative frequency' vertically.",
+          "Plot $(7, 0)$, $(8, 8)$, $(9, 67)$, $(10, 141)$, $(11, 163)$, and $(12, 164)$.",
+          "Connect the plotted points with a smooth increasing curve."
+        ],
+        "common_pitfalls": "Plotting at class midpoints instead of upper class boundaries, or forgetting the starting point $(7, 0)$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Estimate the median height.",
+      "final_answer": "$\\approx 9.1\\text{ m}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate 50% of $164 = 82$ and read across from cumulative frequency $82$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain median $\\approx 9.1\\text{ m}$."
+        }
+      ],
+      "solution": "The median is the 50th percentile. As $50\\%$ of $164$ is $82$, we start with the cumulative frequency $82$ and find the corresponding height. From the graph, the median $\\approx 9.1\\text{ m}$.",
+      "ai_explanation": {
+        "concept_rule": "The median on a cumulative frequency graph corresponds to the horizontal coordinate where cumulative frequency equals $50\\%$ of the total frequency $n$.",
+        "step_by_step": [
+          "Compute $0.50 \\times 164 = 82$.",
+          "Move horizontally from $82$ on the vertical axis to the curve, then drop vertically down to the height axis.",
+          "Read the median height as approximately $9.1\\text{ m}$."
+        ],
+        "common_pitfalls": "Finding $50\\%$ of the maximum height ($12\\text{ m}$) instead of $50\\%$ of the total cumulative frequency ($164$)."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Estimate the interquartile range.",
+      "final_answer": "$Q_1 \\approx 8.7\\text{ m}, Q_3 \\approx 9.6\\text{ m}, \\text{IQR} \\approx 0.9\\text{ m}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find $25\\%$ of $164 = 41$ and $75\\%$ of $164 = 123$."
+        },
+        {
+          "code": "A1",
+          "desc": "Read $Q_1 \\approx 8.7\\text{ m}$ and $Q_3 \\approx 9.6\\text{ m}$ from the curve."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $\\text{IQR} = Q_3 - Q_1 \\approx 9.6 - 8.7 \\approx 0.9\\text{ m}$."
+        }
+      ],
+      "solution": "$Q_1$ is the 25th percentile. As $25\\%$ of $164$ is $41$, we start with cumulative frequency $41$ and find the corresponding height: from the graph, $Q_1 \\approx 8.7\\text{ m}$. $Q_3$ is the 75th percentile. As $75\\%$ of $164$ is $123$, we start with cumulative frequency $123$ and find the corresponding height: from the graph, $Q_3 \\approx 9.6\\text{ m}$. Therefore, $\\text{IQR} = Q_3 - Q_1 \\approx 9.6 - 8.7 \\approx 0.9\\text{ m}$.",
+      "ai_explanation": {
+        "concept_rule": "$Q_1$ and $Q_3$ are the 25th and 75th percentiles on the ogive, and $\\text{IQR} = Q_3 - Q_1$.",
+        "step_by_step": [
+          "Calculate $0.25 \\times 164 = 41$ and read across to the curve to find $Q_1 \\approx 8.7\\text{ m}$.",
+          "Calculate $0.75 \\times 164 = 123$ and read across to the curve to find $Q_3 \\approx 9.6\\text{ m}$.",
+          "Subtract $Q_1$ from $Q_3$: $9.6 - 8.7 = 0.9\\text{ m}$."
+        ],
+        "common_pitfalls": "Confusing the vertical axis positions ($41$ and $123$) with the quartile values themselves."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Estimate the 90th percentile. Interpret your answer.",
+      "final_answer": "$\\approx 10.2\\text{ m}$ (meaning 90% of trees are shorter than about $10.2\\text{ m}$)",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate $90\\%$ of $164 = 147.6$ and read horizontally from the vertical axis to the curve."
+        },
+        {
+          "code": "A1",
+          "desc": "Read the 90th percentile $\\approx 10.2\\text{ m}$ and interpret its meaning in context."
+        }
+      ],
+      "solution": "As $90\\%$ of $164$ is $147.6$, we start with the cumulative frequency $147.6$ and find the corresponding height. The 90th percentile $\\approx 10.2\\text{ m}$, which means that $90\\%$ of trees are shorter than about $10.2\\text{ m}$.",
+      "ai_explanation": {
+        "concept_rule": "The $p$-th percentile is the value below which $p\\%$ of the observations fall, read from $\\frac{p}{100} \\times n$ on the cumulative frequency axis.",
+        "step_by_step": [
+          "Compute $0.90 \\times 164 = 147.6$.",
+          "Locate $147.6$ on the cumulative frequency axis, move horizontally to the curve, and read down to find $\\approx 10.2\\text{ m}$.",
+          "Interpret the result in context: $90\\%$ of trees are shorter than about $10.2\\text{ m}$."
+        ],
+        "common_pitfalls": "Interpreting the 90th percentile as saying 90% of trees are taller than $10.2\\text{ m}$ instead of shorter."
+      }
+    }
+  ]
+}

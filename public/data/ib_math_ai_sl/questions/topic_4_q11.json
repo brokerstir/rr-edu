@@ -1,0 +1,104 @@
+{
+  "id": "topic_4_q11",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 11,
+  "question_text": "An art gallery has added two new exhibits alongside their permanent collection. The number of tickets sold for each exhibit was counted every day for a month: Exhibit A: $42, 49, 55, 48, 62, 81, 91, 50, 60, 59, 47, 73, 84, 89, 55, 59, 35, 42, 51, 83, 75, 28, 30, 19, 39, 45, 69, 65, 27, 32$. Exhibit B: $59, 51, 60, 44, 57, 90, 98, 50, 62, 55, 44, 62, 75, 99, 57, 57, 49, 53, 71, 70, 68, 32, 33, 24, 47, 43, 61, 42, 52, 46$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Find the mean number of visitors for each exhibit",
+      "final_answer": "Exhibit A: $54.8$ visitors; Exhibit B: $57.0$ visitors",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate mean for exhibit A: $\\frac{1644}{30}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $54.8$ visitors for exhibit A"
+        },
+        {
+          "code": "M1",
+          "desc": "Calculate mean for exhibit B: $\\frac{1711}{30}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain approximately $57.0$ visitors for exhibit B"
+        }
+      ],
+      "solution": "Mean number of visitors for exhibit A $= \\frac{42 + 49 + 55 + 48 + \\dots + 32}{30} = \\frac{1644}{30} = 54.8$ visitors. Mean number of visitors for exhibit B $= \\frac{59 + 51 + 60 + 44 + \\dots + 46}{30} = \\frac{1711}{30} \\approx 57.0$ visitors.",
+      "ai_explanation": {
+        "concept_rule": "The mean of a data set is $\\bar{x} = \\frac{\\sum x}{n}$, where $\\sum x$ is the total of all values and $n$ is the number of values.",
+        "step_by_step": [
+          "Sum all $30$ visitor counts for exhibit A to get $1644$, then divide by $30$: $\\frac{1644}{30} = 54.8$ visitors.",
+          "Sum all $30$ visitor counts for exhibit B to get $1711$, then divide by $30$: $\\frac{1711}{30} \\approx 57.033 \\approx 57.0$ visitors."
+        ],
+        "common_pitfalls": "Rounding $57.033$ to $57$ instead of retaining the trailing zero ($57.0$) for 3 significant figures / 1 decimal place consistency."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Find the median number of visitors for each exhibit.",
+      "final_answer": "Exhibit A: $53$ visitors; Exhibit B: $56$ visitors",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find median position for $n = 30$: $\\frac{30+1}{2} = 15.5$ (average of 15th and 16th ordered values)"
+        },
+        {
+          "code": "M1",
+          "desc": "Order exhibit A data and average 15th ($51$) and 16th ($55$) values"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain median $= 53$ visitors for exhibit A"
+        },
+        {
+          "code": "M1",
+          "desc": "Order exhibit B data and average 15th ($55$) and 16th ($57$) values"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain median $= 56$ visitors for exhibit B"
+        }
+      ],
+      "solution": "As $n = 30$, and $\\frac{n+1}{2} = 15.5$, for both data sets, the median is the average of the 15th and 16th ordered data values. For exhibit A, the ordered data set is: $19, 27, 28, 30, 32, 35, 39, 42, 42, 45, 47, 48, 49, 50, 51, 55, 55, 59, 59, 60, 62, 65, 69, 73, 75, 81, 83, 84, 89, 91$. The 15th value is $51$ and the 16th value is $55$. $\\therefore \\text{median} = \\frac{51 + 55}{2} = 53$ visitors. For exhibit B, the ordered data set is: $24, 32, 33, 42, 43, 44, 44, 46, 47, 49, 50, 51, 52, 53, 55, 57, 57, 57, 59, 60, 61, 62, 62, 68, 70, 71, 75, 90, 98, 99$. The 15th value is $55$ and the 16th value is $57$. $\\therefore \\text{median} = \\frac{55 + 57}{2} = 56$ visitors.",
+      "ai_explanation": {
+        "concept_rule": "When a data set has an even number of values ($n$), the median is the mean (average) of the two middle ordered values at positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$.",
+        "step_by_step": [
+          "Compute the median position: $\\frac{30 + 1}{2} = 15.5$, meaning average the 15th and 16th values.",
+          "Order exhibit A's $30$ values; locate 15th ($51$) and 16th ($55$). Average them: $\\frac{51 + 55}{2} = 53$ visitors.",
+          "Order exhibit B's $30$ values; locate 15th ($55$) and 16th ($57$). Average them: $\\frac{55 + 57}{2} = 56$ visitors."
+        ],
+        "common_pitfalls": "Dropping duplicate values when ordering the data sets, or taking just the 15th value as the median."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Which exhibit was more popular? Explain your answer.",
+      "final_answer": "Exhibit B was more popular",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify Exhibit B as more popular"
+        },
+        {
+          "code": "R1",
+          "desc": "Justify using both the higher mean ($57.0 > 54.8$) and higher median ($56 > 53$)"
+        }
+      ],
+      "solution": "Exhibit B was more popular as the mean and median are both higher for exhibit B than for exhibit A.",
+      "ai_explanation": {
+        "concept_rule": "When comparing two data sets, comparing measures of centre (mean and median) helps determine which group typically achieves higher values.",
+        "step_by_step": [
+          "Compare the means: Exhibit B ($57.0$) $>$ Exhibit A ($54.8$).",
+          "Compare the medians: Exhibit B ($56$) $>$ Exhibit A ($53$).",
+          "Conclude that Exhibit B was more popular because both measures of centre are higher."
+        ],
+        "common_pitfalls": "Comparing the data sets using only one measure without referencing both the mean and median found in part a."
+      }
+    }
+  ]
+}

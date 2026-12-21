@@ -1,0 +1,60 @@
+{
+  "id": "topic_4_q65",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 65,
+  "question_text": "",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "If 3 coins are tossed, find the probability that two fall heads and the other falls tails.",
+      "final_answer": "$\\frac{3}{8}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Lists all favourable outcomes (HHT, HTH, THH) and computes each probability as $(\\frac{1}{2})^3 = \\frac{1}{8}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Sums to obtain $\\frac{3}{8}$."
+        }
+      ],
+      "solution": "Let H represent a head and T represent a tail. $P(\\text{2 heads and 1 tail}) = P(\\text{HHT, HTH, or THH}) = \\frac{1}{2}\\times\\frac{1}{2}\\times\\frac{1}{2} + \\frac{1}{2}\\times\\frac{1}{2}\\times\\frac{1}{2} + \\frac{1}{2}\\times\\frac{1}{2}\\times\\frac{1}{2} = \\frac{1}{8} + \\frac{1}{8} + \\frac{1}{8} = \\frac{3}{8}$.",
+      "ai_explanation": {
+        "concept_rule": "Mutually exclusive compound events with independent coin tosses.",
+        "step_by_step": [
+          "List all distinct sequences having 2 heads and 1 tail: HHT, HTH, THH (3 outcomes).",
+          "Calculate the probability of each sequence: $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$.",
+          "Add the probabilities: $\\frac{1}{8} + \\frac{1}{8} + \\frac{1}{8} = \\frac{3}{8}$."
+        ],
+        "common_pitfalls": "Only calculating the probability of one ordering (e.g. HHT) and forgetting to multiply by the 3 possible arrangements."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Suppose 3 coins are tossed 400 times. On how many occasions would you expect to see exactly one tail?",
+      "final_answer": "$150$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Applies expected frequency formula $np = 400 \\times \\frac{3}{8}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains $150$ times."
+        }
+      ],
+      "solution": "Given $n = 400$ times and $p = P(\\text{exactly 1 tail}) = \\frac{3}{8}$ (from a), you would expect to see exactly one tail $np = 400 \\times \\frac{3}{8} = 150$ times.",
+      "ai_explanation": {
+        "concept_rule": "Expected frequency equals number of trials multiplied by probability of the event: $np$.",
+        "step_by_step": [
+          "Note that having ``exactly 1 tail'' in 3 tosses is identical to having ``2 heads and 1 tail'', so $p = \\frac{3}{8}$ from part a.",
+          "Multiply $n = 400$ by $p = \\frac{3}{8}$.",
+          "Compute $400 \\div 8 = 50$, then $50 \\times 3 = 150$."
+        ],
+        "common_pitfalls": "Recomputing an incorrect probability instead of recognising that ``exactly 1 tail'' is the same event as part a."
+      }
+    }
+  ]
+}

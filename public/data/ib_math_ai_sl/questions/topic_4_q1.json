@@ -1,0 +1,60 @@
+{
+  "id": "topic_4_q1",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 1,
+  "question_text": "Gerard wants to estimate the average height of the 500 students at his school. He randomly selects a sample of 10 students, and uses a tape measure to find the height of each student. Explain why this approach may produce a:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "coverage error",
+      "final_answer": "Coverage error",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that a sample size of 10 from 500 is far too small"
+        },
+        {
+          "code": "A1",
+          "desc": "Identify the potential error as a coverage error"
+        }
+      ],
+      "solution": "The sample size of only 10 students from a total of 500 is far too small, so this approach may produce a coverage error.",
+      "ai_explanation": {
+        "concept_rule": "A coverage error occurs when a sample does not adequately represent the entire population, often because the sample size is too small or excludes certain groups.",
+        "step_by_step": [
+          "Compare the sample size (10 students) to the total population (500 students).",
+          "Recognise that 10 out of 500 (only 2%) is too small to reliably capture the variation in the population.",
+          "Conclude that this inadequate representation can lead to a coverage error."
+        ],
+        "common_pitfalls": "Confusing coverage error (sample fails to represent the population) with measurement error (inaccurate data recording)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "measurement error.",
+      "final_answer": "Measurement error",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Explain that estimating heights with the tape measure introduces inaccuracy magnified by the small sample size"
+        },
+        {
+          "code": "A1",
+          "desc": "Identify the potential error as a measurement error"
+        }
+      ],
+      "solution": "The tape measure only allows Gerard to estimate the exact height of each student. With only 10 students being measured, any errors will significantly impact the results, so this approach may produce a measurement error.",
+      "ai_explanation": {
+        "concept_rule": "A measurement error occurs when data values are inaccurately collected or recorded due to imprecise instruments, estimation, or human error.",
+        "step_by_step": [
+          "Note that the tape measure only permits estimation rather than exact height measurement.",
+          "Observe that in a very small sample of 10 students, even minor inaccuracies heavily skew the overall results.",
+          "Conclude that this may produce a measurement error."
+        ],
+        "common_pitfalls": "Forgetting to mention how the small sample size amplifies the impact of individual measurement inaccuracies."
+      }
+    }
+  ]
+}

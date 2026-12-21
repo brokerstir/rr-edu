@@ -1,0 +1,76 @@
+{
+  "id": "topic_4_q12",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 12,
+  "question_text": "",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "The mean of $7$ integers is $14$. In ascending order, the integers are $9, 10, a, 13, b, 16, 21$. Find the values of $a$ and $b$.",
+      "final_answer": "$a = 13$ and $b = 16$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up equation using mean: $\\frac{9 + 10 + a + 13 + b + 16 + 21}{7} = 14$"
+        },
+        {
+          "code": "M1",
+          "desc": "Simplify to find $a + b = 29$"
+        },
+        {
+          "code": "R1",
+          "desc": "Apply ordering integer bounds $10 \\le a \\le 13$ and $13 \\le b \\le 16$"
+        },
+        {
+          "code": "A1",
+          "desc": "Deduce unique solution $a = 13$ and $b = 16$"
+        }
+      ],
+      "solution": "$\\frac{9 + 10 + a + 13 + b + 16 + 21}{7} = 14 \\therefore \\frac{69 + a + b}{7} = 14 \\therefore 69 + a + b = 98 \\therefore a + b = 29$. Now, $a$ and $b$ are integers such that $10 \\le a \\le 13$ and $13 \\le b \\le 16$. $\\therefore$ the only possible solution is $a = 13$ and $b = 16$.",
+      "ai_explanation": {
+        "concept_rule": "Combine the algebraic mean formula with ordering constraints on a sorted data set to narrow down unknown integer values.",
+        "step_by_step": [
+          "Write the mean equation: $\\frac{9 + 10 + a + 13 + b + 16 + 21}{7} = 14$.",
+          "Combine the known numbers: $9 + 10 + 13 + 16 + 21 = 69$, so $\\frac{69 + a + b}{7} = 14$.",
+          "Multiply both sides by $7$: $69 + a + b = 98$, giving $a + b = 29$.",
+          "Use the ascending order of the data set to bound the integers: $10 \\le a \\le 13$ and $13 \\le b \\le 16$.",
+          "Since the maximum possible sum is $13 + 16 = 29$, the unique solution is $a = 13$ and $b = 16$."
+        ],
+        "common_pitfalls": "Using strict inequalities ($10 < a < 13$) instead of allowing equality ($10 \\le a \\le 13$), since repeated values are permitted in a data set."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "In ascending order, a set of six numbers are: $1, 5, 9, 11, 16, p$. The mean of the six numbers is the same as their median. Find $p$.",
+      "final_answer": "$p = 18$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find median using the 3rd and 4th ordered values: $\\frac{9 + 11}{2} = 10$"
+        },
+        {
+          "code": "M1",
+          "desc": "Set mean equal to median: $\\frac{1 + 5 + 9 + 11 + 16 + p}{6} = 10$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve $42 + p = 60$ to obtain $p = 18$"
+        }
+      ],
+      "solution": "Since $n = 6$, $\\frac{n+1}{2} = 3.5$. So the median is the average of the 3rd and 4th ordered data values. The ordered data set is: $1, 5, 9, 11, 16, p$. The two middle data values are $9$ and $11$. $\\therefore \\text{median} = \\frac{9 + 11}{2} = 10$. Now, $\\frac{1 + 5 + 9 + 11 + 16 + p}{6} = 10 \\therefore \\frac{42 + p}{6} = 10 \\therefore 42 + p = 60 \\therefore p = 18$.",
+      "ai_explanation": {
+        "concept_rule": "When the mean equals the median, compute the known median first, then equate the algebraic expression for the mean to that value and solve for the unknown.",
+        "step_by_step": [
+          "Identify $n = 6$, so the median is at position $\\frac{6+1}{2} = 3.5$ (average of the 3rd and 4th values).",
+          "From the ordered list $1, 5, 9, 11, 16, p$, the middle values are $9$ and $11$.",
+          "Compute the median: $\\frac{9 + 11}{2} = 10$.",
+          "Set the mean equal to $10$: $\\frac{1 + 5 + 9 + 11 + 16 + p}{6} = 10$.",
+          "Simplify to $\\frac{42 + p}{6} = 10$, multiply by $6$ to get $42 + p = 60$, and solve: $p = 18$."
+        ],
+        "common_pitfalls": "Arithmetic error when summing $1 + 5 + 9 + 11 + 16 = 42$ or dividing by $5$ instead of $6$."
+      }
+    }
+  ]
+}

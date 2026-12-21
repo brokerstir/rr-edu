@@ -1,0 +1,87 @@
+{
+  "id": "topic_4_q96",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 96,
+  "question_text": "A survey of people found the following preferences for flavoured milk: Adult: Chocolate = 26, Coffee = 30, Strawberry = 15, Caramel = 12; Child: Chocolate = 40, Coffee = 12, Strawberry = 15, Caramel = 10. It is claimed that the preferred flavour is independent of age.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Write suitable null and alternative hypotheses for a $\\chi^2$ test for independence.",
+      "final_answer": "$H_0$: Preferred milk flavour and age are independent. $H_1$: Preferred milk flavour and age are not independent.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly state the null hypothesis $H_0$: Preferred milk flavour and age are independent."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the alternative hypothesis $H_1$: Preferred milk flavour and age are not independent."
+        }
+      ],
+      "solution": "$H_0$: Preferred milk flavour and age are independent. $H_1$: Preferred milk flavour and age are not independent.",
+      "ai_explanation": {
+        "concept_rule": "In a $\\chi^2$ test for independence, the null hypothesis $H_0$ always asserts that the two categorical variables are independent, while the alternative hypothesis $H_1$ asserts that they are not independent (i.e., dependent or associated).",
+        "step_by_step": [
+          "Identify the two categorical variables: preferred milk flavour and age.",
+          "Write $H_0$ stating the two variables are independent.",
+          "Write $H_1$ stating the two variables are not independent."
+        ],
+        "common_pitfalls": "Reversing $H_0$ and $H_1$, or writing vague hypotheses that do not explicitly name both variables."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the value of the test statistic $\\chi^2_{\\mathrm{calc}}$.",
+      "final_answer": "$\\chi^2_{\\text{calc}} \\approx 10.7$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enter the observed frequency contingency table into a $2 \\times 4$ matrix on a GDC."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain the test statistic $\\chi^2_{\\text{calc}} \\approx 10.7$ ($10.6557856$)."
+        }
+      ],
+      "solution": "Enter the observed frequencies into Matrix A ($2 \\times 4$): Row 1: $26, 30, 15, 12$; Row 2: $40, 12, 15, 10$. Run the $\\chi^2$ Test (Two-Way) using Observed: Mat A and Expected: Mat B. The GDC output gives $\\chi^2 = 10.6557856$, $p = 0.01374051$, and $\\text{df} = 3$. Using technology, the value of the test statistic is $\\chi^2_{\\text{calc}} \\approx 10.7$.",
+      "ai_explanation": {
+        "concept_rule": "The chi-squared test for independence measures the discrepancy between observed ($O$) and expected ($E$) frequencies using $\\chi^2_{\\text{calc}} = \\sum \\frac{(O - E)^2}{E}$. A graphing display calculator (GDC) computes this directly from the observed contingency table matrix.",
+        "step_by_step": [
+          "Input the observed frequency values into a $2 \\times 4$ matrix (Mat A) without including the row or column totals.",
+          "Select the 2-way $\\chi^2$ Test on the calculator and specify Mat A as the Observed matrix.",
+          "Execute the test to obtain $\\chi^2 = 10.6557856$, $p = 0.01374051$, and $\\text{df} = 3$.",
+          "Round the calculated test statistic to 3 significant figures: $\\chi^2_{\\text{calc}} \\approx 10.7$."
+        ],
+        "common_pitfalls": "Do not include the row or column sum totals inside the matrix entered into the calculator, as this creates extra rows or columns and produces an incorrect test statistic and degrees of freedom."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Given $\\chi^2_{\\mathrm{crit}} = 7.81$, is there evidence at a 5% significance level to support the claim?",
+      "final_answer": "Reject $H_0$; preferred milk flavour is not independent of age at a $5\\%$ significance level.",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Compare $\\chi^2_{\\text{calc}}$ with $\\chi^2_{\\text{crit}}$ ($10.7 > 7.81$) to justify rejecting $H_0$."
+        },
+        {
+          "code": "A1",
+          "desc": "State the conclusion in context: preferred milk flavour is not independent of age at a $5\\%$ significance level."
+        }
+      ],
+      "solution": "Since $\\chi^2_{\\text{calc}} > \\chi^2_{\\text{crit}} = 7.81$, we have enough evidence to reject $H_0$ in favour of $H_1$ on a $5\\%$ significance level. We conclude that preferred milk flavour is not independent of age at a $5\\%$ significance level.",
+      "ai_explanation": {
+        "concept_rule": "In a chi-squared test for independence, if the calculated test statistic exceeds the critical value ($\\chi^2_{\\text{calc}} > \\chi^2_{\\text{crit}}$), we reject the null hypothesis $H_0$ in favour of the alternative hypothesis $H_1$.",
+        "step_by_step": [
+          "Compare the calculated test statistic ($\\chi^2_{\\text{calc}} \\approx 10.7$) with the given critical value ($\\chi^2_{\\text{crit}} = 7.81$).",
+          "Note that $10.7 > 7.81$, so the test statistic falls in the rejection region.",
+          "Reject $H_0$ in favour of $H_1$ at the $5\\%$ significance level.",
+          "Write the final conclusion clearly in the context of the variables: preferred milk flavour is not independent of age."
+        ],
+        "common_pitfalls": "Always state the inequality comparison clearly and express the conclusion in the context of the question rather than stopping at 'reject $H_0$'. Also avoid writing 'accept $H_1$'; instead say 'reject $H_0$ in favour of $H_1$'."
+      }
+    }
+  ]
+}

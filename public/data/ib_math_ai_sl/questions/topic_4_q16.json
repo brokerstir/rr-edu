@@ -1,0 +1,107 @@
+{
+  "id": "topic_4_q16",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 16,
+  "question_text": "The frequency table alongside shows the number of cars owned by different families. Table (Number of cars | Frequency): 0 | 78; 1 | 117; 2 | 69; 3 | 18; 4 | 2; Total | 284.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Add a column to the table showing the cumulative frequency values.",
+      "final_answer": "Cumulative frequencies: $78, 195, 264, 282, 284$ (Total frequency: $284$)",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Adds each frequency successively to form the cumulative frequency column."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtains cumulative frequencies 78, 195, 264, 282, 284 and total frequency 284."
+        }
+      ],
+      "solution": "Table rows (Number of cars, Frequency, Cumulative frequency): $(0, 78, 78)$, $(1, 117, 195)$, $(2, 69, 264)$, $(3, 18, 282)$, $(4, 2, 284)$. Total frequency $= 284$.",
+      "ai_explanation": {
+        "concept_rule": "Cumulative frequency is the running total of frequencies up to and including the current row.",
+        "step_by_step": [
+          "Start with the first frequency: $78$.",
+          "Add the next frequency: $78 + 117 = 195$.",
+          "Continue adding sequentially: $195 + 69 = 264$, $264 + 18 = 282$, $282 + 2 = 284$.",
+          "Check that the final cumulative frequency equals the total frequency ($284$)."
+        ],
+        "common_pitfalls": "Arithmetic errors while adding running totals or failing to verify that the final cumulative frequency matches the sum of the frequency column."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "For this data set, calculate the: mean",
+      "final_answer": "$\\approx 1.12\\text{ cars}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Uses $\\bar{x} = \\frac{\\sum xf}{\\sum f}$ with correct products summing to 317 and dividing by 284."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly rounds the mean to approximately 1.12 cars."
+        }
+      ],
+      "solution": "$\\text{mean} = \\frac{0 \\times 78 + 1 \\times 117 + 2 \\times 69 + 3 \\times 18 + 4 \\times 2}{284} = \\frac{317}{284} \\approx 1.12\\text{ cars}$.",
+      "ai_explanation": {
+        "concept_rule": "Compute the mean of a frequency distribution by summing all $xf$ products and dividing by the total frequency $\\sum f$.",
+        "step_by_step": [
+          "Calculate the sum of products: $0 + 117 + 138 + 54 + 8 = 317$.",
+          "Divide by the total frequency $284$: $\\frac{317}{284} \\approx 1.1162$.",
+          "Round to 3 significant figures to get $1.12\\text{ cars}$."
+        ],
+        "common_pitfalls": "Omitting the $0 \\times 78$ term from the denominator count (dividing by $206$ instead of $284$)."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "For this data set, calculate the: median",
+      "final_answer": "$1\\text{ car}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Finds median position $\\frac{284+1}{2} = 142.5$."
+        },
+        {
+          "code": "A1",
+          "desc": "Uses cumulative frequencies to identify the 142nd and 143rd values as 1 car and calculates median = 1 car."
+        }
+      ],
+      "solution": "There are $284$ data values, so $n = 284$. $\\frac{n+1}{2} = 142.5$, so the median is the average of the 142nd and 143rd ordered data values. From the cumulative frequency column, the 79th to 195th ordered data values are $1$ car. Therefore, the 142nd and 143rd data values are $1$ car. Therefore, $\\text{median} = \\frac{1 + 1}{2} = 1\\text{ car}$.",
+      "ai_explanation": {
+        "concept_rule": "For even $n$, locate the two middle ranks using $\\frac{n+1}{2}$ and read their corresponding data values from the cumulative frequency column.",
+        "step_by_step": [
+          "Calculate $\\frac{284 + 1}{2} = 142.5$, so look for the 142nd and 143rd values.",
+          "Use the cumulative frequencies: $78$ values are $0$, and values $79$ through $195$ are $1$.",
+          "Both the 142nd and 143rd values are $1$ car.",
+          "Average them: $\\frac{1+1}{2} = 1\\text{ car}$."
+        ],
+        "common_pitfalls": "Rounding $142.5$ to $143$ without checking both surrounding values, or confusing the cumulative frequency with the car count."
+      }
+    },
+    {
+      "subpart": "b iii",
+      "stem": "For this data set, calculate the: mode.",
+      "final_answer": "$1\\text{ car}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identifies maximum frequency 117 and reports the corresponding mode, 1 car."
+        }
+      ],
+      "solution": "Looking down the frequency column, the highest frequency is $117$. This corresponds to $1$ car, so the mode is $1$ car.",
+      "ai_explanation": {
+        "concept_rule": "The mode is the observation value associated with the highest frequency.",
+        "step_by_step": [
+          "Locate the highest frequency in the table, which is $117$.",
+          "Read the corresponding number of cars, which is $1$."
+        ],
+        "common_pitfalls": "Writing $117$ as the mode instead of $1$ car."
+      }
+    }
+  ]
+}

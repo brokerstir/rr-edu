@@ -1,0 +1,107 @@
+{
+  "id": "topic_4_q34",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 34,
+  "question_text": "Consider the following data on farm production. Table: Monthly rainfall (mm): 5, 10, 15, 20, 25, 30 | Crop yield (tonnes): 14, 21, 29, 31, 30, 28.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate Pearson's correlation coefficient $r$.",
+      "final_answer": "$r \\approx 0.795$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Entering rainfall ($x$) and crop yield ($y$) into a calculator and running linear regression."
+        },
+        {
+          "code": "A1",
+          "desc": "Correct value $r \\approx 0.795$ (from $0.79505891$)."
+        }
+      ],
+      "solution": "Using technology (LinearReg $ax + b$): $a = 0.56571428$, $b = 15.6$, $r = 0.79505891$, $r^2 = 0.63211867$, $MSe = 20.3714285$. So, $r \\approx 0.795$.",
+      "ai_explanation": {
+        "concept_rule": "Pearson's correlation coefficient $r$ can be computed algebraically for any paired data set, regardless of whether the underlying trend is linear.",
+        "step_by_step": [
+          "Enter Monthly rainfall ($5, 10, 15, 20, 25, 30$) into List 1.",
+          "Enter Crop yield ($14, 21, 29, 31, 30, 28$) into List 2.",
+          "Run LinearReg($ax + b$) and read $r = 0.79505891$.",
+          "Round to 3 significant figures to obtain $r \\approx 0.795$."
+        ],
+        "common_pitfalls": "Make sure rainfall is entered as $x$ (explanatory variable) and crop yield as $y$ (response variable), though $r$ itself is symmetric."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "What does the value of $r$ suggest about the nature and strength of the relationship between monthly rainfall and crop yield?",
+      "final_answer": "A moderate, positive relationship may exist between crop yield and rainfall.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Interpreting $r \\approx 0.795$ as suggesting a moderate, positive relationship between crop yield and rainfall."
+        }
+      ],
+      "solution": "Based solely on $r \\approx 0.795$, a moderate, positive relationship may exist between crop yield and rainfall.",
+      "ai_explanation": {
+        "concept_rule": "Before examining the scatter plot, an $r$-value near $0.8$ suggests a moderate positive linear correlation.",
+        "step_by_step": [
+          "Check the sign of $r$: positive ($+$).",
+          "Check the magnitude of $r$: $0.795$ falls in the moderate range.",
+          "Describe the tentative relationship between crop yield and rainfall."
+        ],
+        "common_pitfalls": "This conclusion is only tentative until verified by visually inspecting the scatter diagram."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Draw the scatter diagram for the data.",
+      "final_answer": "Scatter diagram plotting $(5, 14), (10, 21), (15, 29), (20, 31), (25, 30), (30, 28)$.",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Appropriately scaled and labelled axes for rainfall (mm) and crop yield (tonnes)."
+        },
+        {
+          "code": "A1",
+          "desc": "All six points accurately plotted showing a curved pattern."
+        }
+      ],
+      "solution": "Draw axes with rainfall (mm) on the horizontal axis ($0$ to $30$) and crop yield (tonnes) on the vertical axis ($0$ to $40$). Plot the six points: $(5, 14)$, $(10, 21)$, $(15, 29)$, $(20, 31)$, $(25, 30)$, and $(30, 28)$.",
+      "ai_explanation": {
+        "concept_rule": "Always inspect a scatter diagram alongside $r$ to check whether the data actually follows a linear shape.",
+        "step_by_step": [
+          "Label the horizontal axis rainfall (mm) from $0$ to $30$ and vertical axis crop yield (tonnes) from $0$ to $40$.",
+          "Plot each coordinate pair carefully.",
+          "Observe that crop yield rises to a peak around $20$ mm and then begins to decrease."
+        ],
+        "common_pitfalls": "Do not force a straight line through clearly curved data."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Explain why Pearson's correlation coefficient may not be an appropriate measure for the data.",
+      "final_answer": "Pearson's correlation coefficient may not be appropriate because the relationship is not linear.",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "Observing from the scatter diagram that the relationship does not appear to be linear."
+        },
+        {
+          "code": "A1",
+          "desc": "Concluding that Pearson's correlation coefficient may not be appropriate for this data."
+        }
+      ],
+      "solution": "The relationship between rainfall and crop yield does not appear to be linear and so Pearson's correlation coefficient may not be appropriate for this data.",
+      "ai_explanation": {
+        "concept_rule": "Pearson's correlation coefficient $r$ only measures linear association; it can be misleading for curved (non-linear) relationships.",
+        "step_by_step": [
+          "Look at the scatter diagram from part c: the points curve upward and then downward.",
+          "Recognise that a straight line does not model this trend well.",
+          "Conclude that Pearson's $r$ is not appropriate for summarising this non-linear relationship."
+        ],
+        "common_pitfalls": "Never rely on a large $|r|$ alone to claim linearity—always verify visually using the scatter plot."
+      }
+    }
+  ]
+}

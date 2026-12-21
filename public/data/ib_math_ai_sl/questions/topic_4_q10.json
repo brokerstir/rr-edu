@@ -1,0 +1,82 @@
+{
+  "id": "topic_4_q10",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 10,
+  "question_text": "The number of customers entering a convenience store each hour on a particular day were: $14, 23, 26, 34, 24, 18, 26, 16, 25$. Without using technology, find the following of the data:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "mode",
+      "final_answer": "$26$ customers",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify $26$ customers as the mode because it occurs most often"
+        }
+      ],
+      "solution": "$26$ is the data value which occurs most often, so the mode is $26$ customers.",
+      "ai_explanation": {
+        "concept_rule": "The mode of a data set is the value that appears most frequently.",
+        "step_by_step": [
+          "Inspect the data set for repeated values: $14, 16, 18, 23, 24, 25, 26, 26, 34$.",
+          "Observe that $26$ appears twice while all other values appear once.",
+          "State the mode as $26$ customers."
+        ],
+        "common_pitfalls": "Forgetting to include the unit ('customers')."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "median",
+      "final_answer": "$24$ customers",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Order the data set and find the median position $\\frac{n+1}{2} = \\frac{9+1}{2} = 5$"
+        },
+        {
+          "code": "A1",
+          "desc": "Identify the 5th ordered value as $24$ customers"
+        }
+      ],
+      "solution": "As $n = 9$, $\\frac{n+1}{2} = 5$. The ordered data set is: $14, 16, 18, 23, 24, 25, 26, 26, 34$. The 5th value is $24$. $\\therefore \\text{median} = 24$ customers.",
+      "ai_explanation": {
+        "concept_rule": "To find the median of $n$ data values, arrange them in ascending order and find the value at position $\\frac{n+1}{2}$.",
+        "step_by_step": [
+          "Count the data values: $n = 9$.",
+          "Compute the median position: $\\frac{9+1}{2} = 5$ (the 5th value).",
+          "Order the data from smallest to largest: $14, 16, 18, 23, 24, 25, 26, 26, 34$.",
+          "Select the 5th value: $24$ customers."
+        ],
+        "common_pitfalls": "Finding the middle value of the unordered data set instead of sorting it first."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "mean",
+      "final_answer": "$22.9$ customers",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Divide sum of all 9 data values by 9: $\\frac{206}{9}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain approximately $22.9$ customers"
+        }
+      ],
+      "solution": "$\\text{mean} = \\frac{14 + 23 + \\dots + 16 + 25}{9} = \\frac{206}{9} \\approx 22.9$ customers.",
+      "ai_explanation": {
+        "concept_rule": "The arithmetic mean equals the sum of all data values divided by the number of data values: $\\bar{x} = \\frac{\\sum x}{n}$.",
+        "step_by_step": [
+          "Sum all 9 data values: $14 + 16 + 18 + 23 + 24 + 25 + 26 + 26 + 34 = 206$.",
+          "Divide the sum by $n = 9$: $\\frac{206}{9} \\approx 22.889$.",
+          "Round to 3 significant figures (1 decimal place): $22.9$ customers."
+        ],
+        "common_pitfalls": "Leaving out the repeated value $26$ when summing or dividing by $8$ instead of $9$."
+      }
+    }
+  ]
+}

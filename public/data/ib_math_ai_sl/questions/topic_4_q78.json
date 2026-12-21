@@ -1,0 +1,93 @@
+{
+  "id": "topic_4_q78",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 78,
+  "question_text": "A multiple choice test consists of 30 questions with 5 answers to choose from. For each question, only one choice is correct. Let $Y$ be the number of correct answers chosen if each answer is randomly guessed.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the mean $\\mu$ and standard deviation $\\sigma$ of $Y$.",
+      "final_answer": "$\\mu = 6, \\sigma \\approx 2.19$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Calculate the mean $\\mu = 30 \\times \\frac{1}{5} = 6$."
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute $n=30, p=\\frac{1}{5}, 1-p=\\frac{4}{5}$ into $\\sigma = \\sqrt{np(1-p)}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $\\sigma = \\sqrt{\\frac{24}{5}} \\approx 2.19$."
+        }
+      ],
+      "solution": "Given $Y \\sim \\text{B}\\left(30, \\frac{1}{5}\\right)$, $\\mu = np = 30 \\times \\frac{1}{5} = 6$, and $\\sigma = \\sqrt{np(1-p)} = \\sqrt{30 \\times \\frac{1}{5} \\times \\frac{4}{5}} = \\sqrt{\\frac{24}{5}} \\approx 2.19$.",
+      "ai_explanation": {
+        "concept_rule": "For $Y \\sim \\text{B}(n, p)$, $\\mu = np$ and $\\sigma = \\sqrt{np(1-p)}$.",
+        "step_by_step": [
+          "Compute mean: $\\mu = 30 \\times \\frac{1}{5} = 6$.",
+          "Compute variance: $np(1-p) = 6 \\times \\frac{4}{5} = \\frac{24}{5} = 4.8$.",
+          "Take the square root: $\\sigma = \\sqrt{\\frac{24}{5}} \\approx 2.19$."
+        ],
+        "common_pitfalls": "Keep the exact value $\\sqrt{\\frac{24}{5}}$ for subsequent calculations to avoid rounding errors in part c."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find $\\mathrm{P}(Y = 20)$.",
+      "final_answer": "$3.38 \\times 10^{-8}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply binomial point distribution for $Y=20$ with $n=30, p=\\frac{1}{5}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly evaluate and round to 3 significant figures ($3.38 \\times 10^{-8}$)."
+        }
+      ],
+      "solution": "Using technology, $\\text{BinomialPD}\\left(20, 30, \\frac{1}{5}\\right) = 3.382767959 \\times 10^{-8}$. Therefore, $P(Y = 20) \\approx 3.38 \\times 10^{-8}$.",
+      "ai_explanation": {
+        "concept_rule": "Exact binomial probabilities $P(Y = y)$ are computed directly using `BinomialPD(y, n, p)`.",
+        "step_by_step": [
+          "Enter `BinomialPD(20, 30, 1/5)` into the calculator.",
+          "Read the scientific notation output carefully: $3.382767959 \\times 10^{-8}$.",
+          "Round to $3$ significant figures: $3.38 \\times 10^{-8}$."
+        ],
+        "common_pitfalls": "Do not ignore the exponent $\\times 10^{-8}$ at the end of the calculator display and mistakenly write $3.38$ (which is impossible for a probability)."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find $\\mathrm{P}(Y \\geq \\mu + 2\\sigma)$.",
+      "final_answer": "$0.0256$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate the threshold $\\mu + 2\\sigma = 6 + 2\\sqrt{\\frac{24}{5}} \\approx 10.38$."
+        },
+        {
+          "code": "M1",
+          "desc": "Recognise that since $Y$ is discrete, $P(Y \\geq 10.38) = P(Y \\geq 11)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate using technology to obtain $0.0256$ (3 s.f.)."
+        }
+      ],
+      "solution": "$P(Y \\geq \\mu + 2\\sigma) = P\\left(Y \\geq 6 + 2\\sqrt{\\frac{24}{5}}\\right)$ (from a). Since $6 + 2\\sqrt{\\frac{24}{5}} \\approx 10.38$ and $Y$ is a discrete integer random variable, $P(Y \\geq \\mu + 2\\sigma) = P(Y \\geq 11)$. Using technology, $\\text{BinomialCD}\\left(11, 30, 30, \\frac{1}{5}\\right) = 0.02561625534 \\approx 0.0256$.",
+      "ai_explanation": {
+        "concept_rule": "When solving an inequality for a discrete random variable involving a non-integer boundary, round the boundary appropriately to include only valid integer outcomes (for $Y \\geq 10.38$, the smallest integer satisfying it is $11$).",
+        "step_by_step": [
+          "Compute $\\mu + 2\\sigma$ using exact values from part a: $6 + 2\\sqrt{\\frac{24}{5}} \\approx 10.38$.",
+          "Determine the smallest integer greater than or equal to $10.38$, which is $11$.",
+          "Compute `BinomialCD(11, 30, 30, 1/5) = 0.025616... \\approx 0.0256$`."
+        ],
+        "common_pitfalls": "A common mistake is rounding $10.38$ to the nearest integer ($10$) instead of rounding up to $11$. $Y = 10$ does not satisfy $Y \\geq 10.38$."
+      }
+    }
+  ]
+}
