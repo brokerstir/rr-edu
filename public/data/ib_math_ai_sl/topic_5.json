@@ -108,7 +108,7 @@
       {
         "subpart": "a",
         "stem": "Explain why the function is undefined at $x = 1$.",
-        "final_answer": "$The function is undefined at $x = 1$.$",
+        "final_answer": "The function is undefined at $x = 1$.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -1675,7 +1675,7 @@
       {
         "subpart": "c",
         "stem": "State the units that $C'(x)$ is measured in.",
-        "final_answer": "$dollars per bracelet$",
+        "final_answer": "dollars per bracelet",
         "mark_breakdown": [
           {
             "code": "A1",
