@@ -1,0 +1,100 @@
+{
+  "id": "topic_5_q25",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 25,
+  "question_text": "A comet travels in an orbit which can be described by the equation $y = x^2$ as shown in the diagram.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Show that the distance of the comet at $\\text{C}(x, y)$ from an observer at the point $\\text{P}(0, 2)$ is given by $S(x) = \\sqrt{x^4 - 3x^2 + 4}$.",
+      "final_answer": "$S(x) = \\sqrt{x^4 - 3x^2 + 4}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Expressing point $C$ as $(x, x^2)$ and applying the distance formula between $C$ and $P(0, 2)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Expanding and simplifying under the square root to obtain $\\sqrt{x^4 - 3x^2 + 4}$"
+        }
+      ],
+      "solution": "$C$ has coordinates $(x, x^2)$. Now $S(x) = CP = \\sqrt{(x - 0)^2 + (x^2 - 2)^2} = \\sqrt{x^2 + x^4 - 4x^2 + 4} = \\sqrt{x^4 - 3x^2 + 4}$.",
+      "ai_explanation": {
+        "concept_rule": "The distance between two points $(x_1, y_1)$ and $(x_2, y_2)$ is given by $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. Since $C$ lies on the curve $y = x^2$, substitute $y = x^2$ to express the distance solely in terms of $x$.",
+        "step_by_step": [
+          "Write the coordinates of $C$ on the parabola as $(x, x^2)$.",
+          "Apply the distance formula between $C(x, x^2)$ and $P(0, 2)$: $\\sqrt{(x - 0)^2 + (x^2 - 2)^2}$.",
+          "Expand $(x^2 - 2)^2 = x^4 - 4x^2 + 4$ and $(x - 0)^2 = x^2$.",
+          "Collect like terms inside the square root: $x^4 + (x^2 - 4x^2) + 4 = x^4 - 3x^2 + 4$."
+        ],
+        "common_pitfalls": "Expanding $(x^2 - 2)^2$ incorrectly as $x^4 + 4$ (missing the middle term $-4x^2$), or forgetting to replace $y$ with $x^2$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find $\\frac{d}{dx}(S^2)$, and hence find the values of $x$ which minimise $S^2$.",
+      "final_answer": "$x \\approx -1.22$ or $x \\approx 1.22$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $S^2$ with respect to $x$"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $\\frac{d}{dx}(S^2) = 0$ and factorise to find critical values"
+        },
+        {
+          "code": "R1",
+          "desc": "Use a sign diagram to classify the local maximum and local minima"
+        },
+        {
+          "code": "A1",
+          "desc": "State the values of $x$ that minimise $S^2$"
+        }
+      ],
+      "solution": "$S^2 = x^4 - 3x^2 + 4$. $\\therefore \\frac{d}{dx}(S^2) = 4x^3 - 6x$, which is $0$ when $4x^3 - 6x = 0$. $\\therefore 2x(2x^2 - 3) = 0$. $\\therefore x = 0$ or $2x^2 - 3 = 0 \\Rightarrow x^2 = \\frac{3}{2} \\Rightarrow x = \\pm\\sqrt{\\frac{3}{2}} \\approx -1.22$ or $1.22$. Sign diagram of $\\frac{d}{dx}(S^2)$: negative for $x < -1.22$, positive for $-1.22 < x < 0$, negative for $0 < x < 1.22$, positive for $x > 1.22$. $\\therefore$ there is a local maximum at $x = 0$, and local minima at $x \\approx -1.22$ and $x \\approx 1.22$. So, $S^2$ is minimised when $x \\approx -1.22$ or $x \\approx 1.22$.",
+      "ai_explanation": {
+        "concept_rule": "To minimise a positive distance $S$, it is algebraically simpler to minimise $S^2$ because the stationary points occur at the same $x$-values. Find critical points by solving $\\frac{d}{dx}(S^2) = 0$ and classify them with a sign diagram of the first derivative.",
+        "step_by_step": [
+          "Differentiate $S^2 = x^4 - 3x^2 + 4$ term by term using the power rule to obtain $4x^3 - 6x$.",
+          "Set the derivative equal to $0$ and factorise out $2x$ to get $2x(2x^2 - 3) = 0$.",
+          "Solve each factor to obtain $x = 0$ and $x = \\pm\\sqrt{\\frac{3}{2}} \\approx \\pm 1.22$.",
+          "Test the sign of $\\frac{d}{dx}(S^2)$ in each interval around the critical points: $(-, +, -, +)$.",
+          "Identify where the derivative changes from negative to positive to find local minima at $x \\approx -1.22$ and $x \\approx 1.22$."
+        ],
+        "common_pitfalls": "Forgetting the negative root when solving $x^2 = \\frac{3}{2}$, or failing to justify that the critical points are minima rather than maxima using a sign diagram or second derivative test."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find the shortest and the greatest distance between the comet and the observer for $-2 \\leqslant x \\leqslant 2$.",
+      "final_answer": "$Greatest distance $\\approx 2.83\\text{ units}$ when $x = \\pm 2$; shortest distance $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Evaluate $S^2$ and $S$ at all local extrema and endpoints $x = \\pm 2$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the greatest distance and corresponding $x$-values"
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the shortest distance and corresponding $x$-values"
+        }
+      ],
+      "solution": "Evaluate $S^2$ and $S$ at critical points and endpoints: at $x = -2$ (end point), $S^2 = 8$, $S \\approx 2.83$; at $x \\approx -1.22$ (local minimum), $S^2 \\approx 1.75$, $S \\approx 1.32$; at $x = 0$ (local maximum), $S^2 = 4$, $S = 2$; at $x \\approx 1.22$ (local minimum), $S^2 \\approx 1.75$, $S \\approx 1.32$; at $x = 2$ (end point), $S^2 = 8$, $S \\approx 2.83$. The greatest distance between the comet and the observer is $\\approx 2.83\\text{ units}$ when $x = \\pm 2$. The shortest distance between the comet and the observer is $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$.",
+      "ai_explanation": {
+        "concept_rule": "Global extrema of a continuous function on a closed interval occur either at local extrema inside the interval or at the endpoints of the interval.",
+        "step_by_step": [
+          "List all critical points ($x \\approx -1.22, 0, 1.22$) along with the domain endpoints ($x = -2, 2$).",
+          "Substitute each $x$-value into $S^2 = x^4 - 3x^2 + 4$ and take the positive square root to find $S$.",
+          "Compare all values of $S$ to identify the global maximum ($\\approx 2.83$ at $x = \\pm 2$) and global minimum ($\\approx 1.32$ at $x \\approx \\pm 1.22$)."
+        ],
+        "common_pitfalls": "Reporting the values of $S^2$ ($8$ and $1.75$) instead of taking the square root to get the actual distance $S$, or forgetting to test the endpoints $x = \\pm 2$."
+      }
+    }
+  ]
+}

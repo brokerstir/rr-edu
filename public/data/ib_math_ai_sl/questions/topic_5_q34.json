@@ -1,0 +1,84 @@
+{
+  "id": "topic_5_q34",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 34,
+  "question_text": "Use technology to evaluate, correct to 4 significant figures:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$\\int_1^2 (\\sqrt{x} + x^2)\\,dx$",
+      "final_answer": "$3.552$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enter the definite integral $\\int_1^2 (\\sqrt{x} + x^2)\\,dx$ into a GDC"
+        },
+        {
+          "code": "A1",
+          "desc": "State the result rounded to 4 significant figures ($3.552$)"
+        }
+      ],
+      "solution": "Using a GDC, $\\int_{1}^{2} (\\sqrt{x} + x^2)\\,dx = 3.55228475 \\approx 3.552$.",
+      "ai_explanation": {
+        "concept_rule": "Use the numerical integration feature on a GDC to approximate definite integrals accurately.",
+        "step_by_step": [
+          "Select the definite integral function on the calculator.",
+          "Input the integrand $\\sqrt{x} + x^2$ with lower limit $1$ and upper limit $2$.",
+          "Evaluate to get $3.55228475$ and round to $3.552$."
+        ],
+        "common_pitfalls": "Forgetting to close the square root bracket before typing $+x^2$, which mistakenly integrates $\\sqrt{x + x^2}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$\\int_0^3 2^x\\,dx$",
+      "final_answer": "$10.10$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enter the definite integral $\\int_0^3 2^x\\,dx$ into a GDC"
+        },
+        {
+          "code": "A1",
+          "desc": "State the result rounded to 4 significant figures ($10.10$)"
+        }
+      ],
+      "solution": "Using a GDC, $\\int_{0}^{3} 2^x\\,dx = 10.09886529 \\approx 10.10$.",
+      "ai_explanation": {
+        "concept_rule": "Use a GDC to numerically evaluate definite integrals of exponential functions such as $2^x$.",
+        "step_by_step": [
+          "Enter $\\int_0^3 2^x\\,dx$ into the calculator's integration menu.",
+          "Obtain $10.09886529$ and round to 4 significant figures ($10.10$)."
+        ],
+        "common_pitfalls": "Rounding $10.09886529$ to $10.1$ and dropping the trailing zero when 4 significant figures are expected."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$\\int_{-1.5}^{2.4} \\frac{5x + 20}{x + 6}\\,dx$",
+      "final_answer": "$13.26$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Enter the definite integral $\\int_{-1.5}^{2.4} \\frac{5x+20}{x+6}\\,dx$ into a GDC"
+        },
+        {
+          "code": "A1",
+          "desc": "State the result rounded to 4 significant figures ($13.26$)"
+        }
+      ],
+      "solution": "Using a GDC, $\\int_{-1.5}^{2.4} \\frac{5x+20}{x+6}\\,dx = 13.25845691 \\approx 13.26$.",
+      "ai_explanation": {
+        "concept_rule": "Use a GDC to evaluate definite integrals of rational functions over intervals that do not contain vertical asymptotes.",
+        "step_by_step": [
+          "Verify the asymptote $x = -6$ lies outside $[-1.5, 2.4]$.",
+          "Enter $\\int_{-1.5}^{2.4} \\frac{5x+20}{x+6}\\,dx$ into the calculator.",
+          "Obtain $13.25845691$ and round to 4 significant figures ($13.26$)."
+        ],
+        "common_pitfalls": "Missing parentheses around the numerator or denominator if entering the fraction inline."
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "topic_5_q26",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 26,
+  "question_text": "Consider the function $f(x) = x^3 - 6x^2 + 11x + 7$. A table of values for $f(x)$ is shown alongside: $(i, x_i, f(x_i)) = (0, 1, 13), (1, 1.2, 13.288), (2, 1.4, 13.384), (3, 1.6, 13.336), (4, 1.8, 13.192), (5, 2, 13)$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Using the trapezoidal rule with $5$ subintervals, estimate the area between $y = f(x)$ and the $x$-axis for $1 \\leqslant x \\leqslant 2$.",
+      "final_answer": "$13.24\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate step size $h = \\frac{b-a}{n} = \\frac{1}{5}$ and tabulate $x_i, f(x_i)$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute tabulated values into the trapezoidal rule formula"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain the approximate area $13.24\\text{ units}^2$"
+        }
+      ],
+      "solution": "$n = 5$, $a = 1$, $b = 2$, $f(x) = x^3 - 6x^2 + 11x + 7$. $h = \\frac{b-a}{n} = \\frac{1}{5}$, $x_i = 1 + \\frac{1}{5}i$. Table of values: $(i=0, x_0=1, f(x_0)=13)$, $(i=1, x_1=1.2, f(x_1)=13.288)$, $(i=2, x_2=1.4, f(x_2)=13.384)$, $(i=3, x_3=1.6, f(x_3)=13.336)$, $(i=4, x_4=1.8, f(x_4)=13.192)$, $(i=5, x_5=2, f(x_5)=13)$. Using the trapezoidal rule, the area $\\approx \\frac{h}{2}(f(x_0) + 2f(x_1) + 2f(x_2) + 2f(x_3) + 2f(x_4) + f(x_5)) \\approx 13.24\\text{ units}^2$.",
+      "ai_explanation": {
+        "concept_rule": "The trapezoidal rule approximates the definite integral $\\int_a^b f(x)\\,dx$ using $n$ equal subintervals of width $h = \\frac{b-a}{n}$ via $\\frac{h}{2}[y_0 + 2(y_1 + y_2 + \\dots + y_{n-1}) + y_n]$.",
+        "step_by_step": [
+          "Compute the strip width $h = \\frac{2-1}{5} = 0.2$.",
+          "Generate the $x$-values from $1$ to $2$ in increments of $0.2$ and evaluate $f(x) = x^3 - 6x^2 + 11x + 7$ at each point.",
+          "Apply weights of $1$ to the first and last function values and weights of $2$ to all interior function values.",
+          "Multiply the resulting sum by $\\frac{h}{2} = 0.1$ to get $13.24\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Using $\\frac{h}{1}$ instead of $\\frac{h}{2}$, or mistakenly multiplying the endpoint values $f(x_0)$ and $f(x_5)$ by $2$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find $\\int_1^2 f(x)\\,dx$ and interpret your answer.",
+      "final_answer": "$13.25\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up definite integral and find correct antiderivative"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute upper limit $2$ and lower limit $1$ and subtract"
+        },
+        {
+          "code": "A1",
+          "desc": "State exact area $\\frac{53}{4} = 13.25\\text{ units}^2$"
+        }
+      ],
+      "solution": "$\\int_{1}^{2} f(x)\\,dx = \\int_{1}^{2} (x^3 - 6x^2 + 11x + 7)\\,dx = \\left[\\frac{1}{4}x^4 - 2x^3 + \\frac{11}{2}x^2 + 7x\\right]_{1}^{2} = \\left(\\frac{1}{4}(2)^4 - 2(2)^3 + \\frac{11}{2}(2)^2 + 7(2)\\right) - \\left(\\frac{1}{4}(1)^4 - 2(1)^3 + \\frac{11}{2}(1)^2 + 7(1)\\right) = 24 - \\frac{43}{4} = \\frac{53}{4} = 13.25$. The actual area between $y = f(x)$ and the $x$-axis for $1 \\leqslant x \\leqslant 2$ is $13.25\\text{ units}^2$.",
+      "ai_explanation": {
+        "concept_rule": "By the Fundamental Theorem of Calculus, the exact area under a non-negative curve $y = f(x)$ on $[a,b]$ is $\\int_a^b f(x)\\,dx = F(b) - F(a)$, where $F'(x) = f(x)$.",
+        "step_by_step": [
+          "Integrate each polynomial term using the reverse power rule $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}$.",
+          "Evaluate the antiderivative at $x = 2$ to get $4 - 16 + 22 + 14 = 24$.",
+          "Evaluate the antiderivative at $x = 1$ to get $\\frac{1}{4} - 2 + \\frac{11}{2} + 7 = \\frac{43}{4}$.",
+          "Subtract $F(1)$ from $F(2)$: $24 - \\frac{43}{4} = \\frac{53}{4} = 13.25\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Arithmetic or sign errors when subtracting the entire expression for the lower limit $F(1)$, especially with fractions."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Hence find the percentage error in your estimate in a.",
+      "final_answer": "$0.0755\\%$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute approximate and exact values into the percentage error formula"
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly compute the percentage error $\\approx 0.0755\\%$"
+        }
+      ],
+      "solution": "Percentage error $= \\frac{|V_A - V_E|}{V_E} \\times 100\\% = \\frac{|13.24 - 13.25|}{13.25} \\times 100\\% = \\frac{0.01}{13.25} \\times 100\\% \\approx 0.0755\\%$.",
+      "ai_explanation": {
+        "concept_rule": "Percentage error is given by $\\varepsilon = \\left|\\frac{V_A - V_E}{V_E}\\right| \\times 100\\%$, where $V_A$ is the approximate value and $V_E$ is the exact value.",
+        "step_by_step": [
+          "Find the absolute difference $|13.24 - 13.25| = 0.01$.",
+          "Divide by the exact value $13.25$ and multiply by $100\\%$.",
+          "Round the result to 3 significant figures to obtain $0.0755\\%$."
+        ],
+        "common_pitfalls": "Dividing by the approximate value $V_A$ instead of the exact value $V_E$, or forgetting to multiply by $100$ to express as a percentage."
+      }
+    }
+  ]
+}

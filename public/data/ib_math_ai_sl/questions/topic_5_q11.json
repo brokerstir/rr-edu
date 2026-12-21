@@ -1,0 +1,93 @@
+{
+  "id": "topic_5_q11",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 11,
+  "question_text": "Let $f(x) = -x^2 + 4x$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $f'(x)$.",
+      "final_answer": "$f'(x) = -2x + 4$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate $f(x) = -x^2 + 4x$ correctly to obtain $f'(x) = -2x + 4$."
+        }
+      ],
+      "solution": "$f(x) = -x^2 + 4x$. $\\therefore f'(x) = -2x + 4$.",
+      "ai_explanation": {
+        "concept_rule": "Apply the power rule $\\frac{d}{dx}(ax^n) = anx^{n-1}$ term-by-term to differentiate the quadratic function.",
+        "step_by_step": [
+          "Differentiate $-x^2$ to obtain $-2x$.",
+          "Differentiate $+4x$ to obtain $+4$.",
+          "Combine the terms: $f'(x) = -2x + 4$."
+        ],
+        "common_pitfalls": "Be careful to retain the negative sign in front of $x^2$ when differentiating."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the equation of the tangent to $y = f(x)$ at the point where $x = k$.",
+      "final_answer": "$y = (-2k + 4)x + k^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "State the point of contact $(k, -k^2 + 4k)$ and tangent gradient $f'(k) = -2k + 4$."
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute into $y = f'(k)(x - k) + f(k)$ and expand."
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify the tangent equation to $y = (-2k + 4)x + k^2$."
+        }
+      ],
+      "solution": "Since $f(k) = -k^2 + 4k$, the point of contact is $(k, -k^2 + 4k)$. Now $f'(k) = -2k + 4$. The tangent has equation $y = f'(k)(x - k) + f(k) \\implies y = (-2k + 4)(x - k) - k^2 + 4k \\implies y = (-2k + 4)x + 2k^2 - 4k - k^2 + 4k \\implies y = (-2k + 4)x + k^2$.",
+      "ai_explanation": {
+        "concept_rule": "The general tangent to $y = f(x)$ at $x = k$ is $y = f'(k)(x - k) + f(k)$, expressed in terms of the variable $x$ and the parameter $k$.",
+        "step_by_step": [
+          "Find the $y$-coordinate at $x = k$: $f(k) = -k^2 + 4k$.",
+          "Find the gradient at $x = k$: $f'(k) = -2k + 4$.",
+          "Substitute into the tangent formula: $y = (-2k + 4)(x - k) + (-k^2 + 4k)$.",
+          "Expand $(-2k + 4)(-k) = 2k^2 - 4k$ so the equation becomes $y = (-2k + 4)x + 2k^2 - 4k - k^2 + 4k$.",
+          "Collect like terms ($-4k + 4k = 0$ and $2k^2 - k^2 = k^2$) to get $y = (-2k + 4)x + k^2$."
+        ],
+        "common_pitfalls": "Distribute the negative sign when multiplying $(-2k + 4)$ by $(-k)$; remember $(-2k)(-k) = +2k^2$ and $(4)(-k) = -4k$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Suppose this tangent has positive gradient and passes through $(4, 9)$. Find the value of $k$.",
+      "final_answer": "$k = 1$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute the external point $(4, 9)$ into the tangent equation to form $k^2 - 8k + 7 = 0$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solve the quadratic equation to get $k = 1$ or $k = 7$."
+        },
+        {
+          "code": "R1",
+          "desc": "Test the positive gradient condition $-2k + 4 > 0$ to reject $k = 7$ and conclude $k = 1$."
+        }
+      ],
+      "solution": "The tangent passes through $(4, 9)$, so $(-2k + 4)(4) + k^2 = 9 \\implies -8k + 16 + k^2 = 9 \\implies k^2 - 8k + 7 = 0 \\implies k = 1 \\text{ or } 7 \\text{ \\{technology\\}}$. The gradient of the tangent is positive, so $-2k + 4 > 0$. Now if $k = 1$, $-2k + 4 = -2 + 4 = 2$ (valid); if $k = 7$, $-2k + 4 = -14 + 4 = -10$ (invalid). So $k = 1$.",
+      "ai_explanation": {
+        "concept_rule": "If a tangent line passes through a given point $(x, y)$, its coordinates must satisfy the tangent equation. Any additional geometric constraint (such as a positive gradient) must then be checked to eliminate extraneous solutions.",
+        "step_by_step": [
+          "Substitute $x = 4$ and $y = 9$ into $y = (-2k + 4)x + k^2$: $(-2k + 4)(4) + k^2 = 9$.",
+          "Expand and rearrange into standard quadratic form: $k^2 - 8k + 7 = 0$.",
+          "Solve (by factoring $(k - 1)(k - 7) = 0$ or using technology) to get $k = 1$ or $k = 7$.",
+          "Check the positive gradient condition $f'(k) = -2k + 4 > 0$: for $k = 1$, $f'(1) = 2 > 0$ (valid); for $k = 7$, $f'(7) = -10 < 0$ (reject).",
+          "Conclude that $k = 1$."
+        ],
+        "common_pitfalls": "Leaving both $k = 1$ and $k = 7$ as the final answer ignores the requirement that the tangent has a positive gradient."
+      }
+    }
+  ]
+}

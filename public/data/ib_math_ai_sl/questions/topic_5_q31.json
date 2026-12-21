@@ -1,0 +1,40 @@
+{
+  "id": "topic_5_q31",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 31,
+  "question_text": "Find $f(x)$ given that $f'(x) = 4x - 3x^2$ and $f(3) = -2$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Find $f(x)$ given that $f'(x) = 4x - 3x^2$ and $f(3) = -2$.",
+      "final_answer": "$f(x) = 2x^2 - x^3 + 7$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Integrate $f'(x) = 4x - 3x^2$ to obtain $f(x) = 2x^2 - x^3 + c$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute the condition $f(3) = -2$ to solve for $c$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $c = 7$ and state $f(x) = 2x^2 - x^3 + 7$"
+        }
+      ],
+      "solution": "$f'(x) = 4x - 3x^2$. $\\therefore f(x) = \\int (4x - 3x^2)\\,dx = \\frac{4}{2}x^2 - x^3 + c = 2x^2 - x^3 + c$. Now $f(3) = -2$, so $2(3)^2 - 3^3 + c = -2 \\Rightarrow 18 - 27 + c = -2 \\Rightarrow -9 + c = -2 \\Rightarrow c = 7$. $\\therefore f(x) = 2x^2 - x^3 + 7$.",
+      "ai_explanation": {
+        "concept_rule": "To determine a particular antiderivative $f(x)$ from $f'(x)$, first find the general integral containing $c$, then substitute the given point $(x_0, f(x_0))$ to solve for $c$.",
+        "step_by_step": [
+          "Integrate $f'(x) = 4x - 3x^2$ to get $f(x) = 2x^2 - x^3 + c$.",
+          "Substitute $x = 3$ and set the expression equal to $-2$: $2(9) - 27 + c = -2$.",
+          "Simplify to $-9 + c = -2$, yielding $c = 7$.",
+          "Write the final function $f(x) = 2x^2 - x^3 + 7$."
+        ],
+        "common_pitfalls": "Substituting $x = 3$ into $f'(x)$ instead of $f(x)$, or forgetting to write out the full equation for $f(x)$ after finding $c$."
+      }
+    }
+  ]
+}

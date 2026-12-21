@@ -1,0 +1,40 @@
+{
+  "id": "topic_5_q28",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 28,
+  "question_text": "Differentiate $\\frac{2}{x^2} - 3x$, and hence find $\\int \\left(\\frac{8}{x^3} + 6\\right) dx$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Differentiate $\\frac{2}{x^2} - 3x$, and hence find $\\int \\left(\\frac{8}{x^3} + 6\\right) dx$.",
+      "final_answer": "$-\\frac{4}{x^2} + 6x + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $\\frac{2}{x^2} - 3x$ correctly"
+        },
+        {
+          "code": "M1",
+          "desc": "Scale the derivative by $-2$ to match $\\frac{8}{x^3} + 6$"
+        },
+        {
+          "code": "A1",
+          "desc": "State the indefinite integral $-\\frac{4}{x^2} + 6x + c$"
+        }
+      ],
+      "solution": "$\\frac{d}{dx}\\left(\\frac{2}{x^2} - 3x\\right) = \\frac{d}{dx}(2x^{-2} - 3x) = -4x^{-3} - 3 = -\\frac{4}{x^3} - 3$. $\\therefore \\frac{d}{dx}\\left(-2\\left(\\frac{2}{x^2} - 3x\\right)\\right) = \\frac{8}{x^3} + 6$. $\\therefore$ the antiderivative of $\\frac{8}{x^3} + 6$ is $-2\\left(\\frac{2}{x^2} - 3x\\right) = -\\frac{4}{x^2} + 6x$. $\\therefore \\int \\left(\\frac{8}{x^3} + 6\\right)\\,dx = -\\frac{4}{x^2} + 6x + c$.",
+      "ai_explanation": {
+        "concept_rule": "If $\\frac{d}{dx}(F(x)) = k \\cdot g(x)$, then $\\int g(x)\\,dx = \\frac{1}{k}F(x) + c$. Always include the constant of integration $c$ for indefinite integrals.",
+        "step_by_step": [
+          "Rewrite $\\frac{2}{x^2} - 3x$ as $2x^{-2} - 3x$ and differentiate to get $-4x^{-3} - 3 = -\\frac{4}{x^3} - 3$.",
+          "Notice that $\\frac{8}{x^3} + 6 = -2\\left(-\\frac{4}{x^3} - 3\\right)$.",
+          "Multiply the original expression by $-2$ to obtain the antiderivative $-\\frac{4}{x^2} + 6x$.",
+          "Add the constant of integration $+c$ to write the general indefinite integral."
+        ],
+        "common_pitfalls": "Forgetting the constant of integration $+c$ or losing the negative sign when scaling by $-2$."
+      }
+    }
+  ]
+}

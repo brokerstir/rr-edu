@@ -1,0 +1,62 @@
+{
+  "id": "topic_5_q2",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 2,
+  "question_text": "This graph shows the height of an elevator above ground level. Use the tangents drawn to find the elevator's instantaneous speed after:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "3 seconds",
+      "final_answer": "$0.75\\text{ m s}^{-1}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find the gradient of the tangent line at point $A$ using two points on the tangent, $(3, 1)$ and $(7, 4)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the instantaneous speed with appropriate units as $0.75\\text{ m s}^{-1}$."
+        }
+      ],
+      "solution": "The tangent at $A$ has gradient $\\frac{4 - 1}{7 - 3} = \\frac{3}{4}$. $\\therefore$ the elevator's instantaneous speed after $3$ seconds is $0.75\\text{ m s}^{-1}$.",
+      "ai_explanation": {
+        "concept_rule": "The instantaneous rate of change (speed) on a distance-time graph at a given point is equal to the gradient of the tangent line drawn to the curve at that point.",
+        "step_by_step": [
+          "Locate point $A$ at time $t = 3$ seconds on the graph.",
+          "Identify two clear coordinate points on the tangent line passing through $A$: $(3, 1)$ and $(7, 4)$.",
+          "Calculate the gradient of the tangent line: $\\frac{4 - 1}{7 - 3} = \\frac{3}{4} = 0.75$.",
+          "Include the appropriate units from the axes ($\\text{m s}^{-1}$)."
+        ],
+        "common_pitfalls": "Do not use points from the curve itself other than the point of tangency; both points used to compute the slope must lie on the straight tangent line."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "8 seconds.",
+      "final_answer": "$1.5\\text{ m s}^{-1}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find the gradient of the tangent line at point $B$ using two points on the tangent, $(7, 7)$ and $(9, 10)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Correctly state the instantaneous speed with appropriate units as $1.5\\text{ m s}^{-1}$."
+        }
+      ],
+      "solution": "The tangent at $B$ has gradient $\\frac{10 - 7}{9 - 7} = \\frac{3}{2}$. $\\therefore$ the elevator's instantaneous speed after $8$ seconds is $1.5\\text{ m s}^{-1}$.",
+      "ai_explanation": {
+        "concept_rule": "The instantaneous speed at $t = 8$ seconds is represented by the slope of the tangent line at point $B$ on the height-time graph.",
+        "step_by_step": [
+          "Locate point $B$ at time $t = 8$ seconds on the graph.",
+          "Read two clear points lying on the tangent line through $B$: $(7, 7)$ and $(9, 10)$.",
+          "Calculate the gradient: $\\frac{10 - 7}{9 - 7} = \\frac{3}{2} = 1.5$.",
+          "State the speed with the correct units: $1.5\\text{ m s}^{-1}$."
+        ],
+        "common_pitfalls": "Remember to divide the change in vertical height by the change in horizontal time, not the other way around, and always include units."
+      }
+    }
+  ]
+}

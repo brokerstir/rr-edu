@@ -1,0 +1,90 @@
+{
+  "id": "topic_5_q29",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 29,
+  "question_text": "Find:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$\\int -3\\,dx$",
+      "final_answer": "$-3x + c$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly integrate the constant $-3$ including $+c$"
+        }
+      ],
+      "solution": "$\\int -3\\,dx = -3x + c$",
+      "ai_explanation": {
+        "concept_rule": "The integral of a constant $k$ with respect to $x$ is $\\int k\\,dx = kx + c$.",
+        "step_by_step": [
+          "Multiply the constant $-3$ by the variable of integration $x$.",
+          "Add the constant of integration $c$."
+        ],
+        "common_pitfalls": "Forgetting the constant of integration $+c$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$\\int \\left(\\frac{3}{x^2} + 2x^3 - 4\\right) dx$",
+      "final_answer": "$-\\frac{3}{x} + \\frac{1}{2}x^4 - 4x + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite $\\frac{3}{x^2}$ as $3x^{-2}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Integrate each term using the power rule"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $-\\frac{3}{x} + \\frac{1}{2}x^4 - 4x + c$"
+        }
+      ],
+      "solution": "$\\int \\left(\\frac{3}{x^2} + 2x^3 - 4\\right)\\,dx = \\int (3x^{-2} + 2x^3 - 4)\\,dx = \\frac{3}{-1}x^{-1} + \\frac{2}{4}x^4 - 4x + c = -\\frac{3}{x} + \\frac{1}{2}x^4 - 4x + c$.",
+      "ai_explanation": {
+        "concept_rule": "Apply the power rule $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + c$ ($n \\neq -1$) term by term after rewriting fractions with negative exponents.",
+        "step_by_step": [
+          "Convert $\\frac{3}{x^2}$ to $3x^{-2}$.",
+          "Integrate $3x^{-2}$ to get $\\frac{3x^{-1}}{-1} = -\\frac{3}{x}$.",
+          "Integrate $2x^3$ to get $\\frac{2x^4}{4} = \\frac{1}{2}x^4$ and $-4$ to get $-4x$.",
+          "Combine terms and add $+c$."
+        ],
+        "common_pitfalls": "Writing $\\int 3x^{-2}\\,dx$ as $\\frac{3}{-3}x^{-3}$ (decreasing the exponent instead of increasing it by $1$)."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$\\int \\left(\\frac{1}{x} + 2x\\right)^2 dx$",
+      "final_answer": "$-\\frac{1}{x} + 4x + \\frac{4}{3}x^3 + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Expand the squared binomial $\\left(\\frac{1}{x} + 2x\\right)^2$"
+        },
+        {
+          "code": "M1",
+          "desc": "Rewrite in index form and integrate each term"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $-\\frac{1}{x} + 4x + \\frac{4}{3}x^3 + c$"
+        }
+      ],
+      "solution": "$\\int \\left(\\frac{1}{x} + 2x\\right)^2\\,dx = \\int \\left(\\left(\\frac{1}{x}\\right)^2 + 2\\left(\\frac{1}{x}\\right)(2x) + (2x)^2\\right)\\,dx = \\int \\left(\\frac{1}{x^2} + 4 + 4x^2\\right)\\,dx = \\int (x^{-2} + 4 + 4x^2)\\,dx = \\frac{1}{-1}x^{-1} + 4x + \\frac{4}{3}x^3 + c = -\\frac{1}{x} + 4x + \\frac{4}{3}x^3 + c$.",
+      "ai_explanation": {
+        "concept_rule": "When the integrand is a square of a sum of powers of $x$, expand $(a + b)^2 = a^2 + 2ab + b^2$ before integrating term by term.",
+        "step_by_step": [
+          "Expand $\\left(\\frac{1}{x} + 2x\\right)^2$ into $\\frac{1}{x^2} + 4 + 4x^2$.",
+          "Rewrite $\\frac{1}{x^2}$ as $x^{-2}$.",
+          "Integrate each term: $\\int x^{-2}\\,dx = -x^{-1}$, $\\int 4\\,dx = 4x$, $\\int 4x^2\\,dx = \\frac{4}{3}x^3$.",
+          "Express $-x^{-1}$ as $-\\frac{1}{x}$ and include $+c$."
+        ],
+        "common_pitfalls": "Omitting the middle term $2\\left(\\frac{1}{x}\\right)(2x) = 4$ when expanding, or trying to use a reverse power rule directly on the binomial."
+      }
+    }
+  ]
+}

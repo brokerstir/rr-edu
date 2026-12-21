@@ -1,0 +1,89 @@
+{
+  "id": "topic_5_q27",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 27,
+  "question_text": "Find the antiderivative of:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$2x$",
+      "final_answer": "$x^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Recognise the derivative of $x^2$"
+        },
+        {
+          "code": "A1",
+          "desc": "State that the antiderivative of $2x$ is $x^2$"
+        }
+      ],
+      "solution": "$\\frac{d}{dx}(x^2) = 2x$. $\\therefore$ the antiderivative of $2x$ is $x^2$.",
+      "ai_explanation": {
+        "concept_rule": "An antiderivative of $f(x)$ is a function $F(x)$ such that $F'(x) = f(x)$.",
+        "step_by_step": [
+          "Differentiate $x^2$ to confirm $\\frac{d}{dx}(x^2) = 2x$.",
+          "Conclude that $x^2$ is the antiderivative of $2x$."
+        ],
+        "common_pitfalls": "Confusing differentiation with antidifferentiation and giving $2$ instead of $x^2$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$\\frac{x^2}{3}$",
+      "final_answer": "$\\frac{1}{9}x^3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $x^3$ and adjust the constant coefficient"
+        },
+        {
+          "code": "A1",
+          "desc": "State that the antiderivative of $\\frac{x^2}{3}$ is $\\frac{1}{9}x^3$"
+        }
+      ],
+      "solution": "$\\frac{d}{dx}(x^3) = 3x^2$. $\\therefore \\frac{d}{dx}(\\frac{1}{9}x^3) = \\frac{x^2}{3}$. $\\therefore$ the antiderivative of $\\frac{x^2}{3}$ is $\\frac{1}{9}x^3$.",
+      "ai_explanation": {
+        "concept_rule": "By linearity of differentiation, scaling a function by a constant scales its derivative by the same constant.",
+        "step_by_step": [
+          "Start with $\\frac{d}{dx}(x^3) = 3x^2$.",
+          "Divide both sides by $9$ so that the right-hand side becomes $\\frac{3x^2}{9} = \\frac{x^2}{3}$.",
+          "Read off the antiderivative as $\\frac{1}{9}x^3$."
+        ],
+        "common_pitfalls": "Multiplying by $3$ instead of dividing by $3$, giving $x^3$ instead of $\\frac{1}{9}x^3$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$\\frac{3}{x^2}$",
+      "final_answer": "$-\\frac{3}{x}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite $\\frac{3}{x^2}$ in index form $3x^{-2}$ and differentiate $x^{-1}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Scale the result by $-3$"
+        },
+        {
+          "code": "A1",
+          "desc": "State the antiderivative $-3x^{-1} = -\\frac{3}{x}$"
+        }
+      ],
+      "solution": "$\\frac{3}{x^2} = 3x^{-2}$. $\\frac{d}{dx}(x^{-1}) = -x^{-2}$. $\\therefore \\frac{d}{dx}(-3x^{-1}) = 3x^{-2}$. $\\therefore$ the antiderivative of $\\frac{3}{x^2}$ is $-3x^{-1} = -\\frac{3}{x}$.",
+      "ai_explanation": {
+        "concept_rule": "Rewrite reciprocal terms using negative exponents before applying differentiation or antidifferentiation rules.",
+        "step_by_step": [
+          "Express $\\frac{3}{x^2}$ as $3x^{-2}$.",
+          "Note that $\\frac{d}{dx}(x^{-1}) = -x^{-2}$.",
+          "Multiply both sides by $-3$ to obtain $\\frac{d}{dx}(-3x^{-1}) = 3x^{-2}$.",
+          "Rewrite $-3x^{-1}$ as $-\\frac{3}{x}$."
+        ],
+        "common_pitfalls": "Omitting the negative sign when differentiating or integrating negative powers of $x$."
+      }
+    }
+  ]
+}

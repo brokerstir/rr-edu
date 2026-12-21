@@ -1,0 +1,207 @@
+{
+  "id": "topic_5_q40",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 40,
+  "question_text": "The function $f(x) = x(x^2 - k)$ is graphed alongside.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find the value of $k$.",
+      "final_answer": "$k = 4$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use $x$-intercept condition $f(2) = 0$ to set up $2(2^2 - k) = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve correctly to obtain $k = 4$"
+        }
+      ],
+      "solution": "$2$ is an $x$-intercept, therefore $f(2) = 0$. Substituting into $f(x) = x(x^2 - k)$ gives $2(2^2 - k) = 0$. Thus $4 - k = 0$, so $k = 4$.",
+      "ai_explanation": {
+        "concept_rule": "If $x = c$ is an $x$-intercept of $y = f(x)$, then $f(c) = 0$.",
+        "step_by_step": [
+          "Identify from the graph that $x = 2$ is an $x$-intercept of $f(x) = x(x^2 - k)$.",
+          "Substitute $x = 2$ and set the function equal to $0$: $2(2^2 - k) = 0$.",
+          "Divide both sides by $2$ to get $4 - k = 0$.",
+          "Solve for $k$: $k = 4$."
+        ],
+        "common_pitfalls": "Ensure you substitute $2$ for $x$ (not for $k$ or $y$)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the coordinates of P.",
+      "final_answer": "$(-2, 0)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Solve $x(x^2 - 4) = 0$ to find all $x$-intercepts $0, \\pm 2$"
+        },
+        {
+          "code": "A1",
+          "desc": "State coordinates of P as $(-2, 0)$"
+        }
+      ],
+      "solution": "From part a, $f(x) = x(x^2 - 4)$. P is the other $x$-intercept of $y = f(x)$. Setting $f(x) = 0$ gives $x(x^2 - 4) = 0$, so $x = 0$ or $x^2 = 4$, giving $x = \\pm 2$. Therefore P has coordinates $(-2, 0)$.",
+      "ai_explanation": {
+        "concept_rule": "By the Null Factor Law, a product $AB = 0$ holds if and only if $A = 0$ or $B = 0$.",
+        "step_by_step": [
+          "Substitute $k = 4$ from part a to write $f(x) = x(x^2 - 4)$.",
+          "Set $f(x) = 0$: $x(x^2 - 4) = 0$.",
+          "Solve each factor: $x = 0$ or $x^2 = 4 \\Rightarrow x = \\pm 2$.",
+          "From the graph, P lies on the negative $x$-axis, so its coordinates are $(-2, 0)$."
+        ],
+        "common_pitfalls": "Remember to write P as a coordinate pair $(-2, 0)$ rather than just $x = -2$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Find $f'(x)$.",
+      "final_answer": "$f'(x) = 3x^2 - 4$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Expand $f(x) = x(x^2 - 4)$ to $x^3 - 4x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Differentiate correctly to obtain $f'(x) = 3x^2 - 4$"
+        }
+      ],
+      "solution": "$f(x) = x(x^2 - 4) = x^3 - 4x$. Therefore $f'(x) = 3x^2 - 4$.",
+      "ai_explanation": {
+        "concept_rule": "Expand a polynomial product into standard form $ax^n + bx^m$ before differentiating term by term using $\\frac{d}{dx}(x^n) = nx^{n-1}$.",
+        "step_by_step": [
+          "Distribute $x$ across $(x^2 - 4)$ to obtain $f(x) = x^3 - 4x$.",
+          "Differentiate $x^3$ to get $3x^2$.",
+          "Differentiate $-4x$ to get $-4$.",
+          "Combine results: $f'(x) = 3x^2 - 4$."
+        ],
+        "common_pitfalls": "Differentiating factors individually instead of expanding (or applying the product rule) leads to an incorrect derivative."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Hence find the exact $x$-coordinate of the local maximum Q.",
+      "final_answer": "$x = -\\frac{2}{\\sqrt{3}}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $f'(x) = 0$ and solve $3x^2 - 4 = 0$ to find $x = \\pm\\frac{2}{\\sqrt{3}}$"
+        },
+        {
+          "code": "R1",
+          "desc": "Use sign diagram of $f'(x)$ ($+, -, +$) to confirm local maximum occurs at $x = -\\frac{2}{\\sqrt{3}}$"
+        }
+      ],
+      "solution": "Stationary points occur where $f'(x) = 0$, so $3x^2 - 4 = 0$, giving $x^2 = \\frac{4}{3}$ and $x = \\pm\\frac{2}{\\sqrt{3}}$. The sign diagram of $f'(x)$ is positive for $x < -\\frac{2}{\\sqrt{3}}$, negative for $-\\frac{2}{\\sqrt{3}} < x < \\frac{2}{\\sqrt{3}}$, and positive for $x > \\frac{2}{\\sqrt{3}}$. Therefore the local maximum Q has $x$-coordinate $-\\frac{2}{\\sqrt{3}}$.",
+      "ai_explanation": {
+        "concept_rule": "Stationary points occur where $f'(x) = 0$. A local maximum occurs where $f'(x)$ changes sign from positive (increasing) to negative (decreasing).",
+        "step_by_step": [
+          "Set the derivative from part c equal to zero: $3x^2 - 4 = 0$.",
+          "Rearrange to get $x^2 = \\frac{4}{3}$, giving exact roots $x = -\\frac{2}{\\sqrt{3}}$ and $x = \\frac{2}{\\sqrt{3}}$.",
+          "Construct the sign diagram for $f'(x) = 3x^2 - 4$ (an upward-opening parabola): positive outside the roots, negative between them.",
+          "Observe that at $x = -\\frac{2}{\\sqrt{3}}$, $f'(x)$ switches from $+$ to $-$, confirming Q is a local maximum at $x = -\\frac{2}{\\sqrt{3}}$."
+        ],
+        "common_pitfalls": "Always verify the nature of the stationary points with a sign diagram or second derivative test rather than merely guessing, and keep the answer in exact radical form."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Find $\\int f(x)\\,dx$.",
+      "final_answer": "$\\frac{1}{4}x^4 - 2x^2 + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Expand integrand to $x^3 - 4x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct indefinite integral $\\frac{1}{4}x^4 - 2x^2 + c$ including constant of integration"
+        }
+      ],
+      "solution": "$\\int f(x)\\,dx = \\int x(x^2 - 4)\\,dx = \\int (x^3 - 4x)\\,dx = \\frac{1}{4}x^4 - 2x^2 + c$",
+      "ai_explanation": {
+        "concept_rule": "For indefinite integrals, expand the polynomial and apply the power rule $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + c$, always including the arbitrary constant of integration $+c$.",
+        "step_by_step": [
+          "Rewrite $f(x)$ in expanded form as $x^3 - 4x$.",
+          "Integrate $x^3$ to get $\\frac{1}{4}x^4$.",
+          "Integrate $-4x$ to get $-4 \\cdot \\frac{x^2}{2} = -2x^2$.",
+          "Add the constant of integration $+c$ to obtain $\\frac{1}{4}x^4 - 2x^2 + c$."
+        ],
+        "common_pitfalls": "Omitting the constant of integration $+c$ is the most frequent mistake in indefinite integration."
+      }
+    },
+    {
+      "subpart": "f",
+      "stem": "Hence find the shaded area.",
+      "final_answer": "$4\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up definite integral $\\int_{-2}^{0} f(x)\\,dx$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute limits into $\\left[\\frac{1}{4}x^4 - 2x^2\\right]_{-2}^{0}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct shaded area $4\\text{ units}^2$"
+        }
+      ],
+      "solution": "$\\text{Shaded area} = \\int_{-2}^{0} f(x)\\,dx = \\left[\\frac{1}{4}x^4 - 2x^2\\right]_{-2}^{0} = 0 - \\left(\\frac{(-2)^4}{4} - 2(-2)^2\\right) = 0 - (-4) = 4\\text{ units}^2$",
+      "ai_explanation": {
+        "concept_rule": "Use the antiderivative found in part e to evaluate the definite integral over $[-2, 0]$, where the graph of $f(x)$ lies above the $x$-axis.",
+        "step_by_step": [
+          "Identify the shaded region limits from the graph: from P ($x = -2$) to the origin ($x = 0$).",
+          "Write $\\int_{-2}^{0} f(x)\\,dx = \\left[\\frac{1}{4}x^4 - 2x^2\\right]_{-2}^{0}$.",
+          "Evaluate at the upper limit $x = 0$: $0$.",
+          "Evaluate at the lower limit $x = -2$: $\\frac{16}{4} - 2(4) = 4 - 8 = -4$.",
+          "Subtract: $0 - (-4) = 4\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Pay careful attention to signs: $(-2)^4 = +16$ and $(-2)^2 = +4$, and subtracting $-4$ from $0$ produces $+4$ (area must be positive)."
+      }
+    },
+    {
+      "subpart": "g",
+      "stem": "The point R lies on the graph of $y = f(x)$ such that the area of triangle POR is equal to the shaded area. Find the coordinates of R.",
+      "final_answer": "$(\\approx 2.38, 4)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Express area of $\\triangle\\text{POR}$ as $\\frac{1}{2} \\times 2 \\times x(x^2 - 4) = x(x^2 - 4)$"
+        },
+        {
+          "code": "M1",
+          "desc": "Equate triangle area to shaded area $4$ to obtain $x^3 - 4x - 4 = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve using technology to get $x \\approx 2.38$ (from $2.382975768$)"
+        },
+        {
+          "code": "A1",
+          "desc": "State coordinates of R correctly as $(\\approx 2.38, 4)$"
+        }
+      ],
+      "solution": "R has coordinates $(x, x(x^2 - 4))$. $\\text{Area of } \\triangle\\text{POR} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 2 \\times x(x^2 - 4) = x(x^2 - 4)$. Equating shaded area to area of $\\triangle\\text{POR}$ gives $4 = x(x^2 - 4)$, so $4 = x^3 - 4x$, giving $x^3 - 4x - 4 = 0$. Using technology, $x \\approx 2.38$ (calculator root: $2.382975768$). Therefore R has coordinates $(\\approx 2.38, 4)$.",
+      "ai_explanation": {
+        "concept_rule": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$, where the perpendicular height from a point $(x, y)$ in the first quadrant to the $x$-axis equals its $y$-coordinate $y = f(x)$.",
+        "step_by_step": [
+          "Represent R generally on the curve as $(x, x(x^2 - 4))$.",
+          "Note that the base PO stretches from $(-2, 0)$ to $(0, 0)$, giving base $= 2$ units, and the vertical height is $y = x(x^2 - 4)$ units.",
+          "Compute the area of $\\triangle\\text{POR}$: $\\frac{1}{2} \\times 2 \\times x(x^2 - 4) = x(x^2 - 4)$.",
+          "Set this equal to the shaded area $4$ from part f: $x^3 - 4x = 4 \\Rightarrow x^3 - 4x - 4 = 0$.",
+          "Solve the cubic using technology (entering coefficients $1, 0, -4, -4$) to obtain $x \\approx 2.382975768 \\approx 2.38$.",
+          "Since the height $y = x(x^2 - 4)$ equals $4$ directly from the equation, R has coordinates $(\\approx 2.38, 4)$."
+        ],
+        "common_pitfalls": "Do not forget that the $y$-coordinate of R is exact ($4$) because $\\frac{1}{2}(2)y = 4 \\Rightarrow y = 4$, and do not mistakenly include a negative sign for the base length PO."
+      }
+    }
+  ]
+}
