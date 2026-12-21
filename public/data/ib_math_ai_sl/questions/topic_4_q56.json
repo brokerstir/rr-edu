@@ -1,0 +1,84 @@
+{
+  "id": "topic_4_q56",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 56,
+  "question_text": "",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Copy and complete this tree diagram about students at a university and how much time they spend at lunch.",
+      "final_answer": "$2-stage tree diagram: undergraduate ($0.7$) branching to $<1\\text{ h}$ ($0.35$) and $>1\\text{ h}$ ($0.65$); postgraduate ($0.3$) branching to $<1\\text{ h}$ ($0.8$) and $>1\\text{ h}$ ($0.2$).$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Draw 2-stage tree diagram for student type and lunch duration"
+        },
+        {
+          "code": "A1",
+          "desc": "Label all complementary branch probabilities accurately"
+        }
+      ],
+      "solution": "Stage 1 branches: undergraduate ($0.7$), postgraduate ($0.3$). From undergraduate: $< 1\\text{ hour}$ ($0.35$), $> 1\\text{ hour}$ ($0.65$). From postgraduate: $< 1\\text{ hour}$ ($0.8$), $> 1\\text{ hour}$ ($0.2$).",
+      "ai_explanation": {
+        "concept_rule": "Branches leaving any node on a tree diagram must sum to $1$.",
+        "step_by_step": [
+          "Split into undergraduate ($0.7$) and postgraduate ($1 - 0.7 = 0.3$).",
+          "From undergraduate, split into $< 1\\text{ hour}$ ($0.35$) and $> 1\\text{ hour}$ ($1 - 0.35 = 0.65$).",
+          "From postgraduate, split into $< 1\\text{ hour}$ ($0.8$) and $> 1\\text{ hour}$ ($1 - 0.8 = 0.2$)."
+        ],
+        "common_pitfalls": "Swapping the conditional branch probabilities between undergraduate and postgraduate nodes."
+      }
+    },
+    {
+      "subpart": "b i",
+      "stem": "Find the probability that a student at the university: spends more than $1$ hour at lunch",
+      "final_answer": "$0.515$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Sum both paths ending in $> 1\\text{ hour}$: $0.7 \\times 0.65 + 0.3 \\times 0.2$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $0.515$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{spends more than 1 hour at lunch}) = 0.7 \\times 0.65 + 0.3 \\times 0.2 = 0.515$",
+      "ai_explanation": {
+        "concept_rule": "Law of total probability: sum the path probabilities for all branches ending in the target event ($> 1\\text{ hour}$).",
+        "step_by_step": [
+          "Calculate undergraduate and $> 1\\text{ hour}$: $0.7 \\times 0.65 = 0.455$.",
+          "Calculate postgraduate and $> 1\\text{ hour}$: $0.3 \\times 0.2 = 0.06$.",
+          "Add the two probabilities: $0.455 + 0.06 = 0.515$."
+        ],
+        "common_pitfalls": "Adding $0.65 + 0.2$ without weighting by the stage 1 probabilities $0.7$ and $0.3$."
+      }
+    },
+    {
+      "subpart": "b ii",
+      "stem": "Find the probability that a student at the university: is not a postgraduate student who spends less than $1$ hour at lunch.",
+      "final_answer": "$0.76$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Use complement rule $1 - \\text{P}(\\text{postgraduate and } < 1\\text{ hour}) = 1 - 0.3 \\times 0.8$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $0.76$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{is not a postgraduate student who spends less than 1 hour at lunch}) = 1 - \\text{P}(\\text{is a postgraduate student who spends less than 1 hour at lunch}) = 1 - 0.3 \\times 0.8 = 0.76$",
+      "ai_explanation": {
+        "concept_rule": "For 'not (A and B)', subtract the single unwanted joint probability from $1$.",
+        "step_by_step": [
+          "Compute $\\text{P}(\\text{postgraduate and } < 1\\text{ hour}) = 0.3 \\times 0.8 = 0.24$.",
+          "Subtract from $1$: $1 - 0.24 = 0.76$."
+        ],
+        "common_pitfalls": "Misinterpreting the phrase as 'not postgraduate AND spends less than 1 hour' (which would only be $0.7 \\times 0.35 = 0.245$)."
+      }
+    }
+  ]
+}

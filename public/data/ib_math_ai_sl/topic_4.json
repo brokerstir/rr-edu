@@ -118,16 +118,8 @@
         }
       },
       {
-        "subpart": "b",
-        "stem": "A stratified sample system is used to select 50 students.",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
-      },
-      {
         "subpart": "b i",
-        "stem": "How many Year 8 boys will be selected?",
+        "stem": "A stratified sample system is used to select 50 students. How many Year 8 boys will be selected?",
         "final_answer": "$8$",
         "mark_breakdown": [
           {
@@ -157,7 +149,7 @@
       },
       {
         "subpart": "b ii",
-        "stem": "How many girls will be selected in total?",
+        "stem": "A stratified sample system is used to select 50 students. How many girls will be selected in total?",
         "final_answer": "$26$",
         "mark_breakdown": [
           {
@@ -4152,16 +4144,8 @@
         }
       },
       {
-        "subpart": "c",
-        "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the:",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
-      },
-      {
         "subpart": "c i",
-        "stem": "height of the grass after 14 days",
+        "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the: height of the grass after 14 days",
         "final_answer": "$11.7 \\text{ mm}$",
         "mark_breakdown": [
           {
@@ -4186,7 +4170,7 @@
       },
       {
         "subpart": "c ii",
-        "stem": "time required for the grass height to reach $20\\text{ mm}$.",
+        "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the: time required for the grass height to reach $20\\text{ mm}$.",
         "final_answer": "$30.9 \\text{ days}$",
         "mark_breakdown": [
           {
@@ -4393,16 +4377,8 @@
         }
       },
       {
-        "subpart": "e",
-        "stem": "Hence predict the weight of a pygmy shrew with length:",
-        "final_answer": "",
-        "mark_breakdown": [],
-        "solution": "",
-        "ai_explanation": null
-      },
-      {
         "subpart": "e i",
-        "stem": "$110\\text{ mm}$",
+        "stem": "Hence predict the weight of a pygmy shrew with length: $110\\text{ mm}$",
         "final_answer": "$6.45 \\text{ g}$",
         "mark_breakdown": [
           {
@@ -4427,7 +4403,7 @@
       },
       {
         "subpart": "e ii",
-        "stem": "$70\\text{ mm}$",
+        "stem": "Hence predict the weight of a pygmy shrew with length: $70\\text{ mm}$",
         "final_answer": "$3.53 \\text{ g}$",
         "mark_breakdown": [
           {
@@ -4983,6 +4959,1028 @@
             "Calculate $\\frac{546}{889} \\approx 0.614$ (to 3 significant figures)."
           ],
           "common_pitfalls": "Only using the $40\\text{-}59$ column or forgetting to include the $\\geqslant 60$ column in either the numerator or denominator."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q48",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 48,
+    "question_text": "A card is randomly selected from a deck of playing cards. Determine the probability that the card is:",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "black",
+        "final_answer": "$\\frac{1}{2}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{26}{52} = \\frac{1}{2}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{card is black}) = \\frac{26}{52} = \\frac{1}{2}$",
+        "ai_explanation": {
+          "concept_rule": "A standard deck has $52$ equally likely cards: $26$ black (spades and clubs) and $26$ red (hearts and diamonds).",
+          "step_by_step": [
+            "Count the black cards: $13$ spades $+ 13$ clubs $= 26$.",
+            "Divide by the total number of cards: $\\frac{26}{52}$.",
+            "Simplify the fraction to $\\frac{1}{2}$."
+          ],
+          "common_pitfalls": "Leaving the fraction unsimplified as $\\frac{26}{52}$."
+        }
+      },
+      {
+        "subpart": "b",
+        "stem": "a club",
+        "final_answer": "$\\frac{1}{4}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{13}{52} = \\frac{1}{4}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{card is a club}) = \\frac{13}{52} = \\frac{1}{4}$",
+        "ai_explanation": {
+          "concept_rule": "A standard deck is divided equally into $4$ suits, each containing $13$ cards.",
+          "step_by_step": [
+            "Count the clubs in a standard deck: $13$.",
+            "Divide by $52$: $\\frac{13}{52}$.",
+            "Simplify the fraction to $\\frac{1}{4}$."
+          ],
+          "common_pitfalls": "Confusing clubs with all black cards and giving $\\frac{1}{2}$."
+        }
+      },
+      {
+        "subpart": "c",
+        "stem": "a red number between 3 and 6 (inclusive)",
+        "final_answer": "$\\frac{2}{13}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Count favourable cards: $2$ red suits $\\times 4$ numbers (3, 4, 5, 6) $= 8$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{8}{52} = \\frac{2}{13}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{card is a red number between } 3\\text{ and } 6\\text{ inclusive}) = \\frac{2 \\times 4}{52} = \\frac{2}{13}$",
+        "ai_explanation": {
+          "concept_rule": "Count favourable outcomes by multiplying the number of matching suits by the number of matching ranks.",
+          "step_by_step": [
+            "List the numbers between $3$ and $6$ inclusive: $3, 4, 5, 6$ ($4$ values).",
+            "Identify the red suits: hearts and diamonds ($2$ suits).",
+            "Multiply to find favourable cards: $2 \\times 4 = 8$.",
+            "Form the fraction and simplify: $\\frac{8}{52} = \\frac{2}{13}$."
+          ],
+          "common_pitfalls": "Excluding $3$ and $6$ despite the word 'inclusive', which would give only $2$ numbers instead of $4$."
+        }
+      },
+      {
+        "subpart": "d",
+        "stem": "not a number",
+        "final_answer": "$\\frac{3}{13}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Count non-number cards as $4$ suits $\\times 3$ picture cards (J, Q, K) $= 12$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{12}{52} = \\frac{3}{13}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{card is not a number}) = \\frac{4 \\times 3}{52} = \\frac{3}{13}$",
+        "ai_explanation": {
+          "concept_rule": "Determine the number of cards that are not numbers per suit and multiply by the $4$ suits.",
+          "step_by_step": [
+            "Following the textbook solution, identify the $3$ picture (face) cards per suit: Jack, Queen, and King.",
+            "Multiply by $4$ suits: $4 \\times 3 = 12$.",
+            "Compute and simplify: $\\frac{12}{52} = \\frac{3}{13}$."
+          ],
+          "common_pitfalls": "Note that depending on convention, Aces are sometimes counted as non-number cards (which would give $\\frac{16}{52} = \\frac{4}{13}$). This worked solution treats Aces as $1$ (a number), counting only J, Q, and K."
+        }
+      },
+      {
+        "subpart": "e",
+        "stem": "the ace of spades.",
+        "final_answer": "$\\frac{1}{52}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct probability $\\frac{1}{52}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{card is ace of spades}) = \\frac{1}{52}$",
+        "ai_explanation": {
+          "concept_rule": "Each unique card in a standard $52$-card deck occurs exactly once.",
+          "step_by_step": [
+            "There is only $1$ ace of spades in a standard deck of $52$ cards.",
+            "Divide $1$ by $52$ to get $\\frac{1}{52}$."
+          ],
+          "common_pitfalls": "Writing $\\frac{4}{52}$ by counting all four aces instead of only the ace of spades."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q49",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 49,
+    "question_text": "A die is rolled, and a square spinner with sectors $1$, $2$, $3$, and $4$ is spun.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Draw a grid to illustrate the sample space of possible outcomes.",
+        "final_answer": "$2D grid diagram with die outcomes $1\\text{--}6$ on the horizontal axis and spinner outcomes $1\\text{--}4$ on the vertical axis ($24$ equally likely points).$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Draw axes labelled die ($1$ to $6$) and spinner ($1$ to $4$)"
+          },
+          {
+            "code": "A1",
+            "desc": "Plot all $24$ grid points accurately"
+          }
+        ],
+        "solution": "Draw a 2-dimensional sample space grid with 'die' on the horizontal axis ($1, 2, 3, 4, 5, 6$) and 'spinner' on the vertical axis ($1, 2, 3, 4$). Mark a dot at every integer coordinate $(d, s)$ for $d \\in \\{1,2,3,4,5,6\\}$ and $s \\in \\{1,2,3,4\\}$, giving $6 \\times 4 = 24$ equally likely outcomes.",
+        "ai_explanation": {
+          "concept_rule": "A 2D grid represents the Cartesian product of two independent single-stage sample spaces; total outcomes equal the product of individual outcome counts.",
+          "step_by_step": [
+            "Draw a horizontal axis labelled 'die' marked $1$ through $6$.",
+            "Draw a vertical axis labelled 'spinner' marked $1$ through $4$.",
+            "Plot a dot at every intersection of the $6$ vertical and $4$ horizontal grid lines ($24$ dots total)."
+          ],
+          "common_pitfalls": "Plotting outcomes for $5$ or $6$ on the spinner axis even though the spinner only has values $1$ to $4$."
+        }
+      },
+      {
+        "subpart": "b i",
+        "stem": "Use your grid to find the probability of getting: two $1$s",
+        "final_answer": "$\\frac{1}{24}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct probability $\\frac{1}{24}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{two 1s}) = \\frac{1}{24}$",
+        "ai_explanation": {
+          "concept_rule": "Count matching points on the $24$-point grid and divide by $24$.",
+          "step_by_step": [
+            "Locate the outcome $(\\text{die } 1, \\text{spinner } 1)$ on the grid.",
+            "There is only $1$ matching point out of $24$.",
+            "Write the probability as $\\frac{1}{24}$."
+          ],
+          "common_pitfalls": "Using an incorrect total number of outcomes such as $36$ instead of $24$."
+        }
+      },
+      {
+        "subpart": "b ii",
+        "stem": "Use your grid to find the probability of getting: two $5$s",
+        "final_answer": "$0$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct probability $0$ with reason that the spinner does not have a 5"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{two 5s}) = 0$ {the spinner does not have a $5$}",
+        "ai_explanation": {
+          "concept_rule": "An impossible event contains $0$ favourable outcomes and therefore has probability $0$.",
+          "step_by_step": [
+            "Check whether $5$ appears on both the die and the spinner.",
+            "The die has a $5$, but the spinner only has values $1, 2, 3, 4$.",
+            "Since no point on the grid is $(5, 5)$, the probability is $0$."
+          ],
+          "common_pitfalls": "Forgetting that the spinner only goes up to $4$ and mistakenly writing $\\frac{1}{24}$."
+        }
+      },
+      {
+        "subpart": "b iii",
+        "stem": "Use your grid to find the probability of getting: a sum of $6$",
+        "final_answer": "$\\frac{1}{6}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify the $4$ grid points summing to $6$: $(2,4), (3,3), (4,2), (5,1)$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{4}{24} = \\frac{1}{6}$"
+          }
+        ],
+        "solution": "Highlighting the diagonal of points with sum $6$ gives $4$ points: $(2,4), (3,3), (4,2), (5,1)$. $\\text{P}(\\text{a sum of } 6) = \\frac{4}{24} = \\frac{1}{6}$",
+        "ai_explanation": {
+          "concept_rule": "Outcomes with a constant sum lie along a diagonal running from top-left to bottom-right on a 2D sample space grid.",
+          "step_by_step": [
+            "Find all pairs $(d, s)$ with $d + s = 6$ where $d \\in \\{1..6\\}$ and $s \\in \\{1..4\\}$: $(2,4), (3,3), (4,2), (5,1)$.",
+            "Count the highlighted points: $4$.",
+            "Divide by $24$ and simplify: $\\frac{4}{24} = \\frac{1}{6}$."
+          ],
+          "common_pitfalls": "Including $(1,5)$ which is not possible because the spinner cannot land on $5$."
+        }
+      },
+      {
+        "subpart": "b iv",
+        "stem": "Use your grid to find the probability of getting: a $2$ and a $3$",
+        "final_answer": "$\\frac{1}{12}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify both points $(2,3)$ and $(3,2)$ on the grid"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{2}{24} = \\frac{1}{12}$"
+          }
+        ],
+        "solution": "Highlighting the points with a $2$ and a $3$ gives $2$ points: $(2,3)$ and $(3,2)$. $\\text{P}(\\text{a } 2\\text{ and a } 3) = \\frac{2}{24} = \\frac{1}{12}$",
+        "ai_explanation": {
+          "concept_rule": "When order is not specified, both $(2,3)$ and $(3,2)$ satisfy the event 'a 2 and a 3'.",
+          "step_by_step": [
+            "Identify (die $2$, spinner $3$) and (die $3$, spinner $2$) on the grid.",
+            "Count the matching points: $2$.",
+            "Compute and simplify: $\\frac{2}{24} = \\frac{1}{12}$."
+          ],
+          "common_pitfalls": "Counting only one ordering and giving $\\frac{1}{24}$ instead of $\\frac{2}{24} = \\frac{1}{12}$."
+        }
+      },
+      {
+        "subpart": "b v",
+        "stem": "Use your grid to find the probability of getting: a $2$ or a $3$ (or both)",
+        "final_answer": "$\\frac{2}{3}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Highlight columns die $=2, 3$ and rows spinner $=2, 3$, counting $16$ unique points"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{16}{24} = \\frac{2}{3}$"
+          }
+        ],
+        "solution": "Highlighting columns die $=2, 3$ and rows spinner $=2, 3$ captures $16$ distinct points. $\\text{P}(\\text{a } 2\\text{ or a } 3\\text{ (or both)}) = \\frac{16}{24} = \\frac{2}{3}$",
+        "ai_explanation": {
+          "concept_rule": "Use the inclusion-exclusion principle so intersection points are not counted twice.",
+          "step_by_step": [
+            "Count points where die is $2$ or $3$: $2 \\times 4 = 8$.",
+            "Count points where spinner is $2$ or $3$: $2 \\times 6 = 12$.",
+            "Subtract the overlap where both are $2$ or $3$: $2 \\times 2 = 4$, giving $8 + 12 - 4 = 16$ points.",
+            "Divide by $24$ and simplify: $\\frac{16}{24} = \\frac{2}{3}$."
+          ],
+          "common_pitfalls": "Double-counting the four overlapping points $(2,2), (2,3), (3,2), (3,3)$ and getting $\\frac{20}{24}$."
+        }
+      },
+      {
+        "subpart": "b vi",
+        "stem": "Use your grid to find the probability of getting: exactly one $4$.",
+        "final_answer": "$\\frac{1}{3}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Highlight column die $=4$ and row spinner $=4$, excluding intersection $(4,4)$, giving $8$ points"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified probability $\\frac{8}{24} = \\frac{1}{3}$"
+          }
+        ],
+        "solution": "Highlighting column die $=4$ (excluding $(4,4)$) gives $3$ points and row spinner $=4$ (excluding $(4,4)$) gives $5$ points, for a total of $8$ points. $\\text{P}(\\text{exactly one } 4) = \\frac{8}{24} = \\frac{1}{3}$",
+        "ai_explanation": {
+          "concept_rule": "'Exactly one 4' excludes the intersection outcome $(4,4)$ where two 4s occur.",
+          "step_by_step": [
+            "Count points where only the spinner shows $4$: $(1,4), (2,4), (3,4), (5,4), (6,4)$ ($5$ points).",
+            "Count points where only the die shows $4$: $(4,1), (4,2), (4,3)$ ($3$ points).",
+            "Add them: $5 + 3 = 8$ points.",
+            "Compute and simplify: $\\frac{8}{24} = \\frac{1}{3}$."
+          ],
+          "common_pitfalls": "Including the intersection point $(4,4)$ and obtaining $\\frac{9}{24}$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q50",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 50,
+    "question_text": "Suppose $\\mathrm{P}(A) = 0.37$, $\\mathrm{P}(B) = 0.41$, and $\\mathrm{P}(A \\cup B) = 0.78$.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Find $\\mathrm{P}(A \\cap B)$.",
+        "final_answer": "$0$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Apply addition law $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct answer $\\text{P}(A \\cap B) = 0$"
+          }
+        ],
+        "solution": "$\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore 0.78 = 0.37 + 0.41 - \\text{P}(A \\cap B)$. $\\therefore \\text{P}(A \\cap B) = 0$",
+        "ai_explanation": {
+          "concept_rule": "Addition law of probability: $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$.",
+          "step_by_step": [
+            "Substitute $\\text{P}(A \\cup B) = 0.78$, $\\text{P}(A) = 0.37$, and $\\text{P}(B) = 0.41$ into the addition law.",
+            "Sum $\\text{P}(A) + \\text{P}(B) = 0.37 + 0.41 = 0.78$.",
+            "Solve $0.78 = 0.78 - \\text{P}(A \\cap B)$ to get $\\text{P}(A \\cap B) = 0$."
+          ],
+          "common_pitfalls": "Careless rearrangement signs when solving for $\\text{P}(A \\cap B)$."
+        }
+      },
+      {
+        "subpart": "b",
+        "stem": "What can you say about $A$ and $B$?",
+        "final_answer": "$Mutually exclusive$",
+        "mark_breakdown": [
+          {
+            "code": "R1",
+            "desc": "Conclude $A$ and $B$ are mutually exclusive since $\\text{P}(A \\cap B) = 0$"
+          }
+        ],
+        "solution": "Since $\\text{P}(A \\cap B) = 0$, $A$ and $B$ are mutually exclusive events.",
+        "ai_explanation": {
+          "concept_rule": "Two events $A$ and $B$ are mutually exclusive if and only if they cannot happen simultaneously, i.e. $\\text{P}(A \\cap B) = 0$.",
+          "step_by_step": [
+            "Recall the result from part **a**: $\\text{P}(A \\cap B) = 0$.",
+            "Identify the definition of mutually exclusive events.",
+            "Conclude that $A$ and $B$ are mutually exclusive."
+          ],
+          "common_pitfalls": "Confusing mutually exclusive events ($\\text{P}(A \\cap B) = 0$) with independent events ($\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q51",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 51,
+    "question_text": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "",
+        "stem": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
+        "final_answer": "$0.25$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Set $\\text{P}(A \\cap B) = 0$ using mutual exclusivity and apply addition law"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct value $\\text{P}(A) = 0.25$"
+          }
+        ],
+        "solution": "$A$ and $B$ are mutually exclusive $\\therefore \\text{P}(A \\cap B) = 0$. Now $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B) = \\text{P}(A) + \\text{P}(B)$. $\\therefore 0.55 = \\text{P}(A) + 0.3$. $\\therefore \\text{P}(A) = 0.25$",
+        "ai_explanation": {
+          "concept_rule": "For mutually exclusive events, $\\text{P}(A \\cap B) = 0$, so the addition law simplifies to $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B)$.",
+          "step_by_step": [
+            "Use mutual exclusivity to write $\\text{P}(A \\cap B) = 0$.",
+            "Substitute $\\text{P}(A \\cup B) = 0.55$ and $\\text{P}(B) = 0.3$ into $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B)$.",
+            "Subtract $0.3$ from $0.55$ to obtain $\\text{P}(A) = 0.25$."
+          ],
+          "common_pitfalls": "Mistakenly substituting $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$ (the rule for independence) instead of $0$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q52",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 52,
+    "question_text": "Given that $\\mathrm{P}(A) = \\frac{23}{50}$, $\\mathrm{P}(B) = \\frac{5}{7}$, and $\\mathrm{P}((A \\cup B)') = \\frac{1}{12}$, find $\\mathrm{P}(A \\cap B)$.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "",
+        "stem": "Given that $\\mathrm{P}(A) = \\frac{23}{50}$, $\\mathrm{P}(B) = \\frac{5}{7}$, and $\\mathrm{P}((A \\cup B)') = \\frac{1}{12}$, find $\\mathrm{P}(A \\cap B)$.",
+        "final_answer": "$\\frac{541}{2100}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Use complement rule to find $\\text{P}(A \\cup B) = 1 - \\frac{1}{12} = \\frac{11}{12}$"
+          },
+          {
+            "code": "M1",
+            "desc": "Substitute into addition law $\\frac{11}{12} = \\frac{23}{50} + \\frac{5}{7} - \\text{P}(A \\cap B)$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct exact fraction $\\frac{541}{2100}$"
+          }
+        ],
+        "solution": "$\\text{P}(A \\cup B) = 1 - \\text{P}((A \\cup B)') = 1 - \\frac{1}{12} = \\frac{11}{12}$. Now $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore \\frac{11}{12} = \\frac{23}{50} + \\frac{5}{7} - \\text{P}(A \\cap B)$. $\\therefore \\text{P}(A \\cap B) = \\frac{541}{2100}$",
+        "ai_explanation": {
+          "concept_rule": "Combine the complement rule $\\text{P}(E) = 1 - \\text{P}(E')$ with the addition law $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$.",
+          "step_by_step": [
+            "Find $\\text{P}(A \\cup B) = 1 - \\frac{1}{12} = \\frac{11}{12}$.",
+            "Rearrange the addition law: $\\text{P}(A \\cap B) = \\frac{23}{50} + \\frac{5}{7} - \\frac{11}{12}$.",
+            "Convert to the common denominator $2100$: $\\frac{966}{2100} + \\frac{1500}{2100} - \\frac{1925}{2100} = \\frac{541}{2100}$."
+          ],
+          "common_pitfalls": "Using $\\text{P}((A \\cup B)') = \\frac{1}{12}$ directly as $\\text{P}(A \\cup B)$, or rounding to a decimal instead of keeping the exact fraction."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q53",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 53,
+    "question_text": "One ball is drawn from each of the boxes shown.",
+    "has_diagram": true,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Draw a tree diagram to illustrate the situation.",
+        "final_answer": "$3-stage tree diagram: Box X ($B: \\frac{1}{4}, R: \\frac{3}{4}$), Box Y ($B: \\frac{3}{5}, R: \\frac{2}{5}$), Box Z ($B: \\frac{2}{3}, R: \\frac{1}{3}$).$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Construct 3-stage tree diagram for Box X, Box Y, and Box Z with $8$ terminal branches"
+          },
+          {
+            "code": "A1",
+            "desc": "Label all branch probabilities accurately"
+          }
+        ],
+        "solution": "Box X has $1$ B and $3$ R ($\\text{P}(B)=\\frac{1}{4}, \\text{P}(R)=\\frac{3}{4}$). Box Y has $3$ B and $2$ R ($\\text{P}(B)=\\frac{3}{5}, \\text{P}(R)=\\frac{2}{5}$). Box Z has $4$ B and $2$ R ($\\text{P}(B)=\\frac{4}{6}=\\frac{2}{3}, \\text{P}(R)=\\frac{2}{6}=\\frac{1}{3}$). Draw a 3-stage tree diagram branching into $B$ and $R$ at each box with these identical conditional probabilities since the draws are from separate boxes (independent).",
+        "ai_explanation": {
+          "concept_rule": "Each stage of a tree diagram lists all possible outcomes and their probabilities summing to $1$. Draws from separate boxes are independent.",
+          "step_by_step": [
+            "Count balls in Box X ($4$ total: $1$ blue, $3$ red) and label stage 1 branches $\\frac{1}{4}$ and $\\frac{3}{4}$.",
+            "Count balls in Box Y ($5$ total: $3$ blue, $2$ red) and label stage 2 branches $\\frac{3}{5}$ and $\\frac{2}{5}$ from each stage 1 node.",
+            "Count balls in Box Z ($6$ total: $4$ blue, $2$ red) and simplify to label stage 3 branches $\\frac{2}{3}$ and $\\frac{1}{3}$ from each stage 2 node."
+          ],
+          "common_pitfalls": "Decreasing the denominator between boxes as if drawing without replacement from a single box."
+        }
+      },
+      {
+        "subpart": "b i",
+        "stem": "Find the probability that: exactly two red balls are drawn",
+        "final_answer": "$\\frac{23}{60}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify all three favourable paths: $RRB, RBR, BRR$"
+          },
+          {
+            "code": "M1",
+            "desc": "Multiply along branches and sum the probabilities"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct exact fraction $\\frac{23}{60}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{exactly 2 red balls are drawn}) = \\text{P}(RRB) + \\text{P}(RBR) + \\text{P}(BRR) = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} + \\frac{3}{4} \\times \\frac{3}{5} \\times \\frac{1}{3} + \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} = \\frac{1}{5} + \\frac{3}{20} + \\frac{1}{30} = \\frac{23}{60}$",
+        "ai_explanation": {
+          "concept_rule": "Multiply probabilities along a tree path (AND), then add probabilities across mutually exclusive paths (OR).",
+          "step_by_step": [
+            "List all combinations with exactly 2 reds and 1 blue: $RRB, RBR, BRR$.",
+            "Compute each product: $\\text{P}(RRB) = \\frac{12}{60} = \\frac{1}{5}$, $\\text{P}(RBR) = \\frac{9}{60} = \\frac{3}{20}$, $\\text{P}(BRR) = \\frac{2}{60} = \\frac{1}{30}$.",
+            "Add using common denominator $60$: $\\frac{12 + 9 + 2}{60} = \\frac{23}{60}$."
+          ],
+          "common_pitfalls": "Forgetting one of the three orderings ($RRB, RBR, BRR$)."
+        }
+      },
+      {
+        "subpart": "b ii",
+        "stem": "Find the probability that: blue balls are drawn from boxes X and Z",
+        "final_answer": "$\\frac{1}{6}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Identify both paths with blue from X and Z: $BBB$ and $BRB$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified fraction $\\frac{1}{6}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{blue balls are drawn from boxes X and Z}) = \\text{P}(BBB) + \\text{P}(BRB) = \\frac{1}{4} \\times \\frac{3}{5} \\times \\frac{2}{3} + \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} = \\frac{1}{10} + \\frac{1}{15} = \\frac{1}{6}$",
+        "ai_explanation": {
+          "concept_rule": "When the outcome of Box Y is unconstrained, include both possible outcomes ($B$ and $R$) for Box Y and sum their path probabilities.",
+          "step_by_step": [
+            "List paths with $B$ first and $B$ third: $BBB$ and $BRB$.",
+            "Calculate $\\text{P}(BBB) = \\frac{1}{4} \\times \\frac{3}{5} \\times \\frac{2}{3} = \\frac{1}{10}$ and $\\text{P}(BRB) = \\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{2}{3} = \\frac{1}{15}$.",
+            "Add them: $\\frac{3}{30} + \\frac{2}{30} = \\frac{5}{30} = \\frac{1}{6}$."
+          ],
+          "common_pitfalls": "Considering only $BBB$ and forgetting $BRB$."
+        }
+      },
+      {
+        "subpart": "b iii",
+        "stem": "Find the probability that: at most one blue ball is drawn.",
+        "final_answer": "$\\frac{29}{60}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Decompose event into $\\text{P}(RRR) + \\text{P}(\\text{exactly 1 blue})$"
+          },
+          {
+            "code": "M1",
+            "desc": "Calculate $\\text{P}(RRR) = \\frac{1}{10}$ and add the three 1-blue paths"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct exact fraction $\\frac{29}{60}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{at most one blue ball is drawn}) = \\text{P}(\\text{no blue balls are drawn}) + \\text{P}(\\text{exactly one blue ball is drawn}) = \\text{P}(RRR) + [\\text{P}(BRR) + \\text{P}(RBR) + \\text{P}(RRB)] = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} + [\\frac{1}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} + \\frac{3}{4} \\times \\frac{3}{5} \\times \\frac{1}{3} + \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{2}{3}] = \\frac{1}{10} + \\frac{1}{30} + \\frac{3}{20} + \\frac{1}{5} = \\frac{29}{60}$",
+        "ai_explanation": {
+          "concept_rule": "'At most one blue' means $0$ blue balls ($RRR$) OR exactly $1$ blue ball (equivalent to exactly $2$ red balls from part **b i**).",
+          "step_by_step": [
+            "Compute $\\text{P}(RRR) = \\frac{3}{4} \\times \\frac{2}{5} \\times \\frac{1}{3} = \\frac{6}{60} = \\frac{1}{10}$.",
+            "Reuse the sum of the three 1-blue paths from part **b i**: $\\frac{23}{60}$.",
+            "Add them together: $\\frac{6}{60} + \\frac{23}{60} = \\frac{29}{60}$."
+          ],
+          "common_pitfalls": "Omitting the $RRR$ (zero blue balls) case when interpreting 'at most one'."
+        }
+      },
+      {
+        "subpart": "c",
+        "stem": "Suppose an extra red ball is added to box Y. Which of the probabilities in b will be affected?",
+        "final_answer": "$b i and b iii$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Identify that the probabilities in **b i** and **b iii** will be affected"
+          }
+        ],
+        "solution": "If an extra red ball is added to box Y, the probabilities in **b i** and **b iii** will be affected.",
+        "ai_explanation": {
+          "concept_rule": "Altering the contents of Box Y changes any probability that depends on the specific colour drawn from Box Y, while leaving events independent of Box Y unchanged.",
+          "step_by_step": [
+            "Check **b i** (exactly 2 red balls): depends on Box Y's colour probabilities, so it changes.",
+            "Check **b ii** (blue from X and Z): Box Y can be any colour ($\\text{P}(B)+\\text{P}(R)=1$), so it stays $\\frac{1}{4} \\times \\frac{2}{3} = \\frac{1}{6}$ and is unaffected.",
+            "Check **b iii** (at most 1 blue ball): depends on Box Y's colour probabilities, so it changes."
+          ],
+          "common_pitfalls": "Assuming all three parts change simply because Box Y's probability distribution changed."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q54",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 54,
+    "question_text": "Suppose you toss a coin and roll a die simultaneously. Let $T$ represent a tail with the coin and $E$ represent a $2$ or a $5$ with the die.",
+    "has_diagram": true,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Complete the tree diagram showing the probabilities of the different outcomes.",
+        "final_answer": "$Tree diagram with outcomes and probabilities: $T\\text{ and }E: \\frac{1}{6}$, $T\\text{ and }E': \\frac{1}{3}$, $T'\\text{ and }E: \\frac{1}{6}$, $T'\\text{ and }E': \\frac{1}{3}$ (total $1$).$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Draw 2-stage tree diagram with $T, T'$ ($\\frac{1}{2}, \\frac{1}{2}$) and $E, E'$ ($\\frac{1}{3}, \\frac{2}{3}$)"
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate all four joint probabilities correctly and verify sum equals $1$"
+          }
+        ],
+        "solution": "Stage 1 branches: $T$ ($\\frac{1}{2}$), $T'$ ($\\frac{1}{2}$). Stage 2 branches from both $T$ and $T'$: $E$ ($\\frac{1}{3}$), $E'$ ($\\frac{2}{3}$). Outcomes and probabilities: $T$ and $E$: $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$; $T$ and $E'$: $\\frac{1}{2} \\times \\frac{2}{3} = \\frac{1}{3}$; $T'$ and $E$: $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$; $T'$ and $E'$: $\\frac{1}{2} \\times \\frac{2}{3} = \\frac{1}{3}$. Total: $\\frac{6}{6} = 1$.",
+        "ai_explanation": {
+          "concept_rule": "Joint probabilities at the ends of a tree diagram are found by multiplying along each path and must sum to $1$.",
+          "step_by_step": [
+            "Branch into $T$ and $T'$ with probabilities $\\frac{1}{2}$ each.",
+            "From each, branch into $E$ ($\\frac{1}{3}$) and $E'$ ($\\frac{2}{3}$).",
+            "Multiply along all four paths to find the outcome probabilities.",
+            "Sum $\\frac{1}{6} + \\frac{1}{3} + \\frac{1}{6} + \\frac{1}{3} = \\frac{6}{6} = 1$ to check."
+          ],
+          "common_pitfalls": "Adding branch probabilities instead of multiplying them along each path."
+        }
+      },
+      {
+        "subpart": "b i",
+        "stem": "Find: $\\mathrm{P}(T \\cap E')$",
+        "final_answer": "$\\frac{1}{3}$",
+        "mark_breakdown": [
+          {
+            "code": "A1",
+            "desc": "Correct probability $\\text{P}(T \\cap E') = \\frac{1}{3}$ read from tree diagram"
+          }
+        ],
+        "solution": "$\\text{P}(T \\cap E') = \\frac{1}{3}$ {from **a**}.",
+        "ai_explanation": {
+          "concept_rule": "The intersection $T \\cap E'$ corresponds to the single outcome path '$T$ and $E'$' in the tree diagram.",
+          "step_by_step": [
+            "Locate the row '$T$ and $E'$' from the tree diagram in part **a**.",
+            "Read its probability directly: $\\frac{1}{3}$."
+          ],
+          "common_pitfalls": "Confusing intersection ($\\cap$, 'and') with union ($\\cup$, 'or')."
+        }
+      },
+      {
+        "subpart": "b ii",
+        "stem": "Find: $\\mathrm{P}(T \\cup E')$",
+        "final_answer": "$\\frac{5}{6}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Apply addition law $\\text{P}(T \\cup E') = \\text{P}(T) + \\text{P}(E') - \\text{P}(T \\cap E')$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct exact fraction $\\frac{5}{6}$"
+          }
+        ],
+        "solution": "$\\text{P}(T \\cup E') = \\text{P}(T) + \\text{P}(E') - \\text{P}(T \\cap E') = \\frac{1}{2} + \\frac{2}{3} - \\frac{1}{3} = \\frac{5}{6}$ {from **a**}.",
+        "ai_explanation": {
+          "concept_rule": "Use the addition law $\\text{P}(T \\cup E') = \\text{P}(T) + \\text{P}(E') - \\text{P}(T \\cap E')$, or sum the three favourable outcomes from the tree diagram.",
+          "step_by_step": [
+            "Identify $\\text{P}(T) = \\frac{1}{2}$, $\\text{P}(E') = \\frac{2}{3}$, and $\\text{P}(T \\cap E') = \\frac{1}{3}$ from part **a**.",
+            "Substitute into the addition law: $\\frac{1}{2} + \\frac{2}{3} - \\frac{1}{3}$.",
+            "Simplify: $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$."
+          ],
+          "common_pitfalls": "Forgetting to subtract $\\text{P}(T \\cap E')$, which gives a probability greater than $1$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q55",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 55,
+    "question_text": "Twins Tom and Harry are keen archers. The probability that Tom successfully hits a target is $0.7$. The probability that Harry successfully hits a target is $0.6$. Suppose they both shoot at a target. Find the probability that:",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "only one of them is successful",
+        "final_answer": "$0.46$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Form sum of (hit, miss) and (miss, hit): $0.7 \\times 0.4 + 0.3 \\times 0.6$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct probability $0.46$"
+          }
+        ],
+        "solution": "From the tree diagram (Tom: hit $0.7$, miss $0.3$; Harry: hit $0.6$, miss $0.4$): $\\text{P}(\\text{only one of them is successful}) = 0.7 \\times 0.4 + 0.3 \\times 0.6 = 0.46$",
+        "ai_explanation": {
+          "concept_rule": "'Only one is successful' means either Tom hits and Harry misses, OR Tom misses and Harry hits.",
+          "step_by_step": [
+            "Find $\\text{P}(\\text{Tom hits, Harry misses}) = 0.7 \\times 0.4 = 0.28$.",
+            "Find $\\text{P}(\\text{Tom misses, Harry hits}) = 0.3 \\times 0.6 = 0.18$.",
+            "Sum the two mutually exclusive outcomes: $0.28 + 0.18 = 0.46$."
+          ],
+          "common_pitfalls": "Only calculating one of the two paths (e.g. $0.7 \\times 0.4 = 0.28$) or including the 'both hit' path."
+        }
+      },
+      {
+        "subpart": "b",
+        "stem": "at least one of them is successful.",
+        "final_answer": "$0.88$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Apply complement rule $1 - \\text{P}(\\text{both miss}) = 1 - 0.3 \\times 0.4$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct probability $0.88$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{at least one is successful}) = 1 - \\text{P}(\\text{both miss}) = 1 - 0.3 \\times 0.4 = 1 - 0.12 = 0.88$",
+        "ai_explanation": {
+          "concept_rule": "The complement of 'at least one succeeds' is 'neither succeeds' (both miss).",
+          "step_by_step": [
+            "Calculate $\\text{P}(\\text{both miss}) = 0.3 \\times 0.4 = 0.12$.",
+            "Subtract from $1$: $1 - 0.12 = 0.88$."
+          ],
+          "common_pitfalls": "Using $\\text{P}(\\text{both hit})$ instead of $\\text{P}(\\text{both miss})$ inside the complement."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q56",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 56,
+    "question_text": "",
+    "has_diagram": true,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Copy and complete this tree diagram about students at a university and how much time they spend at lunch.",
+        "final_answer": "$2-stage tree diagram: undergraduate ($0.7$) branching to $<1\\text{ h}$ ($0.35$) and $>1\\text{ h}$ ($0.65$); postgraduate ($0.3$) branching to $<1\\text{ h}$ ($0.8$) and $>1\\text{ h}$ ($0.2$).$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Draw 2-stage tree diagram for student type and lunch duration"
+          },
+          {
+            "code": "A1",
+            "desc": "Label all complementary branch probabilities accurately"
+          }
+        ],
+        "solution": "Stage 1 branches: undergraduate ($0.7$), postgraduate ($0.3$). From undergraduate: $< 1\\text{ hour}$ ($0.35$), $> 1\\text{ hour}$ ($0.65$). From postgraduate: $< 1\\text{ hour}$ ($0.8$), $> 1\\text{ hour}$ ($0.2$).",
+        "ai_explanation": {
+          "concept_rule": "Branches leaving any node on a tree diagram must sum to $1$.",
+          "step_by_step": [
+            "Split into undergraduate ($0.7$) and postgraduate ($1 - 0.7 = 0.3$).",
+            "From undergraduate, split into $< 1\\text{ hour}$ ($0.35$) and $> 1\\text{ hour}$ ($1 - 0.35 = 0.65$).",
+            "From postgraduate, split into $< 1\\text{ hour}$ ($0.8$) and $> 1\\text{ hour}$ ($1 - 0.8 = 0.2$)."
+          ],
+          "common_pitfalls": "Swapping the conditional branch probabilities between undergraduate and postgraduate nodes."
+        }
+      },
+      {
+        "subpart": "b i",
+        "stem": "Find the probability that a student at the university: spends more than $1$ hour at lunch",
+        "final_answer": "$0.515$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Sum both paths ending in $> 1\\text{ hour}$: $0.7 \\times 0.65 + 0.3 \\times 0.2$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct probability $0.515$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{spends more than 1 hour at lunch}) = 0.7 \\times 0.65 + 0.3 \\times 0.2 = 0.515$",
+        "ai_explanation": {
+          "concept_rule": "Law of total probability: sum the path probabilities for all branches ending in the target event ($> 1\\text{ hour}$).",
+          "step_by_step": [
+            "Calculate undergraduate and $> 1\\text{ hour}$: $0.7 \\times 0.65 = 0.455$.",
+            "Calculate postgraduate and $> 1\\text{ hour}$: $0.3 \\times 0.2 = 0.06$.",
+            "Add the two probabilities: $0.455 + 0.06 = 0.515$."
+          ],
+          "common_pitfalls": "Adding $0.65 + 0.2$ without weighting by the stage 1 probabilities $0.7$ and $0.3$."
+        }
+      },
+      {
+        "subpart": "b ii",
+        "stem": "Find the probability that a student at the university: is not a postgraduate student who spends less than $1$ hour at lunch.",
+        "final_answer": "$0.76$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Use complement rule $1 - \\text{P}(\\text{postgraduate and } < 1\\text{ hour}) = 1 - 0.3 \\times 0.8$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct probability $0.76$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{is not a postgraduate student who spends less than 1 hour at lunch}) = 1 - \\text{P}(\\text{is a postgraduate student who spends less than 1 hour at lunch}) = 1 - 0.3 \\times 0.8 = 0.76$",
+        "ai_explanation": {
+          "concept_rule": "For 'not (A and B)', subtract the single unwanted joint probability from $1$.",
+          "step_by_step": [
+            "Compute $\\text{P}(\\text{postgraduate and } < 1\\text{ hour}) = 0.3 \\times 0.8 = 0.24$.",
+            "Subtract from $1$: $1 - 0.24 = 0.76$."
+          ],
+          "common_pitfalls": "Misinterpreting the phrase as 'not postgraduate AND spends less than 1 hour' (which would only be $0.7 \\times 0.35 = 0.245$)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q57",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 57,
+    "question_text": "A bag contains seven purple tickets and three red tickets. Michelle draws two tickets from the bag without replacement.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "Illustrate on a tree diagram the possible outcomes and the probabilities for each draw.",
+        "final_answer": "$Tree diagram without replacement: 1st draw $P(\\frac{7}{10}), R(\\frac{3}{10})$; 2nd draw from $P$: $P(\\frac{6}{9}), R(\\frac{3}{9})$; from $R$: $P(\\frac{7}{9}), R(\\frac{2}{9})$.$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Define events $P$ and $R$ and draw 2-stage tree diagram"
+          },
+          {
+            "code": "A1",
+            "desc": "Correctly adjust numerators and denominators to $9$ for sampling without replacement"
+          }
+        ],
+        "solution": "Let $P$ be the event that a purple ticket is drawn, and $R$ be the event that a red ticket is drawn. 1st draw: $P$ ($\\frac{7}{10}$), $R$ ($\\frac{3}{10}$). 2nd draw from $P$: $P$ ($\\frac{6}{9}$), $R$ ($\\frac{3}{9}$). 2nd draw from $R$: $P$ ($\\frac{7}{9}$), $R$ ($\\frac{2}{9}$).",
+        "ai_explanation": {
+          "concept_rule": "When sampling without replacement, the total number of items decreases by $1$ on the second draw, and the count of whichever colour was drawn first also decreases by $1$.",
+          "step_by_step": [
+            "Define $P$ = purple ticket and $R$ = red ticket.",
+            "Set stage 1 probabilities out of $10$: $\\text{P}(P) = \\frac{7}{10}$ and $\\text{P}(R) = \\frac{3}{10}$.",
+            "After drawing $P$, $9$ tickets remain ($6$ purple, $3$ red): label branches $\\frac{6}{9}$ and $\\frac{3}{9}$.",
+            "After drawing $R$, $9$ tickets remain ($7$ purple, $2$ red): label branches $\\frac{7}{9}$ and $\\frac{2}{9}$."
+          ],
+          "common_pitfalls": "Keeping the denominator as $10$ on the second draw (treating it as with replacement)."
+        }
+      },
+      {
+        "subpart": "b i",
+        "stem": "Find the probability that Michelle will select: at least one red ticket",
+        "final_answer": "$\\frac{8}{15}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Use complement rule $1 - \\text{P}(PP) = 1 - \\frac{7}{10} \\times \\frac{6}{9}$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified fraction $\\frac{8}{15}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{at least one red ticket}) = 1 - \\text{P}(\\text{no red tickets}) = 1 - \\text{P}(PP) = 1 - \\frac{7}{10} \\times \\frac{6}{9} = 1 - \\frac{42}{90} = \\frac{48}{90} = \\frac{8}{15}$",
+        "ai_explanation": {
+          "concept_rule": "The complement of 'at least one red ticket' is 'no red tickets', which is the single path $PP$.",
+          "step_by_step": [
+            "Calculate $\\text{P}(PP) = \\frac{7}{10} \\times \\frac{6}{9} = \\frac{42}{90}$.",
+            "Subtract from $1$: $1 - \\frac{42}{90} = \\frac{48}{90}$.",
+            "Simplify by dividing numerator and denominator by $6$: $\\frac{8}{15}$."
+          ],
+          "common_pitfalls": "Forgetting to simplify $\\frac{48}{90}$ to $\\frac{8}{15}$."
+        }
+      },
+      {
+        "subpart": "b ii",
+        "stem": "Find the probability that Michelle will select: one ticket of each colour",
+        "final_answer": "$\\frac{7}{15}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Sum both orderings $\\text{P}(PR) + \\text{P}(RP) = \\frac{7}{10} \\times \\frac{3}{9} + \\frac{3}{10} \\times \\frac{7}{9}$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified fraction $\\frac{7}{15}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{one ticket of each colour}) = \\text{P}(PR\\text{ or }RP) = \\frac{7}{10} \\times \\frac{3}{9} + \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90} + \\frac{21}{90} = \\frac{42}{90} = \\frac{7}{15}$",
+        "ai_explanation": {
+          "concept_rule": "'One ticket of each colour' covers both orders: purple then red ($PR$) and red then purple ($RP$).",
+          "step_by_step": [
+            "Compute $\\text{P}(PR) = \\frac{7}{10} \\times \\frac{3}{9} = \\frac{21}{90}$.",
+            "Compute $\\text{P}(RP) = \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90}$.",
+            "Sum and simplify: $\\frac{42}{90} = \\frac{7}{15}$."
+          ],
+          "common_pitfalls": "Only calculating $\\text{P}(PR) = \\frac{21}{90} = \\frac{7}{30}$ and omitting the reverse order $RP$."
+        }
+      },
+      {
+        "subpart": "b iii",
+        "stem": "Find the probability that Michelle will select: a purple ticket second.",
+        "final_answer": "$\\frac{7}{10}$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Sum both paths ending in purple: $\\text{P}(PP) + \\text{P}(RP) = \\frac{7}{10} \\times \\frac{6}{9} + \\frac{3}{10} \\times \\frac{7}{9}$"
+          },
+          {
+            "code": "A1",
+            "desc": "Correct simplified fraction $\\frac{7}{10}$"
+          }
+        ],
+        "solution": "$\\text{P}(\\text{purple ticket second}) = \\text{P}(PP\\text{ or }RP) = \\frac{7}{10} \\times \\frac{6}{9} + \\frac{3}{10} \\times \\frac{7}{9} = \\frac{42}{90} + \\frac{21}{90} = \\frac{63}{90} = \\frac{7}{10}$",
+        "ai_explanation": {
+          "concept_rule": "Total probability for a second-draw event sums all paths leading to that outcome. By symmetry, the unconditional probability on the second draw equals the first-draw probability.",
+          "step_by_step": [
+            "Calculate $\\text{P}(PP) = \\frac{7}{10} \\times \\frac{6}{9} = \\frac{42}{90}$.",
+            "Calculate $\\text{P}(RP) = \\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90}$.",
+            "Add and simplify: $\\frac{42}{90} + \\frac{21}{90} = \\frac{63}{90} = \\frac{7}{10}$."
+          ],
+          "common_pitfalls": "Forgetting one of the first-draw branches (either $PP$ or $RP$) when computing the total probability."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q58",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 58,
+    "question_text": "When Nick goes shopping, there is a $70\\%$ chance that Donna will join him. When Donna joins Nick, there is probability $0.3$ that he purchases a packet of potato chips. When Nick shops alone, this probability rises to $95\\%$. Find the probability that:",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "a",
+        "stem": "when Nick goes shopping, he purchases potato chips",
+        "final_answer": "$0.495$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Construct or use a probability tree diagram to identify both paths leading to event $P$: $(D \\cap P)$ and $(D' \\cap P)$."
+          },
+          {
+            "code": "M1",
+            "desc": "Apply the law of total probability by summing the products of branch probabilities: $0.7 \\times 0.3 + 0.3 \\times 0.95$."
+          },
+          {
+            "code": "A1",
+            "desc": "Obtain the correct probability $0.495$."
+          }
+        ],
+        "solution": "Let $D$ be the event that Donna goes shopping with Nick, and $P$ be the event that Nick purchases a packet of potato chips. From the tree diagram, $\\text{P}(D) = 0.7$, $\\text{P}(D') = 0.3$, $\\text{P}(P \\mid D) = 0.3$, $\\text{P}(P' \\mid D) = 0.7$, $\\text{P}(P \\mid D') = 0.95$, and $\\text{P}(P' \\mid D') = 0.05$. $\\text{P}(P) = \\text{P}(D \\cap P) + \\text{P}(D' \\cap P) = 0.7 \\times 0.3 + 0.3 \\times 0.95 = 0.495$.",
+        "ai_explanation": {
+          "concept_rule": "Law of Total Probability: For mutually exclusive and exhaustive events $D$ and $D'$, $\\text{P}(P) = \\text{P}(D \\cap P) + \\text{P}(D' \\cap P) = \\text{P}(D)\\text{P}(P \\mid D) + \\text{P}(D')\\text{P}(P \\mid D')$.",
+          "step_by_step": [
+            "Identify the two mutually exclusive pathways on the tree diagram that result in event $P$: path 1 ($D$ then $P$) and path 2 ($D'$ then $P$).",
+            "Multiply probabilities along path 1: $0.7 \\times 0.3 = 0.21$.",
+            "Multiply probabilities along path 2: $0.3 \\times 0.95 = 0.285$.",
+            "Add the probabilities of the two mutually exclusive outcomes: $0.21 + 0.285 = 0.495$."
+          ],
+          "common_pitfalls": "Do not add probabilities along a branch or multiply between different branches; multiply along branches for intersections and add across separate paths for unions of mutually exclusive events."
+        }
+      },
+      {
+        "subpart": "b",
+        "stem": "Donna joined Nick, given that Nick purchased potato chips.",
+        "final_answer": "$\\approx 0.424$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Recall and apply the conditional probability formula $\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)}$."
+          },
+          {
+            "code": "M1",
+            "desc": "Substitute $\\text{P}(D \\cap P) = 0.7 \\times 0.3$ and $\\text{P}(P) = 0.495$ from part a."
+          },
+          {
+            "code": "A1",
+            "desc": "Obtain the correct answer $\\approx 0.424$ (to 3 significant figures)."
+          }
+        ],
+        "solution": "$\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)} = \\frac{0.7 \\times 0.3}{0.495} \\approx 0.424$.",
+        "ai_explanation": {
+          "concept_rule": "Conditional Probability (Bayes' Theorem): $\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)}$, provided $\\text{P}(P) > 0$.",
+          "step_by_step": [
+            "Write down the conditional probability formula for event $D$ given $P$.",
+            "Identify the numerator as the probability of path 1 from the tree diagram: $\\text{P}(D \\cap P) = 0.7 \\times 0.3 = 0.21$.",
+            "Substitute the denominator $\\text{P}(P) = 0.495$ obtained in part a.",
+            "Compute $\\frac{0.21}{0.495} = 0.42424\\ldots$ and round to 3 significant figures to get $0.424$."
+          ],
+          "common_pitfalls": "Avoid confusing $\\text{P}(D \\mid P)$ with $\\text{P}(P \\mid D) = 0.3$, and always divide by the full probability of the given condition $\\text{P}(P)$ rather than just $\\text{P}(D)$."
+        }
+      }
+    ]
+  },
+  {
+    "id": "topic_4_q59",
+    "topic_number": 4,
+    "topic_name": "Statistics and Probability",
+    "question_number": 59,
+    "question_text": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
+    "has_diagram": false,
+    "subparts": [
+      {
+        "subpart": "",
+        "stem": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
+        "final_answer": "$\\approx 0.422$",
+        "mark_breakdown": [
+          {
+            "code": "M1",
+            "desc": "Apply the addition rule $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$."
+          },
+          {
+            "code": "R1",
+            "desc": "Use the condition of independence to substitute $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$."
+          },
+          {
+            "code": "M1",
+            "desc": "Collect like terms to isolate $\\text{P}(A)$: $0.27 = 0.64 \\times \\text{P}(A)$."
+          },
+          {
+            "code": "A1",
+            "desc": "Calculate $\\text{P}(A) = \\frac{0.27}{0.64} \\approx 0.422$."
+          }
+        ],
+        "solution": "$\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore 0.63 = \\text{P}(A) + 0.36 - \\text{P}(A)\\text{P}(B)$ {$A$ and $B$ are independent}. $\\therefore 0.27 = \\text{P}(A) - 0.36 \\times \\text{P}(A)$. $\\therefore 0.27 = 0.64 \\times \\text{P}(A)$. $\\therefore \\text{P}(A) = \\frac{0.27}{0.64} \\approx 0.422$.",
+        "ai_explanation": {
+          "concept_rule": "Addition Rule and Independence: $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$, and for independent events $A$ and $B$, $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$.",
+          "step_by_step": [
+            "State the general addition law for two events $A$ and $B$.",
+            "Because $A$ and $B$ are independent, replace $\\text{P}(A \\cap B)$ with $\\text{P}(A)\\text{P}(B)$.",
+            "Substitute the known values $\\text{P}(A \\cup B) = 0.63$ and $\\text{P}(B) = 0.36$.",
+            "Subtract $0.36$ from both sides to get $0.27 = \\text{P}(A) - 0.36\\text{P}(A)$.",
+            "Factor out $\\text{P}(A)$ to obtain $0.27 = 0.64\\text{P}(A)$.",
+            "Divide both sides by $0.64$: $\\text{P}(A) = \\frac{0.27}{0.64} = 0.421875 \\approx 0.422$."
+          ],
+          "common_pitfalls": "Do not assume independent events are mutually exclusive (i.e., do not set $\\text{P}(A \\cap B) = 0$). Also remember the implicit coefficient of $1$ in $\\text{P}(A) - 0.36\\text{P}(A) = 0.64\\text{P}(A)$."
         }
       }
     ]

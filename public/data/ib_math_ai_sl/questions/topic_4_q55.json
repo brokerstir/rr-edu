@@ -1,0 +1,59 @@
+{
+  "id": "topic_4_q55",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 55,
+  "question_text": "Twins Tom and Harry are keen archers. The probability that Tom successfully hits a target is $0.7$. The probability that Harry successfully hits a target is $0.6$. Suppose they both shoot at a target. Find the probability that:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "only one of them is successful",
+      "final_answer": "$0.46$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Form sum of (hit, miss) and (miss, hit): $0.7 \\times 0.4 + 0.3 \\times 0.6$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $0.46$"
+        }
+      ],
+      "solution": "From the tree diagram (Tom: hit $0.7$, miss $0.3$; Harry: hit $0.6$, miss $0.4$): $\\text{P}(\\text{only one of them is successful}) = 0.7 \\times 0.4 + 0.3 \\times 0.6 = 0.46$",
+      "ai_explanation": {
+        "concept_rule": "'Only one is successful' means either Tom hits and Harry misses, OR Tom misses and Harry hits.",
+        "step_by_step": [
+          "Find $\\text{P}(\\text{Tom hits, Harry misses}) = 0.7 \\times 0.4 = 0.28$.",
+          "Find $\\text{P}(\\text{Tom misses, Harry hits}) = 0.3 \\times 0.6 = 0.18$.",
+          "Sum the two mutually exclusive outcomes: $0.28 + 0.18 = 0.46$."
+        ],
+        "common_pitfalls": "Only calculating one of the two paths (e.g. $0.7 \\times 0.4 = 0.28$) or including the 'both hit' path."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "at least one of them is successful.",
+      "final_answer": "$0.88$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply complement rule $1 - \\text{P}(\\text{both miss}) = 1 - 0.3 \\times 0.4$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct probability $0.88$"
+        }
+      ],
+      "solution": "$\\text{P}(\\text{at least one is successful}) = 1 - \\text{P}(\\text{both miss}) = 1 - 0.3 \\times 0.4 = 1 - 0.12 = 0.88$",
+      "ai_explanation": {
+        "concept_rule": "The complement of 'at least one succeeds' is 'neither succeeds' (both miss).",
+        "step_by_step": [
+          "Calculate $\\text{P}(\\text{both miss}) = 0.3 \\times 0.4 = 0.12$.",
+          "Subtract from $1$: $1 - 0.12 = 0.88$."
+        ],
+        "common_pitfalls": "Using $\\text{P}(\\text{both hit})$ instead of $\\text{P}(\\text{both miss})$ inside the complement."
+      }
+    }
+  ]
+}

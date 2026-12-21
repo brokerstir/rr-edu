@@ -57,16 +57,8 @@
       }
     },
     {
-      "subpart": "c",
-      "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the:",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
-    },
-    {
       "subpart": "c i",
-      "stem": "height of the grass after 14 days",
+      "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the: height of the grass after 14 days",
       "final_answer": "$11.7 \\text{ mm}$",
       "mark_breakdown": [
         {
@@ -91,7 +83,7 @@
     },
     {
       "subpart": "c ii",
-      "stem": "time required for the grass height to reach $20\\text{ mm}$.",
+      "stem": "The regression line for $h$ against $t$ is $h \\approx 0.4879t + 4.9145$. Use this equation to estimate the: time required for the grass height to reach $20\\text{ mm}$.",
       "final_answer": "$30.9 \\text{ days}$",
       "mark_breakdown": [
         {

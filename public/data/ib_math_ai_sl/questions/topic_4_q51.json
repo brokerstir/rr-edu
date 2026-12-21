@@ -1,0 +1,35 @@
+{
+  "id": "topic_4_q51",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 51,
+  "question_text": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
+      "final_answer": "$0.25$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $\\text{P}(A \\cap B) = 0$ using mutual exclusivity and apply addition law"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct value $\\text{P}(A) = 0.25$"
+        }
+      ],
+      "solution": "$A$ and $B$ are mutually exclusive $\\therefore \\text{P}(A \\cap B) = 0$. Now $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B) = \\text{P}(A) + \\text{P}(B)$. $\\therefore 0.55 = \\text{P}(A) + 0.3$. $\\therefore \\text{P}(A) = 0.25$",
+      "ai_explanation": {
+        "concept_rule": "For mutually exclusive events, $\\text{P}(A \\cap B) = 0$, so the addition law simplifies to $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B)$.",
+        "step_by_step": [
+          "Use mutual exclusivity to write $\\text{P}(A \\cap B) = 0$.",
+          "Substitute $\\text{P}(A \\cup B) = 0.55$ and $\\text{P}(B) = 0.3$ into $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B)$.",
+          "Subtract $0.3$ from $0.55$ to obtain $\\text{P}(A) = 0.25$."
+        ],
+        "common_pitfalls": "Mistakenly substituting $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$ (the rule for independence) instead of $0$."
+      }
+    }
+  ]
+}

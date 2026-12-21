@@ -99,16 +99,8 @@
       }
     },
     {
-      "subpart": "e",
-      "stem": "Hence predict the weight of a pygmy shrew with length:",
-      "final_answer": "",
-      "mark_breakdown": [],
-      "solution": "",
-      "ai_explanation": null
-    },
-    {
       "subpart": "e i",
-      "stem": "$110\\text{ mm}$",
+      "stem": "Hence predict the weight of a pygmy shrew with length: $110\\text{ mm}$",
       "final_answer": "$6.45 \\text{ g}$",
       "mark_breakdown": [
         {
@@ -133,7 +125,7 @@
     },
     {
       "subpart": "e ii",
-      "stem": "$70\\text{ mm}$",
+      "stem": "Hence predict the weight of a pygmy shrew with length: $70\\text{ mm}$",
       "final_answer": "$3.53 \\text{ g}$",
       "mark_breakdown": [
         {

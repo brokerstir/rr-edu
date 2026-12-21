@@ -1,0 +1,46 @@
+{
+  "id": "topic_4_q59",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 59,
+  "question_text": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
+      "final_answer": "$\\approx 0.422$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Apply the addition rule $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$."
+        },
+        {
+          "code": "R1",
+          "desc": "Use the condition of independence to substitute $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$."
+        },
+        {
+          "code": "M1",
+          "desc": "Collect like terms to isolate $\\text{P}(A)$: $0.27 = 0.64 \\times \\text{P}(A)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $\\text{P}(A) = \\frac{0.27}{0.64} \\approx 0.422$."
+        }
+      ],
+      "solution": "$\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$. $\\therefore 0.63 = \\text{P}(A) + 0.36 - \\text{P}(A)\\text{P}(B)$ {$A$ and $B$ are independent}. $\\therefore 0.27 = \\text{P}(A) - 0.36 \\times \\text{P}(A)$. $\\therefore 0.27 = 0.64 \\times \\text{P}(A)$. $\\therefore \\text{P}(A) = \\frac{0.27}{0.64} \\approx 0.422$.",
+      "ai_explanation": {
+        "concept_rule": "Addition Rule and Independence: $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B)$, and for independent events $A$ and $B$, $\\text{P}(A \\cap B) = \\text{P}(A)\\text{P}(B)$.",
+        "step_by_step": [
+          "State the general addition law for two events $A$ and $B$.",
+          "Because $A$ and $B$ are independent, replace $\\text{P}(A \\cap B)$ with $\\text{P}(A)\\text{P}(B)$.",
+          "Substitute the known values $\\text{P}(A \\cup B) = 0.63$ and $\\text{P}(B) = 0.36$.",
+          "Subtract $0.36$ from both sides to get $0.27 = \\text{P}(A) - 0.36\\text{P}(A)$.",
+          "Factor out $\\text{P}(A)$ to obtain $0.27 = 0.64\\text{P}(A)$.",
+          "Divide both sides by $0.64$: $\\text{P}(A) = \\frac{0.27}{0.64} = 0.421875 \\approx 0.422$."
+        ],
+        "common_pitfalls": "Do not assume independent events are mutually exclusive (i.e., do not set $\\text{P}(A \\cap B) = 0$). Also remember the implicit coefficient of $1$ in $\\text{P}(A) - 0.36\\text{P}(A) = 0.64\\text{P}(A)$."
+      }
+    }
+  ]
+}

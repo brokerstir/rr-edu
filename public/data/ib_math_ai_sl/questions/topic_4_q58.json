@@ -1,0 +1,70 @@
+{
+  "id": "topic_4_q58",
+  "topic_number": 4,
+  "topic_name": "Statistics and Probability",
+  "question_number": 58,
+  "question_text": "When Nick goes shopping, there is a $70\\%$ chance that Donna will join him. When Donna joins Nick, there is probability $0.3$ that he purchases a packet of potato chips. When Nick shops alone, this probability rises to $95\\%$. Find the probability that:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "when Nick goes shopping, he purchases potato chips",
+      "final_answer": "$0.495$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Construct or use a probability tree diagram to identify both paths leading to event $P$: $(D \\cap P)$ and $(D' \\cap P)$."
+        },
+        {
+          "code": "M1",
+          "desc": "Apply the law of total probability by summing the products of branch probabilities: $0.7 \\times 0.3 + 0.3 \\times 0.95$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain the correct probability $0.495$."
+        }
+      ],
+      "solution": "Let $D$ be the event that Donna goes shopping with Nick, and $P$ be the event that Nick purchases a packet of potato chips. From the tree diagram, $\\text{P}(D) = 0.7$, $\\text{P}(D') = 0.3$, $\\text{P}(P \\mid D) = 0.3$, $\\text{P}(P' \\mid D) = 0.7$, $\\text{P}(P \\mid D') = 0.95$, and $\\text{P}(P' \\mid D') = 0.05$. $\\text{P}(P) = \\text{P}(D \\cap P) + \\text{P}(D' \\cap P) = 0.7 \\times 0.3 + 0.3 \\times 0.95 = 0.495$.",
+      "ai_explanation": {
+        "concept_rule": "Law of Total Probability: For mutually exclusive and exhaustive events $D$ and $D'$, $\\text{P}(P) = \\text{P}(D \\cap P) + \\text{P}(D' \\cap P) = \\text{P}(D)\\text{P}(P \\mid D) + \\text{P}(D')\\text{P}(P \\mid D')$.",
+        "step_by_step": [
+          "Identify the two mutually exclusive pathways on the tree diagram that result in event $P$: path 1 ($D$ then $P$) and path 2 ($D'$ then $P$).",
+          "Multiply probabilities along path 1: $0.7 \\times 0.3 = 0.21$.",
+          "Multiply probabilities along path 2: $0.3 \\times 0.95 = 0.285$.",
+          "Add the probabilities of the two mutually exclusive outcomes: $0.21 + 0.285 = 0.495$."
+        ],
+        "common_pitfalls": "Do not add probabilities along a branch or multiply between different branches; multiply along branches for intersections and add across separate paths for unions of mutually exclusive events."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Donna joined Nick, given that Nick purchased potato chips.",
+      "final_answer": "$\\approx 0.424$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Recall and apply the conditional probability formula $\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)}$."
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute $\\text{P}(D \\cap P) = 0.7 \\times 0.3$ and $\\text{P}(P) = 0.495$ from part a."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain the correct answer $\\approx 0.424$ (to 3 significant figures)."
+        }
+      ],
+      "solution": "$\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)} = \\frac{0.7 \\times 0.3}{0.495} \\approx 0.424$.",
+      "ai_explanation": {
+        "concept_rule": "Conditional Probability (Bayes' Theorem): $\\text{P}(D \\mid P) = \\frac{\\text{P}(D \\cap P)}{\\text{P}(P)}$, provided $\\text{P}(P) > 0$.",
+        "step_by_step": [
+          "Write down the conditional probability formula for event $D$ given $P$.",
+          "Identify the numerator as the probability of path 1 from the tree diagram: $\\text{P}(D \\cap P) = 0.7 \\times 0.3 = 0.21$.",
+          "Substitute the denominator $\\text{P}(P) = 0.495$ obtained in part a.",
+          "Compute $\\frac{0.21}{0.495} = 0.42424\\ldots$ and round to 3 significant figures to get $0.424$."
+        ],
+        "common_pitfalls": "Avoid confusing $\\text{P}(D \\mid P)$ with $\\text{P}(P \\mid D) = 0.3$, and always divide by the full probability of the given condition $\\text{P}(P)$ rather than just $\\text{P}(D)$."
+      }
+    }
+  ]
+}
