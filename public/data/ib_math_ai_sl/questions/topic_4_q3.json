@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Explain why this is a convenience sample.",
-      "final_answer": "$Convenience sample$",
+      "final_answer": "Convenience sample",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "In what ways will Marie's sample be biased?",
-      "final_answer": "$The sample may be biased and not representative of the whole building$",
+      "final_answer": "The sample may be biased and not representative of the whole building",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Suggest a more appropriate sampling method that Marie should use.",
-      "final_answer": "$Stratified sample$",
+      "final_answer": "Stratified sample",
       "mark_breakdown": [
         {
           "code": "A1",

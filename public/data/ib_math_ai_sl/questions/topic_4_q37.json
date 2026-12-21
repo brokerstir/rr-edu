@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Describe the relationship between the age and annual income for these individuals.",
-      "final_answer": "$Strong, positive correlation between the age of an individual and their annual income.$",
+      "final_answer": "Strong, positive correlation between the age of an individual and their annual income.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Draw a line of best fit by eye on the graph.",
-      "final_answer": "$Line of best fit drawn through the mean point $(27, 40)$.$",
+      "final_answer": "Line of best fit drawn through the mean point $(27, 40)$.",
       "mark_breakdown": [
         {
           "code": "M1",

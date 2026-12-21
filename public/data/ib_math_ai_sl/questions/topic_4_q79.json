@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "the amount of sleep a person receives per night",
-      "final_answer": "$Likely to be normally distributed$",
+      "final_answer": "Likely to be normally distributed",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "the number of lollies in a sample of 500 g bags of lollies",
-      "final_answer": "$Not likely to be normally distributed$",
+      "final_answer": "Not likely to be normally distributed",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "the ages of people attending a high school musical.",
-      "final_answer": "$Not likely to be normally distributed$",
+      "final_answer": "Not likely to be normally distributed",
       "mark_breakdown": [
         {
           "code": "A1",

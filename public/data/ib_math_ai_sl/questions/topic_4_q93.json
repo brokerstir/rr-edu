@@ -9,7 +9,7 @@
     {
       "subpart": "",
       "stem": "At the 5% level of significance, is there sufficient evidence to conclude that the tennis balls produced by this company do not meet the minimum international standard diameter?",
-      "final_answer": "$Accept $H_0$ (insufficient evidence to reject $H_0$)$",
+      "final_answer": "Accept $H_0$ (insufficient evidence to reject $H_0$)",
       "mark_breakdown": [
         {
           "code": "R1",

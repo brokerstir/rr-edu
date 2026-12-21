@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Copy the scatter diagram, and draw a line of best fit by eye.",
-      "final_answer": "$Scatter diagram with line of best fit drawn through the mean point $(120, 22.125)$.$",
+      "final_answer": "Scatter diagram with line of best fit drawn through the mean point $(120, 22.125)$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -88,7 +88,7 @@
     {
       "subpart": "c",
       "stem": "Which of the estimates in b is likely to be more reliable? Give a reason for your answer.",
-      "final_answer": "$The estimate in b i is likely to be more reliable.$",
+      "final_answer": "The estimate in b i is likely to be more reliable.",
       "mark_breakdown": [
         {
           "code": "R1",

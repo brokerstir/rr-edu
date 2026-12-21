@@ -39,7 +39,7 @@
     {
       "subpart": "b i",
       "stem": "Which golfer had the lower: range",
-      "final_answer": "$Miles' data has the lower range.$",
+      "final_answer": "Miles' data has the lower range.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "b ii",
       "stem": "Which golfer had the lower: interquartile range?",
-      "final_answer": "$Miles' data has the lower interquartile range.$",
+      "final_answer": "Miles' data has the lower interquartile range.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -79,7 +79,7 @@
     {
       "subpart": "c",
       "stem": "Which measure of spread is more appropriate for determining who is generally the more consistent golfer? Explain your answer.",
-      "final_answer": "$The interquartile range is more appropriate as it is less affected by outliers.$",
+      "final_answer": "The interquartile range is more appropriate as it is less affected by outliers.",
       "mark_breakdown": [
         {
           "code": "R1",

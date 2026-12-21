@@ -63,7 +63,7 @@
     {
       "subpart": "c",
       "stem": "Calculate the upper and lower boundaries, and hence identify any outliers in the data set.",
-      "final_answer": "$Upper boundary $= 27$, lower boundary $= 3$; $31$ is an outlier.$",
+      "final_answer": "Upper boundary $= 27$, lower boundary $= 3$; $31$ is an outlier.",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -93,7 +93,7 @@
     {
       "subpart": "d",
       "stem": "Draw a box plot to represent the data.",
-      "final_answer": "$Box plot from $4$ to $26$ with box $[12, 18]$, median $16$, and outlier marked at $31$.$",
+      "final_answer": "Box plot from $4$ to $26$ with box $[12, 18]$, median $16$, and outlier marked at $31$.",
       "mark_breakdown": [
         {
           "code": "A1",

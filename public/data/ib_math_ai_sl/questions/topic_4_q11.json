@@ -9,7 +9,7 @@
     {
       "subpart": "a i",
       "stem": "Find the mean number of visitors for each exhibit",
-      "final_answer": "$Exhibit A: $54.8$ visitors; Exhibit B: $57.0$ visitors$",
+      "final_answer": "Exhibit A: $54.8$ visitors; Exhibit B: $57.0$ visitors",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -41,7 +41,7 @@
     {
       "subpart": "a ii",
       "stem": "Find the median number of visitors for each exhibit.",
-      "final_answer": "$Exhibit A: $53$ visitors; Exhibit B: $56$ visitors$",
+      "final_answer": "Exhibit A: $53$ visitors; Exhibit B: $56$ visitors",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -78,7 +78,7 @@
     {
       "subpart": "b",
       "stem": "Which exhibit was more popular? Explain your answer.",
-      "final_answer": "$Exhibit B was more popular$",
+      "final_answer": "Exhibit B was more popular",
       "mark_breakdown": [
         {
           "code": "A1",

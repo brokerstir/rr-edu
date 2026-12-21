@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "For each scatter diagram, determine whether the association between $x$ and $y$ is positive, negative, or zero.",
-      "final_answer": "$Each scatter diagram shows a positive association between $x$ and $y$.$",
+      "final_answer": "Each scatter diagram shows a positive association between $x$ and $y$.",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Complete the table by matching each description with scatter diagram A, B, or C. Strength of correlation: Weak, Moderate, Strong; Scatter diagram: (blank).",
-      "final_answer": "$Weak: B; Moderate: A; Strong: C$",
+      "final_answer": "Weak: B; Moderate: A; Strong: C",
       "mark_breakdown": [
         {
           "code": "A1",

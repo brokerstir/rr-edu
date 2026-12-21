@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$\\mathrm{N}(1, 4^2)$",
-      "final_answer": "$Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height$",
+      "final_answer": "Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height",
       "mark_breakdown": [
         {
           "code": "A1",

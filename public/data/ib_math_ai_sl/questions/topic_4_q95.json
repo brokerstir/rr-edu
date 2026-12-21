@@ -9,7 +9,7 @@
     {
       "subpart": "",
       "stem": "Conduct an appropriate hypothesis test with a 1% level of significance to determine whether Brianna should change the proportion of cookies she provides.",
-      "final_answer": "$Accept $H_0$ (Brianna should not change the proportion of cookies she provides)$",
+      "final_answer": "Accept $H_0$ (Brianna should not change the proportion of cookies she provides)",
       "mark_breakdown": [
         {
           "code": "M1",

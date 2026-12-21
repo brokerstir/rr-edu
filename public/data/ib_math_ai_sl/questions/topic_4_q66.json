@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Explain why $X$ is a discrete random variable.",
-      "final_answer": "$Discrete random variable because $X$ has a set of distinct possible values.$",
+      "final_answer": "Discrete random variable because $X$ has a set of distinct possible values.",
       "mark_breakdown": [
         {
           "code": "R1",

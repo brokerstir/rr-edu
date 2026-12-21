@@ -59,7 +59,7 @@
     {
       "subpart": "b ii",
       "stem": "Interpret the gradient of the regression line.",
-      "final_answer": "$Each $1$-year increase in age adds about $0.93$ minutes to completion time$",
+      "final_answer": "Each $1$-year increase in age adds about $0.93$ minutes to completion time",
       "mark_breakdown": [
         {
           "code": "A1",

@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Plot the data on a scatter diagram.",
-      "final_answer": "$Scatter diagram plotting the $10$ pairs of Language ($x$) and Mathematics ($y$) scores.$",
+      "final_answer": "Scatter diagram plotting the $10$ pairs of Language ($x$) and Mathematics ($y$) scores.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Use your results to comment on the statement: \"Those who do well in languages also do well in mathematics.\"",
-      "final_answer": "$The statement is moderately reasonable.$",
+      "final_answer": "The statement is moderately reasonable.",
       "mark_breakdown": [
         {
           "code": "R1",

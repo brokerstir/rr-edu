@@ -39,7 +39,7 @@
     {
       "subpart": "b",
       "stem": "A contestant whose time is more than one standard deviation above the mean is immediately eliminated. List the times of the people who are immediately eliminated.",
-      "final_answer": "$The contestants who took $32$ minutes and $40$ minutes are immediately eliminated.$",
+      "final_answer": "The contestants who took $32$ minutes and $40$ minutes are immediately eliminated.",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -136,7 +136,7 @@
     {
       "subpart": "f",
       "stem": "At the $5\\%$ significance level, is the effect of the fertiliser independent of the variety of orange?",
-      "final_answer": "$Accept $H_0$; the effect of the fertiliser is independent of the variety of orange.$",
+      "final_answer": "Accept $H_0$; the effect of the fertiliser is independent of the variety of orange.",
       "mark_breakdown": [
         {
           "code": "R1",

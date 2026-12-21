@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Draw a column graph to display the data.",
-      "final_answer": "$Column graph with bar heights $8, 9, 3, 3, 1$ for $1$ to $5$ children$",
+      "final_answer": "Column graph with bar heights $8, 9, 3, 3, 1$ for $1$ to $5$ children",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -84,7 +84,7 @@
     {
       "subpart": "d",
       "stem": "Describe the distribution of the data.",
-      "final_answer": "$Positively skewed with no outliers$",
+      "final_answer": "Positively skewed with no outliers",
       "mark_breakdown": [
         {
           "code": "A1",

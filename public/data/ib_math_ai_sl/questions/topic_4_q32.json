@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Draw a scatter diagram of the data.",
-      "final_answer": "$Scatter diagram plotting points $(8.5, 7), (8, 6), (9, 7.5), (7, 9), (8.5, 7.5), (7.5, 6)$.$",
+      "final_answer": "Scatter diagram plotting points $(8.5, 7), (8, 6), (9, 7.5), (7, 9), (8.5, 7.5), (7.5, 6)$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -59,7 +59,7 @@
     {
       "subpart": "c i",
       "stem": "It was found that the outlier was a recording error, and was removed. Describe the correlation between camera A's scores and camera B's scores.",
-      "final_answer": "$Strong, positive, linear correlation$",
+      "final_answer": "Strong, positive, linear correlation",
       "mark_breakdown": [
         {
           "code": "A1",

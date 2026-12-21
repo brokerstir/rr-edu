@@ -39,7 +39,7 @@
     {
       "subpart": "b",
       "stem": "Draw a box plot to represent the data.",
-      "final_answer": "$Box plot with $$\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$$.$",
+      "final_answer": "Box plot with $$\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$$.",
       "mark_breakdown": [
         {
           "code": "A1",

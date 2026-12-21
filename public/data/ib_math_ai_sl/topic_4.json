@@ -10,7 +10,7 @@
       {
         "subpart": "a",
         "stem": "coverage error",
-        "final_answer": "$Coverage error$",
+        "final_answer": "Coverage error",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -35,7 +35,7 @@
       {
         "subpart": "b",
         "stem": "measurement error.",
-        "final_answer": "$Measurement error$",
+        "final_answer": "Measurement error",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -70,7 +70,7 @@
       {
         "subpart": "a i",
         "stem": "What are the advantages of surveying 50 students?",
-        "final_answer": "$Reasonable time frame and large enough to be representative$",
+        "final_answer": "Reasonable time frame and large enough to be representative",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -95,7 +95,7 @@
       {
         "subpart": "a ii",
         "stem": "What are the disadvantages of surveying all students?",
-        "final_answer": "$Time-consuming, impractical, and risk of non-response error$",
+        "final_answer": "Time-consuming, impractical, and risk of non-response error",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -179,7 +179,7 @@
       {
         "subpart": "c",
         "stem": "Explain why a stratified sample is better than a random sample in this case.",
-        "final_answer": "$Stratified sample ensures fair representation of each year level and gender$",
+        "final_answer": "Stratified sample ensures fair representation of each year level and gender",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -214,7 +214,7 @@
       {
         "subpart": "a",
         "stem": "Explain why this is a convenience sample.",
-        "final_answer": "$Convenience sample$",
+        "final_answer": "Convenience sample",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -239,7 +239,7 @@
       {
         "subpart": "b",
         "stem": "In what ways will Marie's sample be biased?",
-        "final_answer": "$The sample may be biased and not representative of the whole building$",
+        "final_answer": "The sample may be biased and not representative of the whole building",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -264,7 +264,7 @@
       {
         "subpart": "c",
         "stem": "Suggest a more appropriate sampling method that Marie should use.",
-        "final_answer": "$Stratified sample$",
+        "final_answer": "Stratified sample",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -299,7 +299,7 @@
       {
         "subpart": "a",
         "stem": "Identify the sampling method used. Explain your answer.",
-        "final_answer": "$Systematic sampling$",
+        "final_answer": "Systematic sampling",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -383,7 +383,7 @@
       {
         "subpart": "a",
         "stem": "The number of houses on a particular street.",
-        "final_answer": "$Discrete variable$",
+        "final_answer": "Discrete variable",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -408,7 +408,7 @@
       {
         "subpart": "b",
         "stem": "The number of hours spent travelling on an airplane.",
-        "final_answer": "$Continuous variable$",
+        "final_answer": "Continuous variable",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -433,7 +433,7 @@
       {
         "subpart": "c",
         "stem": "The brand of laptop someone uses.",
-        "final_answer": "$Categorical variable$",
+        "final_answer": "Categorical variable",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -534,7 +534,7 @@
       {
         "subpart": "d",
         "stem": "Describe the distribution of the data.",
-        "final_answer": "$Positively skewed with no outliers$",
+        "final_answer": "Positively skewed with no outliers",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -619,7 +619,7 @@
       {
         "subpart": "c",
         "stem": "Draw a column graph to display the data.",
-        "final_answer": "$Column graph with bar heights $8, 9, 3, 3, 1$ for $1$ to $5$ children$",
+        "final_answer": "Column graph with bar heights $8, 9, 3, 3, 1$ for $1$ to $5$ children",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -644,7 +644,7 @@
       {
         "subpart": "d",
         "stem": "Describe the distribution of the data.",
-        "final_answer": "$Positively skewed with no outliers$",
+        "final_answer": "Positively skewed with no outliers",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -811,7 +811,7 @@
       {
         "subpart": "a",
         "stem": "Explain why height is a continuous variable.",
-        "final_answer": "$Continuous variable$",
+        "final_answer": "Continuous variable",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -885,7 +885,7 @@
       {
         "subpart": "d",
         "stem": "Describe the distribution of the data.",
-        "final_answer": "$Approximately symmetrical$",
+        "final_answer": "Approximately symmetrical",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1023,7 +1023,7 @@
       {
         "subpart": "a i",
         "stem": "Find the mean number of visitors for each exhibit",
-        "final_answer": "$Exhibit A: $54.8$ visitors; Exhibit B: $57.0$ visitors$",
+        "final_answer": "Exhibit A: $54.8$ visitors; Exhibit B: $57.0$ visitors",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1055,7 +1055,7 @@
       {
         "subpart": "a ii",
         "stem": "Find the median number of visitors for each exhibit.",
-        "final_answer": "$Exhibit A: $53$ visitors; Exhibit B: $56$ visitors$",
+        "final_answer": "Exhibit A: $53$ visitors; Exhibit B: $56$ visitors",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1092,7 +1092,7 @@
       {
         "subpart": "b",
         "stem": "Which exhibit was more popular? Explain your answer.",
-        "final_answer": "$Exhibit B was more popular$",
+        "final_answer": "Exhibit B was more popular",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1203,7 +1203,7 @@
       {
         "subpart": "a",
         "stem": "Calculate the mean and the median of the data.",
-        "final_answer": "$Mean $= 7.77$ hours; Median $= 7.55$ hours$",
+        "final_answer": "Mean $= 7.77$ hours; Median $= 7.55$ hours",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1469,7 +1469,7 @@
       {
         "subpart": "b",
         "stem": "Construct a column graph for the data.",
-        "final_answer": "$Column graph with bar heights $2, 10, 7, 6, 4, 2, 1$ for $0$ to $6$ touchdowns$",
+        "final_answer": "Column graph with bar heights $2, 10, 7, 6, 4, 2, 1$ for $0$ to $6$ touchdowns",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1494,7 +1494,7 @@
       {
         "subpart": "c",
         "stem": "Describe the distribution of the data.",
-        "final_answer": "$Positively skewed$",
+        "final_answer": "Positively skewed",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1550,7 +1550,7 @@
       {
         "subpart": "a",
         "stem": "Add a column to the table showing the cumulative frequency values.",
-        "final_answer": "$Cumulative frequencies: $78, 195, 264, 282, 284$ (Total frequency: $284$)$",
+        "final_answer": "Cumulative frequencies: $78, 195, 264, 282, 284$ (Total frequency: $284$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1910,7 +1910,7 @@
       {
         "subpart": "b i",
         "stem": "Which golfer had the lower: range",
-        "final_answer": "$Miles' data has the lower range.$",
+        "final_answer": "Miles' data has the lower range.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1930,7 +1930,7 @@
       {
         "subpart": "b ii",
         "stem": "Which golfer had the lower: interquartile range?",
-        "final_answer": "$Miles' data has the lower interquartile range.$",
+        "final_answer": "Miles' data has the lower interquartile range.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1950,7 +1950,7 @@
       {
         "subpart": "c",
         "stem": "Which measure of spread is more appropriate for determining who is generally the more consistent golfer? Explain your answer.",
-        "final_answer": "$The interquartile range is more appropriate as it is less affected by outliers.$",
+        "final_answer": "The interquartile range is more appropriate as it is less affected by outliers.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -2035,7 +2035,7 @@
       {
         "subpart": "c",
         "stem": "Calculate the upper and lower boundaries, and hence identify any outliers in the data set.",
-        "final_answer": "$Upper boundary $= 27$, lower boundary $= 3$; $31$ is an outlier.$",
+        "final_answer": "Upper boundary $= 27$, lower boundary $= 3$; $31$ is an outlier.",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2065,7 +2065,7 @@
       {
         "subpart": "d",
         "stem": "Draw a box plot to represent the data.",
-        "final_answer": "$Box plot from $4$ to $26$ with box $[12, 18]$, median $16$, and outlier marked at $31$.$",
+        "final_answer": "Box plot from $4$ to $26$ with box $[12, 18]$, median $16$, and outlier marked at $31$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2290,7 +2290,7 @@
       {
         "subpart": "b",
         "stem": "Draw a box plot to represent the data.",
-        "final_answer": "$Box plot with $$\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$$.$",
+        "final_answer": "Box plot with $$\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2419,7 +2419,7 @@
       {
         "subpart": "b",
         "stem": "Draw a box plot to illustrate the data.",
-        "final_answer": "$Box plot with $$\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$$.$",
+        "final_answer": "Box plot with $$\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2444,7 +2444,7 @@
       {
         "subpart": "c",
         "stem": "Based on your box plot, comment on whether the data appears symmetric or not. Explain your answer.",
-        "final_answer": "$The data is positively skewed.$",
+        "final_answer": "The data is positively skewed.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2703,7 +2703,7 @@
       {
         "subpart": "b",
         "stem": "Draw a parallel box plot for the data.",
-        "final_answer": "$Parallel box plots on a score axis from $3$ to $10$ matching both five-number summaries.$",
+        "final_answer": "Parallel box plots on a score axis from $3$ to $10$ matching both five-number summaries.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2728,7 +2728,7 @@
       {
         "subpart": "c",
         "stem": "Do you think the distributor should adopt this new recipe for their drink? Explain your answer.",
-        "final_answer": "$No, the distributor should not adopt the new recipe.$",
+        "final_answer": "No, the distributor should not adopt the new recipe.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -2763,7 +2763,7 @@
       {
         "subpart": "a",
         "stem": "Construct a cumulative frequency graph for the data.",
-        "final_answer": "$Cumulative frequency curve passing through $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$.$",
+        "final_answer": "Cumulative frequency curve passing through $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2908,7 +2908,7 @@
       {
         "subpart": "b",
         "stem": "A contestant whose time is more than one standard deviation above the mean is immediately eliminated. List the times of the people who are immediately eliminated.",
-        "final_answer": "$The contestants who took $32$ minutes and $40$ minutes are immediately eliminated.$",
+        "final_answer": "The contestants who took $32$ minutes and $40$ minutes are immediately eliminated.",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3036,7 +3036,7 @@
       {
         "subpart": "b",
         "stem": "Which person generally practised for longer?",
-        "final_answer": "$Anthony generally practised for longer.$",
+        "final_answer": "Anthony generally practised for longer.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3057,7 +3057,7 @@
       {
         "subpart": "c",
         "stem": "Which person practised more consistently?",
-        "final_answer": "$Katherine practised more consistently than Anthony.$",
+        "final_answer": "Katherine practised more consistently than Anthony.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3128,7 +3128,7 @@
       {
         "subpart": "a",
         "stem": "For each scatter diagram, determine whether the association between $x$ and $y$ is positive, negative, or zero.",
-        "final_answer": "$Each scatter diagram shows a positive association between $x$ and $y$.$",
+        "final_answer": "Each scatter diagram shows a positive association between $x$ and $y$.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3153,7 +3153,7 @@
       {
         "subpart": "b",
         "stem": "Complete the table by matching each description with scatter diagram A, B, or C. Strength of correlation: Weak, Moderate, Strong; Scatter diagram: (blank).",
-        "final_answer": "$Weak: B; Moderate: A; Strong: C$",
+        "final_answer": "Weak: B; Moderate: A; Strong: C",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3192,7 +3192,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram of the data.",
-        "final_answer": "$Scatter diagram plotting points $(8.5, 7), (8, 6), (9, 7.5), (7, 9), (8.5, 7.5), (7.5, 6)$.$",
+        "final_answer": "Scatter diagram plotting points $(8.5, 7), (8, 6), (9, 7.5), (7, 9), (8.5, 7.5), (7.5, 6)$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3242,7 +3242,7 @@
       {
         "subpart": "c i",
         "stem": "It was found that the outlier was a recording error, and was removed. Describe the correlation between camera A's scores and camera B's scores.",
-        "final_answer": "$Strong, positive, linear correlation$",
+        "final_answer": "Strong, positive, linear correlation",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3302,7 +3302,7 @@
       {
         "subpart": "a",
         "stem": "Plot the data on a scatter diagram.",
-        "final_answer": "$Scatter diagram plotting the $10$ pairs of Language ($x$) and Mathematics ($y$) scores.$",
+        "final_answer": "Scatter diagram plotting the $10$ pairs of Language ($x$) and Mathematics ($y$) scores.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3352,7 +3352,7 @@
       {
         "subpart": "c",
         "stem": "Use your results to comment on the statement: \"Those who do well in languages also do well in mathematics.\"",
-        "final_answer": "$The statement is moderately reasonable.$",
+        "final_answer": "The statement is moderately reasonable.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3413,7 +3413,7 @@
       {
         "subpart": "b",
         "stem": "What does the value of $r$ suggest about the nature and strength of the relationship between monthly rainfall and crop yield?",
-        "final_answer": "$A moderate, positive relationship may exist between crop yield and rainfall.$",
+        "final_answer": "A moderate, positive relationship may exist between crop yield and rainfall.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3434,7 +3434,7 @@
       {
         "subpart": "c",
         "stem": "Draw the scatter diagram for the data.",
-        "final_answer": "$Scatter diagram plotting $(5, 14), (10, 21), (15, 29), (20, 31), (25, 30), (30, 28)$.$",
+        "final_answer": "Scatter diagram plotting $(5, 14), (10, 21), (15, 29), (20, 31), (25, 30), (30, 28)$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3459,7 +3459,7 @@
       {
         "subpart": "d",
         "stem": "Explain why Pearson's correlation coefficient may not be an appropriate measure for the data.",
-        "final_answer": "$Pearson's correlation coefficient may not be appropriate because the relationship is not linear.$",
+        "final_answer": "Pearson's correlation coefficient may not be appropriate because the relationship is not linear.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3494,7 +3494,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram for the given data.",
-        "final_answer": "$Scatter diagram plotting the $9$ pairs of exchange rate ($x$) and interest rate ($y$).$",
+        "final_answer": "Scatter diagram plotting the $9$ pairs of exchange rate ($x$) and interest rate ($y$).",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3544,7 +3544,7 @@
       {
         "subpart": "c",
         "stem": "Describe the nature and strength of the relationship between the variables.",
-        "final_answer": "$Strong, positive, linear relationship between the exchange rate and interest rate.$",
+        "final_answer": "Strong, positive, linear relationship between the exchange rate and interest rate.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3579,7 +3579,7 @@
       {
         "subpart": "a",
         "stem": "Copy the scatter diagram, and draw a line of best fit by eye.",
-        "final_answer": "$Scatter diagram with line of best fit drawn through the mean point $(120, 22.125)$.$",
+        "final_answer": "Scatter diagram with line of best fit drawn through the mean point $(120, 22.125)$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3658,7 +3658,7 @@
       {
         "subpart": "c",
         "stem": "Which of the estimates in b is likely to be more reliable? Give a reason for your answer.",
-        "final_answer": "$The estimate in b i is likely to be more reliable.$",
+        "final_answer": "The estimate in b i is likely to be more reliable.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -3694,7 +3694,7 @@
       {
         "subpart": "a",
         "stem": "Describe the relationship between the age and annual income for these individuals.",
-        "final_answer": "$Strong, positive correlation between the age of an individual and their annual income.$",
+        "final_answer": "Strong, positive correlation between the age of an individual and their annual income.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3744,7 +3744,7 @@
       {
         "subpart": "c",
         "stem": "Draw a line of best fit by eye on the graph.",
-        "final_answer": "$Line of best fit drawn through the mean point $(27, 40)$.$",
+        "final_answer": "Line of best fit drawn through the mean point $(27, 40)$.",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3809,7 +3809,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram for this data.",
-        "final_answer": "$Scatter diagram plotting Mass ($y$ g) against Volume ($x$ $$\\text{cm}^3$$)$",
+        "final_answer": "Scatter diagram plotting Mass ($y$ g) against Volume ($x$ $$\\text{cm}^3$$)",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3859,7 +3859,7 @@
       {
         "subpart": "c",
         "stem": "Describe the relationship which appears to exist between the volume and mass of the samples of silver.",
-        "final_answer": "$Strong, positive correlation$",
+        "final_answer": "Strong, positive correlation",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3880,7 +3880,7 @@
       {
         "subpart": "d",
         "stem": "Do you agree with the jeweller that there is a fake sample?",
-        "final_answer": "$Agree; sample D at $(7, 160)$ is an outlier$",
+        "final_answer": "Agree; sample D at (7, 160) is an outlier",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -4015,7 +4015,7 @@
       {
         "subpart": "c",
         "stem": "Do you think there is a causal relationship between the variables? Explain your answer.",
-        "final_answer": "$Yes, it is a causal relationship$",
+        "final_answer": "Yes, it is a causal relationship",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4121,7 +4121,7 @@
       {
         "subpart": "b",
         "stem": "Explain the significance of the size and sign of $r$.",
-        "final_answer": "$Very strong, positive correlation$",
+        "final_answer": "Very strong, positive correlation",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -4256,7 +4256,7 @@
       {
         "subpart": "b ii",
         "stem": "Interpret the gradient of the regression line.",
-        "final_answer": "$Each $1$-year increase in age adds about $0.93$ minutes to completion time$",
+        "final_answer": "Each $1$-year increase in age adds about $0.93$ minutes to completion time",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4287,7 +4287,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram for this data.",
-        "final_answer": "$Scatter diagram plotting Weight ($g$) against Length ($mm$)$",
+        "final_answer": "Scatter diagram plotting Weight ($g$) against Length ($mm$)",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4337,7 +4337,7 @@
       {
         "subpart": "c",
         "stem": "Hence describe the correlation between these two variables.",
-        "final_answer": "$Very strong, positive, linear correlation$",
+        "final_answer": "Very strong, positive, linear correlation",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4429,7 +4429,7 @@
       {
         "subpart": "f",
         "stem": "Which of your predictions in e is more likely to be reliable? Explain your answer.",
-        "final_answer": "$Prediction in e ii is more reliable (interpolation)$",
+        "final_answer": "Prediction in e ii is more reliable (interpolation)",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4524,7 +4524,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram for the data.",
-        "final_answer": "$Scatter diagram plotting Highest score ($y$) against Number of matches played ($x$)$",
+        "final_answer": "Scatter diagram plotting Highest score ($y$) against Number of matches played ($x$)",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4628,7 +4628,7 @@
       {
         "subpart": "e",
         "stem": "Describe the correlation between the variables.",
-        "final_answer": "$Strong, positive, non-linear correlation$",
+        "final_answer": "Strong, positive, non-linear correlation",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -5097,7 +5097,7 @@
       {
         "subpart": "a",
         "stem": "Draw a grid to illustrate the sample space of possible outcomes.",
-        "final_answer": "$2D grid diagram with die outcomes $$1\\text{--}6$$ on the horizontal axis and spinner outcomes $$1\\text{--}4$$ on the vertical axis ($24$ equally likely points).$",
+        "final_answer": "$2D grid diagram with die outcomes $$1\\text{--}6$ on the horizontal axis and spinner outcomes $1\\text{--}4$ on the vertical axis (24 equally likely points).",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5301,7 +5301,7 @@
       {
         "subpart": "b",
         "stem": "What can you say about $A$ and $B$?",
-        "final_answer": "$Mutually exclusive$",
+        "final_answer": "Mutually exclusive",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -5406,7 +5406,7 @@
       {
         "subpart": "a",
         "stem": "Draw a tree diagram to illustrate the situation.",
-        "final_answer": "$3-stage tree diagram: Box X ($$B: \\frac{1}{4}, R: \\frac{3}{4}$$), Box Y ($$B: \\frac{3}{5}, R: \\frac{2}{5}$$), Box Z ($$B: \\frac{2}{3}, R: \\frac{1}{3}$$).$",
+        "final_answer": "$3-stage tree diagram: Box X ($$B: \\frac{1}{4}, R: \\frac{3}{4}$), Box Y ($B: \\frac{3}{5}, R: \\frac{2}{5}$), Box Z ($B: \\frac{2}{3}, R: \\frac{1}{3}$$).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5514,7 +5514,7 @@
       {
         "subpart": "c",
         "stem": "Suppose an extra red ball is added to box Y. Which of the probabilities in b will be affected?",
-        "final_answer": "$b i and b iii$",
+        "final_answer": "b i and b iii",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5545,7 +5545,7 @@
       {
         "subpart": "a",
         "stem": "Complete the tree diagram showing the probabilities of the different outcomes.",
-        "final_answer": "$Tree diagram with outcomes and probabilities: $$T\\text{$ and $}E: \\frac{1}{6}$$, $$T\\text{$ and $}E': \\frac{1}{3}$$, $$T'\\text{$ and $}E: \\frac{1}{6}$$, $$T'\\text{$ and $}E': \\frac{1}{3}$$ (total $1$).$",
+        "final_answer": "Tree diagram with outcomes and probabilities: $$T\\text{$ and $}E: \\frac{1}{6}$$, $$T\\text{$ and $}E': \\frac{1}{3}$$, $$T'\\text{$ and $}E: \\frac{1}{6}$$, $$T'\\text{$ and $}E': \\frac{1}{3}$$ (total $1$).",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5685,7 +5685,7 @@
       {
         "subpart": "a",
         "stem": "Copy and complete this tree diagram about students at a university and how much time they spend at lunch.",
-        "final_answer": "$2-stage tree diagram: undergraduate ($0.7$) branching to $$<1\\text{ h}$$ ($0.35$) and $$>1\\text{ h}$$ ($0.65$); postgraduate ($0.3$) branching to $$<1\\text{ h}$$ ($0.8$) and $$>1\\text{ h}$$ ($0.2$).$",
+        "final_answer": "$2-stage tree diagram: undergraduate ($0.7) branching to $<1\\text{ h}$$ ($0.35) and $>1\\text{ h}$$ ($0.65); postgraduate (0.3) branching to $<1\\text{ h}$$ ($0.8) and $>1\\text{ h}$$ ($0.2$).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5769,7 +5769,7 @@
       {
         "subpart": "a",
         "stem": "Illustrate on a tree diagram the possible outcomes and the probabilities for each draw.",
-        "final_answer": "$Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.$",
+        "final_answer": "Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -6396,7 +6396,7 @@
       {
         "subpart": "a",
         "stem": "Explain why $X$ is a discrete random variable.",
-        "final_answer": "$Discrete random variable because $X$ has a set of distinct possible values.$",
+        "final_answer": "Discrete random variable because $X$ has a set of distinct possible values.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -7511,7 +7511,7 @@
       {
         "subpart": "a",
         "stem": "the amount of sleep a person receives per night",
-        "final_answer": "$Likely to be normally distributed$",
+        "final_answer": "Likely to be normally distributed",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7536,7 +7536,7 @@
       {
         "subpart": "b",
         "stem": "the number of lollies in a sample of 500 g bags of lollies",
-        "final_answer": "$Not likely to be normally distributed$",
+        "final_answer": "Not likely to be normally distributed",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7561,7 +7561,7 @@
       {
         "subpart": "c",
         "stem": "the ages of people attending a high school musical.",
-        "final_answer": "$Not likely to be normally distributed$",
+        "final_answer": "Not likely to be normally distributed",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7669,7 +7669,7 @@
       {
         "subpart": "a",
         "stem": "$\\mathrm{N}(1, 4^2)$",
-        "final_answer": "$Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height$",
+        "final_answer": "Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7757,7 +7757,7 @@
       {
         "subpart": "a",
         "stem": "Approximately $68\\%$ of the population lies between ....... and $35$.",
-        "final_answer": "$Approximately $68\\%$ of the population lies between $25$ and $35$.$",
+        "final_answer": "Approximately $68\\%$ of the population lies between $25$ and $35$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7778,7 +7778,7 @@
       {
         "subpart": "b",
         "stem": "Approximately $95\\%$ of the population lies between $20$ and .......",
-        "final_answer": "$Approximately $95\\%$ of the population lies between $20$ and $40$.$",
+        "final_answer": "Approximately $95\\%$ of the population lies between $20$ and $40$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7799,7 +7799,7 @@
       {
         "subpart": "c",
         "stem": "Approximately ....... of the population lies between $15$ and $45$.",
-        "final_answer": "$Approximately $99.7\\%$ of the population lies between $15$ and $45$.$",
+        "final_answer": "Approximately $99.7\\%$ of the population lies between $15$ and $45$.",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -8071,7 +8071,7 @@
       {
         "subpart": "d i",
         "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. Is the guarantee valid?",
-        "final_answer": "$Valid ($$\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$$)$",
+        "final_answer": "Valid ($$\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8101,7 +8101,7 @@
       {
         "subpart": "d ii",
         "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. A technician adjusts the machine so the standard deviation is now $2.5\\text{ mL}$. What effect does this have on the operator's guarantee?",
-        "final_answer": "$No longer valid ($$\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$$)$",
+        "final_answer": "No longer valid ($$\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$$)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8693,7 +8693,7 @@
       {
         "subpart": "",
         "stem": "At the 5% level of significance, is there sufficient evidence to conclude that the tennis balls produced by this company do not meet the minimum international standard diameter?",
-        "final_answer": "$Accept $H_0$ (insufficient evidence to reject $H_0$)$",
+        "final_answer": "Accept $H_0$ (insufficient evidence to reject $H_0$)",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -8745,7 +8745,7 @@
       {
         "subpart": "",
         "stem": "Conduct a two-sample $t$-test to determine whether the change in fertiliser has increased the mean weight of potatoes. Use a 5% level of significance.",
-        "final_answer": "$Accept $H_0$ (cannot conclude the new fertiliser increased the mean weight)$",
+        "final_answer": "Accept $H_0$ (cannot conclude the new fertiliser increased the mean weight)",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -8794,7 +8794,7 @@
       {
         "subpart": "",
         "stem": "Conduct an appropriate hypothesis test with a 1% level of significance to determine whether Brianna should change the proportion of cookies she provides.",
-        "final_answer": "$Accept $H_0$ (Brianna should not change the proportion of cookies she provides)$",
+        "final_answer": "Accept $H_0$ (Brianna should not change the proportion of cookies she provides)",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8898,7 +8898,7 @@
       {
         "subpart": "c",
         "stem": "Given $\\chi^2_{\\mathrm{crit}} = 7.81$, is there evidence at a 5% significance level to support the claim?",
-        "final_answer": "$Reject $H_0$; preferred milk flavour is not independent of age at a $5\\%$ significance level.$",
+        "final_answer": "Reject $H_0$; preferred milk flavour is not independent of age at a $5\\%$ significance level.",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -9061,7 +9061,7 @@
       {
         "subpart": "f",
         "stem": "At the $5\\%$ significance level, is the effect of the fertiliser independent of the variety of orange?",
-        "final_answer": "$Accept $H_0$; the effect of the fertiliser is independent of the variety of orange.$",
+        "final_answer": "Accept $H_0$; the effect of the fertiliser is independent of the variety of orange.",
         "mark_breakdown": [
           {
             "code": "R1",

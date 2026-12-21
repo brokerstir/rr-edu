@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Calculate the mean and the median of the data.",
-      "final_answer": "$Mean $= 7.77$ hours; Median $= 7.55$ hours$",
+      "final_answer": "Mean $= 7.77$ hours; Median $= 7.55$ hours",
       "mark_breakdown": [
         {
           "code": "M1",

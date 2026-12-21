@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Explain why height is a continuous variable.",
-      "final_answer": "$Continuous variable$",
+      "final_answer": "Continuous variable",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -83,7 +83,7 @@
     {
       "subpart": "d",
       "stem": "Describe the distribution of the data.",
-      "final_answer": "$Approximately symmetrical$",
+      "final_answer": "Approximately symmetrical",
       "mark_breakdown": [
         {
           "code": "A1",

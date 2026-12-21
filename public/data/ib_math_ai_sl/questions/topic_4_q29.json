@@ -39,7 +39,7 @@
     {
       "subpart": "b",
       "stem": "Which person generally practised for longer?",
-      "final_answer": "$Anthony generally practised for longer.$",
+      "final_answer": "Anthony generally practised for longer.",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -60,7 +60,7 @@
     {
       "subpart": "c",
       "stem": "Which person practised more consistently?",
-      "final_answer": "$Katherine practised more consistently than Anthony.$",
+      "final_answer": "Katherine practised more consistently than Anthony.",
       "mark_breakdown": [
         {
           "code": "R1",

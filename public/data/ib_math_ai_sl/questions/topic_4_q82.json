@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Approximately $68\\%$ of the population lies between ....... and $35$.",
-      "final_answer": "$Approximately $68\\%$ of the population lies between $25$ and $35$.$",
+      "final_answer": "Approximately $68\\%$ of the population lies between $25$ and $35$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -30,7 +30,7 @@
     {
       "subpart": "b",
       "stem": "Approximately $95\\%$ of the population lies between $20$ and .......",
-      "final_answer": "$Approximately $95\\%$ of the population lies between $20$ and $40$.$",
+      "final_answer": "Approximately $95\\%$ of the population lies between $20$ and $40$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -51,7 +51,7 @@
     {
       "subpart": "c",
       "stem": "Approximately ....... of the population lies between $15$ and $45$.",
-      "final_answer": "$Approximately $99.7\\%$ of the population lies between $15$ and $45$.$",
+      "final_answer": "Approximately $99.7\\%$ of the population lies between $15$ and $45$.",
       "mark_breakdown": [
         {
           "code": "A1",

@@ -9,7 +9,7 @@
     {
       "subpart": "a i",
       "stem": "What are the advantages of surveying 50 students?",
-      "final_answer": "$Reasonable time frame and large enough to be representative$",
+      "final_answer": "Reasonable time frame and large enough to be representative",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -34,7 +34,7 @@
     {
       "subpart": "a ii",
       "stem": "What are the disadvantages of surveying all students?",
-      "final_answer": "$Time-consuming, impractical, and risk of non-response error$",
+      "final_answer": "Time-consuming, impractical, and risk of non-response error",
       "mark_breakdown": [
         {
           "code": "R1",
@@ -118,7 +118,7 @@
     {
       "subpart": "c",
       "stem": "Explain why a stratified sample is better than a random sample in this case.",
-      "final_answer": "$Stratified sample ensures fair representation of each year level and gender$",
+      "final_answer": "Stratified sample ensures fair representation of each year level and gender",
       "mark_breakdown": [
         {
           "code": "R1",

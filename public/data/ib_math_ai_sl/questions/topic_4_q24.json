@@ -79,7 +79,7 @@
     {
       "subpart": "b",
       "stem": "Draw a box plot to illustrate the data.",
-      "final_answer": "$Box plot with $$\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$$.$",
+      "final_answer": "Box plot with $$\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -104,7 +104,7 @@
     {
       "subpart": "c",
       "stem": "Based on your box plot, comment on whether the data appears symmetric or not. Explain your answer.",
-      "final_answer": "$The data is positively skewed.$",
+      "final_answer": "The data is positively skewed.",
       "mark_breakdown": [
         {
           "code": "A1",

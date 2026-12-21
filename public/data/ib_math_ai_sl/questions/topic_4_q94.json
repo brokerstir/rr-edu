@@ -9,7 +9,7 @@
     {
       "subpart": "",
       "stem": "Conduct a two-sample $t$-test to determine whether the change in fertiliser has increased the mean weight of potatoes. Use a 5% level of significance.",
-      "final_answer": "$Accept $H_0$ (cannot conclude the new fertiliser increased the mean weight)$",
+      "final_answer": "Accept $H_0$ (cannot conclude the new fertiliser increased the mean weight)",
       "mark_breakdown": [
         {
           "code": "R1",

@@ -81,7 +81,7 @@
     {
       "subpart": "b",
       "stem": "Construct a column graph for the data.",
-      "final_answer": "$Column graph with bar heights $2, 10, 7, 6, 4, 2, 1$ for $0$ to $6$ touchdowns$",
+      "final_answer": "Column graph with bar heights $2, 10, 7, 6, 4, 2, 1$ for $0$ to $6$ touchdowns",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -106,7 +106,7 @@
     {
       "subpart": "c",
       "stem": "Describe the distribution of the data.",
-      "final_answer": "$Positively skewed$",
+      "final_answer": "Positively skewed",
       "mark_breakdown": [
         {
           "code": "A1",

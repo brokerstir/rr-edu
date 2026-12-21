@@ -60,7 +60,7 @@
     {
       "subpart": "c",
       "stem": "Given $\\chi^2_{\\mathrm{crit}} = 7.81$, is there evidence at a 5% significance level to support the claim?",
-      "final_answer": "$Reject $H_0$; preferred milk flavour is not independent of age at a $5\\%$ significance level.$",
+      "final_answer": "Reject $H_0$; preferred milk flavour is not independent of age at a $5\\%$ significance level.",
       "mark_breakdown": [
         {
           "code": "R1",

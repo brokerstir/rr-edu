@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Illustrate on a tree diagram the possible outcomes and the probabilities for each draw.",
-      "final_answer": "$Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.$",
+      "final_answer": "Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.",
       "mark_breakdown": [
         {
           "code": "M1",

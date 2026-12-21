@@ -33,7 +33,7 @@
     {
       "subpart": "b",
       "stem": "Draw a parallel box plot for the data.",
-      "final_answer": "$Parallel box plots on a score axis from $3$ to $10$ matching both five-number summaries.$",
+      "final_answer": "Parallel box plots on a score axis from $3$ to $10$ matching both five-number summaries.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -58,7 +58,7 @@
     {
       "subpart": "c",
       "stem": "Do you think the distributor should adopt this new recipe for their drink? Explain your answer.",
-      "final_answer": "$No, the distributor should not adopt the new recipe.$",
+      "final_answer": "No, the distributor should not adopt the new recipe.",
       "mark_breakdown": [
         {
           "code": "R1",

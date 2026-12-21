@@ -35,7 +35,7 @@
     {
       "subpart": "b",
       "stem": "What does the value of $r$ suggest about the nature and strength of the relationship between monthly rainfall and crop yield?",
-      "final_answer": "$A moderate, positive relationship may exist between crop yield and rainfall.$",
+      "final_answer": "A moderate, positive relationship may exist between crop yield and rainfall.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -56,7 +56,7 @@
     {
       "subpart": "c",
       "stem": "Draw the scatter diagram for the data.",
-      "final_answer": "$Scatter diagram plotting $(5, 14), (10, 21), (15, 29), (20, 31), (25, 30), (30, 28)$.$",
+      "final_answer": "Scatter diagram plotting $(5, 14), (10, 21), (15, 29), (20, 31), (25, 30), (30, 28)$.",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -81,7 +81,7 @@
     {
       "subpart": "d",
       "stem": "Explain why Pearson's correlation coefficient may not be an appropriate measure for the data.",
-      "final_answer": "$Pearson's correlation coefficient may not be appropriate because the relationship is not linear.$",
+      "final_answer": "Pearson's correlation coefficient may not be appropriate because the relationship is not linear.",
       "mark_breakdown": [
         {
           "code": "R1",

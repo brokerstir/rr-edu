@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "What can you say about $A$ and $B$?",
-      "final_answer": "$Mutually exclusive$",
+      "final_answer": "Mutually exclusive",
       "mark_breakdown": [
         {
           "code": "R1",

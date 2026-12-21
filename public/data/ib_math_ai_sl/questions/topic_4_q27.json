@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Construct a cumulative frequency graph for the data.",
-      "final_answer": "$Cumulative frequency curve passing through $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$.$",
+      "final_answer": "Cumulative frequency curve passing through $(7, 0), (8, 8), (9, 67), (10, 141), (11, 163), (12, 164)$.",
       "mark_breakdown": [
         {
           "code": "A1",
