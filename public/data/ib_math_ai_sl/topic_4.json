@@ -594,7 +594,7 @@
       {
         "subpart": "b",
         "stem": "Construct a frequency table to organise the data.",
-        "final_answer": "$Frequencies: $8, 9, 3, 3, 1$; Total $= 24$$",
+        "final_answer": "Frequencies: $8, 9, 3, 3, 1$; Total $= 24$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -704,7 +704,7 @@
       {
         "subpart": "a",
         "stem": "Construct a tally and frequency table for this data using class intervals $0 - 9$, $10 - 19$, ..., $90 - 99$.",
-        "final_answer": "$Frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$; Total $= 30$$",
+        "final_answer": "Frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$; Total $= 30$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -730,7 +730,7 @@
       {
         "subpart": "b",
         "stem": "Draw a column graph of the data.",
-        "final_answer": "$Histogram with touching bars of heights $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$$",
+        "final_answer": "Histogram with touching bars of heights $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -860,7 +860,7 @@
       {
         "subpart": "c",
         "stem": "Construct a frequency histogram to display the data.",
-        "final_answer": "$Histogram with broken axis before $105$ and bar heights $3, 5, 14, 19, 8, 1$$",
+        "final_answer": "Histogram with broken axis before $105$ and bar heights $3, 5, 14, 19, 8, 1$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1880,7 +1880,7 @@
       {
         "subpart": "a",
         "stem": "Calculate the range and interquartile range for each data set.",
-        "final_answer": "$Cailan: $\\text{range} = 13$, $\\text{IQR} = 6$; Miles: $\\text{range} = 9$, $\\text{IQR} = 5$$",
+        "final_answer": "Cailan: $\\text{range} = 13$, $\\text{IQR} = 6$; Miles: $\\text{range} = 9$, $\\text{IQR} = 5$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2290,7 +2290,7 @@
       {
         "subpart": "b",
         "stem": "Draw a box plot to represent the data.",
-        "final_answer": "$Box plot with $\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$.$",
+        "final_answer": "$Box plot with $$\\text{min} = 85, Q_1 = 107, \\text{median} = 121.5, Q_3 = 137.5, \\text{max} = 156$$.$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2419,7 +2419,7 @@
       {
         "subpart": "b",
         "stem": "Draw a box plot to illustrate the data.",
-        "final_answer": "$Box plot with $\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$.$",
+        "final_answer": "$Box plot with $$\\text{min} = 0, Q_1 = 4, \\text{median} = 6, Q_3 = 12.5, \\text{max} = 34$$.$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -2679,7 +2679,7 @@
       {
         "subpart": "a",
         "stem": "Find the five-number summary for each data set.",
-        "final_answer": "$Old recipe: $\\text{min} = 6, Q_1 = 7, \\text{med} = 7.75, Q_3 = 8, \\text{max} = 9$; New recipe: $\\text{min} = 4, Q_1 = 6.25, \\text{med} = 7.25, Q_3 = 8, \\text{max} = 9$$",
+        "final_answer": "Old recipe: $\\text{min} = 6, Q_1 = 7, \\text{med} = 7.75, Q_3 = 8, \\text{max} = 9$; New recipe: $\\text{min} = 4, Q_1 = 6.25, \\text{med} = 7.25, Q_3 = 8, \\text{max} = 9$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -3006,7 +3006,7 @@
       {
         "subpart": "a",
         "stem": "Calculate the mean and standard deviation of each data set.",
-        "final_answer": "$Anthony: $\\mu = 3.8\\text{ hours}, \\sigma \\approx 1.50\\text{ hours}$; Katherine: $\\mu = 3.65\\text{ hours}, \\sigma \\approx 0.502\\text{ hours}$$",
+        "final_answer": "Anthony: $\\mu = 3.8\\text{ hours}, \\sigma \\approx 1.50\\text{ hours}$; Katherine: $\\mu = 3.65\\text{ hours}, \\sigma \\approx 0.502\\text{ hours}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -3809,7 +3809,7 @@
       {
         "subpart": "a",
         "stem": "Draw a scatter diagram for this data.",
-        "final_answer": "$Scatter diagram plotting Mass ($y$ g) against Volume ($x$ $\\text{cm}^3$)$",
+        "final_answer": "$Scatter diagram plotting Mass ($y$ g) against Volume ($x$ $$\\text{cm}^3$$)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -4489,7 +4489,7 @@
       {
         "subpart": "b",
         "stem": "Hence identify the correct value of Spearman's rank correlation coefficient for this data: A $r_{\\mathrm{s}} \\approx -0.612$, B $r_{\\mathrm{s}} \\approx 0.976$, C $r_{\\mathrm{s}} \\approx -0.960$.",
-        "final_answer": "$C ($r_s \\approx -0.960$)$",
+        "final_answer": "$C ($$r_s \\approx -0.960$$)$",
         "mark_breakdown": [
           {
             "code": "R1",
@@ -4574,7 +4574,7 @@
       {
         "subpart": "c",
         "stem": "Find the ranks for each of the variables.",
-        "final_answer": "$Rank of $x$: $[9, 6, 8, 11, 2.5, 1, 7, 12, 10, 2.5, 4.5, 4.5]$; Rank of $y$: $[12, 7, 8, 10, 3, 1, 5, 11, 9, 2, 6, 4]$$",
+        "final_answer": "Rank of $x$: $[9, 6, 8, 11, 2.5, 1, 7, 12, 10, 2.5, 4.5, 4.5]$; Rank of $y$: $[12, 7, 8, 10, 3, 1, 5, 11, 9, 2, 6, 4]$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -4838,7 +4838,7 @@
       {
         "subpart": "a",
         "stem": "Complete the table.",
-        "final_answer": "$Completed two-way table with totals $602$, $418$ (rows), $131$, $240$, $649$ (columns), and grand total $1020$$",
+        "final_answer": "Completed two-way table with totals $602$, $418$ (rows), $131$, $240$, $649$ (columns), and grand total $1020$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -5097,7 +5097,7 @@
       {
         "subpart": "a",
         "stem": "Draw a grid to illustrate the sample space of possible outcomes.",
-        "final_answer": "$2D grid diagram with die outcomes $1\\text{--}6$ on the horizontal axis and spinner outcomes $1\\text{--}4$ on the vertical axis ($24$ equally likely points).$",
+        "final_answer": "$2D grid diagram with die outcomes $$1\\text{--}6$$ on the horizontal axis and spinner outcomes $$1\\text{--}4$$ on the vertical axis ($24$ equally likely points).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5406,7 +5406,7 @@
       {
         "subpart": "a",
         "stem": "Draw a tree diagram to illustrate the situation.",
-        "final_answer": "$3-stage tree diagram: Box X ($B: \\frac{1}{4}, R: \\frac{3}{4}$), Box Y ($B: \\frac{3}{5}, R: \\frac{2}{5}$), Box Z ($B: \\frac{2}{3}, R: \\frac{1}{3}$).$",
+        "final_answer": "$3-stage tree diagram: Box X ($$B: \\frac{1}{4}, R: \\frac{3}{4}$$), Box Y ($$B: \\frac{3}{5}, R: \\frac{2}{5}$$), Box Z ($$B: \\frac{2}{3}, R: \\frac{1}{3}$$).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5545,7 +5545,7 @@
       {
         "subpart": "a",
         "stem": "Complete the tree diagram showing the probabilities of the different outcomes.",
-        "final_answer": "$Tree diagram with outcomes and probabilities: $T\\text{ and }E: \\frac{1}{6}$, $T\\text{ and }E': \\frac{1}{3}$, $T'\\text{ and }E: \\frac{1}{6}$, $T'\\text{ and }E': \\frac{1}{3}$ (total $1$).$",
+        "final_answer": "$Tree diagram with outcomes and probabilities: $$T\\text{$ and $}E: \\frac{1}{6}$$, $$T\\text{$ and $}E': \\frac{1}{3}$$, $$T'\\text{$ and $}E: \\frac{1}{6}$$, $$T'\\text{$ and $}E': \\frac{1}{3}$$ (total $1$).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5685,7 +5685,7 @@
       {
         "subpart": "a",
         "stem": "Copy and complete this tree diagram about students at a university and how much time they spend at lunch.",
-        "final_answer": "$2-stage tree diagram: undergraduate ($0.7$) branching to $<1\\text{ h}$ ($0.35$) and $>1\\text{ h}$ ($0.65$); postgraduate ($0.3$) branching to $<1\\text{ h}$ ($0.8$) and $>1\\text{ h}$ ($0.2$).$",
+        "final_answer": "$2-stage tree diagram: undergraduate ($0.7$) branching to $$<1\\text{ h}$$ ($0.35$) and $$>1\\text{ h}$$ ($0.65$); postgraduate ($0.3$) branching to $$<1\\text{ h}$$ ($0.8$) and $$>1\\text{ h}$$ ($0.2$).$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -5769,7 +5769,7 @@
       {
         "subpart": "a",
         "stem": "Illustrate on a tree diagram the possible outcomes and the probabilities for each draw.",
-        "final_answer": "$Tree diagram without replacement: 1st draw $P(\\frac{7}{10}), R(\\frac{3}{10})$; 2nd draw from $P$: $P(\\frac{6}{9}), R(\\frac{3}{9})$; from $R$: $P(\\frac{7}{9}), R(\\frac{2}{9})$.$",
+        "final_answer": "$Tree diagram without replacement: 1st draw $$P(\\frac{7}{10}), R(\\frac{3}{10})$$; 2nd draw from $P$: $$P(\\frac{6}{9}), R(\\frac{3}{9})$$; from $R$: $$P(\\frac{7}{9}), R(\\frac{2}{9})$$.$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -6633,7 +6633,7 @@
       {
         "subpart": "c",
         "stem": "Find the mode and median of the distribution.",
-        "final_answer": "$Mode $= 2$, Median $= 2$$",
+        "final_answer": "Mode $= 2$, Median $= 2$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -6896,7 +6896,7 @@
     "topic_number": 4,
     "topic_name": "Statistics and Probability",
     "question_number": 72,
-    "question_text": "A bag contains 1 blue ticket, 3 red tickets, and 8 yellow tickets. A player randomly selects a ticket from the bag, and receives $40 for a blue ticket, $20 for a red ticket, and $5 for a yellow ticket.",
+    "question_text": "A bag contains 1 blue ticket, 3 red tickets, and 8 yellow tickets. A player randomly selects a ticket from the bag, and receives $40 for a blue ticket, $20 for a red ticket, and 5 for a yellow ticket.",
     "has_diagram": false,
     "subparts": [
       {
@@ -6930,8 +6930,8 @@
       },
       {
         "subpart": "b",
-        "stem": "Given that the game costs $15 to play, explain why it would not be advisable to play this game.",
-        "final_answer": "$No, expected gain $\\approx -\\$3.33$$",
+        "stem": "Given that the game costs 15 to play, explain why it would not be advisable to play this game.",
+        "final_answer": "No, expected gain $\\approx -\\$3.33$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -7669,7 +7669,7 @@
       {
         "subpart": "a",
         "stem": "$\\mathrm{N}(1, 4^2)$",
-        "final_answer": "$Normal curve $\\text{N}(1, 4^2)$ shifted $2$ units left of $\\text{N}(3, 4^2)$ with identical shape and peak height$",
+        "final_answer": "$Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7695,7 +7695,7 @@
       {
         "subpart": "b",
         "stem": "$\\mathrm{N}(3, 2^2)$",
-        "final_answer": "$Normal curve $\\text{N}(3, 2^2)$ centered at $X = 3$, half as wide and twice as tall as $\\text{N}(3, 4^2)$$",
+        "final_answer": "Normal curve $\\text{N}(3, 2^2)$ centered at $X = 3$, half as wide and twice as tall as $\\text{N}(3, 4^2)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -7721,7 +7721,7 @@
       {
         "subpart": "c",
         "stem": "$\\mathrm{N}(2, 64)$",
-        "final_answer": "$Normal curve $\\text{N}(2, 64)$ centered at $X = 2$, twice as wide and half as tall as $\\text{N}(3, 4^2)$$",
+        "final_answer": "Normal curve $\\text{N}(2, 64)$ centered at $X = 2$, twice as wide and half as tall as $\\text{N}(3, 4^2)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8071,7 +8071,7 @@
       {
         "subpart": "d i",
         "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. Is the guarantee valid?",
-        "final_answer": "$Valid ($\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$)$",
+        "final_answer": "$Valid ($$\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$$)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8101,7 +8101,7 @@
       {
         "subpart": "d ii",
         "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. A technician adjusts the machine so the standard deviation is now $2.5\\text{ mL}$. What effect does this have on the operator's guarantee?",
-        "final_answer": "$No longer valid ($\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$)$",
+        "final_answer": "$No longer valid ($$\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$$)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -8959,7 +8959,7 @@
       {
         "subpart": "b",
         "stem": "Copy and complete the expected frequency table.",
-        "final_answer": "$Fertiliser: $58.1, 56.4, 73.5$; No fertiliser: $46.9, 45.6, 59.5$$",
+        "final_answer": "Fertiliser: $58.1, 56.4, 73.5$; No fertiliser: $46.9, 45.6, 59.5$",
         "mark_breakdown": [
           {
             "code": "M1",

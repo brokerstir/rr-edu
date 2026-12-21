@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Calculate the mean and standard deviation of each data set.",
-      "final_answer": "$Anthony: $\\mu = 3.8\\text{ hours}, \\sigma \\approx 1.50\\text{ hours}$; Katherine: $\\mu = 3.65\\text{ hours}, \\sigma \\approx 0.502\\text{ hours}$$",
+      "final_answer": "Anthony: $\\mu = 3.8\\text{ hours}, \\sigma \\approx 1.50\\text{ hours}$; Katherine: $\\mu = 3.65\\text{ hours}, \\sigma \\approx 0.502\\text{ hours}$",
       "mark_breakdown": [
         {
           "code": "M1",

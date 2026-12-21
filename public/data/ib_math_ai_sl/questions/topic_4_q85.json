@@ -90,7 +90,7 @@
     {
       "subpart": "d i",
       "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. Is the guarantee valid?",
-      "final_answer": "$Valid ($\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$)$",
+      "final_answer": "$Valid ($$\\text{P}(X \\ge 250) \\approx 0.959 \\ge 0.95$$)$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -120,7 +120,7 @@
     {
       "subpart": "d ii",
       "stem": "The machine operator guarantees that at least $95\\%$ of drinks will have volume at least $250\\text{ mL}$. A technician adjusts the machine so the standard deviation is now $2.5\\text{ mL}$. What effect does this have on the operator's guarantee?",
-      "final_answer": "$No longer valid ($\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$)$",
+      "final_answer": "$No longer valid ($$\\text{P}(X \\ge 250) \\approx 0.945 < 0.95$$)$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -58,7 +58,7 @@
     {
       "subpart": "c",
       "stem": "Construct a frequency histogram to display the data.",
-      "final_answer": "$Histogram with broken axis before $105$ and bar heights $3, 5, 14, 19, 8, 1$$",
+      "final_answer": "Histogram with broken axis before $105$ and bar heights $3, 5, 14, 19, 8, 1$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Find the mode and median of the distribution.",
-      "final_answer": "$Mode $= 2$, Median $= 2$$",
+      "final_answer": "Mode $= 2$, Median $= 2$",
       "mark_breakdown": [
         {
           "code": "A1",

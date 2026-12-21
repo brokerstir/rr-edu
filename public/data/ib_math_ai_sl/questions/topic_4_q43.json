@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Hence identify the correct value of Spearman's rank correlation coefficient for this data: A $r_{\\mathrm{s}} \\approx -0.612$, B $r_{\\mathrm{s}} \\approx 0.976$, C $r_{\\mathrm{s}} \\approx -0.960$.",
-      "final_answer": "$C ($r_s \\approx -0.960$)$",
+      "final_answer": "$C ($$r_s \\approx -0.960$$)$",
       "mark_breakdown": [
         {
           "code": "R1",

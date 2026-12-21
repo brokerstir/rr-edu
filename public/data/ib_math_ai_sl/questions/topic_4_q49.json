@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Draw a grid to illustrate the sample space of possible outcomes.",
-      "final_answer": "$2D grid diagram with die outcomes $1\\text{--}6$ on the horizontal axis and spinner outcomes $1\\text{--}4$ on the vertical axis ($24$ equally likely points).$",
+      "final_answer": "$2D grid diagram with die outcomes $$1\\text{--}6$$ on the horizontal axis and spinner outcomes $$1\\text{--}4$$ on the vertical axis ($24$ equally likely points).$",
       "mark_breakdown": [
         {
           "code": "M1",

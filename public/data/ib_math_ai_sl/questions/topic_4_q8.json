@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Construct a tally and frequency table for this data using class intervals $0 - 9$, $10 - 19$, ..., $90 - 99$.",
-      "final_answer": "$Frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$; Total $= 30$$",
+      "final_answer": "Frequencies: $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$; Total $= 30$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -35,7 +35,7 @@
     {
       "subpart": "b",
       "stem": "Draw a column graph of the data.",
-      "final_answer": "$Histogram with touching bars of heights $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$$",
+      "final_answer": "Histogram with touching bars of heights $0, 0, 2, 2, 4, 7, 5, 6, 2, 2$",
       "mark_breakdown": [
         {
           "code": "M1",

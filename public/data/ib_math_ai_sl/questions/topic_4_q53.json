@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Draw a tree diagram to illustrate the situation.",
-      "final_answer": "$3-stage tree diagram: Box X ($B: \\frac{1}{4}, R: \\frac{3}{4}$), Box Y ($B: \\frac{3}{5}, R: \\frac{2}{5}$), Box Z ($B: \\frac{2}{3}, R: \\frac{1}{3}$).$",
+      "final_answer": "$3-stage tree diagram: Box X ($$B: \\frac{1}{4}, R: \\frac{3}{4}$$), Box Y ($$B: \\frac{3}{5}, R: \\frac{2}{5}$$), Box Z ($$B: \\frac{2}{3}, R: \\frac{1}{3}$$).$",
       "mark_breakdown": [
         {
           "code": "M1",

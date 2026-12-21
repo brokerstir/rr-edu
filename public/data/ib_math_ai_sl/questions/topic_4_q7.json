@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Construct a frequency table to organise the data.",
-      "final_answer": "$Frequencies: $8, 9, 3, 3, 1$; Total $= 24$$",
+      "final_answer": "Frequencies: $8, 9, 3, 3, 1$; Total $= 24$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -59,7 +59,7 @@
     {
       "subpart": "c",
       "stem": "Find the ranks for each of the variables.",
-      "final_answer": "$Rank of $x$: $[9, 6, 8, 11, 2.5, 1, 7, 12, 10, 2.5, 4.5, 4.5]$; Rank of $y$: $[12, 7, 8, 10, 3, 1, 5, 11, 9, 2, 6, 4]$$",
+      "final_answer": "Rank of $x$: $[9, 6, 8, 11, 2.5, 1, 7, 12, 10, 2.5, 4.5, 4.5]$; Rank of $y$: $[12, 7, 8, 10, 3, 1, 5, 11, 9, 2, 6, 4]$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Calculate the range and interquartile range for each data set.",
-      "final_answer": "$Cailan: $\\text{range} = 13$, $\\text{IQR} = 6$; Miles: $\\text{range} = 9$, $\\text{IQR} = 5$$",
+      "final_answer": "Cailan: $\\text{range} = 13$, $\\text{IQR} = 6$; Miles: $\\text{range} = 9$, $\\text{IQR} = 5$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -3,7 +3,7 @@
   "topic_number": 4,
   "topic_name": "Statistics and Probability",
   "question_number": 72,
-  "question_text": "A bag contains 1 blue ticket, 3 red tickets, and 8 yellow tickets. A player randomly selects a ticket from the bag, and receives $40 for a blue ticket, $20 for a red ticket, and $5 for a yellow ticket.",
+  "question_text": "A bag contains 1 blue ticket, 3 red tickets, and 8 yellow tickets. A player randomly selects a ticket from the bag, and receives $40 for a blue ticket, $20 for a red ticket, and 5 for a yellow ticket.",
   "has_diagram": false,
   "subparts": [
     {
@@ -37,8 +37,8 @@
     },
     {
       "subpart": "b",
-      "stem": "Given that the game costs $15 to play, explain why it would not be advisable to play this game.",
-      "final_answer": "$No, expected gain $\\approx -\\$3.33$$",
+      "stem": "Given that the game costs 15 to play, explain why it would not be advisable to play this game.",
+      "final_answer": "No, expected gain $\\approx -\\$3.33$",
       "mark_breakdown": [
         {
           "code": "M1",

@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$\\mathrm{N}(1, 4^2)$",
-      "final_answer": "$Normal curve $\\text{N}(1, 4^2)$ shifted $2$ units left of $\\text{N}(3, 4^2)$ with identical shape and peak height$",
+      "final_answer": "$Normal curve $$\\text{N}(1, 4^2)$$ shifted $2$ units left of $$\\text{N}(3, 4^2)$$ with identical shape and peak height$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -35,7 +35,7 @@
     {
       "subpart": "b",
       "stem": "$\\mathrm{N}(3, 2^2)$",
-      "final_answer": "$Normal curve $\\text{N}(3, 2^2)$ centered at $X = 3$, half as wide and twice as tall as $\\text{N}(3, 4^2)$$",
+      "final_answer": "Normal curve $\\text{N}(3, 2^2)$ centered at $X = 3$, half as wide and twice as tall as $\\text{N}(3, 4^2)$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -61,7 +61,7 @@
     {
       "subpart": "c",
       "stem": "$\\mathrm{N}(2, 64)$",
-      "final_answer": "$Normal curve $\\text{N}(2, 64)$ centered at $X = 2$, twice as wide and half as tall as $\\text{N}(3, 4^2)$$",
+      "final_answer": "Normal curve $\\text{N}(2, 64)$ centered at $X = 2$, twice as wide and half as tall as $\\text{N}(3, 4^2)$",
       "mark_breakdown": [
         {
           "code": "M1",

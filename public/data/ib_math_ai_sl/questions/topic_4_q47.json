@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Complete the table.",
-      "final_answer": "$Completed two-way table with totals $602$, $418$ (rows), $131$, $240$, $649$ (columns), and grand total $1020$$",
+      "final_answer": "Completed two-way table with totals $602$, $418$ (rows), $131$, $240$, $649$ (columns), and grand total $1020$",
       "mark_breakdown": [
         {
           "code": "A1",

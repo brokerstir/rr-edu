@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "Find the five-number summary for each data set.",
-      "final_answer": "$Old recipe: $\\text{min} = 6, Q_1 = 7, \\text{med} = 7.75, Q_3 = 8, \\text{max} = 9$; New recipe: $\\text{min} = 4, Q_1 = 6.25, \\text{med} = 7.25, Q_3 = 8, \\text{max} = 9$$",
+      "final_answer": "Old recipe: $\\text{min} = 6, Q_1 = 7, \\text{med} = 7.75, Q_3 = 8, \\text{max} = 9$; New recipe: $\\text{min} = 4, Q_1 = 6.25, \\text{med} = 7.25, Q_3 = 8, \\text{max} = 9$",
       "mark_breakdown": [
         {
           "code": "A1",

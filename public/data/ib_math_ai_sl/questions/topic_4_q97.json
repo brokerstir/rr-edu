@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "Copy and complete the expected frequency table.",
-      "final_answer": "$Fertiliser: $58.1, 56.4, 73.5$; No fertiliser: $46.9, 45.6, 59.5$$",
+      "final_answer": "Fertiliser: $58.1, 56.4, 73.5$; No fertiliser: $46.9, 45.6, 59.5$",
       "mark_breakdown": [
         {
           "code": "M1",
