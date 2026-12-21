@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$f(x) = x^3 - x^2$",
-      "final_answer": "$local maximum at $(0, 0)$, local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$$",
+      "final_answer": "local maximum at $(0, 0)$, local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -44,7 +44,7 @@
     {
       "subpart": "b",
       "stem": "$f(x) = x^4 - 2x^3 + 4x^2 - 8$",
-      "final_answer": "$local minimum at $(0, -8)$$",
+      "final_answer": "local minimum at $(0, -8)$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -79,7 +79,7 @@
     {
       "subpart": "c",
       "stem": "$f(x) = 2x + \\frac{6}{x}$",
-      "final_answer": "$local maximum at $(-\\sqrt{3}, -6.93)$, local minimum at $(\\sqrt{3}, 6.93)$$",
+      "final_answer": "local maximum at $(-\\sqrt{3}, -6.93)$, local minimum at $(\\sqrt{3}, 6.93)$",
       "mark_breakdown": [
         {
           "code": "M1",

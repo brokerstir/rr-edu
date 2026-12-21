@@ -9,7 +9,7 @@
     {
       "subpart": "a",
       "stem": "$f(x) = 5 - 3x$",
-      "final_answer": "$decreasing for all $x$$",
+      "final_answer": "decreasing for all $x$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -34,7 +34,7 @@
     {
       "subpart": "b",
       "stem": "$f(x) = 2x^2 - 7x + 6$",
-      "final_answer": "$increasing for $x \\geqslant \\frac{7}{4}$, decreasing for $x \\leqslant \\frac{7}{4}$$",
+      "final_answer": "increasing for $x \\geqslant \\frac{7}{4}$, decreasing for $x \\leqslant \\frac{7}{4}$",
       "mark_breakdown": [
         {
           "code": "A1",
@@ -64,7 +64,7 @@
     {
       "subpart": "c",
       "stem": "$f(x) = -\\frac{1}{x}$",
-      "final_answer": "$increasing for all $x \\neq 0$$",
+      "final_answer": "increasing for all $x \\neq 0$",
       "mark_breakdown": [
         {
           "code": "M1",
@@ -95,7 +95,7 @@
     {
       "subpart": "d",
       "stem": "$f(x) = 2x^3 - 9x^2 + 7x + 6$",
-      "final_answer": "$increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, decreasing for $0.459 \\leqslant x \\leqslant 2.54$$",
+      "final_answer": "increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, decreasing for $0.459 \\leqslant x \\leqslant 2.54$",
       "mark_breakdown": [
         {
           "code": "A1",

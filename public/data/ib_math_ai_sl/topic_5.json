@@ -1186,7 +1186,7 @@
       {
         "subpart": "a",
         "stem": "$f(x) = 5 - 3x$",
-        "final_answer": "$decreasing for all $x$$",
+        "final_answer": "decreasing for all $x$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1211,7 +1211,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = 2x^2 - 7x + 6$",
-        "final_answer": "$increasing for $x \\geqslant \\frac{7}{4}$, decreasing for $x \\leqslant \\frac{7}{4}$$",
+        "final_answer": "increasing for $x \\geqslant \\frac{7}{4}$, decreasing for $x \\leqslant \\frac{7}{4}$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1241,7 +1241,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = -\\frac{1}{x}$",
-        "final_answer": "$increasing for all $x \\neq 0$$",
+        "final_answer": "increasing for all $x \\neq 0$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1272,7 +1272,7 @@
       {
         "subpart": "d",
         "stem": "$f(x) = 2x^3 - 9x^2 + 7x + 6$",
-        "final_answer": "$increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, decreasing for $0.459 \\leqslant x \\leqslant 2.54$$",
+        "final_answer": "increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, decreasing for $0.459 \\leqslant x \\leqslant 2.54$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1317,7 +1317,7 @@
       {
         "subpart": "a",
         "stem": "$f(x) = x^3 - x^2$",
-        "final_answer": "$local maximum at $(0, 0)$, local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$$",
+        "final_answer": "local maximum at $(0, 0)$, local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1352,7 +1352,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = x^4 - 2x^3 + 4x^2 - 8$",
-        "final_answer": "$local minimum at $(0, -8)$$",
+        "final_answer": "local minimum at $(0, -8)$",
         "mark_breakdown": [
           {
             "code": "A1",
@@ -1387,7 +1387,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = 2x + \\frac{6}{x}$",
-        "final_answer": "$local maximum at $(-\\sqrt{3}, -6.93)$, local minimum at $(\\sqrt{3}, 6.93)$$",
+        "final_answer": "local maximum at $(-\\sqrt{3}, -6.93)$, local minimum at $(\\sqrt{3}, 6.93)$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1512,7 +1512,7 @@
       {
         "subpart": "a",
         "stem": "$f(x) = x^3 - 2x^2$ for $-1 \\leqslant x \\leqslant 1$",
-        "final_answer": "$Greatest value is $0$ at $x = 0$; least value is $-3$ at $x = -1$$",
+        "final_answer": "Greatest value is $0$ at $x = 0$; least value is $-3$ at $x = -1$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1547,7 +1547,7 @@
       {
         "subpart": "b",
         "stem": "$f(x) = x^2 - \\frac{27}{x}$ for $-6 \\leqslant x \\leqslant -1$",
-        "final_answer": "$Greatest value is $40.5$ at $x = -6$; least value is $\\approx 17.0$ at $x = -\\frac{3}{\\sqrt[3]{2}}$$",
+        "final_answer": "Greatest value is $40.5$ at $x = -6$; least value is $\\approx 17.0$ at $x = -\\frac{3}{\\sqrt[3]{2}}$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -1582,7 +1582,7 @@
       {
         "subpart": "c",
         "stem": "$f(x) = x^3 - 6x^2 + 12x - 10$ for $0 \\leqslant x \\leqslant 5$.",
-        "final_answer": "$Greatest value is $25$ at $x = 5$; least value is $-10$ at $x = 0$$",
+        "final_answer": "Greatest value is $25$ at $x = 5$; least value is $-10$ at $x = 0$",
         "mark_breakdown": [
           {
             "code": "M1",
@@ -2060,7 +2060,7 @@
       {
         "subpart": "c",
         "stem": "Find the shortest and the greatest distance between the comet and the observer for $-2 \\leqslant x \\leqslant 2$.",
-        "final_answer": "$Greatest distance $\\approx 2.83\\text{ units}$ when $x = \\pm 2$; shortest distance $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$$",
+        "final_answer": "Greatest distance $\\approx 2.83\\text{ units}$ when $x = \\pm 2$; shortest distance $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$",
         "mark_breakdown": [
           {
             "code": "M1",

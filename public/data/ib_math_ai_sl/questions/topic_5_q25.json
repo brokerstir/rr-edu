@@ -70,7 +70,7 @@
     {
       "subpart": "c",
       "stem": "Find the shortest and the greatest distance between the comet and the observer for $-2 \\leqslant x \\leqslant 2$.",
-      "final_answer": "$Greatest distance $\\approx 2.83\\text{ units}$ when $x = \\pm 2$; shortest distance $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$$",
+      "final_answer": "Greatest distance $\\approx 2.83\\text{ units}$ when $x = \\pm 2$; shortest distance $\\approx 1.32\\text{ units}$ when $x \\approx \\pm 1.22$",
       "mark_breakdown": [
         {
           "code": "M1",
