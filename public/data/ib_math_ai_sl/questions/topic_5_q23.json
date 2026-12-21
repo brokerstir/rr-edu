@@ -1,0 +1,62 @@
+{
+  "id": "topic_5_q23",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 23,
+  "question_text": "A man standing on a cliff above the ocean throws a ball high in the air. The height of the ball above the water $t$ seconds after release is given by $h(t) = 100 + 32t - 4t^2\\text{ m}$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Find $h'(t)$.",
+      "final_answer": "$h'(t) = 32 - 8t$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly differentiating $h(t)$ with respect to $t$"
+        }
+      ],
+      "solution": "$h(t) = 100 + 32t - 4t^2$. Differentiating with respect to $t$ gives $h'(t) = 32 - 8t$.",
+      "ai_explanation": {
+        "concept_rule": "Differentiate each term of the polynomial with respect to $t$ using the power rule; constants have derivative $0$.",
+        "step_by_step": [
+          "Differentiate $100$ to get $0$.",
+          "Differentiate $32t$ to get $32$.",
+          "Differentiate $-4t^2$ to get $-8t$.",
+          "Combine terms to obtain $h'(t) = 32 - 8t$."
+        ],
+        "common_pitfalls": "Leaving the constant $100$ in the derivative or dropping the negative sign before $8t$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the maximum height above water reached by the ball.",
+      "final_answer": "$164\\text{ m}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Setting $h'(t) = 0$ and solving for $t = 4$"
+        },
+        {
+          "code": "R1",
+          "desc": "Using the sign diagram of $h'(t)$ for $t \\ge 0$ to confirm a maximum at $t = 4$"
+        },
+        {
+          "code": "A1",
+          "desc": "Substituting $t = 4$ into $h(t)$ to find the maximum height $164\\text{ m}$"
+        }
+      ],
+      "solution": "$h'(t) = 0$ when $32 = 8t$, so $t = 4$. Sign diagram for $h'(t)$ for $t \\ge 0$: positive for $0 < t < 4$ and negative for $t > 4$. So, the height is maximised when $t = 4$ seconds. Now $h(4) = 100 + 32(4) - 4(4)^2 = 164$. Therefore, the maximum height is $164\\text{ m}$.",
+      "ai_explanation": {
+        "concept_rule": "Maximum height occurs when the instantaneous vertical velocity $h'(t)$ equals zero and changes sign from positive (rising) to negative (falling).",
+        "step_by_step": [
+          "Set $h'(t) = 32 - 8t = 0$ and solve to get $t = 4$ seconds.",
+          "Check the sign diagram of $h'(t)$ for $t \\ge 0$: $+$ for $0 < t < 4$ and $-$ for $t > 4$, confirming a maximum.",
+          "Substitute $t = 4$ into $h(t) = 100 + 32t - 4t^2$.",
+          "Compute $100 + 128 - 64 = 164\\text{ m}$."
+        ],
+        "common_pitfalls": "Stopping at $t = 4$ seconds instead of evaluating $h(4)$, or forgetting units ($\\text{m}$)."
+      }
+    }
+  ]
+}

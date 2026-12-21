@@ -1,0 +1,72 @@
+{
+  "id": "topic_5_q9",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 9,
+  "question_text": "Find the coordinates of the point(s) on:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = 3x^2 + 5x + 1$ where the tangent has gradient $11$",
+      "final_answer": "$(1, 9)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $y = 3x^2 + 5x + 1$ to obtain $\\frac{dy}{dx} = 6x + 5$."
+        },
+        {
+          "code": "M1",
+          "desc": "Set $\\frac{dy}{dx} = 11$ and solve to find $x = 1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Substitute $x = 1$ into the original equation to find $y = 9$ and state the point $(1, 9)$."
+        }
+      ],
+      "solution": "$y = 3x^2 + 5x + 1$. $\\therefore \\frac{dy}{dx} = 6x + 5$. $\\therefore$ the tangent has gradient $11$ when $6x + 5 = 11 \\implies 6x = 6 \\implies x = 1$. When $x = 1$, $y = 3(1)^2 + 5(1) + 1 = 9$. So, the tangent has gradient $11$ at the point $(1, 9)$.",
+      "ai_explanation": {
+        "concept_rule": "To locate points on a curve where the tangent has a given gradient $m$, solve $f'(x) = m$ for $x$, then substitute back into $f(x)$ to obtain the corresponding $y$-coordinates.",
+        "step_by_step": [
+          "Find the derivative: $\\frac{dy}{dx} = 6x + 5$.",
+          "Set the derivative equal to the given gradient: $6x + 5 = 11$.",
+          "Solve for $x$: $6x = 6 \\implies x = 1$.",
+          "Substitute $x = 1$ into the original curve equation: $y = 3(1)^2 + 5(1) + 1 = 9$.",
+          "Write the final answer as an ordered pair: $(1, 9)$."
+        ],
+        "common_pitfalls": "A common mistake is stopping after finding $x = 1$ without computing the $y$-coordinate, or substituting $x = 1$ into $\\frac{dy}{dx}$ instead of $y$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = \\frac{1}{2}x^3 - 4x - 2$ where the tangent has gradient $\\frac{1}{2}$.",
+      "final_answer": "$(-\\sqrt{3}, 2.33)$ and $(\\sqrt{3}, -6.33)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find $f'(x) = \\frac{3}{2}x^2 - 4$."
+        },
+        {
+          "code": "M1",
+          "desc": "Set $f'(x) = \\frac{1}{2}$ and solve for $x$ to obtain $x = \\pm\\sqrt{3}$."
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $f(-\\sqrt{3}) \\approx 2.33$ and $f(\\sqrt{3}) \\approx -6.33$, giving $(-\\sqrt{3}, 2.33)$ and $(\\sqrt{3}, -6.33)$."
+        }
+      ],
+      "solution": "$f(x) = \\frac{1}{2}x^3 - 4x - 2$. $\\therefore f'(x) = \\frac{3}{2}x^2 - 4$. $\\therefore$ the tangent has gradient $\\frac{1}{2}$ when $\\frac{3}{2}x^2 - 4 = \\frac{1}{2} \\implies 3x^2 - 8 = 1 \\implies 3x^2 = 9 \\implies x^2 = 3 \\implies x = \\pm\\sqrt{3}$. $f(-\\sqrt{3}) = \\frac{1}{2}(-\\sqrt{3})^3 - 4(-\\sqrt{3}) - 2 \\approx 2.33$. $f(\\sqrt{3}) = \\frac{1}{2}(\\sqrt{3})^3 - 4(\\sqrt{3}) - 2 \\approx -6.33$. So, the tangent has gradient $\\frac{1}{2}$ at the points $(-\\sqrt{3}, 2.33)$ and $(\\sqrt{3}, -6.33)$.",
+      "ai_explanation": {
+        "concept_rule": "Solve $f'(x) = \\frac{1}{2}$ to find all $x$-values where the tangent has slope $\\frac{1}{2}$, then evaluate $f(x)$ at each solution to find the full coordinates.",
+        "step_by_step": [
+          "Differentiate $f(x)$ to find $f'(x) = \\frac{3}{2}x^2 - 4$.",
+          "Set $f'(x) = \\frac{1}{2}$ and multiply through by $2$: $3x^2 - 8 = 1$.",
+          "Solve for $x$: $3x^2 = 9 \\implies x^2 = 3 \\implies x = \\pm\\sqrt{3}$.",
+          "Evaluate $f(-\\sqrt{3}) \\approx 2.33$ and $f(\\sqrt{3}) \\approx -6.33$.",
+          "State both points: $(-\\sqrt{3}, 2.33)$ and $(\\sqrt{3}, -6.33)$."
+        ],
+        "common_pitfalls": "Forgetting the negative square root when solving $x^2 = 3$ will miss one of the two valid points on the cubic curve."
+      }
+    }
+  ]
+}

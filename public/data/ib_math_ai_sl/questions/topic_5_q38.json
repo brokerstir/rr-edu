@@ -1,0 +1,112 @@
+{
+  "id": "topic_5_q38",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 38,
+  "question_text": "Find the area of the region bounded by:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$y = x^2 + 2x + 2$, the $x$-axis, $x = 0$, and $x = 3$",
+      "final_answer": "$24\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up definite integral $\\int_{0}^{3} (x^2 + 2x + 2)\\,dx$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct antiderivative $\\frac{1}{3}x^3 + x^2 + 2x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct evaluation yielding $24\\text{ units}^2$"
+        }
+      ],
+      "solution": "$\\text{Area} = \\int_{0}^{3} (x^2 + 2x + 2)\\,dx = \\left[\\frac{1}{3}x^3 + x^2 + 2x\\right]_{0}^{3} = \\left(\\frac{3^3}{3} + 3^2 + 2(3)\\right) - 0 = 24\\text{ units}^2$",
+      "ai_explanation": {
+        "concept_rule": "When a shaded region lies above the $x$-axis from $x = a$ to $x = b$, its area equals $\\int_a^b f(x)\\,dx$ evaluated via the Fundamental Theorem of Calculus.",
+        "step_by_step": [
+          "Identify the limits from the graph: $x = 0$ to $x = 3$.",
+          "Integrate $x^2 + 2x + 2$ term by term to get $\\frac{1}{3}x^3 + x^2 + 2x$.",
+          "Substitute $x = 3$: $\\frac{27}{3} + 9 + 6 = 9 + 9 + 6 = 24$.",
+          "Substitute $x = 0$ to get $0$, then subtract: $24 - 0 = 24\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Check the power rule coefficients carefully, particularly $\\int 2x\\,dx = x^2$ (not $2x^2$) and $\\int 2\\,dx = 2x$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$y = 4 - x^2$ and the $x$-axis",
+      "final_answer": "$10\\frac{2}{3}\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find $x$-intercepts by solving $4 - x^2 = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct limits $x = -2$ and $x = 2$"
+        },
+        {
+          "code": "M1",
+          "desc": "Set up and integrate $\\int_{-2}^{2} (4 - x^2)\\,dx = \\left[4x - \\frac{1}{3}x^3\\right]_{-2}^{2}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct final answer $10\\frac{2}{3}\\text{ units}^2$ (or $\\frac{32}{3}\\text{ units}^2$)"
+        }
+      ],
+      "solution": "$y = 4 - x^2$. When $y = 0$, $4 - x^2 = 0$, therefore $x^2 = 4$ and $x = \\pm 2$. The $x$-intercepts are $-2$ and $2$. Therefore $\\text{area} = \\int_{-2}^{2} (4 - x^2)\\,dx = \\left[4x - \\frac{1}{3}x^3\\right]_{-2}^{2} = \\left(4(2) - \\frac{2^3}{3}\\right) - \\left(4(-2) - \\frac{(-2)^3}{3}\\right) = \\frac{16}{3} - \\left(-\\frac{16}{3}\\right) = \\frac{32}{3} = 10\\frac{2}{3}\\text{ units}^2$",
+      "ai_explanation": {
+        "concept_rule": "To find the area enclosed between a curve and the $x$-axis when limits are not stated directly, first find the $x$-intercepts by solving $y = 0$, then integrate between them.",
+        "step_by_step": [
+          "Set $4 - x^2 = 0$ to obtain $x^2 = 4$, giving $x = -2$ and $x = 2$.",
+          "Set up the definite integral $\\int_{-2}^{2} (4 - x^2)\\,dx$.",
+          "Find the antiderivative: $4x - \\frac{1}{3}x^3$.",
+          "Evaluate at $x = 2$: $8 - \\frac{8}{3} = \\frac{16}{3}$.",
+          "Evaluate at $x = -2$: $-8 - \\left(-\\frac{8}{3}\\right) = -\\frac{16}{3}$.",
+          "Subtract: $\\frac{16}{3} - \\left(-\\frac{16}{3}\\right) = \\frac{32}{3} = 10\\frac{2}{3}\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Forgetting the negative root when solving $x^2 = 4$, or mishandling the sign of $-\\frac{(-2)^3}{3} = +\\frac{8}{3}$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$y = (2x + 5)^2$, the $x$-axis, and $x = -4$.",
+      "final_answer": "$4\\frac{1}{2}\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Solve $(2x + 5)^2 = 0$ to find the $x$-intercept $x = -\\frac{5}{2}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Expand $(2x + 5)^2 = 4x^2 + 20x + 25$ and set up integral from $-4$ to $-\\frac{5}{2}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct antiderivative $\\frac{4}{3}x^3 + 10x^2 + 25x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct evaluation yielding $\\frac{9}{2} = 4\\frac{1}{2}\\text{ units}^2$"
+        }
+      ],
+      "solution": "$y = (2x + 5)^2$. When $y = 0$, $(2x + 5)^2 = 0$, therefore $2x + 5 = 0$ and $x = -\\frac{5}{2}$. The $x$-intercept is $-\\frac{5}{2}$. Therefore $\\text{area} = \\int_{-4}^{-\\frac{5}{2}} (2x + 5)^2\\,dx = \\int_{-4}^{-\\frac{5}{2}} (4x^2 + 20x + 25)\\,dx = \\left[\\frac{4}{3}x^3 + 10x^2 + 25x\\right]_{-4}^{-\\frac{5}{2}} = \\left(\\frac{4}{3}\\left(-\\frac{5}{2}\\right)^3 + 10\\left(-\\frac{5}{2}\\right)^2 + 25\\left(-\\frac{5}{2}\\right)\\right) - \\left(\\frac{4}{3}(-4)^3 + 10(-4)^2 + 25(-4)\\right) = -\\frac{125}{6} - \\left(-\\frac{76}{3}\\right) = \\frac{9}{2} = 4\\frac{1}{2}\\text{ units}^2$",
+      "ai_explanation": {
+        "concept_rule": "Find the missing boundary from the $x$-intercept, then expand the squared binomial before applying the power rule term by term (or integrate directly using the reverse chain rule).",
+        "step_by_step": [
+          "Solve $(2x + 5)^2 = 0$ to find the right boundary $x = -\\frac{5}{2}$.",
+          "Expand the integrand: $(2x + 5)^2 = 4x^2 + 20x + 25$.",
+          "Integrate term by term to obtain $\\frac{4}{3}x^3 + 10x^2 + 25x$.",
+          "Evaluate at the upper limit $x = -\\frac{5}{2}$: $\\frac{4}{3}\\left(-\\frac{125}{8}\\right) + 10\\left(\\frac{25}{4}\\right) - \\frac{125}{2} = -\\frac{125}{6}$.",
+          "Evaluate at the lower limit $x = -4$: $-\\frac{256}{3} + 160 - 100 = -\\frac{76}{3}$.",
+          "Subtract: $-\\frac{125}{6} - \\left(-\\frac{76}{3}\\right) = -\\frac{125}{6} + \\frac{152}{6} = \\frac{27}{6} = \\frac{9}{2} = 4\\frac{1}{2}\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Ensure the limits are ordered correctly from left to right ($-4$ is lower, $-\\frac{5}{2}$ is upper) and remember the middle term $20x$ when expanding $(2x + 5)^2$."
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "topic_5_q24",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 24,
+  "question_text": "The diagram alongside shows an open trough. The total outside surface area is $27\\text{ m}^2$.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Show that $x^2 + 2xy = 27$.",
+      "final_answer": "$x^2 + 2xy = 27$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Summing the areas of the two triangular ends and two rectangular faces"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplifying and equating the surface area to $27$ to obtain $x^2 + 2xy = 27$"
+        }
+      ],
+      "solution": "Surface area $= \\text{area of triangles} + \\text{area of rectangles} = 2\\left(\\frac{1}{2}x^2\\right) + 2(xy) = x^2 + 2xy$. Therefore, $x^2 + 2xy = 27$.",
+      "ai_explanation": {
+        "concept_rule": "Total surface area is the sum of the areas of all faces forming the prism: here, two congruent right-angled isosceles triangles of base and height $x$, and two rectangles of dimensions $x \\times y$.",
+        "step_by_step": [
+          "Find the area of one triangular end: $\\frac{1}{2} \\times x \\times x = \\frac{1}{2}x^2$.",
+          "Double it for both ends: $2\\left(\\frac{1}{2}x^2\\right) = x^2$.",
+          "Find the area of the two rectangular sides: $2(xy) = 2xy$.",
+          "Add them and equate to the given surface area $27$: $x^2 + 2xy = 27$."
+        ],
+        "common_pitfalls": "Forgetting to multiply the triangle area by $2$ (for both ends) or including a top rectangular face when the open prism only has two rectangular sides."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find an expression for the volume $V$ of the trough in terms of $x$ only.",
+      "final_answer": "$V = \\frac{27x}{4} - \\frac{x^3}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rearranging $x^2 + 2xy = 27$ to make $y$ the subject"
+        },
+        {
+          "code": "M1",
+          "desc": "Substituting $y$ into the prism volume formula $V = \\frac{1}{2}x^2 y$"
+        },
+        {
+          "code": "A1",
+          "desc": "Expanding and simplifying to $V = \\frac{27x}{4} - \\frac{x^3}{4}$"
+        }
+      ],
+      "solution": "From a, $x^2 + 2xy = 27$, so $2xy = 27 - x^2$ and $y = \\frac{27}{2x} - \\frac{x}{2}$. Now $\\text{volume} = \\text{cross-sectional area} \\times \\text{depth}$, so $V = \\frac{1}{2}x^2 y = \\frac{1}{2}x^2\\left(\\frac{27}{2x} - \\frac{x}{2}\\right) = \\frac{27x}{4} - \\frac{x^3}{4}$.",
+      "ai_explanation": {
+        "concept_rule": "The volume of a uniform prism equals its cross-sectional area multiplied by its length/depth: $V = A_{\\text{cross-section}} \\times y$. Eliminate $y$ using the constraint equation from part a.",
+        "step_by_step": [
+          "Rearrange $x^2 + 2xy = 27$ to get $2xy = 27 - x^2$.",
+          "Divide both sides by $2x$ to get $y = \\frac{27}{2x} - \\frac{x}{2}$.",
+          "Write the volume formula $V = \\left(\\frac{1}{2}x^2\\right)y$.",
+          "Substitute $y$ and distribute $\\frac{1}{2}x^2$: $\\frac{27x^2}{4x} - \\frac{x^3}{4} = \\frac{27x}{4} - \\frac{x^3}{4}$."
+        ],
+        "common_pitfalls": "Forgetting the factor of $\\frac{1}{2}$ in the triangular cross-section area, or making algebraic errors when dividing $x^2$ by $2x$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "Hence show that the volume of the trough is maximised if $x = y = 3$.",
+      "final_answer": "$x = y = 3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiating $V$ with respect to $x$ to get $\\frac{dV}{dx} = \\frac{27}{4} - \\frac{3}{4}x^2$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting $\\frac{dV}{dx} = 0$ and solving for $x = 3$ (rejecting $x < 0$)"
+        },
+        {
+          "code": "R1",
+          "desc": "Constructing the sign diagram of $\\frac{dV}{dx}$ for $x > 0$ to confirm a maximum at $x = 3$"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculating $y = 3$ and stating $V$ is maximised when $x = y = 3$"
+        }
+      ],
+      "solution": "$\\frac{dV}{dx} = \\frac{27}{4} - \\frac{3}{4}x^2$. Now $V$ is maximised when $\\frac{dV}{dx} = 0$. Therefore, $\\frac{27}{4} - \\frac{3}{4}x^2 = 0$, $27 - 3x^2 = 0$, $3x^2 = 27$, $x^2 = 9$, and $x = 3$ (since $x > 0$). The sign diagram of $\\frac{dV}{dx}$ for $x > 0$ is positive for $0 < x < 3$ and negative for $x > 3$. Therefore, $V$ is maximised when $x = 3$. When $x = 3$, $y = \\frac{27}{2(3)} - \\frac{3}{2} = \\frac{9}{2} - \\frac{3}{2} = \\frac{6}{2} = 3$. So, $V$ is maximised when $x = y = 3$.",
+      "ai_explanation": {
+        "concept_rule": "To maximise volume $V(x)$ subject to $x > 0$, find where $\\frac{dV}{dx} = 0$, select the positive root, verify with a sign diagram that $\\frac{dV}{dx}$ changes from $+$ to $-$, and then find the corresponding $y$.",
+        "step_by_step": [
+          "Differentiate $V = \\frac{27x}{4} - \\frac{x^3}{4}$ to get $\\frac{dV}{dx} = \\frac{27}{4} - \\frac{3}{4}x^2$.",
+          "Set $\\frac{dV}{dx} = 0$, multiply through by $4$ to obtain $27 - 3x^2 = 0$, and solve $x^2 = 9$.",
+          "Keep $x = 3$ since $x > 0$.",
+          "Verify via the sign diagram ($+$ for $0 < x < 3$, $-$ for $x > 3$) that $x = 3$ maximises $V$.",
+          "Substitute $x = 3$ into $y = \\frac{27}{2x} - \\frac{x}{2}$ to obtain $y = 3$, concluding $x = y = 3$."
+        ],
+        "common_pitfalls": "Forgetting to find $y$ after solving for $x$, or omitting the sign diagram verification."
+      }
+    }
+  ]
+}

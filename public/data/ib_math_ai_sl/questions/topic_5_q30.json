@@ -1,0 +1,90 @@
+{
+  "id": "topic_5_q30",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 30,
+  "question_text": "Find $y$ if:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$\\frac{dy}{dx} = 4x$",
+      "final_answer": "$y = 2x^2 + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up $y = \\int 4x\\,dx$"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $y = 2x^2 + c$"
+        }
+      ],
+      "solution": "$\\frac{dy}{dx} = 4x$. $\\therefore y = \\int 4x\\,dx = \\frac{4}{2}x^2 + c = 2x^2 + c$.",
+      "ai_explanation": {
+        "concept_rule": "Given a derivative $\\frac{dy}{dx}$, recover the family of functions $y$ by finding the indefinite integral.",
+        "step_by_step": [
+          "Integrate $4x$ using the power rule to get $\\frac{4}{2}x^2 + c$.",
+          "Simplify to obtain $y = 2x^2 + c$."
+        ],
+        "common_pitfalls": "Omitting the arbitrary constant $+c$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$\\frac{dy}{dx} = x^2 + \\frac{1}{2}x + \\frac{1}{3}$",
+      "final_answer": "$y = \\frac{1}{3}x^3 + \\frac{1}{4}x^2 + \\frac{1}{3}x + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Integrate each term of $x^2 + \\frac{1}{2}x + \\frac{1}{3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify coefficients to obtain $y = \\frac{1}{3}x^3 + \\frac{1}{4}x^2 + \\frac{1}{3}x + c$"
+        }
+      ],
+      "solution": "$\\frac{dy}{dx} = x^2 + \\frac{1}{2}x + \\frac{1}{3}$. $\\therefore y = \\int \\left(x^2 + \\frac{1}{2}x + \\frac{1}{3}\\right)\\,dx = \\frac{1}{3}x^3 + \\frac{1}{2}\\left(\\frac{1}{2}x^2\\right) + \\frac{1}{3}x + c = \\frac{1}{3}x^3 + \\frac{1}{4}x^2 + \\frac{1}{3}x + c$.",
+      "ai_explanation": {
+        "concept_rule": "Integrate polynomial terms independently, multiplying existing fractional coefficients by $\\frac{1}{n+1}$.",
+        "step_by_step": [
+          "Integrate $x^2$ to get $\\frac{1}{3}x^3$.",
+          "Integrate $\\frac{1}{2}x$ to get $\\frac{1}{2} \\cdot \\frac{1}{2}x^2 = \\frac{1}{4}x^2$.",
+          "Integrate $\\frac{1}{3}$ to get $\\frac{1}{3}x$.",
+          "Include the constant of integration $+c$."
+        ],
+        "common_pitfalls": "Leaving $\\frac{1}{2}x$ integrated as $\\frac{1}{2}x^2$ instead of dividing by the new exponent $2$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$\\frac{dy}{dx} = \\frac{3x^4 + 5}{x^3}$",
+      "final_answer": "$y = \\frac{3}{2}x^2 - \\frac{5}{2x^2} + c$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Split the fraction and simplify into power form $3x + 5x^{-3}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Integrate each term using the power rule"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $y = \\frac{3}{2}x^2 - \\frac{5}{2x^2} + c$"
+        }
+      ],
+      "solution": "$\\frac{dy}{dx} = \\frac{3x^4 + 5}{x^3} = 3x + 5x^{-3}$. $\\therefore y = \\int (3x + 5x^{-3})\\,dx = \\frac{3}{2}x^2 + \\frac{5}{-2}x^{-2} + c = \\frac{3}{2}x^2 - \\frac{5}{2x^2} + c$.",
+      "ai_explanation": {
+        "concept_rule": "Divide each term in the numerator by a monomial denominator to express the integrand as a sum of powers of $x$ before integrating.",
+        "step_by_step": [
+          "Split $\\frac{3x^4 + 5}{x^3}$ into $\\frac{3x^4}{x^3} + \\frac{5}{x^3} = 3x + 5x^{-3}$.",
+          "Integrate $3x$ to get $\\frac{3}{2}x^2$.",
+          "Integrate $5x^{-3}$ to get $\\frac{5}{-2}x^{-2} = -\\frac{5}{2x^2}$.",
+          "Combine terms and add $+c$."
+        ],
+        "common_pitfalls": "Attempting to integrate the numerator and denominator separately."
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "topic_5_q15",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 15,
+  "question_text": "The normal $L_1$ to the function $f(x) = ax^2 + bx$ at $x = 2$ has equation $x + 3y = -4$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Show that: $4a + 2b = -2$",
+      "final_answer": "$4a + 2b = -2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substitute $x = 2$ into the normal equation $x + 3y = -4$ to find $y$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find $y = -2$, establishing $f(2) = -2$"
+        },
+        {
+          "code": "A1",
+          "desc": "Substitute $(2, -2)$ into $f(x) = ax^2 + bx$ to obtain $4a + 2b = -2$"
+        }
+      ],
+      "solution": "$f(x) = ax^2 + bx$. When $x = 2$, $2 + 3y = -4$, $\\therefore 3y = -6$, $\\therefore y = -2$. $\\therefore f(2) = -2$, $\\therefore a(2)^2 + b(2) = -2$, $\\therefore 4a + 2b = -2$.",
+      "ai_explanation": {
+        "concept_rule": "The point of contact between a curve and its normal lies on both the normal line and the curve itself, so its coordinates satisfy both equations.",
+        "step_by_step": [
+          "Substitute $x = 2$ into the normal equation $x + 3y = -4$ to get $2 + 3y = -4$.",
+          "Solve for $y$: $3y = -6$, so $y = -2$.",
+          "Since $(2, -2)$ lies on $f(x) = ax^2 + bx$, set $f(2) = -2$.",
+          "Substitute $x = 2$ into $ax^2 + bx = -2$ to get $a(2)^2 + b(2) = -2$, which simplifies to $4a + 2b = -2$."
+        ],
+        "common_pitfalls": "Forgetting to find the $y$-coordinate from the normal equation first, or miscalculating $a(2)^2$ as $2a$ instead of $4a$."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Show that: $4a + b = 3$",
+      "final_answer": "$4a + b = 3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $f(x) = ax^2 + bx$ to obtain $f'(x) = 2ax + b$"
+        },
+        {
+          "code": "M1",
+          "desc": "Rearrange $x + 3y = -4$ to gradient-intercept form to identify normal gradient $-\\frac{1}{3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Deduce tangent gradient is $3$ at $x = 2$, so $f'(2) = 3$"
+        },
+        {
+          "code": "A1",
+          "desc": "Substitute $x = 2$ into $f'(x) = 3$ to obtain $4a + b = 3$"
+        }
+      ],
+      "solution": "$f'(x) = 2ax + b$. Now the normal has equation $x + 3y = -4$, $\\therefore 3y = -4 - x$, $\\therefore y = -\\frac{4}{3} - \\frac{1}{3}x$. $\\therefore$ the normal has gradient $-\\frac{1}{3}$ at $x = 2$. $\\therefore$ the tangent has gradient $3$ at $x = 2$. $\\therefore f'(2) = 3$, $\\therefore 2a(2) + b = 3$, $\\therefore 4a + b = 3$.",
+      "ai_explanation": {
+        "concept_rule": "The gradient of a line $Ax + By = C$ is found by rearranging into $y = mx + c$. Since the tangent and normal are perpendicular, $m_T = -\\frac{1}{m_N}$, and $f'(x) = m_T$ at the point of contact.",
+        "step_by_step": [
+          "Differentiate $f(x) = ax^2 + bx$ to get $f'(x) = 2ax + b$.",
+          "Rearrange the normal equation $x + 3y = -4$ into slope-intercept form: $3y = -4 - x$, so $y = -\\frac{4}{3} - \\frac{1}{3}x$.",
+          "Read the normal gradient as $m_N = -\\frac{1}{3}$.",
+          "Find the tangent gradient using the perpendicular condition: $m_T = -\\frac{1}{-1/3} = 3$.",
+          "Set $f'(2) = 3$: $2a(2) + b = 3$, which simplifies to $4a + b = 3$."
+        ],
+        "common_pitfalls": "Setting $f'(2) = -\\frac{1}{3}$ directly instead of converting the normal gradient to the tangent gradient $3$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Hence find $a$ and $b$.",
+      "final_answer": "$a = 2, b = -5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up simultaneous equations $4a + 2b = -2$ and $4a + b = 3$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve simultaneously to obtain $a = 2$ and $b = -5$"
+        }
+      ],
+      "solution": "Solving the system of equations $4a + 2b = -2$ and $4a + b = 3$ simultaneously gives $a = 2$, $b = -5$.",
+      "ai_explanation": {
+        "concept_rule": "Two independent linear equations in two unknowns $a$ and $b$ can be solved uniquely using elimination, substitution, or a graphing calculator's simultaneous equation solver.",
+        "step_by_step": [
+          "Write the two equations obtained from part a: $4a + 2b = -2$ and $4a + b = 3$.",
+          "Subtract the second equation from the first to eliminate $a$: $(4a + 2b) - (4a + b) = -2 - 3$, giving $b = -5$.",
+          "Substitute $b = -5$ into $4a + b = 3$ to get $4a - 5 = 3$, so $4a = 8$ and $a = 2$."
+        ],
+        "common_pitfalls": "Sign errors when subtracting negative numbers, such as computing $-2 - 3$ as $1$ instead of $-5$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "The tangent $L_2$ to $y = f(x)$ at the point Q is parallel to $L_1$. Find the coordinates of Q.",
+      "final_answer": "$\\left(\\frac{7}{6}, -\\frac{28}{9}\\right)$",
+      "mark_breakdown": [
+        {
+          "code": "R1",
+          "desc": "State that tangent $L_2$ is parallel to normal $L_1$, so its gradient is $-\\frac{1}{3}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Set $f'(x) = 4x - 5 = -\\frac{1}{3}$ and solve for $x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $x = \\frac{7}{6}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Substitute $x = \\frac{7}{6}$ into $f(x) = 2x^2 - 5x$ to find $Q\\left(\\frac{7}{6}, -\\frac{28}{9}\\right)$"
+        }
+      ],
+      "solution": "From a ii, the normal $L_1$ has gradient $-\\frac{1}{3}$. $\\therefore$ the tangent $L_2$ has gradient $-\\frac{1}{3}$. Now from b, $f(x) = 2x^2 - 5x$ and $f'(x) = 4x - 5$. $\\therefore$ the tangent has gradient $-\\frac{1}{3}$ when $4x - 5 = -\\frac{1}{3}$, $\\therefore 12x - 15 = -1$, $\\therefore 12x = 14$, $\\therefore x = \\frac{14}{12} = \\frac{7}{6}$. $f\\left(\\frac{7}{6}\\right) = 2\\left(\\frac{7}{6}\\right)^2 - 5\\left(\\frac{7}{6}\\right) = -\\frac{28}{9}$. $\\therefore Q$ has coordinates $\\left(\\frac{7}{6}, -\\frac{28}{9}\\right)$.",
+      "ai_explanation": {
+        "concept_rule": "Parallel lines have identical gradients. If tangent $L_2$ is parallel to normal $L_1$, then at point $Q$ we have $f'(x) = m_{L_1}$.",
+        "step_by_step": [
+          "From part a ii, normal $L_1$ has gradient $-\\frac{1}{3}$, so the parallel tangent $L_2$ also has gradient $-\\frac{1}{3}$.",
+          "Using $a = 2$ and $b = -5$ from part b, write $f(x) = 2x^2 - 5x$ and differentiate to get $f'(x) = 4x - 5$.",
+          "Set $4x - 5 = -\\frac{1}{3}$, multiply through by $3$ to get $12x - 15 = -1$, so $12x = 14$ and $x = \\frac{7}{6}$.",
+          "Substitute $x = \\frac{7}{6}$ into $f(x)$: $2\\left(\\frac{49}{36}\\right) - 5\\left(\\frac{7}{6}\\right) = \\frac{49}{18} - \\frac{105}{18} = -\\frac{56}{18} = -\\frac{28}{9}$.",
+          "State the coordinates of $Q$ as $\\left(\\frac{7}{6}, -\\frac{28}{9}\\right)$."
+        ],
+        "common_pitfalls": "Confusing parallel with perpendicular and setting $f'(x) = 3$ instead of $-\\frac{1}{3}$, or forgetting to find the $y$-coordinate after finding $x = \\frac{7}{6}$."
+      }
+    }
+  ]
+}

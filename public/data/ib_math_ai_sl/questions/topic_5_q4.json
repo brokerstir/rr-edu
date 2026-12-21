@@ -1,0 +1,60 @@
+{
+  "id": "topic_5_q4",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 4,
+  "question_text": "For the given graph, find:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$f'(-1)$",
+      "final_answer": "$3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate the gradient of the tangent at $x = -1$ using $(-1, 0)$ and $(0, 3)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $f'(-1) = 3$."
+        }
+      ],
+      "solution": "The tangent at $x = -1$ passes through $(-1, 0)$ and $(0, 3)$. $\\therefore f'(-1) = \\text{gradient of the tangent} = \\frac{3 - 0}{0 - (-1)} = \\frac{3}{1} = 3$.",
+      "ai_explanation": {
+        "concept_rule": "The derivative of a function evaluated at a point, $f'(a)$, equals the gradient of the tangent line to the curve $y = f(x)$ at $x = a$.",
+        "step_by_step": [
+          "Locate the tangent line drawn to the curve at $x = -1$.",
+          "Identify two exact points on this tangent line: $(-1, 0)$ and $(0, 3)$.",
+          "Apply the gradient formula: $f'(-1) = \\frac{3 - 0}{0 - (-1)} = \\frac{3}{1} = 3$."
+        ],
+        "common_pitfalls": "Check the sign of the slope visually: the tangent at $x = -1$ slopes upward from left to right, so $f'(-1)$ must be positive."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f'(2)$",
+      "final_answer": "$-3$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Calculate the gradient of the tangent at $x = 2$ using $(2, 0)$ and $(3, -3)$."
+        },
+        {
+          "code": "A1",
+          "desc": "Obtain $f'(2) = -3$."
+        }
+      ],
+      "solution": "The tangent at $x = 2$ passes through $(2, 0)$ and $(3, -3)$. $\\therefore f'(2) = \\text{gradient of the tangent} = \\frac{-3 - 0}{3 - 2} = \\frac{-3}{1} = -3$.",
+      "ai_explanation": {
+        "concept_rule": "The value $f'(2)$ gives the gradient (slope) of the line tangent to the graph of $y = f(x)$ at $x = 2$.",
+        "step_by_step": [
+          "Locate the tangent line drawn to the curve at $x = 2$.",
+          "Read two exact points on this tangent line from the diagram: $(2, 0)$ and $(3, -3)$.",
+          "Compute the gradient: $f'(2) = \\frac{-3 - 0}{3 - 2} = \\frac{-3}{1} = -3$."
+        ],
+        "common_pitfalls": "A downward-sloping line has a negative gradient; verify your subtraction order so the numerator and denominator match the same pair of points."
+      }
+    }
+  ]
+}

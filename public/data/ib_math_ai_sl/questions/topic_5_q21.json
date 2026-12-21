@@ -1,0 +1,134 @@
+{
+  "id": "topic_5_q21",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 21,
+  "question_text": "The cost of producing $x$ bracelets is modelled by the function $C(x) = -0.2x^2 + 4x + 10$ dollars for $0 \\leqslant x \\leqslant 10$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Calculate $C(5)$ and explain what this represents.",
+      "final_answer": "$\\$25$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substituting $x = 5$ into $C(x)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Obtaining the cost $\\$25$"
+        }
+      ],
+      "solution": "$C(x) = -0.2x^2 + 4x + 10$ for $0 \\le x \\le 10$. Substituting $x = 5$: $C(5) = -0.2(5)^2 + 4(5) + 10 = \\$25$. Hence it costs $\\$25$ to produce $5$ bracelets.",
+      "ai_explanation": {
+        "concept_rule": "To find the total cost for a specific production level, substitute the given value of $x$ directly into the cost function $C(x)$.",
+        "step_by_step": [
+          "Identify $x = 5$ as the number of bracelets.",
+          "Substitute $x = 5$ into $C(x) = -0.2x^2 + 4x + 10$.",
+          "Compute $-0.2(25) + 20 + 10 = -5 + 20 + 10 = 25$.",
+          "State the final answer with the dollar unit: $\\$25$."
+        ],
+        "common_pitfalls": "Forgetting to include the currency unit or miscalculating $-0.2(5)^2$ as $(-0.2 \\times 5)^2$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Differentiate $C$ with respect to $x$.",
+      "final_answer": "$C'(x) = -0.4x + 4$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiating $C(x)$ accurately term by term"
+        }
+      ],
+      "solution": "$C'(x) = -0.2(2x) + 4 = -0.4x + 4$.",
+      "ai_explanation": {
+        "concept_rule": "Apply the power rule $\\frac{d}{dx}(ax^n) = anx^{n-1}$ and note that the derivative of a constant is $0$.",
+        "step_by_step": [
+          "Differentiate $-0.2x^2$ to get $-0.4x$.",
+          "Differentiate $4x$ to get $4$.",
+          "Differentiate the constant $10$ to get $0$.",
+          "Combine terms to obtain $C'(x) = -0.4x + 4$."
+        ],
+        "common_pitfalls": "Forgetting to drop the constant term $10$ or multiplying $-0.2$ incorrectly by $2$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "State the units that $C'(x)$ is measured in.",
+      "final_answer": "dollars per bracelet",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Correctly stating the rate-of-change units as dollars per bracelet"
+        }
+      ],
+      "solution": "If $C$ is measured in dollars and $x$ is the number of bracelets produced, then $C'(x)$ has units \"dollars per bracelet\".",
+      "ai_explanation": {
+        "concept_rule": "The derivative $C'(x) = \\frac{dC}{dx}$ represents the instantaneous rate of change of $C$ with respect to $x$, so its units are (units of $C$) per (unit of $x$).",
+        "step_by_step": [
+          "Identify the unit of the dependent variable $C$: dollars.",
+          "Identify the unit of the independent variable $x$: bracelet(s).",
+          "Form the quotient unit: dollars per bracelet."
+        ],
+        "common_pitfalls": "Writing only \"dollars\" or reversing the ratio to \"bracelets per dollar\"."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "Find $C'(5)$, and interpret your answer.",
+      "final_answer": "$2$ dollars per bracelet",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Substituting $x = 5$ into $C'(x)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Finding $2$ dollars per bracelet and interpreting it as cost increasing by $\\$2$ per bracelet"
+        }
+      ],
+      "solution": "$C'(5) = -0.4(5) + 4 = 2$ dollars per bracelet. Therefore, when $5$ bracelets are produced, the cost is increasing by $\\$2$ per bracelet.",
+      "ai_explanation": {
+        "concept_rule": "Evaluating $C'(a)$ gives the instantaneous rate of change (marginal cost) at production level $x = a$. A positive value means cost is increasing.",
+        "step_by_step": [
+          "Substitute $x = 5$ into $C'(x) = -0.4x + 4$.",
+          "Calculate $-0.4(5) + 4 = -2 + 4 = 2$.",
+          "Interpret the positive value with units: when $5$ bracelets are produced, the cost is increasing at a rate of $\\$2$ per bracelet."
+        ],
+        "common_pitfalls": "Substituting $x = 5$ into $C(x)$ instead of $C'(x)$, or omitting the contextual interpretation."
+      }
+    },
+    {
+      "subpart": "e",
+      "stem": "Determine the maximum value of $C$ on $0 \\leqslant x \\leqslant 10$.",
+      "final_answer": "$\\$30$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Setting $C'(x) = 0$ and solving for $x = 10$"
+        },
+        {
+          "code": "R1",
+          "desc": "Using the sign diagram of $C'(x)$ to confirm a maximum at $x = 10$"
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluating $C(10) = \\$30$"
+        }
+      ],
+      "solution": "$C'(x) = 0$ when $-0.4x + 4 = 0$, so $-0.4x = -4$ and $x = 10$. The sign diagram of $C'(x)$ is positive for $x < 10$ and negative for $x > 10$. Therefore, there is a maximum when $x = 10$. Evaluating $C(10) = -0.2(10)^2 + 4(10) + 10 = 30$. Therefore, the maximum value of $C(x)$ on $0 \\le x \\le 10$ is $\\$30$.",
+      "ai_explanation": {
+        "concept_rule": "The maximum value of a quadratic function occurs where its derivative equals zero and changes sign from positive to negative (provided this point lies in the domain).",
+        "step_by_step": [
+          "Solve $C'(x) = -0.4x + 4 = 0$ to obtain $x = 10$.",
+          "Construct the sign diagram of $C'(x)$: $+$ for $x < 10$ and $-$ for $x > 10$, confirming a maximum at $x = 10$.",
+          "Substitute $x = 10$ into the original cost function: $C(10) = -0.2(100) + 40 + 10 = 30$.",
+          "State the maximum cost as $\\$30$."
+        ],
+        "common_pitfalls": "Giving the $x$-value ($10$) as the maximum cost instead of substituting back into $C(x)$ to find $\\$30$."
+      }
+    }
+  ]
+}

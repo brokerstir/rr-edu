@@ -1,0 +1,88 @@
+{
+  "id": "topic_5_q16",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 16,
+  "question_text": "The graph of $f(x) = -x^3 + 4x^2 - 4x$ is shown alongside.",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a i",
+      "stem": "Use the graph to write down the intervals where the function is: increasing",
+      "final_answer": "$\\frac{2}{3} \\leqslant x \\leqslant 2$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Read the interval where the curve rises from left to right as $\\frac{2}{3} \\leqslant x \\leqslant 2$"
+        }
+      ],
+      "solution": "$f(x)$ is increasing for $\\frac{2}{3} \\leqslant x \\leqslant 2$.",
+      "ai_explanation": {
+        "concept_rule": "A function $f(x)$ is increasing on an interval if its graph rises as $x$ increases from left to right (between a local minimum and a local maximum).",
+        "step_by_step": [
+          "Locate the turning points on the graph of $f(x) = -x^3 + 4x^2 - 4x$: a local minimum at $\\left(\\frac{2}{3}, -\\frac{32}{27}\\right)$ and a local maximum at $(2, 0)$.",
+          "Identify the $x$-interval where the graph moves upwards from left to right, which is between $\\frac{2}{3}$ and $2$ inclusive.",
+          "Write the interval as $\\frac{2}{3} \\leqslant x \\leqslant 2$."
+        ],
+        "common_pitfalls": "Reporting the $y$-coordinates ($-\\frac{32}{27} \\leqslant y \\leqslant 0$) instead of the $x$-values defining the interval."
+      }
+    },
+    {
+      "subpart": "a ii",
+      "stem": "Use the graph to write down the intervals where the function is: decreasing.",
+      "final_answer": "$x \\leqslant \\frac{2}{3}$ and $x \\geqslant 2$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Identify both intervals where the curve falls from left to right: $x \\leqslant \\frac{2}{3}$ and $x \\geqslant 2$"
+        }
+      ],
+      "solution": "$f(x)$ is decreasing for $x \\leqslant \\frac{2}{3}$ and $x \\geqslant 2$.",
+      "ai_explanation": {
+        "concept_rule": "A function $f(x)$ is decreasing on an interval if its graph falls as $x$ increases from left to right.",
+        "step_by_step": [
+          "Examine the graph of $f(x) = -x^3 + 4x^2 - 4x$ to the left of the local minimum at $x = \\frac{2}{3}$; the curve is falling.",
+          "Examine the graph to the right of the local maximum at $x = 2$; the curve is also falling.",
+          "Combine both regions as $x \\leqslant \\frac{2}{3}$ and $x \\geqslant 2$."
+        ],
+        "common_pitfalls": "Writing an impossible combined inequality like $2 \\leqslant x \\leqslant \\frac{2}{3}$ instead of two separate inequalities joined by 'and' or 'or'."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Check your answer by finding $f'(x)$.",
+      "final_answer": "$f'(x) = -3x^2 + 8x - 4$; zeros $\\frac{2}{3}$ and $2$; sign diagram $(-, +, -)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate $f(x) = -x^3 + 4x^2 - 4x$ to get $f'(x) = -3x^2 + 8x - 4$"
+        },
+        {
+          "code": "M1",
+          "desc": "Verify $f'\\left(\\frac{2}{3}\\right) = 0$ and $f'(2) = 0$ by direct substitution"
+        },
+        {
+          "code": "A1",
+          "desc": "Construct the sign diagram of $f'(x)$ showing $(-, +, -)$ around $\\frac{2}{3}$ and $2$"
+        },
+        {
+          "code": "R1",
+          "desc": "Conclude that the sign diagram is consistent with the increasing/decreasing intervals in part a"
+        }
+      ],
+      "solution": "$f(x) = -x^3 + 4x^2 - 4x$. $\\therefore f'(x) = -3x^2 + 8x - 4$. From the graph, the zeros of $f'(x)$ should be $\\frac{2}{3}$ and $2$. Check: $f'\\left(\\frac{2}{3}\\right) = -3\\left(\\frac{2}{3}\\right)^2 + 8\\left(\\frac{2}{3}\\right) - 4 = -\\frac{4}{3} + \\frac{16}{3} - 4 = \\frac{12}{3} - 4 = 0$ $\\checkmark$ and $f'(2) = -3(2)^2 + 8(2) - 4 = -12 + 16 - 4 = 0$ $\\checkmark$. $f'(x)$ has sign diagram: $-$ for $x < \\frac{2}{3}$, $0$ at $x = \\frac{2}{3}$, $+$ for $\\frac{2}{3} < x < 2$, $0$ at $x = 2$, $-$ for $x > 2$. This is consistent with our observations in a.",
+      "ai_explanation": {
+        "concept_rule": "Stationary points occur where $f'(x) = 0$. The function $f(x)$ is increasing where $f'(x) \\geqslant 0$ and decreasing where $f'(x) \\leqslant 0$.",
+        "step_by_step": [
+          "Differentiate $f(x) = -x^3 + 4x^2 - 4x$ term by term to find $f'(x) = -3x^2 + 8x - 4$.",
+          "From the turning points on the graph, expect zeros of $f'(x)$ at $x = \\frac{2}{3}$ and $x = 2$.",
+          "Check $x = \\frac{2}{3}$: $-3\\left(\\frac{4}{9}\\right) + \\frac{16}{3} - 4 = -\\frac{4}{3} + \\frac{16}{3} - 4 = 4 - 4 = 0$.",
+          "Check $x = 2$: $-3(4) + 8(2) - 4 = -12 + 16 - 4 = 0$.",
+          "Since $f'(x)$ is a downward-opening quadratic (leading coefficient $-3 < 0$), its sign diagram is $-$ for $x < \\frac{2}{3}$, $+$ for $\\frac{2}{3} < x < 2$, and $-$ for $x > 2$.",
+          "Confirm this matches part a: increasing where $f'(x) \\geqslant 0$ ($\\frac{2}{3} \\leqslant x \\leqslant 2$) and decreasing where $f'(x) \\leqslant 0$ ($x \\leqslant \\frac{2}{3}$ and $x \\geqslant 2$)."
+        ],
+        "common_pitfalls": "Reversing the signs on the sign diagram by forgetting that the leading coefficient of $f'(x) = -3x^2 + 8x - 4$ is negative."
+      }
+    }
+  ]
+}

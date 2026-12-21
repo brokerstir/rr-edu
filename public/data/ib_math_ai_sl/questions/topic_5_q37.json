@@ -1,0 +1,66 @@
+{
+  "id": "topic_5_q37",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 37,
+  "question_text": "Use technology to find:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "the coordinates of P and Q",
+      "final_answer": "$\\text{P}(-3.99, 0),\\ \\text{Q}(1.56, 0)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set $y = 0$ to obtain $4 + x - 3^x = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find approximate $x$-intercepts $x \\approx -3.99$ and $x \\approx 1.56$ using technology"
+        },
+        {
+          "code": "A1",
+          "desc": "State coordinates correctly as $\\text{P}(-3.99, 0)$ and $\\text{Q}(1.56, 0)$"
+        }
+      ],
+      "solution": "P and Q are the $x$-intercepts of $y = 4 + x - 3^x$. When $y = 0$, $4 + x - 3^x = 0$. Using technology, $x \\approx -3.99$ or $1.56$ (calculator values: $x = -3.987453384$ and $x = 1.561916766$). Therefore P is $(-3.99, 0)$ and Q is $(1.56, 0)$.",
+      "ai_explanation": {
+        "concept_rule": "The $x$-intercepts of a curve $y = f(x)$ occur where $y = 0$. Equations combining polynomial and exponential terms cannot generally be solved algebraically and require a graphing calculator (technology).",
+        "step_by_step": [
+          "Equate the function to zero: $4 + x - 3^x = 0$.",
+          "Graph $Y_1 = 4 + x - 3^x$ using a graphing calculator.",
+          "Use the ROOT feature to locate both $x$-intercepts: $x \\approx -3.987453384$ and $x \\approx 1.561916766$.",
+          "Round each root to 3 significant figures and express P and Q as full coordinate pairs: $(-3.99, 0)$ and $(1.56, 0)$."
+        ],
+        "common_pitfalls": "Do not stop after finding only the $x$-values when coordinates are requested; always include $y = 0$. Also verify which point is P (left root) and which is Q (right root)."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "the shaded area.",
+      "final_answer": "$10.4\\text{ units}^2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up definite integral between the $x$-intercepts $-3.99$ and $1.56$"
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate integral using technology to obtain $10.4\\text{ units}^2$ (from $10.4160958$)"
+        }
+      ],
+      "solution": "$\\text{Area} \\approx \\int_{-3.99}^{1.56} (4 + x - 3^x)\\,dx \\approx 10.4\\text{ units}^2$ (using technology, calculator value: $10.4160958$).",
+      "ai_explanation": {
+        "concept_rule": "The area enclosed between a curve above the $x$-axis and the $x$-axis between two intercepts $x_1$ and $x_2$ is computed numerically using $\\int_{x_1}^{x_2} f(x)\\,dx$.",
+        "step_by_step": [
+          "Use the $x$-intercepts found in part a as the lower and upper limits of integration: $-3.99$ and $1.56$.",
+          "Set up the definite integral $\\int_{-3.99}^{1.56} (4 + x - 3^x)\\,dx$.",
+          "Evaluate the integral using a graphing calculator to obtain $10.4160958$.",
+          "Round to 3 significant figures to state the area as $10.4\\text{ units}^2$."
+        ],
+        "common_pitfalls": "Ensure the curve lies above the $x$-axis on the entire interval between the limits; if it dipped below, the definite integral would subtract area instead of adding it."
+      }
+    }
+  ]
+}

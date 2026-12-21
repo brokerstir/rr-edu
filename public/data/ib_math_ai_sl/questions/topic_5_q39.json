@@ -1,0 +1,87 @@
+{
+  "id": "topic_5_q39",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 39,
+  "question_text": "Find the exact value of $a$:",
+  "has_diagram": true,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "Curve $y = \\frac{2}{x^3}$ shaded between $x = 1$ and $x = a$ and the $x$-axis, with area $\\frac{1}{2}\\text{ units}^2$.",
+      "final_answer": "$a = \\sqrt{2}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up equation $\\int_{1}^{a} \\frac{2}{x^3}\\,dx = \\frac{1}{2}$ and rewrite as $2x^{-3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct antiderivative $-x^{-2}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Apply limits and solve $-\\frac{1}{a^2} + 1 = \\frac{1}{2}$ for $a$"
+        },
+        {
+          "code": "R1",
+          "desc": "Reject negative solution using domain restriction $a > 1$ to state $a = \\sqrt{2}$"
+        }
+      ],
+      "solution": "$\\text{Area} = \\frac{1}{2}\\text{ units}^2$. Therefore $\\int_{1}^{a} \\frac{2}{x^3}\\,dx = \\frac{1}{2}$, so $\\int_{1}^{a} 2x^{-3}\\,dx = \\frac{1}{2}$. Integrating gives $\\left[-x^{-2}\\right]_{1}^{a} = \\frac{1}{2}$. Substituting limits yields $-\\frac{1}{a^2} + \\frac{1}{1^2} = \\frac{1}{2}$, so $-\\frac{1}{a^2} = -\\frac{1}{2}$. Thus $a^2 = 2$, so $a = \\pm\\sqrt{2}$. Since $a > 1$, $a = \\sqrt{2}$.",
+      "ai_explanation": {
+        "concept_rule": "Rewrite fractional powers $\\frac{k}{x^n}$ as $kx^{-n}$ before integrating with the power rule $\\int x^m\\,dx = \\frac{x^{m+1}}{m+1} + c$ (for $m \\ne -1$). Use given domain constraints to reject extraneous algebraic solutions.",
+        "step_by_step": [
+          "Equate the definite integral from $1$ to $a$ to the given area $\\frac{1}{2}$.",
+          "Rewrite $\\frac{2}{x^3}$ as $2x^{-3}$.",
+          "Integrate: $\\int 2x^{-3}\\,dx = 2 \\cdot \\frac{x^{-2}}{-2} = -x^{-2} = -\\frac{1}{x^2}$.",
+          "Substitute limits: $\\left(-\\frac{1}{a^2}\\right) - \\left(-\\frac{1}{1^2}\\right) = \\frac{1}{2}$, which simplifies to $1 - \\frac{1}{a^2} = \\frac{1}{2}$.",
+          "Solve for $a^2$: $\\frac{1}{a^2} = \\frac{1}{2} \\Rightarrow a^2 = 2 \\Rightarrow a = \\pm\\sqrt{2}$.",
+          "Since the diagram shows $a > 1$, reject $-\\sqrt{2}$ and conclude $a = \\sqrt{2}$."
+        ],
+        "common_pitfalls": "Common errors include dividing by $-3$ instead of the new exponent $-2$ when integrating $x^{-3}$, or forgetting to justify rejecting $-\\sqrt{2}$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Curve $y = 2x + 15 - x^2$ shaded between $x = -a$ and $x = 2a$ and the $x$-axis, with area $39a\\text{ units}^2$.",
+      "final_answer": "$a = 2$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Set up equation $\\int_{-a}^{2a} (2x + 15 - x^2)\\,dx = 39a$"
+        },
+        {
+          "code": "A1",
+          "desc": "Correct antiderivative $x^2 + 15x - \\frac{1}{3}x^3$"
+        },
+        {
+          "code": "M1",
+          "desc": "Substitute limits $-a$ and $2a$ and simplify to cubic equation $3a^2 + 6a - 3a^3 = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find roots $a = -1, 0, 2$ using technology"
+        },
+        {
+          "code": "R1",
+          "desc": "Select $a = 2$ using condition $a > 0$"
+        }
+      ],
+      "solution": "$\\text{Area} = 39a\\text{ units}^2$. Therefore $\\int_{-a}^{2a} (2x + 15 - x^2)\\,dx = 39a$. Integrating gives $\\left[x^2 + 15x - \\frac{1}{3}x^3\\right]_{-a}^{2a} = 39a$. Evaluating limits gives $\\left(4a^2 + 30a - \\frac{8}{3}a^3\\right) - \\left(a^2 - 15a + \\frac{1}{3}a^3\\right) = 39a$. Simplifying gives $3a^2 + 45a - 3a^3 = 39a$, so $3a^2 + 6a - 3a^3 = 0$. Using technology, $a = -1, 0,$ or $2$. Since $a > 0$, $a = 2$.",
+      "ai_explanation": {
+        "concept_rule": "When integration limits contain an unknown parameter $a$, evaluate the antiderivative symbolically in terms of $a$, form an equation using the known area, and solve while honoring any domain restrictions on $a$.",
+        "step_by_step": [
+          "Equate the definite integral $\\int_{-a}^{2a} (2x + 15 - x^2)\\,dx$ to $39a$.",
+          "Find the antiderivative: $x^2 + 15x - \\frac{1}{3}x^3$.",
+          "Evaluate at $x = 2a$: $(2a)^2 + 15(2a) - \\frac{1}{3}(2a)^3 = 4a^2 + 30a - \\frac{8}{3}a^3$.",
+          "Evaluate at $x = -a$: $(-a)^2 + 15(-a) - \\frac{1}{3}(-a)^3 = a^2 - 15a + \\frac{1}{3}a^3$.",
+          "Subtract and equate to $39a$: $3a^2 + 45a - 3a^3 = 39a \\Rightarrow 3a^2 + 6a - 3a^3 = 0$.",
+          "Solve the cubic using technology (entering coefficients $-3, 3, 6, 0$) to obtain $a = -1, 0,$ or $2$.",
+          "Since $a > 0$, conclude $a = 2$."
+        ],
+        "common_pitfalls": "Be careful cubing both the coefficient and variable in $(2a)^3 = 8a^3$ and handling the sign of $-\\frac{1}{3}(-a)^3 = +\\frac{1}{3}a^3$. Do not forget to exclude $a = 0$ and $a = -1$."
+      }
+    }
+  ]
+}

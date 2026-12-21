@@ -1,0 +1,81 @@
+{
+  "id": "topic_5_q14",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 14,
+  "question_text": "Find the equation of the normal to:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$f(x) = x^3 - 2x$ at $x = 1$",
+      "final_answer": "$y = -x$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiate $f(x) = x^3 - 2x$ to get $f'(x) = 3x^2 - 2$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find point of contact $(1, -1)$ and tangent gradient $f'(1) = 1$"
+        },
+        {
+          "code": "M1",
+          "desc": "Determine normal gradient $m_N = -\\frac{1}{1} = -1$ and substitute into line equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $y = -x$"
+        }
+      ],
+      "solution": "$f(x) = x^3 - 2x$. $\\therefore f'(x) = 3x^2 - 2$. Now $f(1) = 1^3 - 2(1) = -1$ and $f'(1) = 3(1)^2 - 2 = 1$. $\\therefore$ the point of contact is $(1, -1)$ and the gradient of the normal is $-1$. $\\therefore$ the equation of the normal is $y = -(x - 1) - 1$, which is $y = -x$.",
+      "ai_explanation": {
+        "concept_rule": "The normal to a curve at a point is perpendicular to the tangent at that point. If the tangent gradient is $m_T \\neq 0$, then the normal gradient is the negative reciprocal $m_N = -\\frac{1}{m_T}$.",
+        "step_by_step": [
+          "Differentiate $f(x) = x^3 - 2x$ to obtain $f'(x) = 3x^2 - 2$.",
+          "Find the $y$-coordinate at $x = 1$: $f(1) = 1^3 - 2(1) = -1$, so the point of contact is $(1, -1)$.",
+          "Find the tangent gradient at $x = 1$: $f'(1) = 3(1)^2 - 2 = 1$.",
+          "Take the negative reciprocal to find the normal gradient: $m_N = -\\frac{1}{1} = -1$.",
+          "Substitute $(1, -1)$ and $m_N = -1$ into point-slope form: $y = -(x - 1) - 1 = -x + 1 - 1 = -x$."
+        ],
+        "common_pitfalls": "Using the tangent gradient $1$ instead of taking the negative reciprocal $-1$ to form the equation of the normal."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = \\frac{3}{x} - \\frac{6}{x^2}$ at $x = 2$.",
+      "final_answer": "$y = -\\frac{4}{3}x + \\frac{8}{3}$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite $f(x) = 3x^{-1} - 6x^{-2}$ and differentiate to obtain $f'(x) = -\\frac{3}{x^2} + \\frac{12}{x^3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find point of contact $(2, 0)$ and tangent gradient $f'(2) = \\frac{3}{4}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Determine normal gradient $-\\frac{4}{3}$ and form the normal equation"
+        },
+        {
+          "code": "A1",
+          "desc": "Simplify to $y = -\\frac{4}{3}x + \\frac{8}{3}$"
+        }
+      ],
+      "solution": "$f(x) = \\frac{3}{x} - \\frac{6}{x^2} = 3x^{-1} - 6x^{-2}$. $\\therefore f'(x) = -3x^{-2} + 12x^{-3} = -\\frac{3}{x^2} + \\frac{12}{x^3}$. Now $f(2) = \\frac{3}{2} - \\frac{6}{4} = 0$ and $f'(2) = -\\frac{3}{4} + \\frac{12}{8} = \\frac{3}{4}$. $\\therefore$ the point of contact is $(2, 0)$ and the gradient of the normal is $-\\frac{4}{3}$. $\\therefore$ the equation of the normal is $y = -\\frac{4}{3}(x - 2) + 0$, which is $y = -\\frac{4}{3}x + \\frac{8}{3}$.",
+      "ai_explanation": {
+        "concept_rule": "Rewrite fractional powers using negative exponents before applying the power rule. For a tangent gradient $m_T$, the perpendicular normal gradient satisfies $m_T \\cdot m_N = -1$.",
+        "step_by_step": [
+          "Rewrite $f(x) = \\frac{3}{x} - \\frac{6}{x^2}$ as $3x^{-1} - 6x^{-2}$.",
+          "Differentiate using the power rule: $f'(x) = -3x^{-2} + 12x^{-3} = -\\frac{3}{x^2} + \\frac{12}{x^3}$.",
+          "Evaluate $f(2) = \\frac{3}{2} - \\frac{6}{4} = 0$ to obtain the point of contact $(2, 0)$.",
+          "Evaluate $f'(2) = -\\frac{3}{4} + \\frac{12}{8} = -\\frac{3}{4} + \\frac{3}{2} = \\frac{3}{4}$ for the tangent gradient.",
+          "Take the negative reciprocal of $\\frac{3}{4}$ to get the normal gradient $-\\frac{4}{3}$.",
+          "Substitute $(2, 0)$ and $m_N = -\\frac{4}{3}$ into point-slope form: $y = -\\frac{4}{3}(x - 2) + 0 = -\\frac{4}{3}x + \\frac{8}{3}$."
+        ],
+        "common_pitfalls": "Making a sign error when differentiating $-6x^{-2}$ (forgetting $(-6)(-2) = +12$), or inverting $\\frac{3}{4}$ to $\\frac{4}{3}$ without changing the sign."
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "topic_5_q22",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 22,
+  "question_text": "Terry wants to fence off a rectangular garden plot of area $48\\text{ m}^2$. Three sides will be fenced with strong wire mesh costing $18 per metre, and the remaining side will be fenced with corrugated iron costing $30 per metre.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "By letting $x$ be the length in metres of the side fenced with corrugated iron, show that the cost of fencing is $C = 48\\left(\\frac{36}{x} + x\\right)$ dollars.",
+      "final_answer": "$C = 48\\left(\\frac{36}{x} + x\\right)$ dollars",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Using the area constraint $xy = 48$ to express $y = \\frac{48}{x}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Forming the total fencing cost expression $C = 18(2y + x) + 30x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Substituting $y$ and simplifying algebraically to $C = 48\\left(\\frac{36}{x} + x\\right)$"
+        }
+      ],
+      "solution": "Let the length of the side adjacent to the corrugated iron fence be $y\\text{ m}$. Now $\\text{area} = xy$, so $xy = 48$ and $y = \\frac{48}{x}$. Cost of fencing $= 18(2y + x) + 30x$. Substituting $y$: $C = 18\\left(\\frac{2 \\times 48}{x} + x\\right) + 30x = \\frac{2 \\times 48 \\times 18}{x} + 18x + 30x = \\frac{2 \\times 48 \\times 18}{x} + 48x = 48\\left(\\frac{36}{x} + x\\right)$ dollars.",
+      "ai_explanation": {
+        "concept_rule": "In optimisation problems, use the constraint equation (area $= xy = 48$) to eliminate one variable so that the objective function (cost $C$) depends on a single variable $x$.",
+        "step_by_step": [
+          "Label the side adjacent to the iron fence as $y\\text{ m}$ and write the area constraint $xy = 48$, giving $y = \\frac{48}{x}$.",
+          "Write the total cost: three regular sides ($2y + x$) at $\\$18$ per metre plus one iron side ($x$) at $\\$30$ per metre, so $C = 18(2y + x) + 30x$.",
+          "Substitute $y = \\frac{48}{x}$ into $C$ and expand to get $\\frac{1728}{x} + 18x + 30x = \\frac{1728}{x} + 48x$.",
+          "Factor out $48$ (since $2 \\times 18 = 36$) to arrive at $C = 48\\left(\\frac{36}{x} + x\\right)$ dollars."
+        ],
+        "common_pitfalls": "Applying the $\\$18$ rate to all four sides instead of only three, or making arithmetic errors when factoring out $48$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "Find the dimensions of the garden plot which will minimise the cost of fencing.",
+      "final_answer": "$6\\text{ m} \\times 8\\text{ m}$, where one of the $6\\text{ m}$ sides is fenced with corrugated iron",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Differentiating $C(x)$ to find $\\frac{dC}{dx} = 48\\left(\\frac{-36}{x^2} + 1\\right)$"
+        },
+        {
+          "code": "M1",
+          "desc": "Setting $\\frac{dC}{dx} = 0$ and solving for $x = 6$ (rejecting $x < 0$)"
+        },
+        {
+          "code": "R1",
+          "desc": "Drawing the sign diagram of $\\frac{dC}{dx}$ for $x > 0$ to confirm a minimum at $x = 6$"
+        },
+        {
+          "code": "A1",
+          "desc": "Finding $y = 8$ and stating the dimensions $6\\text{ m} \\times 8\\text{ m}$ with a $6\\text{ m}$ corrugated iron side"
+        }
+      ],
+      "solution": "$\\frac{dC}{dx} = 48\\left(\\frac{-36}{x^2} + 1\\right)$. Now $C$ is minimised when $\\frac{dC}{dx} = 0$. Therefore, $48\\left(\\frac{-36}{x^2} + 1\\right) = 0$, $\\frac{-36}{x^2} + 1 = 0$, $\\frac{36}{x^2} = 1$, $x^2 = 36$, and $x = 6$ (since $x > 0$). The sign diagram of $\\frac{dC}{dx}$ for $x > 0$ is negative for $0 < x < 6$ and positive for $x > 6$. Therefore, $C$ is minimised when $x = 6$. When $x = 6$, $y = \\frac{48}{6} = 8$. The dimensions that minimise the cost of fencing are $6\\text{ m} \\times 8\\text{ m}$, where one of the $6\\text{ m}$ sides is fenced with corrugated iron.",
+      "ai_explanation": {
+        "concept_rule": "To minimise a differentiable function $C(x)$ over $x > 0$, solve $\\frac{dC}{dx} = 0$, discard non-positive roots, and confirm via a sign diagram that $\\frac{dC}{dx}$ changes from $-$ to $+$.",
+        "step_by_step": [
+          "Differentiate $C = 48(36x^{-1} + x)$ to get $\\frac{dC}{dx} = 48\\left(-\\frac{36}{x^2} + 1\\right)$.",
+          "Set $\\frac{dC}{dx} = 0$ and solve $\\frac{36}{x^2} = 1$ to get $x^2 = 36$.",
+          "Choose $x = 6$ because length must be positive ($x > 0$).",
+          "Verify with the sign diagram of $\\frac{dC}{dx}$ ($-$ on $0 < x < 6$, $+$ on $x > 6$) that $x = 6$ produces a minimum cost.",
+          "Substitute $x = 6$ into $y = \\frac{48}{x}$ to get $y = 8$, and specify that the corrugated iron fence is along a $6\\text{ m}$ side."
+        ],
+        "common_pitfalls": "Forgetting to justify why $x = -6$ is rejected, omitting the sign diagram verification, or forgetting to clarify which dimension ($6\\text{ m}$) corresponds to the corrugated iron fence."
+      }
+    }
+  ]
+}

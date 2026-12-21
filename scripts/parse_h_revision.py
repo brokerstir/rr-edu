@@ -65,8 +65,9 @@ COURSE_TOPIC_PAGES: Dict[str, Dict[int, Dict[str, Any]]] = {
         },
         5: {
             "name": "Calculus",
-            "q_pages": [43, 44, 45, 46, 47, 48, 49],
-            "s_pages": list(range(81, 118))
+            "q_pages": list(range(48, 52)),       # PDF pages 48-51 of 51
+            "s_pages": list(range(77, 92)),       # PDF pages 77-91 of 91
+            "expected_questions": 40
         }
     },
     "ib_math_aa_sl": {

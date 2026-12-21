@@ -1,0 +1,116 @@
+{
+  "id": "topic_5_q18",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 18,
+  "question_text": "For each of the following functions, find and classify all stationary points.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$f(x) = x^3 - x^2$",
+      "final_answer": "local maximum at $(0, 0)$, local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate and factor to get $f'(x) = 3x^2 - 2x = x(3x - 2)$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find stationary $x$-values $x = 0$ and $x = \\frac{2}{3}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Draw sign diagram $(+, -, +)$ to classify local maximum at $x = 0$ and local minimum at $x = \\frac{2}{3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Calculate $f(0) = 0$ and $f\\left(\\frac{2}{3}\\right) = -\\frac{4}{27}$ to state full coordinates"
+        }
+      ],
+      "solution": "$f(x) = x^3 - x^2$. $\\therefore f'(x) = 3x^2 - 2x = x(3x - 2)$. $\\therefore f'(x) = 0$ when $x = 0$ or $\\frac{2}{3}$. $\\therefore$ the sign diagram for $f'(x)$ is: $+$ for $x < 0$, $0$ at $x = 0$, $-$ for $0 < x < \\frac{2}{3}$, $0$ at $x = \\frac{2}{3}$, $+$ for $x > \\frac{2}{3}$. $f(0) = 0^3 - 0^2 = 0$ and $f\\left(\\frac{2}{3}\\right) = \\left(\\frac{2}{3}\\right)^3 - \\left(\\frac{2}{3}\\right)^2 = \\frac{8}{27} - \\frac{4}{9} = -\\frac{4}{27}$. So, there is a local maximum at $(0, 0)$ and a local minimum at $\\left(\\frac{2}{3}, -\\frac{4}{27}\\right)$.",
+      "ai_explanation": {
+        "concept_rule": "By the first derivative test, a stationary point where $f'(x)$ changes from $+$ to $-$ is a local maximum, and one where $f'(x)$ changes from $-$ to $+$ is a local minimum.",
+        "step_by_step": [
+          "Differentiate $f(x) = x^3 - x^2$ to get $f'(x) = 3x^2 - 2x$.",
+          "Factor completely as $x(3x - 2) = 0$ to find stationary values $x = 0$ and $x = \\frac{2}{3}$.",
+          "Construct the sign diagram for $f'(x)$: since the quadratic opens upwards, signs are $+$ for $x < 0$, $-$ for $0 < x < \\frac{2}{3}$, and $+$ for $x > \\frac{2}{3}$.",
+          "Classify the extrema: sign changes $+$ to $-$ at $x = 0$ (local max), and $-$ to $+$ at $x = \\frac{2}{3}$ (local min).",
+          "Compute the $y$-coordinates: $f(0) = 0$ and $f\\left(\\frac{2}{3}\\right) = \\frac{8}{27} - \\frac{4}{9} = \\frac{8}{27} - \\frac{12}{27} = -\\frac{4}{27}$."
+        ],
+        "common_pitfalls": "Dividing both sides of $3x^2 - 2x = 0$ by $x$ and losing the stationary point at $x = 0$."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = x^4 - 2x^3 + 4x^2 - 8$",
+      "final_answer": "local minimum at $(0, -8)$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate $f(x) = x^4 - 2x^3 + 4x^2 - 8$ to get $f'(x) = 4x^3 - 6x^2 + 8x$"
+        },
+        {
+          "code": "A1",
+          "desc": "Use technology to find that the only real zero of $f'(x)$ is $x = 0$"
+        },
+        {
+          "code": "M1",
+          "desc": "Construct sign diagram $(-, +)$ around $x = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Evaluate $f(0) = -8$ and state local minimum at $(0, -8)$"
+        }
+      ],
+      "solution": "$f(x) = x^4 - 2x^3 + 4x^2 - 8$. $\\therefore f'(x) = 4x^3 - 6x^2 + 8x$. Using technology, the only real zero of $f'(x)$ is $0$. $f'(x)$ has sign diagram: $-$ for $x < 0$, $0$ at $x = 0$, $+$ for $x > 0$. $f(0) = -8$. So, there is a local minimum at $(0, -8)$.",
+      "ai_explanation": {
+        "concept_rule": "A polynomial derivative may have fewer real zeros than its degree if the remaining factors have negative discriminant (complex roots). Only real zeros produce stationary points on the graph.",
+        "step_by_step": [
+          "Differentiate $f(x) = x^4 - 2x^3 + 4x^2 - 8$ to get $f'(x) = 4x^3 - 6x^2 + 8x$.",
+          "Solve $4x^3 - 6x^2 + 8x = 0$ using technology (or factor $2x(2x^2 - 3x + 4) = 0$, noting $\\Delta = (-3)^2 - 4(2)(4) = -23 < 0$); the only real zero is $x = 0$.",
+          "Test signs on either side of $0$: e.g., $f'(-1) = -4 - 6 - 8 = -18 < 0$ and $f'(1) = 4 - 6 + 8 = 6 > 0$, giving sign diagram $(-, +)$.",
+          "Since $f'(x)$ changes from $-$ to $+$ at $x = 0$, there is a local minimum at $x = 0$.",
+          "Evaluate $f(0) = -8$ to give the local minimum at $(0, -8)$."
+        ],
+        "common_pitfalls": "Forgetting to check the $y$-coordinate from the original function $f(x)$ and mistakenly reporting $(0, 0)$."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$f(x) = 2x + \\frac{6}{x}$",
+      "final_answer": "local maximum at $(-\\sqrt{3}, -6.93)$, local minimum at $(\\sqrt{3}, 6.93)$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite $f(x) = 2x + 6x^{-1}$ and differentiate to obtain $f'(x) = 2 - \\frac{6}{x^2}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Solve $2 - \\frac{6}{x^2} = 0$ to obtain $x = \\pm \\sqrt{3}$"
+        },
+        {
+          "code": "M1",
+          "desc": "Construct sign diagram $(+, -, -, +)$ showing critical points $-\\sqrt{3}$, $0$ (undefined), and $\\sqrt{3}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find $f(-\\sqrt{3}) \\approx -6.93$ and $f(\\sqrt{3}) \\approx 6.93$ and classify both extrema"
+        }
+      ],
+      "solution": "$f(x) = 2x + \\frac{6}{x} = 2x + 6x^{-1}$. $\\therefore f'(x) = 2 - 6x^{-2} = 2 - \\frac{6}{x^2}$, which is $0$ when $2 - \\frac{6}{x^2} = 0$, $\\therefore \\frac{6}{x^2} = 2$, $\\therefore 2x^2 = 6$, $\\therefore x^2 = 3$, $\\therefore x = \\pm \\sqrt{3}$. $f'(x)$ has sign diagram: $+$ for $x < -\\sqrt{3}$, $0$ at $x = -\\sqrt{3}$, $-$ for $-\\sqrt{3} < x < 0$, undefined at $x = 0$, $-$ for $0 < x < \\sqrt{3}$, $0$ at $x = \\sqrt{3}$, $+$ for $x > \\sqrt{3}$. $f(-\\sqrt{3}) = -2\\sqrt{3} - \\frac{6}{\\sqrt{3}} \\approx -6.93$ and $f(\\sqrt{3}) = 2\\sqrt{3} + \\frac{6}{\\sqrt{3}} \\approx 6.93$. So, there is a local maximum at $(-\\sqrt{3}, -6.93)$ and a local minimum at $(\\sqrt{3}, 6.93)$.",
+      "ai_explanation": {
+        "concept_rule": "When finding stationary points of rational functions, mark both the zeros and the points of discontinuity (vertical asymptotes) on the sign diagram of $f'(x)$. It is possible for a local maximum to have a smaller $y$-value than a local minimum when separated by an asymptote.",
+        "step_by_step": [
+          "Rewrite $f(x) = 2x + \\frac{6}{x}$ as $2x + 6x^{-1}$ and differentiate to obtain $f'(x) = 2 - 6x^{-2} = 2 - \\frac{6}{x^2}$.",
+          "Set $f'(x) = 0$: $\\frac{6}{x^2} = 2 \\Rightarrow 2x^2 = 6 \\Rightarrow x^2 = 3 \\Rightarrow x = \\pm\\sqrt{3}$.",
+          "Mark $x = -\\sqrt{3}$, $x = 0$ (undefined), and $x = \\sqrt{3}$ on the sign diagram of $f'(x)$.",
+          "Test each interval: e.g., $f'(-2) = 2 - \\frac{6}{4} = +0.5$, $f'(-1) = 2 - 6 = -4$, $f'(1) = 2 - 6 = -4$, $f'(2) = +0.5$, giving signs $(+, -, -, +)$.",
+          "Classify the stationary points: $+$ to $-$ at $x = -\\sqrt{3}$ is a local maximum; $-$ to $+$ at $x = \\sqrt{3}$ is a local minimum.",
+          "Compute $y$-values: $f(-\\sqrt{3}) = -2\\sqrt{3} - \\frac{6}{\\sqrt{3}} = -4\\sqrt{3} \\approx -6.93$ and $f(\\sqrt{3}) = 2\\sqrt{3} + \\frac{6}{\\sqrt{3}} = 4\\sqrt{3} \\approx 6.93$."
+        ],
+        "common_pitfalls": "Keeping only the positive root $x = +\\sqrt{3}$ from $x^2 = 3$, or assuming the local maximum must have a greater $y$-value than the local minimum."
+      }
+    }
+  ]
+}

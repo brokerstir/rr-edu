@@ -1,0 +1,44 @@
+{
+  "id": "topic_5_q8",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 8,
+  "question_text": "The tangent to $f(x) = ax^2 + bx - 7$ at the point $(-1, -10)$ has gradient $1$. Find $a$ and $b$.",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "",
+      "stem": "The tangent to $f(x) = ax^2 + bx - 7$ at the point $(-1, -10)$ has gradient $1$. Find $a$ and $b$.",
+      "final_answer": "$a = 2, b = 5$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Find the derivative $f'(x) = 2ax + b$."
+        },
+        {
+          "code": "M1",
+          "desc": "Translate the conditions at $(-1, -10)$ with gradient $1$ into $f(-1) = -10$ and $f'(-1) = 1$."
+        },
+        {
+          "code": "M1",
+          "desc": "Form the linear system $a - b = -3$ and $-2a + b = 1$."
+        },
+        {
+          "code": "A1",
+          "desc": "Solve simultaneously to obtain $a = 2$ and $b = 5$."
+        }
+      ],
+      "solution": "$f(x) = ax^2 + bx - 7$. $\\therefore f'(x) = 2ax + b$. Now at $(-1, -10)$, the tangent has gradient $1$. $\\therefore f(-1) = -10$ and $f'(-1) = 1$. $\\therefore a(-1)^2 + b(-1) - 7 = -10$ and $2a(-1) + b = 1$. $\\therefore a - b = -3$ and $-2a + b = 1$. Solving the system of equations $\\begin{cases} a - b = -3 \\\\ -2a + b = 1 \\end{cases}$ simultaneously gives $a = 2, b = 5$.",
+      "ai_explanation": {
+        "concept_rule": "A point $(x_0, y_0)$ lying on a curve with tangent gradient $m$ provides two conditions: $f(x_0) = y_0$ and $f'(x_0) = m$.",
+        "step_by_step": [
+          "Differentiate $f(x) = ax^2 + bx - 7$ to obtain $f'(x) = 2ax + b$.",
+          "Use the point $(-1, -10)$: $f(-1) = -10 \\implies a - b - 7 = -10 \\implies a - b = -3$.",
+          "Use the gradient $1$ at $x = -1$: $f'(-1) = 1 \\implies -2a + b = 1$.",
+          "Solve simultaneously (adding both equations yields $-a = -2 \\implies a = 2$, and substituting gives $2 - b = -3 \\implies b = 5$)."
+        ],
+        "common_pitfalls": "Do not forget to move the constant $-7$ to the right-hand side of the first equation properly: $-10 + 7 = -3$."
+      }
+    }
+  ]
+}

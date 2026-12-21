@@ -1,0 +1,131 @@
+{
+  "id": "topic_5_q17",
+  "topic_number": 5,
+  "topic_name": "Calculus",
+  "question_number": 17,
+  "question_text": "Find the intervals where $f(x)$ is increasing or decreasing:",
+  "has_diagram": false,
+  "subparts": [
+    {
+      "subpart": "a",
+      "stem": "$f(x) = 5 - 3x$",
+      "final_answer": "decreasing for all $x$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Find $f'(x) = -3$"
+        },
+        {
+          "code": "R1",
+          "desc": "Conclude that since $f'(x) < 0$ for all $x$, $f(x)$ is decreasing for all $x$"
+        }
+      ],
+      "solution": "$f(x) = 5 - 3x$. $\\therefore f'(x) = -3$. $\\therefore f'(x) < 0$ for all $x$. $\\therefore f(x)$ is decreasing for all $x$.",
+      "ai_explanation": {
+        "concept_rule": "A function is strictly decreasing on its entire domain if its first derivative satisfies $f'(x) < 0$ for all $x$.",
+        "step_by_step": [
+          "Differentiate the linear function $f(x) = 5 - 3x$ to obtain $f'(x) = -3$.",
+          "Observe that $-3 < 0$ independently of the value of $x$.",
+          "Conclude that $f(x)$ is decreasing for all real values of $x$."
+        ],
+        "common_pitfalls": "Trying to solve $f'(x) = 0$ unnecessarily when the derivative is a non-zero constant."
+      }
+    },
+    {
+      "subpart": "b",
+      "stem": "$f(x) = 2x^2 - 7x + 6$",
+      "final_answer": "increasing for $x \\geqslant \\frac{7}{4}$, decreasing for $x \\leqslant \\frac{7}{4}$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate to find $f'(x) = 4x - 7$"
+        },
+        {
+          "code": "A1",
+          "desc": "Find the zero $x = \\frac{7}{4}$ and draw the sign diagram $(-, +)$"
+        },
+        {
+          "code": "A1",
+          "desc": "State increasing for $x \\geqslant \\frac{7}{4}$ and decreasing for $x \\leqslant \\frac{7}{4}$"
+        }
+      ],
+      "solution": "$f(x) = 2x^2 - 7x + 6$. $\\therefore f'(x) = 4x - 7$, which is $0$ when $x = \\frac{7}{4}$. $\\therefore f'(x)$ has sign diagram: $-$ for $x < \\frac{7}{4}$, $0$ at $x = \\frac{7}{4}$, $+$ for $x > \\frac{7}{4}$. So, $f(x)$ is increasing for $x \\geqslant \\frac{7}{4}$ and decreasing for $x \\leqslant \\frac{7}{4}$.",
+      "ai_explanation": {
+        "concept_rule": "Find the critical values where $f'(x) = 0$, determine the sign of $f'(x)$ on each interval, and classify intervals with $f'(x) \\geqslant 0$ as increasing and $f'(x) \\leqslant 0$ as decreasing.",
+        "step_by_step": [
+          "Differentiate $f(x) = 2x^2 - 7x + 6$ to get $f'(x) = 4x - 7$.",
+          "Solve $4x - 7 = 0$ to find the critical value $x = \\frac{7}{4}$.",
+          "Test signs on either side of $x = \\frac{7}{4}$: for $x < \\frac{7}{4}$, $f'(x) < 0$ (e.g., $f'(0) = -7$); for $x > \\frac{7}{4}$, $f'(x) > 0$ (e.g., $f'(2) = 1$).",
+          "State that $f(x)$ is increasing for $x \\geqslant \\frac{7}{4}$ and decreasing for $x \\leqslant \\frac{7}{4}$."
+        ],
+        "common_pitfalls": "Using the $x$-intercepts of $f(x)$ instead of the zero of $f'(x)$ to split the intervals."
+      }
+    },
+    {
+      "subpart": "c",
+      "stem": "$f(x) = -\\frac{1}{x}$",
+      "final_answer": "increasing for all $x \\neq 0$",
+      "mark_breakdown": [
+        {
+          "code": "M1",
+          "desc": "Rewrite $f(x) = -x^{-1}$ and differentiate to obtain $f'(x) = \\frac{1}{x^2}$"
+        },
+        {
+          "code": "A1",
+          "desc": "Show sign diagram with $+$ on both sides and undefined (dashed line) at $x = 0$"
+        },
+        {
+          "code": "A1",
+          "desc": "Conclude that $f(x)$ is increasing for all $x \\neq 0$"
+        }
+      ],
+      "solution": "$f(x) = -\\frac{1}{x} = -x^{-1}$. $\\therefore f'(x) = x^{-2} = \\frac{1}{x^2}$, which has sign diagram: $+$ for $x < 0$, undefined at $x = 0$, $+$ for $x > 0$. So, $f(x)$ is increasing for all $x \\neq 0$.",
+      "ai_explanation": {
+        "concept_rule": "Include values where $f'(x)$ is undefined on the sign diagram as vertical dashed lines. Even though $x^2 > 0$ for all $x \\neq 0$, the function is undefined at $x = 0$ and must exclude that point.",
+        "step_by_step": [
+          "Rewrite $f(x) = -\\frac{1}{x}$ as $-x^{-1}$.",
+          "Differentiate to get $f'(x) = -(-1)x^{-2} = x^{-2} = \\frac{1}{x^2}$.",
+          "Note that $f'(x)$ is undefined at $x = 0$ (vertical asymptote) and strictly positive for all $x \\neq 0$ because $x^2 > 0$.",
+          "Draw the sign diagram with $+$ for $x < 0$, a dashed line at $x = 0$, and $+$ for $x > 0$.",
+          "Conclude that $f(x)$ is increasing for all $x \\neq 0$ (i.e., for $x < 0$ and $x > 0$)."
+        ],
+        "common_pitfalls": "Writing 'increasing for all $x$' without excluding $x = 0$, where both $f(x)$ and $f'(x)$ are undefined."
+      }
+    },
+    {
+      "subpart": "d",
+      "stem": "$f(x) = 2x^3 - 9x^2 + 7x + 6$",
+      "final_answer": "increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, decreasing for $0.459 \\leqslant x \\leqslant 2.54$",
+      "mark_breakdown": [
+        {
+          "code": "A1",
+          "desc": "Differentiate to obtain $f'(x) = 6x^2 - 18x + 7$"
+        },
+        {
+          "code": "M1",
+          "desc": "Use technology to find the zeros of $f'(x)$: $x \\approx 0.459$ and $x \\approx 2.54$"
+        },
+        {
+          "code": "A1",
+          "desc": "Construct sign diagram $(+, -, +)$ for $f'(x)$"
+        },
+        {
+          "code": "A1",
+          "desc": "State increasing intervals $x \\leqslant 0.459$, $x \\geqslant 2.54$ and decreasing interval $0.459 \\leqslant x \\leqslant 2.54$"
+        }
+      ],
+      "solution": "$f(x) = 2x^3 - 9x^2 + 7x + 6$. $\\therefore f'(x) = 6x^2 - 18x + 7$. Using technology, the zeros of $f'(x)$ are $\\approx 0.459$ and $\\approx 2.54$. $f'(x)$ has sign diagram: $+$ for $x < 0.459$, $0$ at $x \\approx 0.459$, $-$ for $0.459 < x < 2.54$, $0$ at $x \\approx 2.54$, $+$ for $x > 2.54$. So, $f(x)$ is increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, and decreasing for $0.459 \\leqslant x \\leqslant 2.54$.",
+      "ai_explanation": {
+        "concept_rule": "When $f'(x) = 0$ is a quadratic that does not factor cleanly over the rationals, solve it using technology (or the quadratic formula) and determine the signs of the quadratic on each interval.",
+        "step_by_step": [
+          "Differentiate $f(x) = 2x^3 - 9x^2 + 7x + 6$ to get $f'(x) = 6x^2 - 18x + 7$.",
+          "Use a graphing calculator polynomial solver on $6x^2 - 18x + 7 = 0$ to obtain $x \\approx 0.4591$ and $x \\approx 2.5408$ (exact values $\\frac{9 \\pm \\sqrt{39}}{6}$).",
+          "Round to 3 significant figures: $x \\approx 0.459$ and $x \\approx 2.54$.",
+          "Because the leading coefficient $6 > 0$, the parabola $f'(x)$ opens upwards, giving sign diagram $+$ for $x < 0.459$, $-$ for $0.459 < x < 2.54$, and $+$ for $x > 2.54$.",
+          "Conclude that $f(x)$ is increasing for $x \\leqslant 0.459$ and $x \\geqslant 2.54$, and decreasing for $0.459 \\leqslant x \\leqslant 2.54$."
+        ],
+        "common_pitfalls": "Entering the coefficients of $f(x)$ instead of $f'(x)$ into the calculator's equation solver, or rounding incorrectly to fewer than 3 significant figures."
+      }
+    }
+  ]
+}
