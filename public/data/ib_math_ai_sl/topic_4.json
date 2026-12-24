@@ -379,6 +379,7 @@
     "question_number": 5,
     "question_text": "Classify each variable as categorical, discrete, or continuous:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -460,6 +461,7 @@
     "question_number": 6,
     "question_text": "A random sample of people were asked \"How many devices have you used to browse the internet in the last month?\". The results are displayed in the column graph.",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
