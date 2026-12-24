@@ -846,7 +846,7 @@
     "topic_number": 4,
     "topic_name": "Statistics and Probability",
     "question_number": 9,
-    "question_text": "The heights of a sample of emperor penguins were measured. The results are given in the table alongside. Height ($h$ cm) | Frequency: $105 \\leqslant h < 110$ | $3$; $110 \\leqslant h < 115$ | $5$; $115 \\leqslant h < 120$ | $14$; $120 \\leqslant h < 125$ | $19$; $125 \\leqslant h < 130$ | $8$; $130 \\leqslant h < 135$ | $1$.",
+    "question_text": "The heights of a sample of emperor penguins were measured. The results are given in the table below.\n\n$$\\begin{array}{|l|c|}\n\\hline\n\\text{Height } (h\\text{ cm}) & \\text{Frequency} \\\\\n\\hline\n105 \\leqslant h < 110 & 3 \\\\\n\\hline\n110 \\leqslant h < 115 & 5 \\\\\n\\hline\n115 \\leqslant h < 120 & 14 \\\\\n\\hline\n120 \\leqslant h < 125 & 19 \\\\\n\\hline\n125 \\leqslant h < 130 & 8 \\\\\n\\hline\n130 \\leqslant h < 135 & 1 \\\\\n\\hline\n\\end{array}$$",
     "has_diagram": false,
     "subparts": [
       {
