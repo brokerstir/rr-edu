@@ -113,6 +113,70 @@ export const COURSE_STATS_SPECS = {
         ],
       },
     },
+
+    // Topic 4, Question 22: Box plot of petunia seedling heights (cm)
+    topic_4_q22: {
+      topLevel: {
+        chartType: 'boxplot',
+        orientation: 'horizontal',
+        axisLabel: 'Height (cm)',
+        domain: [0, 25],
+        step: 5,
+        minorStep: 1,
+        showTooltip: false,
+        plots: [
+          {
+            min: 4,
+            q1: 11,
+            median: 17,
+            q3: 19,
+            max: 22,
+            color: '#818cf8',
+          },
+        ],
+      },
+    },
+
+    // Topic 4, Question 25: Parallel box plots of fungi weights across 3 sites
+    topic_4_q25: {
+      topLevel: {
+        chartType: 'boxplot',
+        orientation: 'vertical',
+        axisLabel: 'Weight (grams)',
+        domain: [0, 80],
+        step: 10,
+        showTooltip: false,
+        plots: [
+          {
+            label: 'Site 1',
+            min: 15,
+            q1: 30,
+            median: 50,
+            q3: 60,
+            max: 70,
+            color: '#818cf8',
+          },
+          {
+            label: 'Site 2',
+            min: 20,
+            q1: 35,
+            median: 40,
+            q3: 50,
+            max: 60,
+            color: '#34d399',
+          },
+          {
+            label: 'Site 3',
+            min: 10,
+            q1: 20,
+            median: 30,
+            q3: 50,
+            max: 80,
+            color: '#fbbf24',
+          },
+        ],
+      },
+    },
   },
 };
 

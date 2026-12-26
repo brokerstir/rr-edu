@@ -1166,6 +1166,7 @@
     "question_number": 12,
     "question_text": "",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1919,6 +1920,7 @@
     "question_number": 20,
     "question_text": "Cailan and Miles regularly play golf together, and have recorded their scores from their last 10 rounds: Cailan: 84, 81, 86, 92, 85, 83, 80, 87, 90, 79; Miles: 87, 85, 83, 90, 88, 82, 84, 84, 91, 82.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2141,6 +2143,7 @@
     "question_number": 22,
     "question_text": "A box plot has been drawn to show the heights of some petunia seedlings, in centimetres. State the:",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2290,7 +2293,29 @@
           "common_pitfalls": "Subtracting the median from $Q_3$ instead of $Q_1$ from $Q_3$."
         }
       }
-    ]
+    ],
+    "statsSpec": {
+      "chartType": "boxplot",
+      "orientation": "horizontal",
+      "axisLabel": "Height (cm)",
+      "domain": [
+        0,
+        25
+      ],
+      "step": 5,
+      "minorStep": 1,
+      "showTooltip": false,
+      "plots": [
+        {
+          "min": 4,
+          "q1": 11,
+          "median": 17,
+          "q3": 19,
+          "max": 22,
+          "color": "#818cf8"
+        }
+      ]
+    }
   },
   {
     "id": "topic_4_q23",
@@ -2709,7 +2734,47 @@
           "common_pitfalls": "Assuming that site 3 has a higher proportion above $40\\text{ g}$ just because its maximum value is higher."
         }
       }
-    ]
+    ],
+    "statsSpec": {
+      "chartType": "boxplot",
+      "orientation": "vertical",
+      "axisLabel": "Weight (grams)",
+      "domain": [
+        0,
+        80
+      ],
+      "step": 10,
+      "showTooltip": false,
+      "plots": [
+        {
+          "label": "Site 1",
+          "min": 15,
+          "q1": 30,
+          "median": 50,
+          "q3": 60,
+          "max": 70,
+          "color": "#818cf8"
+        },
+        {
+          "label": "Site 2",
+          "min": 20,
+          "q1": 35,
+          "median": 40,
+          "q3": 50,
+          "max": 60,
+          "color": "#34d399"
+        },
+        {
+          "label": "Site 3",
+          "min": 10,
+          "q1": 20,
+          "median": 30,
+          "q3": 50,
+          "max": 80,
+          "color": "#fbbf24"
+        }
+      ]
+    }
   },
   {
     "id": "topic_4_q26",
@@ -5013,6 +5078,7 @@
     "question_number": 48,
     "question_text": "A card is randomly selected from a deck of playing cards. Determine the probability that the card is:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -5315,6 +5381,7 @@
     "question_number": 50,
     "question_text": "Suppose $\\mathrm{P}(A) = 0.37$, $\\mathrm{P}(B) = 0.41$, and $\\mathrm{P}(A \\cup B) = 0.78$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -5371,6 +5438,7 @@
     "question_number": 51,
     "question_text": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",

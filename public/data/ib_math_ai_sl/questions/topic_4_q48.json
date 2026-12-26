@@ -5,6 +5,7 @@
   "question_number": 48,
   "question_text": "A card is randomly selected from a deck of playing cards. Determine the probability that the card is:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

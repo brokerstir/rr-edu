@@ -96,6 +96,19 @@ function BoxPlotDiagram({ spec }) {
   const ticks = generateTicks(domain, step);
   const [valMin, valMax] = domain;
   const valSpan = Math.max(valMax - valMin, 0.001);
+  const showTooltip = spec.showTooltip !== false;
+
+  const minorTicks = [];
+  if (Number.isFinite(spec.minorStep) && Number(spec.minorStep) > 0) {
+    const mStep = Number(spec.minorStep);
+    const majorTickSet = new Set(ticks);
+    for (let val = Math.ceil(valMin / mStep) * mStep; val <= valMax + 1e-9; val += mStep) {
+      const rounded = Math.round(val * 1e6) / 1e6;
+      if (!majorTickSet.has(rounded) && rounded >= valMin && rounded <= valMax) {
+        minorTicks.push(rounded);
+      }
+    }
+  }
 
   if (orientation === 'vertical') {
     // ==========================================
@@ -132,6 +145,33 @@ function BoxPlotDiagram({ spec }) {
             className="w-full h-auto select-none"
             xmlns="http://www.w3.org/2000/svg"
           >
+            {/* Minor Gridlines and Y-axis Ticks */}
+            {minorTicks.map((t, idx) => {
+              const y = toY(t);
+              return (
+                <g key={`minor-grid-y-${idx}`}>
+                  <line
+                    x1={margin.left}
+                    y1={y}
+                    x2={margin.left + plotWidth}
+                    y2={y}
+                    stroke="#334155"
+                    strokeWidth="1"
+                    strokeDasharray="1 4"
+                    strokeOpacity="0.22"
+                  />
+                  <line
+                    x1={margin.left - 3}
+                    y1={y}
+                    x2={margin.left}
+                    y2={y}
+                    stroke="#475569"
+                    strokeWidth="1"
+                  />
+                </g>
+              );
+            })}
+
             {/* Gridlines and Y-axis Ticks */}
             {ticks.map((t, idx) => {
               const y = toY(t);
@@ -224,9 +264,11 @@ function BoxPlotDiagram({ spec }) {
 
               return (
                 <g key={`v-plot-${pIdx}`}>
-                  <title>
-                    {`${plot.label || `Series ${pIdx + 1}`}: Min ${plot.min}, Q1 ${plot.q1}, Med ${plot.median}, Q3 ${plot.q3}, Max ${plot.max}`}
-                  </title>
+                  {showTooltip && (
+                    <title>
+                      {`${plot.label || `Series ${pIdx + 1}`}: Min ${plot.min}, Q1 ${plot.q1}, Med ${plot.median}, Q3 ${plot.q3}, Max ${plot.max}`}
+                    </title>
+                  )}
 
                   {/* Lower Whisker Stem (min to q1) */}
                   <line
@@ -340,13 +382,14 @@ function BoxPlotDiagram({ spec }) {
   // ============================================
   // HORIZONTAL ORIENTATION (Values along X-axis)
   // ============================================
+  const hasPlotLabels = plots.some((p) => Boolean(p.label));
   const svgWidth = 520;
-  const svgHeight = Math.max(260, 90 + plots.length * 60);
+  const svgHeight = plots.length === 1 ? 200 : Math.max(260, 90 + plots.length * 60);
   const margin = {
     top: 25,
     right: 35,
     bottom: spec.axisLabel ? 62 : 45,
-    left: 85,
+    left: hasPlotLabels ? 85 : 35,
   };
 
   const plotWidth = svgWidth - margin.left - margin.right;
@@ -371,6 +414,33 @@ function BoxPlotDiagram({ spec }) {
           className="w-full h-auto select-none"
           xmlns="http://www.w3.org/2000/svg"
         >
+          {/* Minor Gridlines and X-axis Ticks */}
+          {minorTicks.map((t, idx) => {
+            const x = toX(t);
+            return (
+              <g key={`minor-grid-x-${idx}`}>
+                <line
+                  x1={x}
+                  y1={margin.top}
+                  x2={x}
+                  y2={margin.top + plotHeight}
+                  stroke="#334155"
+                  strokeWidth="1"
+                  strokeDasharray="1 4"
+                  strokeOpacity="0.25"
+                />
+                <line
+                  x1={x}
+                  y1={margin.top + plotHeight}
+                  x2={x}
+                  y2={margin.top + plotHeight + 3}
+                  stroke="#475569"
+                  strokeWidth="1"
+                />
+              </g>
+            );
+          })}
+
           {/* Gridlines and X-axis Ticks */}
           {ticks.map((t, idx) => {
             const x = toX(t);
@@ -461,9 +531,11 @@ function BoxPlotDiagram({ spec }) {
 
             return (
               <g key={`h-plot-${pIdx}`}>
-                <title>
-                  {`${plot.label || `Series ${pIdx + 1}`}: Min ${plot.min}, Q1 ${plot.q1}, Med ${plot.median}, Q3 ${plot.q3}, Max ${plot.max}`}
-                </title>
+                {showTooltip && (
+                  <title>
+                    {`${plot.label || `Series ${pIdx + 1}`}: Min ${plot.min}, Q1 ${plot.q1}, Med ${plot.median}, Q3 ${plot.q3}, Max ${plot.max}`}
+                  </title>
+                )}
 
                 {/* Series Label to the left of the plot area */}
                 {plot.label && (
