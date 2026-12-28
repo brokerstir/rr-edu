@@ -5987,6 +5987,7 @@
     "question_number": 58,
     "question_text": "When Nick goes shopping, there is a $70\\%$ chance that Donna will join him. When Donna joins Nick, there is probability $0.3$ that he purchases a packet of potato chips. When Nick shops alone, this probability rises to $95\\%$. Find the probability that:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -6057,6 +6058,7 @@
     "question_number": 59,
     "question_text": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -6103,6 +6105,7 @@
     "question_number": 60,
     "question_text": "A box of chocolates contains 6 dark brown, 4 light brown, and 2 white truffles. Two truffles are selected from the box without replacement. Find the probability of selecting:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -8761,6 +8764,7 @@
     "question_number": 92,
     "question_text": "Every day, Eugene walks a 5 km route and records his time. Last year, his average time was 40 minutes. Eugene wants to know if his time has improved this year. What set of hypotheses should be considered?",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
