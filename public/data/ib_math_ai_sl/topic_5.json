@@ -216,6 +216,7 @@
     "question_number": 5,
     "question_text": "Differentiate with respect to $x$:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -410,6 +411,7 @@
     "question_number": 7,
     "question_text": "Find the gradient of the tangent to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -594,6 +596,7 @@
     "question_number": 10,
     "question_text": "Find the equation of the tangent to:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",

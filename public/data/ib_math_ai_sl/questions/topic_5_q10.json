@@ -5,6 +5,7 @@
   "question_number": 10,
   "question_text": "Find the equation of the tangent to:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
