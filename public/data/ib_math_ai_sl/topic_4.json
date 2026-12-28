@@ -379,6 +379,7 @@
     "question_number": 5,
     "question_text": "Classify each variable as categorical, discrete, or continuous:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -460,6 +461,7 @@
     "question_number": 6,
     "question_text": "A random sample of people were asked \"How many devices have you used to browse the internet in the last month?\". The results are displayed in the column graph.",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -556,7 +558,48 @@
           "common_pitfalls": "Confusing positively skewed (tail to the right) with negatively skewed (tail to the left)."
         }
       }
-    ]
+    ],
+    "statsSpec": {
+      "chartType": "bar",
+      "xAxisLabel": "Number of devices",
+      "yAxisLabel": "Number of people",
+      "yDomain": [
+        0,
+        24
+      ],
+      "yStep": 2,
+      "showValues": false,
+      "bars": [
+        {
+          "label": "0",
+          "value": 2
+        },
+        {
+          "label": "1",
+          "value": 14
+        },
+        {
+          "label": "2",
+          "value": 22
+        },
+        {
+          "label": "3",
+          "value": 12
+        },
+        {
+          "label": "4",
+          "value": 3
+        },
+        {
+          "label": "5",
+          "value": 3
+        },
+        {
+          "label": "6",
+          "value": 1
+        }
+      ]
+    }
   },
   {
     "id": "topic_4_q7",
@@ -805,7 +848,7 @@
     "topic_number": 4,
     "topic_name": "Statistics and Probability",
     "question_number": 9,
-    "question_text": "The heights of a sample of emperor penguins were measured. The results are given in the table alongside. Height ($h$ cm) | Frequency: $105 \\leqslant h < 110$ | $3$; $110 \\leqslant h < 115$ | $5$; $115 \\leqslant h < 120$ | $14$; $120 \\leqslant h < 125$ | $19$; $125 \\leqslant h < 130$ | $8$; $130 \\leqslant h < 135$ | $1$.",
+    "question_text": "The heights of a sample of emperor penguins were measured. The results are given in the table below.\n\n$$\\begin{array}{|l|c|}\n\\hline\n\\text{Height } (h\\text{ cm}) & \\text{Frequency} \\\\\n\\hline\n105 \\leqslant h < 110 & 3 \\\\\n\\hline\n110 \\leqslant h < 115 & 5 \\\\\n\\hline\n115 \\leqslant h < 120 & 14 \\\\\n\\hline\n120 \\leqslant h < 125 & 19 \\\\\n\\hline\n125 \\leqslant h < 130 & 8 \\\\\n\\hline\n130 \\leqslant h < 135 & 1 \\\\\n\\hline\n\\end{array}$$",
     "has_diagram": false,
     "subparts": [
       {
@@ -1123,6 +1166,7 @@
     "question_number": 12,
     "question_text": "",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -1876,6 +1920,7 @@
     "question_number": 20,
     "question_text": "Cailan and Miles regularly play golf together, and have recorded their scores from their last 10 rounds: Cailan: 84, 81, 86, 92, 85, 83, 80, 87, 90, 79; Miles: 87, 85, 83, 90, 88, 82, 84, 84, 91, 82.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2098,6 +2143,7 @@
     "question_number": 22,
     "question_text": "A box plot has been drawn to show the heights of some petunia seedlings, in centimetres. State the:",
     "has_diagram": true,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -2247,7 +2293,29 @@
           "common_pitfalls": "Subtracting the median from $Q_3$ instead of $Q_1$ from $Q_3$."
         }
       }
-    ]
+    ],
+    "statsSpec": {
+      "chartType": "boxplot",
+      "orientation": "horizontal",
+      "axisLabel": "Height (cm)",
+      "domain": [
+        0,
+        25
+      ],
+      "step": 5,
+      "minorStep": 1,
+      "showTooltip": false,
+      "plots": [
+        {
+          "min": 4,
+          "q1": 11,
+          "median": 17,
+          "q3": 19,
+          "max": 22,
+          "color": "#818cf8"
+        }
+      ]
+    }
   },
   {
     "id": "topic_4_q23",
@@ -2666,7 +2734,47 @@
           "common_pitfalls": "Assuming that site 3 has a higher proportion above $40\\text{ g}$ just because its maximum value is higher."
         }
       }
-    ]
+    ],
+    "statsSpec": {
+      "chartType": "boxplot",
+      "orientation": "vertical",
+      "axisLabel": "Weight (grams)",
+      "domain": [
+        0,
+        80
+      ],
+      "step": 10,
+      "showTooltip": false,
+      "plots": [
+        {
+          "label": "Site 1",
+          "min": 15,
+          "q1": 30,
+          "median": 50,
+          "q3": 60,
+          "max": 70,
+          "color": "#818cf8"
+        },
+        {
+          "label": "Site 2",
+          "min": 20,
+          "q1": 35,
+          "median": 40,
+          "q3": 50,
+          "max": 60,
+          "color": "#34d399"
+        },
+        {
+          "label": "Site 3",
+          "min": 10,
+          "q1": 20,
+          "median": 30,
+          "q3": 50,
+          "max": 80,
+          "color": "#fbbf24"
+        }
+      ]
+    }
   },
   {
     "id": "topic_4_q26",
@@ -4970,6 +5078,7 @@
     "question_number": 48,
     "question_text": "A card is randomly selected from a deck of playing cards. Determine the probability that the card is:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -5272,6 +5381,7 @@
     "question_number": 50,
     "question_text": "Suppose $\\mathrm{P}(A) = 0.37$, $\\mathrm{P}(B) = 0.41$, and $\\mathrm{P}(A \\cup B) = 0.78$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -5328,6 +5438,7 @@
     "question_number": 51,
     "question_text": "$A$ and $B$ are mutually exclusive events. If $\\mathrm{P}(B) = 0.3$ and $\\mathrm{P}(A \\cup B) = 0.55$, find $\\mathrm{P}(A)$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -5876,6 +5987,7 @@
     "question_number": 58,
     "question_text": "When Nick goes shopping, there is a $70\\%$ chance that Donna will join him. When Donna joins Nick, there is probability $0.3$ that he purchases a packet of potato chips. When Nick shops alone, this probability rises to $95\\%$. Find the probability that:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -5946,6 +6058,7 @@
     "question_number": 59,
     "question_text": "Events $A$ and $B$ are independent. Given that $\\mathrm{P}(A \\cup B) = 0.63$ and $\\mathrm{P}(B) = 0.36$, find $\\mathrm{P}(A)$.",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",
@@ -5992,6 +6105,7 @@
     "question_number": 60,
     "question_text": "A box of chocolates contains 6 dark brown, 4 light brown, and 2 white truffles. Two truffles are selected from the box without replacement. Find the probability of selecting:",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "a",
@@ -8650,6 +8764,7 @@
     "question_number": 92,
     "question_text": "Every day, Eugene walks a 5 km route and records his time. Last year, his average time was 40 minutes. Eugene wants to know if his time has improved this year. What set of hypotheses should be considered?",
     "has_diagram": false,
+    "verified": true,
     "subparts": [
       {
         "subpart": "",

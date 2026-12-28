@@ -14,6 +14,7 @@
  * Usage:
  *   ./scripts/add_stats_diagrams.mjs <courseId> [questionId ...]
  *   node scripts/add_stats_diagrams.mjs ib_math_aa_sl topic_4_q17
+ *   node scripts/add_stats_diagrams.mjs ib_math_ai_sl topic_4_q6
  */
 
 import fs from 'node:fs';
@@ -88,16 +89,113 @@ export const STATS_SPECS = {
   },
 };
 
+// Course-scoped registry of statistical diagram specifications
+export const COURSE_STATS_SPECS = {
+  ib_math_aa_sl: STATS_SPECS,
+  ib_math_ai_sl: {
+    // Topic 4, Question 6: Column graph of devices used to browse the internet
+    topic_4_q6: {
+      topLevel: {
+        chartType: 'bar',
+        xAxisLabel: 'Number of devices',
+        yAxisLabel: 'Number of people',
+        yDomain: [0, 24],
+        yStep: 2,
+        showValues: false,
+        bars: [
+          { label: '0', value: 2 },
+          { label: '1', value: 14 },
+          { label: '2', value: 22 },
+          { label: '3', value: 12 },
+          { label: '4', value: 3 },
+          { label: '5', value: 3 },
+          { label: '6', value: 1 },
+        ],
+      },
+    },
+
+    // Topic 4, Question 22: Box plot of petunia seedling heights (cm)
+    topic_4_q22: {
+      topLevel: {
+        chartType: 'boxplot',
+        orientation: 'horizontal',
+        axisLabel: 'Height (cm)',
+        domain: [0, 25],
+        step: 5,
+        minorStep: 1,
+        showTooltip: false,
+        plots: [
+          {
+            min: 4,
+            q1: 11,
+            median: 17,
+            q3: 19,
+            max: 22,
+            color: '#818cf8',
+          },
+        ],
+      },
+    },
+
+    // Topic 4, Question 25: Parallel box plots of fungi weights across 3 sites
+    topic_4_q25: {
+      topLevel: {
+        chartType: 'boxplot',
+        orientation: 'vertical',
+        axisLabel: 'Weight (grams)',
+        domain: [0, 80],
+        step: 10,
+        showTooltip: false,
+        plots: [
+          {
+            label: 'Site 1',
+            min: 15,
+            q1: 30,
+            median: 50,
+            q3: 60,
+            max: 70,
+            color: '#818cf8',
+          },
+          {
+            label: 'Site 2',
+            min: 20,
+            q1: 35,
+            median: 40,
+            q3: 50,
+            max: 60,
+            color: '#34d399',
+          },
+          {
+            label: 'Site 3',
+            min: 10,
+            q1: 20,
+            median: 30,
+            q3: 50,
+            max: 80,
+            color: '#fbbf24',
+          },
+        ],
+      },
+    },
+  },
+};
+
+function getSpecsForCourse(courseId) {
+  return COURSE_STATS_SPECS[courseId] || STATS_SPECS;
+}
+
 function main() {
   const args = process.argv.slice(2);
   if (args.length === 0) {
     console.error('Usage: ./scripts/add_stats_diagrams.mjs <courseId> [questionId ...]');
-    console.error('Available questions in registry:', Object.keys(STATS_SPECS).join(', '));
+    console.error('Available courses in registry:', Object.keys(COURSE_STATS_SPECS).join(', '));
     process.exit(1);
   }
 
   const courseId = args[0];
-  const targetQuestionIds = args.length > 1 ? args.slice(1) : Object.keys(STATS_SPECS);
+  const courseSpecs = getSpecsForCourse(courseId);
+  const targetQuestionIds = args.length > 1 ? args.slice(1) : Object.keys(courseSpecs);
+  const targetSet = new Set(targetQuestionIds);
 
   const courseDir = path.join(REPO_ROOT, 'public', 'data', courseId);
   const questionsDir = path.join(courseDir, 'questions');
@@ -111,9 +209,9 @@ function main() {
   let updatedCount = 0;
 
   for (const qId of targetQuestionIds) {
-    const qSpecConfig = STATS_SPECS[qId];
+    const qSpecConfig = courseSpecs[qId];
     if (!qSpecConfig) {
-      console.warn(`No statsSpec defined in registry for question ID: "${qId}". Skipping.`);
+      console.warn(`No statsSpec defined in registry for ${courseId}/${qId}. Skipping.`);
       continue;
     }
 
@@ -182,7 +280,8 @@ function main() {
     if (Array.isArray(bundleData)) {
       for (let i = 0; i < bundleData.length; i++) {
         const item = bundleData[i];
-        const qSpecConfig = STATS_SPECS[item.id];
+        if (!targetSet.has(item.id)) continue;
+        const qSpecConfig = courseSpecs[item.id];
         if (qSpecConfig) {
           if (qSpecConfig.topLevel) {
             item.statsSpec = qSpecConfig.topLevel;

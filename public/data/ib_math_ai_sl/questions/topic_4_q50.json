@@ -5,6 +5,7 @@
   "question_number": 50,
   "question_text": "Suppose $\\mathrm{P}(A) = 0.37$, $\\mathrm{P}(B) = 0.41$, and $\\mathrm{P}(A \\cup B) = 0.78$.",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",

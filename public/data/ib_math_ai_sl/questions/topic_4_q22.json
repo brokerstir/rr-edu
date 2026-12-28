@@ -5,6 +5,7 @@
   "question_number": 22,
   "question_text": "A box plot has been drawn to show the heights of some petunia seedlings, in centimetres. State the:",
   "has_diagram": true,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
@@ -154,5 +155,27 @@
         "common_pitfalls": "Subtracting the median from $Q_3$ instead of $Q_1$ from $Q_3$."
       }
     }
-  ]
+  ],
+  "statsSpec": {
+    "chartType": "boxplot",
+    "orientation": "horizontal",
+    "axisLabel": "Height (cm)",
+    "domain": [
+      0,
+      25
+    ],
+    "step": 5,
+    "minorStep": 1,
+    "showTooltip": false,
+    "plots": [
+      {
+        "min": 4,
+        "q1": 11,
+        "median": 17,
+        "q3": 19,
+        "max": 22,
+        "color": "#818cf8"
+      }
+    ]
+  }
 }

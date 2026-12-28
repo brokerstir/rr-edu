@@ -5,6 +5,7 @@
   "question_number": 58,
   "question_text": "When Nick goes shopping, there is a $70\\%$ chance that Donna will join him. When Donna joins Nick, there is probability $0.3$ that he purchases a packet of potato chips. When Nick shops alone, this probability rises to $95\\%$. Find the probability that:",
   "has_diagram": false,
+  "verified": true,
   "subparts": [
     {
       "subpart": "a",
